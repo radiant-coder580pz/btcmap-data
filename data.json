@@ -1,8 +1,8 @@
 {
   "version": 0.6,
-  "generator": "Overpass API 0.7.57.2 48842a1b",
+  "generator": "Overpass API 0.7.57 93a4d346",
   "osm3s": {
-    "timestamp_osm_base": "2022-05-20T00:08:58Z",
+    "timestamp_osm_base": "2022-05-21T00:10:24Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -8582,26 +8582,6 @@
     "name": "Hávallagata",
     "payment:bitcoin": "yes",
     "public_transport": "stop_position"
-  }
-},
-{
-  "type": "node",
-  "id": 2244964954,
-  "lat": 41.9048511,
-  "lon": 12.5045633,
-  "timestamp": "2017-12-09T10:24:38Z",
-  "version": 6,
-  "changeset": 54480594,
-  "user": "quibitcoin",
-  "uid": 2201521,
-  "tags": {
-    "addr:housenumber": "40",
-    "addr:street": "Via Palestro",
-    "amenity": "pub",
-    "contact:phone": "+39 06 49382682",
-    "contact:website": "http://the-yellow.com/",
-    "name": "The Yellow Bar",
-    "payment:bitcoin": "yes"
   }
 },
 {
@@ -21240,11 +21220,11 @@
   "id": 2552020367,
   "lat": 30.6871518,
   "lon": -88.0715189,
-  "timestamp": "2014-08-04T09:16:18Z",
-  "version": 5,
-  "changeset": 24531112,
-  "user": "AndiG88",
-  "uid": 1869781,
+  "timestamp": "2022-05-20T18:15:43Z",
+  "version": 6,
+  "changeset": 121256505,
+  "user": "b-jazz-bot",
+  "uid": 9451067,
   "tags": {
     "addr:city": "Mobile",
     "addr:postcode": "36604",
@@ -21252,7 +21232,7 @@
     "opening_hours": "\"by appointment only\"",
     "payment:bitcoin": "yes",
     "shop": "photo_studio",
-    "website": "http://facebook.com/katorahphoto"
+    "website": "https://facebook.com/katorahphoto"
   }
 },
 {
@@ -26198,11 +26178,11 @@
   "id": 2563268925,
   "lat": 19.7767612,
   "lon": -70.4473970,
-  "timestamp": "2016-02-04T12:58:21Z",
-  "version": 2,
-  "changeset": 36997601,
-  "user": "discoteque",
-  "uid": 1235654,
+  "timestamp": "2022-05-20T12:35:21Z",
+  "version": 3,
+  "changeset": 121242944,
+  "user": "b-jazz-bot",
+  "uid": 9451067,
   "tags": {
     "addr:city": "Cabarete",
     "addr:housename": "Calle los Cocos 120",
@@ -26213,7 +26193,7 @@
     "payment:bitcoin": "yes",
     "phone": "(+1 ) 809 935 9221",
     "tourism": "hostel",
-    "website": "www.hookedcabarete.com"
+    "website": "https://www.hookedcabarete.com/"
   }
 },
 {
@@ -42629,11 +42609,11 @@
   "id": 2628991874,
   "lat": 18.4637496,
   "lon": -69.9580662,
-  "timestamp": "2022-03-03T14:09:28Z",
-  "version": 4,
-  "changeset": 118057555,
-  "user": "miroslavuzice87",
-  "uid": 4611642,
+  "timestamp": "2022-05-20T12:32:01Z",
+  "version": 5,
+  "changeset": 121242742,
+  "user": "b-jazz-bot",
+  "uid": 9451067,
   "tags": {
     "addr:city": "Santo Domingo",
     "addr:housename": "Plaza Saint Michell, Suite D-05",
@@ -42643,7 +42623,7 @@
     "payment:bitcoin": "yes",
     "payment:litecoin": "yes",
     "phone": "1-809-532-1814",
-    "website": "http://www.bayonetrobles.com"
+    "website": "https://www.bayonetrobles.com/"
   }
 },
 {
@@ -59870,23 +59850,33 @@
 {
   "type": "node",
   "id": 2729898995,
-  "lat": 38.9582474,
-  "lon": -95.2780186,
-  "timestamp": "2014-03-20T22:50:54Z",
-  "version": 2,
-  "changeset": 21219342,
-  "user": "Blobo123",
-  "uid": 1836471,
+  "lat": 38.9586518,
+  "lon": -95.2781318,
+  "timestamp": "2022-05-20T19:26:58Z",
+  "version": 3,
+  "changeset": 121258479,
+  "user": "jake_penguins",
+  "uid": 11447701,
   "tags": {
+    "addr:city": "Lawrence",
     "addr:housenumber": "1410",
+    "addr:postcode": "66049",
+    "addr:state": "KS",
     "addr:street": "Kasold Drive",
+    "addr:unit": "13",
     "amenity": "restaurant",
     "contact:phone": "785-843-8650",
+    "cuisine": "chinese",
+    "delivery": "yes",
     "description": "BTC payment via Menufy.",
-    "name": "Jade Garden Lawrence",
+    "diet:vegetarian": "yes",
+    "name": "Jade Garden",
+    "opening_hours": "11:00-22:00",
     "payment:bitcoin": "yes",
+    "phone": "+1-785-843-8650",
     "source": "http://www.coindesk.com/menufy-now-supports-bitcoin-payments-400-us-restaurants/",
-    "website": "http://jadegardenonline.com/"
+    "takeaway": "yes",
+    "website": "https://www.jadegardenonline.com/"
   }
 },
 {
@@ -128353,30 +128343,6 @@
 },
 {
   "type": "node",
-  "id": 5708251408,
-  "lat": 38.1069990,
-  "lon": 13.3403330,
-  "timestamp": "2018-10-10T14:25:38Z",
-  "version": 2,
-  "changeset": 63382981,
-  "user": "CryptoLocalATM",
-  "uid": 8934452,
-  "tags": {
-    "addr:city": "Palermo",
-    "addr:housenumber": "220",
-    "addr:postcode": "90145",
-    "addr:street": "Corso Calatafimi",
-    "description": "Vendita Liquidi e hardware per sigarette elettroniche.",
-    "email": "info@lopliquids.eu",
-    "name": "CryptoLocalATM - Bancomat Bitcoin - Lop Store",
-    "payment:bitcoin": "yes",
-    "phone": "+39 0912527056",
-    "shop": "e-cigarette",
-    "website": "https://lopliquids.eu"
-  }
-},
-{
-  "type": "node",
   "id": 5710611329,
   "lat": 38.1069016,
   "lon": 13.3401260,
@@ -142953,11 +142919,11 @@
   "id": 8589301014,
   "lat": 37.1746650,
   "lon": -3.5991620,
-  "timestamp": "2021-04-03T15:19:24Z",
-  "version": 5,
-  "changeset": 102240630,
-  "user": "RemiBit",
-  "uid": 12991594,
+  "timestamp": "2022-05-20T23:38:49Z",
+  "version": 6,
+  "changeset": 121263681,
+  "user": "alex_lofi",
+  "uid": 6816316,
   "tags": {
     "addr:city": "Granada",
     "addr:housenumber": "10",
@@ -142966,7 +142932,7 @@
     "amenity": "cafe",
     "cuisine": "coffee_shop;breakfast;dessert;drinks",
     "name": "Stories",
-    "opening_hours": "Th-Tu 09:00-13:00 16:00-20:00",
+    "opening_hours": "Th-Tu 09:00-13:00,16:00-20:00",
     "outdoor_seating": "yes",
     "payment:bitcoin": "yes",
     "payment:cryptocurrencies": "yes",
@@ -145271,16 +145237,18 @@
   "id": 9118126007,
   "lat": 53.5350717,
   "lon": 30.2214662,
-  "timestamp": "2021-10-26T06:41:22Z",
-  "version": 6,
-  "changeset": 112977722,
-  "user": "iWowik",
-  "uid": 481934,
+  "timestamp": "2022-05-20T01:31:27Z",
+  "version": 7,
+  "changeset": 121219189,
+  "user": "tbicr",
+  "uid": 278800,
   "tags": {
     "addr:city": "Быхов",
     "addr:housenumber": "76Б",
     "addr:place": "Колос",
     "name": "Околица",
+    "name:be": "Аколіца",
+    "name:ru": "Околица",
     "opening_hours": "Mo-Su 08:00-23:00",
     "opening_hours:covid19": "same",
     "operator": "ЧТУП «БелторгтрансПлюс»",
@@ -153438,11 +153406,11 @@
 {
   "type": "way",
   "id": 71520579,
-  "timestamp": "2017-05-13T23:19:30Z",
-  "version": 7,
-  "changeset": 48661742,
-  "user": "inbitcoin",
-  "uid": 4533749,
+  "timestamp": "2022-05-20T13:32:38Z",
+  "version": 8,
+  "changeset": 121245363,
+  "user": "wille",
+  "uid": 360183,
   "bounds": {
     "minlat": 46.0586194,
     "minlon": 11.1127257,
@@ -153472,13 +153440,17 @@
     "addr:housenumber": "95",
     "addr:postcode": "38123",
     "addr:street": "Via Roberto da Sanseverino",
+    "brand": "Impact Hub",
+    "brand:wikidata": "Q25205858",
     "building": "yes",
     "currency:XBT": "yes",
-    "name": "Impact Hub Trentino",
-    "office": "coworking_space",
+    "name": "Impact Hub",
+    "office": "coworking",
     "operator": "inbitcoin.it",
     "payment:bitcoin": "yes",
-    "payment:bitcoin:operator": "inbitcoin.it"
+    "payment:bitcoin:operator": "inbitcoin.it",
+    "phone": "+39 0461 1583407",
+    "website": "https://trento.impacthub.net"
   }
 },
 {
@@ -165639,16 +165611,16 @@
 {
   "type": "way",
   "id": 233172451,
-  "timestamp": "2021-11-12T12:31:54Z",
-  "version": 10,
-  "changeset": 113694552,
-  "user": "Microwave565",
-  "uid": 14442074,
+  "timestamp": "2022-05-20T23:10:12Z",
+  "version": 12,
+  "changeset": 121263215,
+  "user": "martianfreeloader",
+  "uid": 6508041,
   "bounds": {
     "minlat": 46.0785957,
     "minlon": 14.5017403,
     "maxlat": 46.0788498,
-    "maxlon": 14.5023378
+    "maxlon": 14.5023283
   },
   "nodes": [
     2415218510,
@@ -165656,6 +165628,8 @@
     2415218513,
     2415218515,
     2415218517,
+    9758448391,
+    9758395303,
     2415218520,
     2415218510
   ],
@@ -165664,7 +165638,9 @@
     { "lat": 46.0786618, "lon": 14.5017403 },
     { "lat": 46.0785957, "lon": 14.5021702 },
     { "lat": 46.0786372, "lon": 14.5021863 },
-    { "lat": 46.0786186, "lon": 14.5023378 },
+    { "lat": 46.0786413, "lon": 14.5023098 },
+    { "lat": 46.0786385, "lon": 14.5023283 },
+    { "lat": 46.0786644, "lon": 14.5023152 },
     { "lat": 46.0787782, "lon": 14.5022590 },
     { "lat": 46.0788498, "lon": 14.5017946 }
   ],

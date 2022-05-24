@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.57 93a4d346",
   "osm3s": {
-    "timestamp_osm_base": "2022-05-23T00:10:26Z",
+    "timestamp_osm_base": "2022-05-24T00:10:39Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -2781,11 +2781,11 @@
 {
   "type": "node",
   "id": 736620004,
-  "lat": 46.7716812,
-  "lon": 23.5898716,
-  "timestamp": "2021-11-03T08:15:57Z",
-  "version": 12,
-  "changeset": 113319535,
+  "lat": 46.7717469,
+  "lon": 23.5901271,
+  "timestamp": "2022-05-23T13:40:55Z",
+  "version": 13,
+  "changeset": 121370563,
   "user": "lawrencebanks",
   "uid": 3829221,
   "tags": {
@@ -61245,11 +61245,11 @@
   "id": 2744096110,
   "lat": 38.8996118,
   "lon": -77.0554083,
-  "timestamp": "2015-08-15T16:50:45Z",
-  "version": 4,
-  "changeset": 33354973,
-  "user": "RoadGeek_MD99",
-  "uid": 475877,
+  "timestamp": "2022-05-23T02:04:13Z",
+  "version": 5,
+  "changeset": 121341624,
+  "user": "Njorlpinipini",
+  "uid": 9509339,
   "tags": {
     "addr:city": "Washington",
     "addr:country": "US",
@@ -61260,6 +61260,7 @@
     "addr:unit": "Suite 201",
     "name": "Abora Recordings LLC",
     "note": "** Online store only ** . The address is provided for mailing purposes. Please visit our website and shop from a wide variety of uplifting electronic, orchestral and chillout music!",
+    "office": "yes",
     "payment:bitcoin": "yes",
     "website": "https://www.abora-recordings.com"
   }
@@ -82642,11 +82643,11 @@
   "id": 3033976022,
   "lat": 45.0791006,
   "lon": -93.3113691,
-  "timestamp": "2021-06-18T18:27:54Z",
-  "version": 3,
-  "changeset": 106603886,
-  "user": "AxelBoldt",
-  "uid": 175702,
+  "timestamp": "2022-05-23T22:03:38Z",
+  "version": 4,
+  "changeset": 121391763,
+  "user": "b-jazz-bot",
+  "uid": 9451067,
   "tags": {
     "addr:housenumber": "6840",
     "addr:postcode": "55430",
@@ -82656,7 +82657,7 @@
     "name": "Tiny Footprint Coffee",
     "payment:bitcoin": "yes",
     "phone": "1 877 884 7463",
-    "website": "http://www.tinyfootprintcoffee.com/"
+    "website": "https://www.tinyfootprintcoffee.com/"
   }
 },
 {
@@ -116460,11 +116461,11 @@
   "id": 4923125619,
   "lat": -21.7894868,
   "lon": -48.1825676,
-  "timestamp": "2019-06-11T14:30:03Z",
-  "version": 4,
-  "changeset": 71144157,
-  "user": "MiLorde",
-  "uid": 3260208,
+  "timestamp": "2022-05-23T17:47:05Z",
+  "version": 5,
+  "changeset": 121382934,
+  "user": "b-jazz-bot",
+  "uid": 9451067,
   "tags": {
     "addr:city": "Araraquara",
     "addr:housenumber": "2097",
@@ -116478,7 +116479,7 @@
     "opening_hours": "Mo-Fr 08:00-20:00; Sa 08:00-16:00",
     "payment:bitcoin": "yes",
     "phone": "+55 16 4042-0244",
-    "website": "http://fb.me/consultoriopirani",
+    "website": "https://fb.me/consultoriopirani",
     "wheelchair": "yes"
   }
 },
@@ -121968,11 +121969,11 @@
   "id": 5300765324,
   "lat": 41.8596800,
   "lon": 12.6174940,
-  "timestamp": "2022-04-30T21:27:34Z",
-  "version": 2,
-  "changeset": 120400372,
-  "user": "Michele Aquilani",
-  "uid": 3860151,
+  "timestamp": "2022-05-23T08:20:29Z",
+  "version": 3,
+  "changeset": 121351009,
+  "user": "wheelmap_visitor",
+  "uid": 290680,
   "tags": {
     "addr:city": "Roma",
     "addr:housenumber": "26",
@@ -121983,7 +121984,8 @@
     "email": "epolitano707@gmail.com",
     "name": "Replatz sport bar since 1960",
     "payment:bitcoin": "yes",
-    "phone": "+39 3497700784"
+    "phone": "+39 3497700784",
+    "wheelchair": "no"
   }
 },
 {
@@ -148906,11 +148908,11 @@
 {
   "type": "node",
   "id": 9409783936,
-  "lat": 36.8663081,
-  "lon": 42.9724762,
-  "timestamp": "2022-02-03T20:54:07Z",
-  "version": 2,
-  "changeset": 116980343,
+  "lat": 36.8662631,
+  "lon": 42.9724546,
+  "timestamp": "2022-05-23T15:29:10Z",
+  "version": 3,
+  "changeset": 121375771,
   "user": "Ahmed karay",
   "uid": 14799780,
   "tags": {
@@ -148923,7 +148925,7 @@
     "fixme": "Shark Team | شارک تیم\nInformation Technology Company\nProvide Custom Software Development and IT services (Website- Application- Database- Graphic design)\n📞 0750 859 5109 - 0750 724 1997",
     "image": "file:///C:/Users/Pro%20Plus/Downloads/Telegram%20Desktop/IMG_6011.PNG",
     "name": "SHARK TEAM",
-    "not:name": "sharkteam",
+    "not:name": "sharkteam;شارک_تیم",
     "opening_hours": "Mo-Su 09:00-21:00",
     "opening_hours:covid19": "closed",
     "operator": "shark team",
@@ -148941,7 +148943,7 @@
     "payment:visa": "yes",
     "phone": "+9647507241997",
     "shop": "computer",
-    "source": "gps",
+    "source": "gps;survey;osm notes",
     "website": "www.shark-team.com"
   }
 },

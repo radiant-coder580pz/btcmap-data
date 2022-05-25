@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.57 93a4d346",
   "osm3s": {
-    "timestamp_osm_base": "2022-05-24T00:10:39Z",
+    "timestamp_osm_base": "2022-05-25T00:11:09Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -11624,11 +11624,11 @@
   "id": 2423833359,
   "lat": 15.5798454,
   "lon": -89.9791393,
-  "timestamp": "2015-12-26T18:29:58Z",
-  "version": 5,
-  "changeset": 36182163,
-  "user": "chrisber",
-  "uid": 67999,
+  "timestamp": "2022-05-24T00:47:49Z",
+  "version": 6,
+  "changeset": 121394516,
+  "user": "b-jazz-bot",
+  "uid": 9451067,
   "tags": {
     "fixme": "position interpolated",
     "name": "Zephyr lodge",
@@ -11636,7 +11636,7 @@
     "payment:bitcoin": "yes",
     "phone": "502 51682441",
     "tourism": "hostel",
-    "website": "http://zephyrlodgelanquin.com/"
+    "website": "https://zephyrlodgelanquin.com/"
   }
 },
 {
@@ -15702,11 +15702,11 @@
   "id": 2514352492,
   "lat": 47.4397681,
   "lon": -70.4997986,
-  "timestamp": "2019-01-08T04:49:55Z",
-  "version": 9,
-  "changeset": 66117162,
-  "user": "Martin868",
-  "uid": 2567631,
+  "timestamp": "2022-05-24T07:30:33Z",
+  "version": 10,
+  "changeset": 121406256,
+  "user": "b-jazz-bot",
+  "uid": 9451067,
   "tags": {
     "addr:city": "Baie-Saint-Paul",
     "addr:housename": "Clinique d'acupuncture Baie-St-Paul;Gîte TerreCiel",
@@ -15720,7 +15720,7 @@
     "payment:bitcoin": "yes",
     "phone": "+1-418-240-5288",
     "tourism": "guest_house",
-    "website": "http://www.terreciel.ca/clinique/"
+    "website": "https://www.terreciel.ca/clinique/"
   }
 },
 {
@@ -23455,18 +23455,18 @@
   "id": 2556116043,
   "lat": 27.6719304,
   "lon": 85.3128882,
-  "timestamp": "2017-06-16T06:20:53Z",
-  "version": 2,
-  "changeset": 49580889,
-  "user": "Alisha12",
-  "uid": 4204463,
+  "timestamp": "2022-05-24T06:48:49Z",
+  "version": 3,
+  "changeset": 121403977,
+  "user": "b-jazz-bot",
+  "uid": 9451067,
   "tags": {
     "addr:city": "Jawalakhel",
     "addr:housenumber": "1-11-15",
     "addr:street": "Lalitpur 5",
     "name": "Neolinx Pvt. Ltd",
     "payment:bitcoin": "yes",
-    "website": "http://www.neolinx.com.np/"
+    "website": "https://www.neolinx.com.np/"
   }
 },
 {
@@ -32034,23 +32034,6 @@
     "payment:bitcoin": "yes",
     "phone": "+523222232424",
     "website": "https://bitcoinmexi.co/negocio/india-gate/"
-  }
-},
-{
-  "type": "node",
-  "id": 2579906542,
-  "lat": 52.5405865,
-  "lon": 13.4030491,
-  "timestamp": "2019-03-14T07:07:02Z",
-  "version": 5,
-  "changeset": 68126049,
-  "user": "b-jazz-bot",
-  "uid": 9451067,
-  "tags": {
-    "name": "Die Surfpoeten",
-    "operator": "Tobias Herre",
-    "payment:bitcoin": "yes",
-    "website": "https://www.surfpoeten.de/"
   }
 },
 {
@@ -82889,29 +82872,6 @@
     "payment:bitcoin": "yes",
     "phone": "+1-613-369-5009",
     "website": "https://www.canadianbitcoins.com/"
-  }
-},
-{
-  "type": "node",
-  "id": 3037888754,
-  "lat": 52.3901075,
-  "lon": 9.7488537,
-  "timestamp": "2021-10-28T12:03:35Z",
-  "version": 7,
-  "changeset": 113079879,
-  "user": "mameosm",
-  "uid": 14140888,
-  "tags": {
-    "addr:city": "Hannover",
-    "addr:housenumber": "13",
-    "addr:postcode": "30163",
-    "addr:street": "Ferdinand-Wallbrecht-Straße",
-    "name": "Trionauten",
-    "opening_hours": "Mo-Fr 10:30-19:30; Sa 09:00-16:00",
-    "payment:bitcoin": "yes",
-    "phone": "+49 511 6005670",
-    "shop": "hairdresser",
-    "website": "https://www.trionauten.de/"
   }
 },
 {
@@ -179659,11 +179619,11 @@
 {
   "type": "way",
   "id": 423077889,
-  "timestamp": "2021-04-15T13:30:22Z",
-  "version": 6,
-  "changeset": 102998493,
-  "user": "steggets",
-  "uid": 12835156,
+  "timestamp": "2022-05-24T19:27:34Z",
+  "version": 7,
+  "changeset": 121441669,
+  "user": "b-jazz-bot",
+  "uid": 9451067,
   "bounds": {
     "minlat": 54.4342060,
     "minlon": -2.9664312,
@@ -179766,7 +179726,7 @@
     "name": "University of Cumbria Ambleside Campus",
     "payment:bitcoin": "yes",
     "phone": "+44 845 606 1144",
-    "website": "http://www.cumbria.ac.uk/StudentLife/Lifestyle/Ambleside/Home.aspx"
+    "website": "https://www.cumbria.ac.uk/StudentLife/Lifestyle/Ambleside/Home.aspx"
   }
 },
 {

@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.57 93a4d346",
   "osm3s": {
-    "timestamp_osm_base": "2022-05-27T00:10:33Z",
+    "timestamp_osm_base": "2022-05-28T00:10:03Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -204,18 +204,20 @@
   "id": 282242218,
   "lat": 43.9928861,
   "lon": 12.6497992,
-  "timestamp": "2019-03-23T19:39:24Z",
-  "version": 11,
-  "changeset": 68453504,
-  "user": "b-jazz-bot",
-  "uid": 9451067,
+  "timestamp": "2022-05-27T13:07:23Z",
+  "version": 13,
+  "changeset": 121576020,
+  "user": "DavideOnOSM",
+  "uid": 5617767,
   "tags": {
     "description": "Vendita assistenza e noleggio biciclette, ebike, Emtb, Haibike.",
     "email": "info@alebikericcione.it",
     "name": "Ale bike - I Love Bike",
+    "opening_hours": "Mo-Sa 09:00-12:30,15:00-19:00",
     "payment:bitcoin": "yes",
     "phone": "+39 0541600932",
     "service:bicycle:cleaning": "yes",
+    "service:bicycle:pump": "no",
     "service:bicycle:repair": "yes",
     "service:bicycle:retail": "yes",
     "service:bicycle:second_hand": "yes",
@@ -16838,17 +16840,17 @@
   "id": 2525756104,
   "lat": 55.7130818,
   "lon": -4.5365982,
-  "timestamp": "2013-11-10T13:55:24Z",
-  "version": 2,
-  "changeset": 18816699,
-  "user": "Stemby",
-  "uid": 28559,
+  "timestamp": "2022-05-27T14:29:06Z",
+  "version": 3,
+  "changeset": 121579755,
+  "user": "b-jazz-bot",
+  "uid": 9451067,
   "tags": {
     "description": "User Experience Consultancy Web Design & Build",
     "name": "Sounds Like Design",
     "office": "it",
     "payment:bitcoin": "yes",
-    "website": "http://soundslikedesign.co.uk/"
+    "website": "https://soundslikedesign.co.uk/"
   }
 },
 {
@@ -44508,11 +44510,11 @@
   "id": 2639034378,
   "lat": 62.4638123,
   "lon": -114.3536861,
-  "timestamp": "2018-02-10T16:59:10Z",
-  "version": 2,
-  "changeset": 56244864,
-  "user": "Matthew Darwin",
-  "uid": 5633991,
+  "timestamp": "2022-05-27T02:21:46Z",
+  "version": 3,
+  "changeset": 121551279,
+  "user": "b-jazz-bot",
+  "uid": 9451067,
   "tags": {
     "addr:city": "Yellowknife",
     "addr:housenumber": "3622",
@@ -44522,7 +44524,7 @@
     "office": "company",
     "payment:bitcoin": "yes",
     "phone": "+1-867-446-9483",
-    "website": "http://www.saucal.com"
+    "website": "https://www.saucal.com/"
   }
 },
 {
@@ -71685,11 +71687,11 @@
   "id": 2875838919,
   "lat": 55.9383643,
   "lon": -4.5547002,
-  "timestamp": "2018-12-01T20:12:45Z",
-  "version": 3,
-  "changeset": 65081223,
-  "user": "confusedbuffalo",
-  "uid": 242345,
+  "timestamp": "2022-05-27T14:37:41Z",
+  "version": 4,
+  "changeset": 121580255,
+  "user": "b-jazz-bot",
+  "uid": 9451067,
   "tags": {
     "addr:city": "Dumbarton",
     "addr:housenumber": "45-50",
@@ -71701,7 +71703,7 @@
     "payment:bitcoin": "yes",
     "phone": "+44 1389 768333",
     "sport": "skateboard",
-    "website": "http://www.unit23skatepark.co.uk",
+    "website": "https://unit23skatepark.co.uk/",
     "wheelchair": "yes"
   }
 },
@@ -81386,13 +81388,13 @@
 {
   "type": "node",
   "id": 3006868965,
-  "lat": 45.6515718,
-  "lon": 13.7791499,
-  "timestamp": "2021-01-22T20:43:35Z",
-  "version": 13,
-  "changeset": 97995926,
-  "user": "alessandrocarmeli",
-  "uid": 12294600,
+  "lat": 45.6515942,
+  "lon": 13.7792246,
+  "timestamp": "2022-05-27T10:05:55Z",
+  "version": 14,
+  "changeset": 121567307,
+  "user": "maxdan ProtezioneCivileFVG",
+  "uid": 11293545,
   "tags": {
     "addr:city": "Trieste",
     "addr:housenumber": "11",
@@ -109431,6 +109433,28 @@
 },
 {
   "type": "node",
+  "id": 3952174353,
+  "lat": 48.9134982,
+  "lon": 2.2721593,
+  "timestamp": "2022-05-27T13:47:22Z",
+  "version": 4,
+  "changeset": 121577790,
+  "user": "Syl",
+  "uid": 224440,
+  "tags": {
+    "addr:city": "Bois-Colombes",
+    "addr:housenumber": "9",
+    "addr:postcode": "92270",
+    "addr:street": "Rue du Général Leclerc",
+    "name": "PcDuo.fr",
+    "payment:bitcoin": "yes",
+    "phone": "+33 1 80 90 50 20",
+    "shop": "computer",
+    "website": "https://pcduo.fr/"
+  }
+},
+{
+  "type": "node",
   "id": 3955657883,
   "lat": 51.3311818,
   "lon": 12.3741188,
@@ -117663,11 +117687,11 @@
   "id": 5039724724,
   "lat": -22.9406813,
   "lon": -43.0329971,
-  "timestamp": "2017-08-25T19:04:41Z",
-  "version": 2,
-  "changeset": 51442593,
-  "user": "mueschel",
-  "uid": 616774,
+  "timestamp": "2022-05-27T08:32:45Z",
+  "version": 3,
+  "changeset": 121562277,
+  "user": "b-jazz-bot",
+  "uid": 9451067,
   "tags": {
     "addr:city": "Niteroi",
     "addr:housenumber": "339",
@@ -117681,7 +117705,7 @@
     "opening_hours": "Mo-Sa 08:00-18:00",
     "payment:bitcoin": "yes",
     "phone": "+552137410534",
-    "website": "http://www.propagandanet.com.br"
+    "website": "https://www.propagandanet.com.br/"
   }
 },
 {
@@ -150251,31 +150275,6 @@
 },
 {
   "type": "node",
-  "id": 9749784920,
-  "lat": 40.9922065,
-  "lon": 29.0240364,
-  "timestamp": "2022-05-17T17:47:54Z",
-  "version": 1,
-  "changeset": 121111680,
-  "user": "olicoineka",
-  "uid": 15992734,
-  "tags": {
-    "amenity": "atm",
-    "brand": "Coineka",
-    "cash_in": "yes",
-    "currency:btc": "yes",
-    "currency:eth": "yes",
-    "currency:others": "yes",
-    "currency:try": "yes",
-    "description": "Coineka Bitcoin & Kripto ATM",
-    "image": "https://coineka.com/images/atms/kadikoy-ferry-terminal/main.jpg",
-    "name": "Coineka Bitcoin & Kripto ATM",
-    "operator": "Coineka",
-    "payment:bitcoin": "yes"
-  }
-},
-{
-  "type": "node",
   "id": 9754621292,
   "lat": 38.0533668,
   "lon": 46.3892396,
@@ -153898,59 +153897,6 @@
     "payment:bitcoin": "yes",
     "phone": "(727) 822-4562",
     "website": "https://www.fergssportsbar.com/"
-  }
-},
-{
-  "type": "way",
-  "id": 79772141,
-  "timestamp": "2016-01-17T19:08:38Z",
-  "version": 6,
-  "changeset": 36640011,
-  "user": "gui11aume",
-  "uid": 2091874,
-  "bounds": {
-    "minlat": 48.9131816,
-    "minlon": 2.2722231,
-    "maxlat": 48.9133780,
-    "maxlon": 2.2724369
-  },
-  "nodes": [
-    931085462,
-    931015406,
-    931023637,
-    930986725,
-    931072718,
-    931079632,
-    931102163,
-    931100116,
-    931035007,
-    931096160,
-    931057252,
-    931085462
-  ],
-  "geometry": [
-    { "lat": 48.9132678, "lon": 2.2722251 },
-    { "lat": 48.9132654, "lon": 2.2722231 },
-    { "lat": 48.9132519, "lon": 2.2722554 },
-    { "lat": 48.9132783, "lon": 2.2722812 },
-    { "lat": 48.9132582, "lon": 2.2723308 },
-    { "lat": 48.9131992, "lon": 2.2722779 },
-    { "lat": 48.9131816, "lon": 2.2723208 },
-    { "lat": 48.9132509, "lon": 2.2723860 },
-    { "lat": 48.9133057, "lon": 2.2724369 },
-    { "lat": 48.9133455, "lon": 2.2723854 },
-    { "lat": 48.9133780, "lon": 2.2723388 },
-    { "lat": 48.9132678, "lon": 2.2722251 }
-  ],
-  "tags": {
-    "addr:city": "Bois-Colombes",
-    "addr:housenumber": "5",
-    "addr:postcode": "92270",
-    "addr:street": "Rue du Général Leclerc",
-    "building": "yes",
-    "building:levels": "0",
-    "payment:bitcoin": "yes",
-    "source": "cadastre-dgi-fr source : Direction Générale des Impôts - Cadastre. Mise à jour : 2010"
   }
 },
 {
@@ -180158,30 +180104,30 @@
 {
   "type": "way",
   "id": 431239725,
-  "timestamp": "2021-11-29T05:34:23Z",
-  "version": 2,
-  "changeset": 114345408,
-  "user": "roshanparajuli",
-  "uid": 13116425,
+  "timestamp": "2022-05-27T21:11:09Z",
+  "version": 3,
+  "changeset": 121593941,
+  "user": "keithalleman",
+  "uid": 6618675,
   "bounds": {
     "minlat": 40.2339195,
-    "minlon": -111.6592905,
-    "maxlat": 40.2341252,
+    "minlon": -111.6592875,
+    "maxlat": 40.2341245,
     "maxlon": -111.6591998
   },
   "nodes": [
     3003179659,
     4304816299,
     4304816300,
-    4304816301,
+    3003179660,
     3003179659
   ],
   "geometry": [
-    { "lat": 40.2339211, "lon": -111.6591998 },
+    { "lat": 40.2339205, "lon": -111.6591998 },
     { "lat": 40.2339195, "lon": -111.6592875 },
-    { "lat": 40.2341241, "lon": -111.6592905 },
-    { "lat": 40.2341252, "lon": -111.6592017 },
-    { "lat": 40.2339211, "lon": -111.6591998 }
+    { "lat": 40.2341245, "lon": -111.6592849 },
+    { "lat": 40.2341115, "lon": -111.6592010 },
+    { "lat": 40.2339205, "lon": -111.6591998 }
   ],
   "tags": {
     "addr:city": "Provo",
@@ -202476,7 +202422,7 @@
       "ref": 529539907,
       "role": "outer",
       "geometry": [
-         { "lat": 4.8098296, "lon": -75.7195571 },
+         { "lat": 4.8098603, "lon": -75.7195558 },
          { "lat": 4.8088815, "lon": -75.7195817 }
       ]
     },
@@ -202485,7 +202431,7 @@
       "ref": 529539903,
       "role": "outer",
       "geometry": [
-         { "lat": 4.8098296, "lon": -75.7195571 },
+         { "lat": 4.8098603, "lon": -75.7195558 },
          { "lat": 4.8107026, "lon": -75.7195196 }
       ]
     },

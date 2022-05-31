@@ -1,8 +1,8 @@
 {
   "version": 0.6,
-  "generator": "Overpass API 0.7.57.2 48842a1b",
+  "generator": "Overpass API 0.7.57 93a4d346",
   "osm3s": {
-    "timestamp_osm_base": "2022-05-30T02:32:42Z",
+    "timestamp_osm_base": "2022-05-31T00:09:59Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -4209,11 +4209,11 @@
   "id": 1185570523,
   "lat": 39.9991059,
   "lon": -105.2539740,
-  "timestamp": "2021-10-12T16:37:47Z",
-  "version": 9,
-  "changeset": 112425789,
-  "user": "Timothy Smith",
-  "uid": 115918,
+  "timestamp": "2022-05-30T16:32:25Z",
+  "version": 10,
+  "changeset": 121729519,
+  "user": "TorCguy",
+  "uid": 338843,
   "tags": {
     "addr:city": "Boulder",
     "addr:housenumber": "675",
@@ -4223,7 +4223,7 @@
     "name": "Moe's Original Bar B Que",
     "not:brand:wikidata": "Q6889938",
     "payment:bitcoin": "yes",
-    "phone": "+1 303 4404227",
+    "phone": "+1 303 440 4227",
     "website": "https://www.moesoriginalbbq.com/"
   }
 },
@@ -7550,6 +7550,54 @@
 },
 {
   "type": "node",
+  "id": 2026726062,
+  "lat": 42.8569882,
+  "lon": 74.6123557,
+  "timestamp": "2022-05-30T22:14:20Z",
+  "version": 8,
+  "changeset": 121740192,
+  "user": "Aldo Coffee Bishkek",
+  "uid": 10635178,
+  "tags": {
+    "addr:city": "Бишкек",
+    "addr:country": "KG",
+    "addr:housenumber": "19",
+    "addr:postcode": "720005",
+    "addr:street": "Максима Горького улица",
+    "air_conditioning": "yes",
+    "amenity": "cafe",
+    "brand": "Aldo Coffee Bishkek",
+    "capacity": "120",
+    "cuisine": "coffee_shop;pizza;burger;italian;sandwich;chicken;ice_cream;international",
+    "delivery": "yes",
+    "description": "Кофейня Альдо \"Aldo Coffee\" - это вкусный и комфортный отдых в Бишкеке\n\nУ нас каждый гость является желанным и любимым!\n\nМы подаем вкусные горячие и холодные напитки от наших профессиональных барист. Команда поваров приготовят Вам вкуснейшие блюда из наше",
+    "email": "aldobishkek@gmail.com",
+    "image": "https://drive.google.com/file/d/1yHL15-cxZPc0TfxIack6bcIx80up95oS/view?usp=sharing",
+    "internet_access": "wi-fi",
+    "internet_access:fee": "no",
+    "internet_access:ssid": "ALDO-COFFEE",
+    "name": "Aldo Coffee Bishkek",
+    "name:ky": "Кофейня Альдо",
+    "name:ru": "Кофейня Альдо",
+    "not:name": "aldo cafe;aldo cofee;кофейня алдо;алдо кофе;альдо кофе;кофейня альдо;aldo coffee;ald coffe;aldo coffe;алдо кофейня;кофе альдо;кофе алдо",
+    "opening_hours": "Mo-Su 7:30-02:00",
+    "opening_hours:covid19": "open",
+    "outdoor_seating": "yes",
+    "payment:bitcoin": "yes",
+    "payment:cash": "yes",
+    "payment:cryptocurrencies": "yes",
+    "payment:mastercard": "yes",
+    "payment:visa": "yes",
+    "phone": "+996500222777",
+    "reservation": "yes",
+    "smoking": "isolated",
+    "start_date": "2019-12-08",
+    "takeaway": "yes",
+    "website": "https://aldo.kg"
+  }
+},
+{
+  "type": "node",
   "id": 2035703150,
   "lat": 50.1045085,
   "lon": 14.4771762,
@@ -10359,18 +10407,18 @@
   "id": 2376148297,
   "lat": 20.6789092,
   "lon": -103.3640183,
-  "timestamp": "2020-07-29T21:21:54Z",
-  "version": 3,
-  "changeset": 88699386,
-  "user": "RConnorsCarte19",
-  "uid": 10382389,
+  "timestamp": "2022-05-30T23:54:07Z",
+  "version": 4,
+  "changeset": 121741630,
+  "user": "b-jazz-bot",
+  "uid": 9451067,
   "tags": {
     "addr:housenumber": "171",
     "addr:street": "Calle Ignacio Ramírez",
     "name": "El Hostelito",
     "payment:bitcoin": "yes",
     "tourism": "guest_house",
-    "website": "http://blog.woralelandia.com/mi-casa-es-tu-casa/"
+    "website": "https://blog.woralelandia.com/mi-casa-es-tu-casa/"
   }
 },
 {
@@ -22739,11 +22787,11 @@
   "id": 2554525755,
   "lat": 20.6868424,
   "lon": -103.3624099,
-  "timestamp": "2019-05-30T14:27:48Z",
-  "version": 3,
-  "changeset": 70773201,
-  "user": "MTBdude",
-  "uid": 9564561,
+  "timestamp": "2022-05-30T23:56:05Z",
+  "version": 4,
+  "changeset": 121741683,
+  "user": "b-jazz-bot",
+  "uid": 9451067,
   "tags": {
     "addr:city": "Guadalajara",
     "addr:housenumber": "171",
@@ -22752,7 +22800,7 @@
     "name": "EVALinux",
     "note": "FOSS, GNU and Linux Consulting. Specialized consulting in Free and Open Source Software; as GNU/Linux, LibreOffice, NginX, Apache, MySQL, MariaDB, Postgres PHP, Ruby, Python, Bash and many others.",
     "payment:bitcoin": "yes",
-    "website": "http://www.evalinux.com/"
+    "website": "https://www.evalinux.com/"
   }
 },
 {
@@ -50220,6 +50268,34 @@
 },
 {
   "type": "node",
+  "id": 2678251944,
+  "lat": 42.8673569,
+  "lon": 74.5877870,
+  "timestamp": "2022-05-30T22:03:07Z",
+  "version": 4,
+  "changeset": 121740027,
+  "user": "Aldo Coffee Bishkek",
+  "uid": 10635178,
+  "tags": {
+    "addr:city": "Бишкек",
+    "addr:housenumber": "5",
+    "addr:postcode": "720017",
+    "addr:street": "Манаса проспект",
+    "clothes": "women;underwear;outdoor;fashion",
+    "name": "STREET MODA - Магазин Одежды",
+    "opening_hours": "Mo-Su 10:00-20:00",
+    "payment:bitcoin": "yes",
+    "payment:cash": "yes",
+    "payment:cryptocurrencies": "yes",
+    "payment:mastercard": "yes",
+    "payment:visa": "yes",
+    "phone": "+996555100180",
+    "shop": "clothes",
+    "website": "https://www.instagram.com/streetmoda_kg/"
+  }
+},
+{
+  "type": "node",
   "id": 2678335264,
   "lat": 28.3188209,
   "lon": -81.5549310,
@@ -56342,31 +56418,6 @@
 },
 {
   "type": "node",
-  "id": 2722833083,
-  "lat": 51.9837709,
-  "lon": 5.9157869,
-  "timestamp": "2016-04-23T14:15:37Z",
-  "version": 3,
-  "changeset": 38814035,
-  "user": "Coinpluggin",
-  "uid": 2084575,
-  "tags": {
-    "addr:city": "Arnhem",
-    "addr:housenumber": "25",
-    "addr:postcode": "6828CB",
-    "addr:street": "Steenstraat",
-    "facebook": "https://www.facebook.com/BeBloomwinkelcentrum",
-    "name": "beBloom - feel good winkelcentrum",
-    "payment:bitcoin": "yes",
-    "shop": "gift",
-    "source": "BAG",
-    "source:date": "2014-02-11",
-    "twitter": "bebloomarnhem",
-    "website": "http://www.bebloom.nl"
-  }
-},
-{
-  "type": "node",
   "id": 2722833313,
   "lat": 51.9856389,
   "lon": 5.9289286,
@@ -57637,28 +57688,6 @@
     "payment:bitcoin": "yes",
     "phone": "+61 7 4630 4420",
     "website": "https://www.jimsjerky.com.au/"
-  }
-},
-{
-  "type": "node",
-  "id": 2724928000,
-  "lat": 54.1819109,
-  "lon": 15.5916916,
-  "timestamp": "2014-12-22T16:45:06Z",
-  "version": 3,
-  "changeset": 27634005,
-  "user": "Słodkie Słówka",
-  "uid": 2533129,
-  "tags": {
-    "addr:city": "Kołobrzeg",
-    "addr:housenumber": "11",
-    "addr:postcode": "78-100",
-    "addr:street": "Aleksandra Fredry",
-    "name": "Ośrodek Wega Maciej Moeller",
-    "payment:bitcoin": "yes",
-    "phone": "+48502387353",
-    "website": "http://www.wega.pl",
-    "wheelchair": "yes"
   }
 },
 {
@@ -92518,11 +92547,11 @@
   "id": 3219293376,
   "lat": -3.7346409,
   "lon": -38.5011837,
-  "timestamp": "2018-05-27T02:20:01Z",
-  "version": 4,
-  "changeset": 59304763,
-  "user": "Jakson Aquino",
-  "uid": 4393426,
+  "timestamp": "2022-05-30T05:55:06Z",
+  "version": 5,
+  "changeset": 121692321,
+  "user": "b-jazz-bot",
+  "uid": 9451067,
   "tags": {
     "addr:city": "Fortaleza",
     "addr:housenumber": "1090",
@@ -92531,7 +92560,7 @@
     "building": "yes",
     "name": "Creactive Soluções Tecnológicas",
     "payment:bitcoin": "yes",
-    "website": "http://creactive.com.br/"
+    "website": "https://creactive.com.br/"
   }
 },
 {
@@ -97178,16 +97207,16 @@
   "id": 3303477862,
   "lat": 20.6592234,
   "lon": -105.2295038,
-  "timestamp": "2015-03-20T01:00:24Z",
-  "version": 4,
-  "changeset": 29604822,
-  "user": "volabit",
-  "uid": 2594097,
+  "timestamp": "2022-05-30T23:57:30Z",
+  "version": 5,
+  "changeset": 121741719,
+  "user": "b-jazz-bot",
+  "uid": 9451067,
   "tags": {
     "name": "Hykstudios",
     "payment:bitcoin": "yes",
     "shop": "clothes",
-    "website": "http://hykstudios.com/"
+    "website": "https://hykstudios.com/"
   }
 },
 {
@@ -142137,6 +142166,61 @@
 },
 {
   "type": "node",
+  "id": 7050368703,
+  "lat": 42.8524938,
+  "lon": 74.6091477,
+  "timestamp": "2022-05-30T21:55:20Z",
+  "version": 2,
+  "changeset": 121739868,
+  "user": "Aldo Coffee Bishkek",
+  "uid": 10635178,
+  "tags": {
+    "addr:city": "Бишкек",
+    "addr:housenumber": "151",
+    "addr:street": "Медерова улица",
+    "air_conditioning": "yes",
+    "description": "Homeland - магазин декора интерьера в Бишкеке",
+    "level": "1",
+    "name": "Homeland - Магазин товаров для дома в Бишкеке",
+    "opening_hours": "Mo-Su 10:00-20:00",
+    "payment:bitcoin": "yes",
+    "payment:cash": "yes",
+    "payment:cryptocurrencies": "yes",
+    "payment:mastercard": "yes",
+    "payment:visa": "yes",
+    "phone": "+996551033300",
+    "shop": "houseware"
+  }
+},
+{
+  "type": "node",
+  "id": 7050560045,
+  "lat": 42.8546535,
+  "lon": 74.6097992,
+  "timestamp": "2022-05-30T22:17:45Z",
+  "version": 3,
+  "changeset": 121740247,
+  "user": "Aldo Coffee Bishkek",
+  "uid": 10635178,
+  "tags": {
+    "addr:city": "Бишкек",
+    "addr:housenumber": "74",
+    "addr:street": "Байтик Баатыра улица",
+    "clothes": "women",
+    "name": "Purpur Showroom - Магазин женской одежды",
+    "opening_hours": "Mo-Su 10:00-20:00",
+    "payment:bitcoin": "yes",
+    "payment:cash": "yes",
+    "payment:cryptocurrencies": "yes",
+    "payment:mastercard": "yes",
+    "payment:visa": "yes",
+    "phone": "+996555424140",
+    "shop": "clothes",
+    "website": "https://www.instagram.com/purpur_kgz/"
+  }
+},
+{
+  "type": "node",
   "id": 7055327145,
   "lat": 41.9047103,
   "lon": 12.4465247,
@@ -156693,6 +156777,35 @@
     "name": "Az.Agr. Daniela Bagnis",
     "payment:bitcoin": "yes",
     "website": "https://bagnisliguria.it"
+  }
+},
+{
+  "type": "node",
+  "id": 9783584261,
+  "lat": 47.5948379,
+  "lon": 8.2886890,
+  "timestamp": "2022-05-30T17:44:19Z",
+  "version": 1,
+  "changeset": 121732569,
+  "user": "Baris Elektrokontrollen",
+  "uid": 16146309,
+  "tags": {
+    "addr:city": "Bad Zurzach",
+    "addr:housenumber": "8",
+    "addr:postcode": "5330",
+    "addr:street": "Wasenstrasse",
+    "name": "Baris Elektrokontrollen",
+    "opening_hours": "Mo-Fr 09:00-17:00",
+    "operator": "Baris Group",
+    "payment:alipay_HK": "yes",
+    "payment:bitcoin": "yes",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:cryptocurrencies": "yes",
+    "payment:maestro": "yes",
+    "phone": "+41565014444",
+    "shop": "electrical",
+    "website": "https://www.baris.swiss/"
   }
 },
 {

@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.2 2b5354b1",
   "osm3s": {
-    "timestamp_osm_base": "2022-06-03T00:08:55Z",
+    "timestamp_osm_base": "2022-06-04T00:09:40Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -49378,20 +49378,20 @@
   "id": 2670047838,
   "lat": 42.9630079,
   "lon": -85.6664410,
-  "timestamp": "2019-02-20T05:25:15Z",
-  "version": 2,
-  "changeset": 67377775,
-  "user": "b-jazz-bot",
-  "uid": 9451067,
+  "timestamp": "2022-06-03T18:28:53Z",
+  "version": 3,
+  "changeset": 121909426,
+  "user": "emersonveenstra",
+  "uid": 11548585,
   "tags": {
     "addr:city": "Grand Rapids",
     "addr:housenumber": "98",
     "addr:postcode": "49503",
     "addr:street": "Fulton Street East",
-    "landuse": "retail",
     "name": "Acton Institute Book Shop",
     "payment:bitcoin": "yes",
     "phone": "+1 616 454 3080",
+    "shop": "books",
     "website": "https://shop.acton.org/"
   }
 },

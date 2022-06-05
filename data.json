@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.2 2b5354b1",
   "osm3s": {
-    "timestamp_osm_base": "2022-06-04T00:09:40Z",
+    "timestamp_osm_base": "2022-06-05T00:12:39Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -24982,17 +24982,17 @@
   "id": 2559095179,
   "lat": 38.4553778,
   "lon": 27.1163320,
-  "timestamp": "2013-12-01T00:18:33Z",
-  "version": 2,
-  "changeset": 19203173,
-  "user": "IKARUS MENTAL ARITMETIK",
-  "uid": 1824525,
+  "timestamp": "2022-06-04T11:27:09Z",
+  "version": 3,
+  "changeset": 121935454,
+  "user": "evgenykatyshev",
+  "uid": 98099,
   "tags": {
     "addr:city": "izmir",
     "addr:housename": "Baris Apt.",
     "addr:housenumber": "1",
     "addr:postcode": "35600",
-    "addr:street": "1727 Sokak",
+    "addr:street": "1727. Sokak",
     "amenity": "school",
     "name": "ikarus mental aritmetik",
     "payment:bitcoin": "yes",
@@ -48638,15 +48638,16 @@
   "id": 2668136108,
   "lat": 1.3466004,
   "lon": 103.6859726,
-  "timestamp": "2020-12-01T17:36:42Z",
-  "version": 11,
-  "changeset": 95108516,
-  "user": "rouelibre1",
-  "uid": 10901304,
+  "timestamp": "2022-06-04T10:23:31Z",
+  "version": 12,
+  "changeset": 121933362,
+  "user": "cnvery",
+  "uid": 3627342,
   "tags": {
     "amenity": "restaurant",
     "diet:vegetarian": "only",
     "name": "Canteen 1",
+    "name:en": "Canteen 1",
     "payment:bitcoin": "yes"
   }
 },
@@ -88006,18 +88007,19 @@
   "id": 3130976731,
   "lat": -8.7165901,
   "lon": 115.1724468,
-  "timestamp": "2014-10-15T11:02:32Z",
-  "version": 1,
-  "changeset": 26092185,
-  "user": "Bitislands",
-  "uid": 2402228,
+  "timestamp": "2022-06-04T02:49:40Z",
+  "version": 2,
+  "changeset": 121921023,
+  "user": "Igor Bubelov",
+  "uid": 2104834,
   "tags": {
     "addr:city": "Kuta",
     "addr:postcode": "80361",
     "addr:street": "Popies II / Benesari, Kuta",
     "name": "Naruki Surfshop",
     "payment:bitcoin": "yes",
-    "phone": "+62-361-765772"
+    "phone": "+62-361-765772",
+    "shop": "surf"
   }
 },
 {

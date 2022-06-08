@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.2 2b5354b1",
   "osm3s": {
-    "timestamp_osm_base": "2022-06-07T00:09:05Z",
+    "timestamp_osm_base": "2022-06-08T00:10:04Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -25213,24 +25213,6 @@
     "name": "AlvaroLara.com",
     "payment:bitcoin": "yes",
     "website": "https://www.alvarolara.com/"
-  }
-},
-{
-  "type": "node",
-  "id": 2560808489,
-  "lat": 51.5665262,
-  "lon": -0.0990671,
-  "timestamp": "2019-03-22T22:55:53Z",
-  "version": 3,
-  "changeset": 68430224,
-  "user": "b-jazz-bot",
-  "uid": 9451067,
-  "tags": {
-    "name": "OWMC",
-    "note": "Oliver Wieland Marketing Communications - Design, web-dev, UX, print and more.",
-    "payment:bitcoin": "yes",
-    "phone": "+44 7972 207 034",
-    "website": "https://owmc.co.uk/"
   }
 },
 {
@@ -154846,11 +154828,11 @@
   "id": 9377231087,
   "lat": 46.1922136,
   "lon": 30.3426448,
-  "timestamp": "2022-05-26T18:52:24Z",
-  "version": 2,
-  "changeset": 121541406,
-  "user": "andygol",
-  "uid": 94578,
+  "timestamp": "2022-06-07T17:44:19Z",
+  "version": 3,
+  "changeset": 122082613,
+  "user": "ququruzka",
+  "uid": 3639544,
   "tags": {
     "addr:housenumber": "43",
     "addr:postcode": "67701",
@@ -154859,7 +154841,8 @@
     "opening_hours": "Mo-Su 08:00-17:00",
     "payment:bitcoin": "yes",
     "payment:cash": "yes",
-    "payment:credit_cards": "yes",
+    "payment:mastercard": "yes",
+    "payment:visa": "yes",
     "phone": "+380 97 567 0404",
     "shop": "mobile_phone",
     "website": "www.техностор.net"
@@ -156901,6 +156884,36 @@
   }
 },
 {
+  "type": "node",
+  "id": 9802297265,
+  "lat": 28.4168903,
+  "lon": -16.5453264,
+  "timestamp": "2022-06-07T18:58:24Z",
+  "version": 1,
+  "changeset": 122085390,
+  "user": "John B A",
+  "uid": 16227480,
+  "tags": {
+    "addr:city": "Puerto de la Cruz",
+    "addr:housenumber": "41",
+    "addr:postcode": "38400",
+    "addr:street": "Calle de la Hoya",
+    "air_conditioning": "yes",
+    "internet_access": "yes",
+    "name": "La Casa de Marina",
+    "opening_hours": "Mo-Su 10:00-14:00",
+    "payment:bitcoin": "yes",
+    "payment:cash": "yes",
+    "payment:contactless": "yes",
+    "payment:credit_cards": "yes",
+    "payment:mastercard": "yes",
+    "payment:visa": "yes",
+    "phone": "+34 643373509",
+    "shop": "supermarket",
+    "website": "https://www.facebook.com/lacasademarinatenerife"
+  }
+},
+{
   "type": "way",
   "id": 27191843,
   "timestamp": "2022-05-04T13:13:31Z",
@@ -157145,11 +157158,11 @@
 {
   "type": "way",
   "id": 30755043,
-  "timestamp": "2021-07-30T19:16:37Z",
-  "version": 6,
-  "changeset": 108907447,
-  "user": "Minimalis",
-  "uid": 665336,
+  "timestamp": "2022-06-07T11:37:16Z",
+  "version": 7,
+  "changeset": 122068383,
+  "user": "Piskvor",
+  "uid": 718054,
   "bounds": {
     "minlat": 50.0982507,
     "minlon": 14.4323268,
@@ -157165,6 +157178,7 @@
     340136534,
     340136535,
     340136536,
+    9801438969,
     8964031906,
     340136537,
     3844579805,
@@ -157185,6 +157199,7 @@
     { "lat": 50.0984070, "lon": 14.4323647 },
     { "lat": 50.0984043, "lon": 14.4323354 },
     { "lat": 50.0982507, "lon": 14.4323635 },
+    { "lat": 50.0982515, "lon": 14.4324886 },
     { "lat": 50.0982530, "lon": 14.4327108 },
     { "lat": 50.0982526, "lon": 14.4327473 },
     { "lat": 50.0983291, "lon": 14.4327530 },

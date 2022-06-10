@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.2 2b5354b1",
   "osm3s": {
-    "timestamp_osm_base": "2022-06-09T00:09:12Z",
+    "timestamp_osm_base": "2022-06-10T00:09:34Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -9462,11 +9462,11 @@
   "id": 2295858666,
   "lat": 47.4981089,
   "lon": 19.0555471,
-  "timestamp": "2021-04-12T18:28:02Z",
-  "version": 12,
-  "changeset": 102821983,
-  "user": "Simon-v",
-  "uid": 6802608,
+  "timestamp": "2022-06-09T20:44:15Z",
+  "version": 13,
+  "changeset": 122182918,
+  "user": "ottwiz",
+  "uid": 3087157,
   "tags": {
     "addr:city": "Budapest",
     "addr:housenumber": "1-3",
@@ -9474,15 +9474,16 @@
     "addr:street": "Anker köz",
     "amenity": "bar",
     "atm:bitcoin": "yes",
-    "brewery": "BrewDog",
+    "brewery": "Madhouse",
     "currency:HUF": "yes",
     "currency:XBT": "yes",
-    "facebook": "https://www.facebook.com/brewdogbudapest/",
-    "name": "Brewdog Budapest",
-    "opening_hours": "09:00-02:00",
+    "email": "hello@madhousebudapest.hu",
+    "facebook": "https://www.facebook.com/madhousebudapest",
+    "name": "Madhouse Budapest",
+    "opening_hours": "Mo-Tu 12:00-01:00; We-Th 12:00-02:00; Fr-Sa 12:00-04:00; Su 12:00-01:00",
     "payment:bitcoin": "yes",
     "phone": "+36 70 621 0741",
-    "website": "https://www.brewdog.com/bars/global/brewdog-budapest/",
+    "website": "https://madhousebudapest.hu/",
     "wheelchair": "no"
   }
 },
@@ -48222,11 +48223,11 @@
   "id": 2665425727,
   "lat": 45.3365701,
   "lon": -75.9065332,
-  "timestamp": "2019-01-29T14:35:12Z",
-  "version": 5,
-  "changeset": 66740818,
-  "user": "DannyMcD",
-  "uid": 5789626,
+  "timestamp": "2022-06-09T12:22:14Z",
+  "version": 6,
+  "changeset": 122163431,
+  "user": "b-jazz-bot",
+  "uid": 9451067,
   "tags": {
     "addr:housenumber": "4048",
     "addr:postcode": "K2K 1Y1",
@@ -48235,7 +48236,7 @@
     "office": "company",
     "payment:bitcoin": "yes",
     "phone": "+1-613-832-1800",
-    "website": "http://www.minuteworx.com/"
+    "website": "https://www.minuteworx.com/"
   }
 },
 {
@@ -54854,18 +54855,18 @@
   "id": 2715001519,
   "lat": 45.5059739,
   "lon": -75.4897615,
-  "timestamp": "2017-03-31T05:31:56Z",
-  "version": 5,
-  "changeset": 47313195,
-  "user": "KR-KRKR-KR",
-  "uid": 4847896,
+  "timestamp": "2022-06-09T12:16:08Z",
+  "version": 6,
+  "changeset": 122163027,
+  "user": "b-jazz-bot",
+  "uid": 9451067,
   "tags": {
     "leisure": "pitch",
     "name": "Ottawa Outdoor Volleyball",
     "payment:bitcoin": "yes",
     "sport": "beachvolleyball",
     "surface": "sand",
-    "website": "http://www.oovb.com"
+    "website": "https://www.oovb.com/"
   }
 },
 {
@@ -167302,62 +167303,6 @@
 },
 {
   "type": "way",
-  "id": 173691340,
-  "timestamp": "2015-01-07T21:53:33Z",
-  "version": 2,
-  "changeset": 27986218,
-  "user": "Jack J Jia",
-  "uid": 2555308,
-  "bounds": {
-    "minlat": 37.5629973,
-    "minlon": -122.3246055,
-    "maxlat": 37.5634550,
-    "maxlon": -122.3239712
-  },
-  "nodes": [
-    1844593740,
-    1844593735,
-    1844593801,
-    1844593729,
-    1844593757,
-    1844593779,
-    1844593819,
-    1844593781,
-    1844593813,
-    1844593806,
-    1844593808,
-    1844593807,
-    1844593740
-  ],
-  "geometry": [
-    { "lat": 37.5632033, "lon": -122.3246055 },
-    { "lat": 37.5632950, "lon": -122.3244770 },
-    { "lat": 37.5632801, "lon": -122.3244582 },
-    { "lat": 37.5633700, "lon": -122.3243269 },
-    { "lat": 37.5633598, "lon": -122.3243174 },
-    { "lat": 37.5634550, "lon": -122.3241794 },
-    { "lat": 37.5633800, "lon": -122.3241002 },
-    { "lat": 37.5633905, "lon": -122.3240859 },
-    { "lat": 37.5632856, "lon": -122.3239712 },
-    { "lat": 37.5629973, "lon": -122.3243711 },
-    { "lat": 37.5630292, "lon": -122.3244073 },
-    { "lat": 37.5630224, "lon": -122.3244169 },
-    { "lat": 37.5632033, "lon": -122.3246055 }
-  ],
-  "tags": {
-    "addr:city": "San Mateo",
-    "addr:housenumber": "37",
-    "addr:postcode": "94401",
-    "addr:state": "CA",
-    "addr:street": "East 4th Avenue",
-    "building": "yes",
-    "name": "Draper University Hero Hangout",
-    "payment:bitcoin": "yes",
-    "payment:litecoin": "yes"
-  }
-},
-{
-  "type": "way",
   "id": 174137132,
   "timestamp": "2022-05-18T12:51:08Z",
   "version": 12,
@@ -179143,9 +179088,9 @@
 {
   "type": "way",
   "id": 281459337,
-  "timestamp": "2022-06-01T13:38:51Z",
-  "version": 4,
-  "changeset": 121813355,
+  "timestamp": "2022-06-09T16:22:54Z",
+  "version": 5,
+  "changeset": 122173950,
   "user": "Mirko shop",
   "uid": 16164213,
   "bounds": {
@@ -179190,7 +179135,7 @@
     "addr:postcode": "09032",
     "addr:street": "Via Iglesias",
     "building": "commercial",
-    "name": "MIRKO SHOP",
+    "name": "www.mirkoshop.com.. abbigliamento accessori numismatica collezionismo",
     "operator": "Mirko",
     "payment:bitcoin": "yes",
     "payment:cryptocurrencies": "yes",
@@ -192174,6 +192119,54 @@
     "payment:bitcoin": "yes",
     "phone": "(425) 424-9349",
     "website": "https://www.advancedrolfingseattle.com"
+  }
+},
+{
+  "type": "way",
+  "id": 601422090,
+  "timestamp": "2022-06-09T23:13:03Z",
+  "version": 9,
+  "changeset": 122186128,
+  "user": "treestryder",
+  "uid": 159516,
+  "bounds": {
+    "minlat": 42.6439368,
+    "minlon": -84.6510759,
+    "maxlat": 42.6440934,
+    "maxlon": -84.6508609
+  },
+  "nodes": [
+    5716270250,
+    5716270251,
+    5716270252,
+    5716270253,
+    5716270250
+  ],
+  "geometry": [
+    { "lat": 42.6440934, "lon": -84.6510120 },
+    { "lat": 42.6439850, "lon": -84.6508609 },
+    { "lat": 42.6439368, "lon": -84.6509248 },
+    { "lat": 42.6440452, "lon": -84.6510759 },
+    { "lat": 42.6440934, "lon": -84.6510120 }
+  ],
+  "tags": {
+    "addr:city": "Dimondale",
+    "addr:housenumber": "251",
+    "addr:street": "South Bridge Street",
+    "amenity": "fast_food",
+    "building": "yes",
+    "check_date": "2022-06-09",
+    "cuisine": "american;ice_cream;coffee_shop",
+    "drive_through": "no",
+    "name": "Village Ice Cream & Cafe",
+    "opening_hours": "Mo-Sa 12:00-20:00, 13:00-20:00",
+    "payment:bitcoin": "yes",
+    "payment:ikp97oh.kk": "yes",
+    "payment:mastercard": "yes",
+    "payment:visa": "yes",
+    "phone": "+1 517-646-8566",
+    "start_date": "2005",
+    "website": "https://facebook.com/Village-Ice-Cream-Cafe-356656583097/"
   }
 },
 {
@@ -209973,6 +209966,48 @@
     "source": "Kaart Ground Survey 2017",
     "type": "multipolygon",
     "website": "https://www.unic.ac.cy/"
+  }
+},
+{
+  "type": "relation",
+  "id": 14236875,
+  "timestamp": "2022-06-09T23:18:37Z",
+  "version": 1,
+  "changeset": 122186212,
+  "user": "mishaneah",
+  "uid": 13713322,
+  "bounds": {
+    "minlat": 37.5630060,
+    "minlon": -122.3246055,
+    "maxlat": 37.5632943,
+    "maxlon": -122.3242662
+  },
+  "members": [
+    {
+      "type": "way",
+      "ref": 1068356775,
+      "role": "outer",
+      "geometry": [
+         { "lat": 37.5630887, "lon": -122.3242662 },
+         { "lat": 37.5630060, "lon": -122.3243887 },
+         { "lat": 37.5632033, "lon": -122.3246055 },
+         { "lat": 37.5632943, "lon": -122.3244789 },
+         { "lat": 37.5632845, "lon": -122.3244696 },
+         { "lat": 37.5630887, "lon": -122.3242662 }
+      ]
+    }
+  ],
+  "tags": {
+    "addr:city": "San Mateo",
+    "addr:housenumber": "37",
+    "addr:postcode": "94401",
+    "addr:state": "CA",
+    "addr:street": "East 4th Avenue",
+    "building": "yes",
+    "name": "Draper University Hero Hangout",
+    "payment:bitcoin": "yes",
+    "payment:litecoin": "yes",
+    "type": "multipolygon"
   }
 }
 

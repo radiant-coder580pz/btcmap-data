@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.2 2b5354b1",
   "osm3s": {
-    "timestamp_osm_base": "2022-06-10T00:09:34Z",
+    "timestamp_osm_base": "2022-06-11T00:09:26Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -6376,31 +6376,6 @@
 },
 {
   "type": "node",
-  "id": 1738385350,
-  "lat": 45.6771049,
-  "lon": 12.2857136,
-  "timestamp": "2017-12-04T08:08:37Z",
-  "version": 4,
-  "changeset": 54321323,
-  "user": "quibitcoin",
-  "uid": 2201521,
-  "tags": {
-    "addr:city": "Carbonera",
-    "addr:housenumber": "85",
-    "addr:postcode": "31030",
-    "addr:street": "Via Brigata Marche",
-    "amenity": "restaurant",
-    "cuisine": "italian",
-    "name": "Pizzeria Tiepolo",
-    "payment:bitcoin": "yes",
-    "phone": "+39 0422397559",
-    "smoking": "outside",
-    "source": "http://www.soluzionireferenze.it/",
-    "website": "http://www.tiepolopizzeria.it"
-  }
-},
-{
-  "type": "node",
   "id": 1741288394,
   "lat": 52.4888842,
   "lon": 13.3946344,
@@ -11088,6 +11063,37 @@
     "name": "Studio Legale Nicolin & Partners",
     "office": "lawyer",
     "payment:bitcoin": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2396588696,
+  "lat": 51.0636010,
+  "lon": 13.8225530,
+  "timestamp": "2022-06-10T18:04:33Z",
+  "version": 11,
+  "changeset": 122222328,
+  "user": "vv01f",
+  "uid": 1787080,
+  "tags": {
+    "addr:city": "Dresden",
+    "addr:housenumber": "11",
+    "addr:postcode": "01324",
+    "addr:street": "Bautzner Landstraße",
+    "contact:email": "brotundmehrdresden@gmail.com",
+    "contact:website": "https://www.brotundmehr-dresden.com/pages/kontakt",
+    "name": "Brot und mehr",
+    "opening_hours": "Di-Fr 07:30-16:00; Sa-So 07:30-10:00",
+    "operator": "Manon Fischer",
+    "payment:bitcoin": "yes",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:lightning": "yes",
+    "payment:paypal": "yes",
+    "phone": "+493512 68 38 13",
+    "shop": "bakery",
+    "website": "https://www.brotundmehr-dresden.com/",
+    "wheelchair": "limited"
   }
 },
 {
@@ -99367,16 +99373,17 @@
   "id": 3362198036,
   "lat": 51.0541085,
   "lon": 3.7175367,
-  "timestamp": "2019-03-27T13:43:47Z",
-  "version": 5,
-  "changeset": 68587214,
-  "user": "b-jazz-bot",
-  "uid": 9451067,
+  "timestamp": "2022-06-10T17:06:10Z",
+  "version": 6,
+  "changeset": 122220184,
+  "user": "Pieter Vander Vennet",
+  "uid": 3818858,
   "tags": {
     "addr:city": "Gent",
     "addr:housenumber": "17",
     "addr:postcode": "9000",
     "addr:street": "Sint-Michielsstraat",
+    "image": "https://i.imgur.com/v0TlWE9.jpg",
     "name": "Arpeggio Music",
     "payment:bitcoin": "yes",
     "shop": "musical_instrument",
@@ -124970,30 +124977,6 @@
     "payment:bitcoin": "yes",
     "phone": "+39 09411935591",
     "website": "http://www.danzeassicurazioni.com"
-  }
-},
-{
-  "type": "node",
-  "id": 5361546661,
-  "lat": 45.8891263,
-  "lon": 11.0405633,
-  "timestamp": "2018-07-31T09:28:28Z",
-  "version": 5,
-  "changeset": 61221953,
-  "user": "quibitcoin",
-  "uid": 2201521,
-  "tags": {
-    "addr:city": "Rovereto",
-    "addr:housenumber": "16",
-    "addr:postcode": "38068",
-    "addr:street": "Via Dante Alighieri",
-    "amenity": "atm",
-    "currency:XBT": "yes",
-    "email": "rovereto@comproeuro.it",
-    "name": "Comproeuro",
-    "payment:bitcoin": "yes",
-    "payment:bitcoin:operator": "inbitcoin.it",
-    "shop": "yes"
   }
 },
 {
@@ -156915,6 +156898,32 @@
   }
 },
 {
+  "type": "node",
+  "id": 9809549249,
+  "lat": 51.0522890,
+  "lon": 13.7235481,
+  "timestamp": "2022-06-10T19:18:04Z",
+  "version": 2,
+  "changeset": 122224990,
+  "user": "vv01f",
+  "uid": 1787080,
+  "tags": {
+    "addr:city": "Dresden",
+    "addr:housenumber": "7",
+    "addr:postcode": "01067",
+    "addr:street": "Kraftwerk Mitte",
+    "consulting": "business_management;marketing;finance;bitcoin",
+    "contact:email": "kontakt@bitcoin-advice.de",
+    "name": "winkler.digital GmbH",
+    "office": "yes",
+    "opening_hours": "Mo,Di,Do 11:00-17:30 || \"nach Vereinbarung\"",
+    "payment:bitcoin": "yes",
+    "payment:lightning": "yes",
+    "phone": "+49351 21249140",
+    "website": "https://www.bitcoin-advice.de/"
+  }
+},
+{
   "type": "way",
   "id": 27191843,
   "timestamp": "2022-05-04T13:13:31Z",
@@ -164773,11 +164782,11 @@
 {
   "type": "way",
   "id": 146835126,
-  "timestamp": "2020-05-19T16:27:30Z",
-  "version": 5,
-  "changeset": 85451612,
-  "user": "piejahmo",
-  "uid": 1234895,
+  "timestamp": "2022-06-10T18:07:29Z",
+  "version": 6,
+  "changeset": 122222418,
+  "user": "SurlyRider",
+  "uid": 11520165,
   "bounds": {
     "minlat": 52.3704640,
     "minlon": 9.7132779,
@@ -164814,6 +164823,7 @@
     "amenity": "restaurant",
     "building": "yes",
     "email": "kontakt@11a-restaurant.de",
+    "indoor_seating": "yes",
     "name": "11A",
     "opening_hours": "Mo-Fr 11:30 - 00:30; Sa-Su 11:30-00:30",
     "outdoor_seating": "yes",

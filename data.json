@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.2 2b5354b1",
   "osm3s": {
-    "timestamp_osm_base": "2022-06-11T00:09:26Z",
+    "timestamp_osm_base": "2022-06-11T20:18:11Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -11099,15 +11099,19 @@
 {
   "type": "node",
   "id": 2397742944,
-  "lat": 53.4711062,
-  "lon": -2.2347281,
-  "timestamp": "2013-07-26T20:44:44Z",
-  "version": 1,
-  "changeset": 17106959,
-  "user": "Janjko",
-  "uid": 244754,
+  "lat": 53.4710753,
+  "lon": -2.2347318,
+  "timestamp": "2022-06-11T15:39:59Z",
+  "version": 2,
+  "changeset": 122254625,
+  "user": "FinleyJones",
+  "uid": 13596085,
   "tags": {
-    "name": "Corner store",
+    "addr:city": "Manchester",
+    "addr:housenumber": "94-97",
+    "addr:postcode": "M1 7HL",
+    "addr:street": "Grosvenor Street",
+    "name": "The Corner Store",
     "payment:bitcoin": "yes",
     "shop": "variety_store"
   }
@@ -108999,13 +109003,13 @@
 {
   "type": "node",
   "id": 3778153793,
-  "lat": 53.4711062,
-  "lon": -2.2347281,
-  "timestamp": "2021-09-29T09:48:23Z",
-  "version": 4,
-  "changeset": 111856939,
-  "user": "user_5359",
-  "uid": 5359,
+  "lat": 53.4710947,
+  "lon": -2.2347504,
+  "timestamp": "2022-06-11T15:39:59Z",
+  "version": 5,
+  "changeset": 122254625,
+  "user": "FinleyJones",
+  "uid": 13596085,
   "tags": {
     "addr:city": "Manchester",
     "addr:country": "GB",

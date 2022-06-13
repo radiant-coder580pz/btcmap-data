@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.2 2b5354b1",
   "osm3s": {
-    "timestamp_osm_base": "2022-06-11T20:18:11Z",
+    "timestamp_osm_base": "2022-06-13T00:11:08Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -9139,31 +9139,6 @@
 },
 {
   "type": "node",
-  "id": 2284306754,
-  "lat": 48.7748895,
-  "lon": 9.1552114,
-  "timestamp": "2021-01-12T14:32:49Z",
-  "version": 7,
-  "changeset": 97380418,
-  "user": "redd",
-  "uid": 13372,
-  "tags": {
-    "amenity": "fast_food",
-    "cuisine": "burger;salad",
-    "delivery": "yes",
-    "delivery:brand": "Lieferando",
-    "diet:vegetarian": "yes",
-    "name": "Stuggi Burger",
-    "opening_hours": "Mo-Fr 11:00-22:00; Sa,Su 12:00-22:00",
-    "payment:bitcoin": "yes",
-    "payment:bitcoin:operator": "Lieferando;Bitpay",
-    "payment:operator": "Lieferando",
-    "takeaway": "yes",
-    "website": "https://www.stuggitownburger-stuttgart.de/"
-  }
-},
-{
-  "type": "node",
   "id": 2284444039,
   "lat": 35.0936542,
   "lon": -106.6432030,
@@ -15384,31 +15359,6 @@
     "payment:bitcoin": "yes",
     "phone": "+56-9-58923675",
     "website": "https://www.facebook.com/tkdelitte.elitte"
-  }
-},
-{
-  "type": "node",
-  "id": 2505907135,
-  "lat": 48.7889352,
-  "lon": 9.1526913,
-  "timestamp": "2017-08-17T21:58:56Z",
-  "version": 6,
-  "changeset": 51217398,
-  "user": "0815jh007",
-  "uid": 697257,
-  "tags": {
-    "addr:city": "Stuttgart",
-    "addr:country": "DE",
-    "addr:housenumber": "19",
-    "addr:postcode": "70192",
-    "addr:street": "Feuerbacher Heide",
-    "amenity": "restaurant",
-    "cuisine": "regional",
-    "name": "TC-Doggenburg Clubgastronomie",
-    "payment:bitcoin": "yes",
-    "phone": "+49 711 2848464",
-    "website": "http://www.tc-doggenburg.de/",
-    "yelp": "http://www.yelp.com/biz/tennisclub-doggenburg-stuttgart"
   }
 },
 {
@@ -103635,17 +103585,18 @@
   "id": 3487907044,
   "lat": -33.8694276,
   "lon": 151.2048541,
-  "timestamp": "2019-08-23T03:36:47Z",
-  "version": 4,
-  "changeset": 73647071,
-  "user": "HubMiner",
-  "uid": 238419,
+  "timestamp": "2022-06-12T08:14:38Z",
+  "version": 5,
+  "changeset": 122269928,
+  "user": "jakecopp",
+  "uid": 7546794,
   "tags": {
     "addr:city": "Sydney",
     "addr:housenumber": "338",
     "addr:postcode": "2000",
     "addr:street": "Kent Street",
     "amenity": "bar",
+    "internet_access": "yes",
     "name": "Since I Left You",
     "opening_hours": "Mo-Tu 16:30-22:00, We-Fr 16:30-00:00, Sa 18:00-00:00",
     "payment:bitcoin": "yes",

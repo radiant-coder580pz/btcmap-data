@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.2 2b5354b1",
   "osm3s": {
-    "timestamp_osm_base": "2022-06-13T00:11:08Z",
+    "timestamp_osm_base": "2022-06-14T00:10:50Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -39615,28 +39615,6 @@
     "payment:bitcoin": "yes",
     "payment:litecoin": "yes",
     "website": "https://www.rueitai.com/"
-  }
-},
-{
-  "type": "node",
-  "id": 2617295067,
-  "lat": 35.9925476,
-  "lon": -83.9981821,
-  "timestamp": "2019-05-30T14:14:58Z",
-  "version": 3,
-  "changeset": 70772704,
-  "user": "mtmail",
-  "uid": 8339,
-  "tags": {
-    "addr:city": "Knoxville",
-    "addr:housenumber": "2800",
-    "addr:postcode": "37912",
-    "addr:state": "TN",
-    "addr:street": "Merchant Drive",
-    "name": "Waves Audio",
-    "payment:bitcoin": "yes",
-    "phone": "+1 865 909 9200",
-    "website": "https://www.waves.com/"
   }
 },
 {
@@ -82102,24 +82080,6 @@
     "name": "무지개 열쇠",
     "name:ko": "무지개 열쇠",
     "payment:bitcoin": "yes"
-  }
-},
-{
-  "type": "node",
-  "id": 3010650303,
-  "lat": 39.7480724,
-  "lon": -104.8116632,
-  "timestamp": "2018-01-31T02:36:51Z",
-  "version": 5,
-  "changeset": 55915638,
-  "user": "chachafish",
-  "uid": 2237750,
-  "tags": {
-    "craft": "photographer",
-    "description": "Business and Portrait photography.  Marketing, Products, Lingerie, Boudoir",
-    "name": "Photography By Darryl",
-    "payment:bitcoin": "yes",
-    "phone": "303-548-2462"
   }
 },
 {
@@ -156876,6 +156836,29 @@
     "payment:lightning": "yes",
     "phone": "+49351 21249140",
     "website": "https://www.bitcoin-advice.de/"
+  }
+},
+{
+  "type": "node",
+  "id": 9813703854,
+  "lat": 33.9060172,
+  "lon": 51.5489348,
+  "timestamp": "2022-06-13T05:19:22Z",
+  "version": 1,
+  "changeset": 122305860,
+  "user": "Mohsenas",
+  "uid": 15124618,
+  "tags": {
+    "addr:city": "کاشان - شهرک صنعتی امیرکبیر",
+    "addr:street": "خیابان میرعماد - یاس 6",
+    "name": "شرکت فرش مه ترنج",
+    "opening_hours": "Saturday-Thursday 08:00-16:00",
+    "payment:bitcoin": "yes",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "phone": "+989134263515",
+    "shop": "carpet",
+    "website": "https://mahtoranj.com"
   }
 },
 {

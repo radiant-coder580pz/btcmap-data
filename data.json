@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.2 2b5354b1",
   "osm3s": {
-    "timestamp_osm_base": "2022-06-15T00:12:01Z",
+    "timestamp_osm_base": "2022-06-16T00:10:38Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -156796,16 +156796,16 @@
   "id": 9813703854,
   "lat": 33.9060172,
   "lon": 51.5489348,
-  "timestamp": "2022-06-13T05:19:22Z",
-  "version": 1,
-  "changeset": 122305860,
-  "user": "Mohsenas",
-  "uid": 15124618,
+  "timestamp": "2022-06-15T14:29:12Z",
+  "version": 2,
+  "changeset": 122421862,
+  "user": "Josef73",
+  "uid": 213831,
   "tags": {
     "addr:city": "کاشان - شهرک صنعتی امیرکبیر",
     "addr:street": "خیابان میرعماد - یاس 6",
     "name": "شرکت فرش مه ترنج",
-    "opening_hours": "Saturday-Thursday 08:00-16:00",
+    "opening_hours": "Sa-Th 08:00-16:00",
     "payment:bitcoin": "yes",
     "payment:cash": "yes",
     "payment:credit_cards": "yes",
@@ -156835,6 +156835,35 @@
     "opening_hours": "Mo-Su 09:00-18:00",
     "operator": "CryptoAgile",
     "payment:bitcoin": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 9820708366,
+  "lat": 24.4547107,
+  "lon": 88.0872697,
+  "timestamp": "2022-06-15T18:30:36Z",
+  "version": 1,
+  "changeset": 122430537,
+  "user": "Dulal Bakery",
+  "uid": 15392008,
+  "tags": {
+    "addr:city": "Jangipur",
+    "addr:housenumber": "Dulal Bakery, Laxmijanardanpur, Bahura, Jangipur, Murshidabad",
+    "addr:postcode": "742213",
+    "addr:street": "West Bengal",
+    "name": "Dulal Bakery",
+    "opening_hours": "24/7",
+    "operator": "Dulal Das",
+    "payment:all_upi_apps": "yes",
+    "payment:bitcoin": "yes",
+    "payment:cash": "yes",
+    "payment:gpay": "yes",
+    "payment:mastercard": "yes",
+    "payment:paytm": "yes",
+    "payment:phonepe": "yes",
+    "phone": "+919641120243",
+    "shop": "bakery"
   }
 },
 {

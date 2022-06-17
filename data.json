@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.2 2b5354b1",
   "osm3s": {
-    "timestamp_osm_base": "2022-06-16T00:10:38Z",
+    "timestamp_osm_base": "2022-06-17T00:10:02Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -10471,36 +10471,6 @@
     "payment:bitcoin": "yes",
     "shop": "clothes",
     "source": "survey"
-  }
-},
-{
-  "type": "node",
-  "id": 2377418391,
-  "lat": 47.2159418,
-  "lon": -1.5525556,
-  "timestamp": "2019-10-20T17:29:15Z",
-  "version": 4,
-  "changeset": 75960351,
-  "user": "GilB",
-  "uid": 2332285,
-  "tags": {
-    "addr:city": "Nantes",
-    "addr:housenumber": "4",
-    "addr:street": "Rue des Chapeliers",
-    "amenity": "pub",
-    "contact:city": "Nantes",
-    "contact:country": "FR",
-    "contact:housenumber": "4",
-    "contact:postcode": "44000",
-    "contact:street": "rue des Chapeliers",
-    "name": "Barablabla",
-    "opening_hours": "Mo-Su 17:00-02:00",
-    "outdoor_seating": "yes",
-    "payment:bitcoin": "yes",
-    "phone": "+33 2 40 35 61 88",
-    "smoking": "outside",
-    "survey:date": "2019-02-24",
-    "website": "https://www.facebook.com/pg/Le-Barablabla-Nantes-141237312573747/"
   }
 },
 {
@@ -31151,27 +31121,6 @@
     "addr:street": "Hawks Trail Drive",
     "name": "Intelisolv Corporation",
     "payment:bitcoin": "yes"
-  }
-},
-{
-  "type": "node",
-  "id": 2576207566,
-  "lat": 47.7546680,
-  "lon": -3.3634311,
-  "timestamp": "2022-01-31T06:14:05Z",
-  "version": 2,
-  "changeset": 116806531,
-  "user": "MS BOT",
-  "uid": 85516,
-  "tags": {
-    "addr:city": "Lorient",
-    "addr:housenumber": "13",
-    "addr:postcode": "56100",
-    "addr:street": "Cours Louis de Chazelles",
-    "name": "BioNautique",
-    "payment:bitcoin": "yes",
-    "phone": "+33663074347",
-    "website": "http://www.bionautique.com/"
   }
 },
 {
@@ -59915,9 +59864,9 @@
   "id": 2728750139,
   "lat": 33.8875703,
   "lon": -118.3802970,
-  "timestamp": "2022-05-13T20:08:58Z",
-  "version": 4,
-  "changeset": 120953289,
+  "timestamp": "2022-06-16T17:17:32Z",
+  "version": 5,
+  "changeset": 122473707,
   "user": "KelsonV",
   "uid": 13990595,
   "tags": {
@@ -59925,7 +59874,6 @@
     "addr:housenumber": "1809",
     "addr:postcode": "90266",
     "addr:street": "Manhattan Beach Boulevard",
-    "contact:website": "http://www.wigsalon.com",
     "name": "WigSalon",
     "payment:bitcoin": "yes",
     "payment:coins": "yes",
@@ -64388,30 +64336,6 @@
     "office": "it",
     "payment:bitcoin": "yes",
     "source": "http://mercadobitcoin.com/market/duro-de-pixelar/"
-  }
-},
-{
-  "type": "node",
-  "id": 2765906666,
-  "lat": 43.5976158,
-  "lon": 1.4286094,
-  "timestamp": "2016-08-15T15:49:35Z",
-  "version": 4,
-  "changeset": 41470375,
-  "user": "cedricl",
-  "uid": 225923,
-  "tags": {
-    "addr:city": "Toulouse",
-    "addr:housenumber": "12",
-    "addr:postcode": "31300",
-    "addr:street": "Avenue Étienne Billières",
-    "description": "Skyline Creations est une agence de communication web et de développement de solutions logiciels et mobile.",
-    "name": "Agence web, logiciel & mobile - Skyline Creations",
-    "note": "Skyline Creations est une agence de communication web et de développement de solutions logiciels et mobile.",
-    "office": "it",
-    "payment:bitcoin": "yes",
-    "payment:litecoin": "yes",
-    "website": "http://skyline-creations.fr/"
   }
 },
 {
@@ -73314,30 +73238,6 @@
     "payment:coins": "yes",
     "phone": "561-847-2346",
     "website": "http://www.internetlawcommentary.com/about/"
-  }
-},
-{
-  "type": "node",
-  "id": 2895855714,
-  "lat": 48.8676326,
-  "lon": 2.3499450,
-  "timestamp": "2014-07-01T08:40:58Z",
-  "version": 2,
-  "changeset": 23406478,
-  "user": "Migolu",
-  "uid": 702619,
-  "tags": {
-    "amenity": "atm",
-    "cash_in": "yes",
-    "currency:XBT": "yes",
-    "currency:others": "no",
-    "name": "Lamassu",
-    "operator": "La Maison du Bitcoin",
-    "payment:bitcoin": "no",
-    "payment:coins": "no",
-    "payment:credit_cards": "yes",
-    "payment:debit_cards": "yes",
-    "payment:notes": "yes"
   }
 },
 {
@@ -85292,11 +85192,11 @@
 {
   "type": "node",
   "id": 3070899311,
-  "lat": 14.6302978,
-  "lon": 121.0029566,
-  "timestamp": "2020-08-01T05:58:55Z",
-  "version": 4,
-  "changeset": 88807174,
+  "lat": 14.6303480,
+  "lon": 121.0030053,
+  "timestamp": "2022-06-16T20:21:40Z",
+  "version": 5,
+  "changeset": 122480378,
   "user": "TagaSanPedroAko",
   "uid": 2541613,
   "tags": {
@@ -87567,9 +87467,9 @@
   "id": 3117930572,
   "lat": 18.7986724,
   "lon": 98.9752405,
-  "timestamp": "2022-06-05T08:28:41Z",
-  "version": 7,
-  "changeset": 121965188,
+  "timestamp": "2022-06-16T06:35:04Z",
+  "version": 8,
+  "changeset": 122445909,
   "user": "nolim1t",
   "uid": 2877241,
   "tags": {
@@ -87583,7 +87483,7 @@
     "cuisine": "american;mexican",
     "name": "Corner Bistro & Burrito Squad",
     "name:th": "คอนเนอร์บิสโทร",
-    "opening_hours": "Su 13:00-23:00; Mo 13:00-21:30; We-Sa 13:00-24:00; Tu off",
+    "opening_hours": "Su 13:00-23:00; Mo 13:00-21:30; We-Th: 13:00-23:00; Fri-Sat: 13:00-00:00; Tu off",
     "payment:bank_transfer": "yes",
     "payment:bitcoin": "yes",
     "payment:cash": "yes",
@@ -156867,6 +156767,31 @@
   }
 },
 {
+  "type": "node",
+  "id": 9821661982,
+  "lat": 18.7822097,
+  "lon": 98.9942105,
+  "timestamp": "2022-06-16T06:38:16Z",
+  "version": 1,
+  "changeset": 122446014,
+  "user": "nolim1t",
+  "uid": 2877241,
+  "tags": {
+    "addr:city": "เชียงใหม่",
+    "addr:housenumber": "19",
+    "addr:postcode": "50100",
+    "addr:street": "ถนนคชสาร ซอย 5",
+    "amenity": "restaurant",
+    "cuisine": "middle_eastern",
+    "name": "Sababa Hummus Chiang Mai",
+    "opening_hours": "Mo-Su 11:00-21:00",
+    "payment:bitcoin": "yes",
+    "payment:cash": "yes",
+    "payment:monero": "yes",
+    "phone": "+66809208203"
+  }
+},
+{
   "type": "way",
   "id": 27191843,
   "timestamp": "2022-05-04T13:13:31Z",
@@ -158913,52 +158838,6 @@
 },
 {
   "type": "way",
-  "id": 55029440,
-  "timestamp": "2017-08-22T14:50:07Z",
-  "version": 5,
-  "changeset": 51345419,
-  "user": "Adr1en",
-  "uid": 3366289,
-  "bounds": {
-    "minlat": 48.8674448,
-    "minlon": 2.3498106,
-    "maxlat": 48.8676830,
-    "maxlon": 2.3500003
-  },
-  "nodes": [
-    692169530,
-    692169448,
-    692169481,
-    692169638,
-    692169400,
-    692169326,
-    692169530
-  ],
-  "geometry": [
-    { "lat": 48.8674576, "lon": 2.3498106 },
-    { "lat": 48.8675643, "lon": 2.3498577 },
-    { "lat": 48.8676623, "lon": 2.3499009 },
-    { "lat": 48.8676830, "lon": 2.3499605 },
-    { "lat": 48.8676732, "lon": 2.3500003 },
-    { "lat": 48.8674448, "lon": 2.3498752 },
-    { "lat": 48.8674576, "lon": 2.3498106 }
-  ],
-  "tags": {
-    "addr:city": "Paris",
-    "addr:housenumber": "35",
-    "addr:postcode": "75002",
-    "addr:street": "Rue du Caire",
-    "building": "residential",
-    "building:levels": "7",
-    "name": "La Maison du Bitcoin",
-    "payment:bitcoin": "yes",
-    "phone": "+33 9 67 30 01 71",
-    "source": "cadastre-dgi-fr source : Direction Générale des Impôts - Cadastre. Mise à jour : 2010",
-    "website": "https://lamaisondubitcoin.fr"
-  }
-},
-{
-  "type": "way",
   "id": 55568744,
   "timestamp": "2020-09-06T15:11:06Z",
   "version": 5,
@@ -159688,61 +159567,6 @@
 },
 {
   "type": "way",
-  "id": 67003609,
-  "timestamp": "2019-01-16T16:31:02Z",
-  "version": 6,
-  "changeset": 66368941,
-  "user": "M!dgard",
-  "uid": 763799,
-  "bounds": {
-    "minlat": 51.0664459,
-    "minlon": 4.3352932,
-    "maxlat": 51.0670843,
-    "maxlon": 4.3368126
-  },
-  "nodes": [
-    809909131,
-    5293135088,
-    809909133,
-    809909135,
-    809909136,
-    809909138,
-    809909140,
-    809909141,
-    809909143,
-    809909131
-  ],
-  "geometry": [
-    { "lat": 51.0670843, "lon": 4.3353618 },
-    { "lat": 51.0670542, "lon": 4.3360202 },
-    { "lat": 51.0670240, "lon": 4.3366464 },
-    { "lat": 51.0669610, "lon": 4.3366389 },
-    { "lat": 51.0669528, "lon": 4.3368126 },
-    { "lat": 51.0667221, "lon": 4.3367852 },
-    { "lat": 51.0667303, "lon": 4.3366094 },
-    { "lat": 51.0664459, "lon": 4.3365756 },
-    { "lat": 51.0665060, "lon": 4.3352932 },
-    { "lat": 51.0670843, "lon": 4.3353618 }
-  ],
-  "tags": {
-    "addr:housenumber": "22,24",
-    "addr:postcode": "2870",
-    "addr:street": "Schoonmansveld",
-    "building": "commercial",
-    "currency:XBT": "yes",
-    "description": "Expert dans l’équipement intérieur depuis plus de 20 ans, Comforium.com retient une satisfaction remarquable auprès de sa clientèle en offrant bien évidemment des meubles design de haute qualité à prix d'usine.",
-    "email": "service@comforium.com",
-    "name": "Comforium.com",
-    "name_1": "Comforium",
-    "payment:bitcoin": "yes",
-    "payment:credit_cards": "yes",
-    "phone": "+32 3 500 00 40",
-    "shop": "online",
-    "website": "https://www.comforium.com"
-  }
-},
-{
-  "type": "way",
   "id": 67330056,
   "timestamp": "2021-02-25T10:57:51Z",
   "version": 11,
@@ -160322,52 +160146,6 @@
     "shop": "car",
     "website": "https://www.toyotaofbraintree.com/",
     "wheelchair": "yes"
-  }
-},
-{
-  "type": "way",
-  "id": 78082268,
-  "timestamp": "2017-10-13T21:00:46Z",
-  "version": 5,
-  "changeset": 52910806,
-  "user": "philh-591",
-  "uid": 4684537,
-  "bounds": {
-    "minlat": 44.5563061,
-    "minlon": -0.2511016,
-    "maxlat": 44.5564125,
-    "maxlon": -0.2509329
-  },
-  "nodes": [
-    5166382793,
-    5166382794,
-    917441497,
-    5166382800,
-    5166382795,
-    5166382798,
-    5166382793
-  ],
-  "geometry": [
-    { "lat": 44.5563061, "lon": -0.2510217 },
-    { "lat": 44.5563965, "lon": -0.2509329 },
-    { "lat": 44.5564125, "lon": -0.2510312 },
-    { "lat": 44.5563703, "lon": -0.2510783 },
-    { "lat": 44.5563494, "lon": -0.2511016 },
-    { "lat": 44.5563301, "lon": -0.2510660 },
-    { "lat": 44.5563061, "lon": -0.2510217 }
-  ],
-  "tags": {
-    "addr:city": "Langon",
-    "addr:housenumber": "34",
-    "addr:postcode": "33210",
-    "addr:street": "Cours Sadi Carnot",
-    "building": "yes",
-    "name": "Stickerzlab",
-    "payment:bitcoin": "yes",
-    "payment:litecoin": "yes",
-    "phone": "+33952730661",
-    "source": "cadastre-dgi-fr source : Direction Générale des Finances Publiques - Cadastre. Mise à jour : 2017",
-    "website": "http://www.stickerzlab.com"
   }
 },
 {
@@ -161206,76 +160984,6 @@
     "name": "Country House \"La Grancia\"",
     "payment:bitcoin": "yes",
     "website": "https://www.lagrancia.net/"
-  }
-},
-{
-  "type": "way",
-  "id": 100779510,
-  "timestamp": "2022-03-11T21:09:19Z",
-  "version": 5,
-  "changeset": 118379903,
-  "user": "Pichasso",
-  "uid": 512235,
-  "bounds": {
-    "minlat": 50.8211279,
-    "minlon": 2.6703577,
-    "maxlat": 50.8216582,
-    "maxlon": 2.6711925
-  },
-  "nodes": [
-    1164785752,
-    1164813819,
-    1164788811,
-    1164822793,
-    1164794372,
-    1164825190,
-    1164813105,
-    1164820347,
-    1164827264,
-    1164789962,
-    1164811913,
-    1164802093,
-    1164798289,
-    1164823201,
-    1164809476,
-    1164815612,
-    1164785752
-  ],
-  "geometry": [
-    { "lat": 50.8213740, "lon": 2.6711925 },
-    { "lat": 50.8215762, "lon": 2.6708884 },
-    { "lat": 50.8215850, "lon": 2.6709036 },
-    { "lat": 50.8215878, "lon": 2.6708995 },
-    { "lat": 50.8215848, "lon": 2.6708941 },
-    { "lat": 50.8215766, "lon": 2.6708801 },
-    { "lat": 50.8215956, "lon": 2.6708526 },
-    { "lat": 50.8216582, "lon": 2.6707561 },
-    { "lat": 50.8216573, "lon": 2.6707546 },
-    { "lat": 50.8216330, "lon": 2.6707154 },
-    { "lat": 50.8214937, "lon": 2.6704907 },
-    { "lat": 50.8215088, "lon": 2.6704674 },
-    { "lat": 50.8214940, "lon": 2.6704435 },
-    { "lat": 50.8214789, "lon": 2.6704669 },
-    { "lat": 50.8214111, "lon": 2.6703577 },
-    { "lat": 50.8211279, "lon": 2.6707958 },
-    { "lat": 50.8213740, "lon": 2.6711925 }
-  ],
-  "tags": {
-    "addr:city": "Boeschepe",
-    "addr:housenumber": "3087",
-    "addr:postcode": "59299",
-    "addr:street": "Rue de la Gare",
-    "building": "commercial",
-    "currency:XBT": "yes",
-    "description": "Expert dans l’équipement intérieur depuis plus de 20 ans, Comforium.com retient une satisfaction remarquable auprès de sa clientèle en offrant bien évidemment des meubles design de haute qualité à prix d'usine.",
-    "email": "service@comforium.com",
-    "name": "Comforium.com",
-    "name_1": "Comforium France",
-    "payment:bitcoin": "yes",
-    "payment:credit_cards": "yes",
-    "phone": "+33 2 214 680 260",
-    "shop": "online",
-    "website": "https://www.comforium.com"
   }
 },
 {
@@ -171075,48 +170783,6 @@
     "source": "swisstopo SWISSIMAGE",
     "website": "http://alpine-apartment.ch/",
     "website_1": "http://alpen-wohnung.ch"
-  }
-},
-{
-  "type": "way",
-  "id": 227596105,
-  "timestamp": "2018-09-13T19:38:59Z",
-  "version": 3,
-  "changeset": 62563600,
-  "user": "Rom1",
-  "uid": 337375,
-  "bounds": {
-    "minlat": 44.7718067,
-    "minlon": -0.6309272,
-    "maxlat": 44.7721180,
-    "maxlon": -0.6304480
-  },
-  "nodes": [
-    2362491855,
-    2362491262,
-    2362490688,
-    2362490960,
-    2362491053,
-    2362491415,
-    2362491855
-  ],
-  "geometry": [
-    { "lat": 44.7721180, "lon": -0.6307962 },
-    { "lat": 44.7720130, "lon": -0.6309272 },
-    { "lat": 44.7718067, "lon": -0.6305668 },
-    { "lat": 44.7719124, "lon": -0.6304480 },
-    { "lat": 44.7719469, "lon": -0.6305063 },
-    { "lat": 44.7720323, "lon": -0.6306567 },
-    { "lat": 44.7721180, "lon": -0.6307962 }
-  ],
-  "tags": {
-    "addr:housenumber": "6",
-    "addr:postcode": "33170",
-    "addr:street": "Rue de la Source",
-    "building": "yes",
-    "name": "Comet Animalerie",
-    "payment:bitcoin": "yes",
-    "website": "http://www.comet-discount.com"
   }
 },
 {
@@ -192180,11 +191846,11 @@
 {
   "type": "way",
   "id": 601422090,
-  "timestamp": "2022-06-09T23:13:03Z",
-  "version": 9,
-  "changeset": 122186128,
-  "user": "treestryder",
-  "uid": 159516,
+  "timestamp": "2022-06-16T17:51:02Z",
+  "version": 10,
+  "changeset": 122474913,
+  "user": "mueschel",
+  "uid": 616774,
   "bounds": {
     "minlat": 42.6439368,
     "minlon": -84.6510759,
@@ -192217,7 +191883,6 @@
     "name": "Village Ice Cream & Cafe",
     "opening_hours": "Mo-Sa 12:00-20:00, 13:00-20:00",
     "payment:bitcoin": "yes",
-    "payment:ikp97oh.kk": "yes",
     "payment:mastercard": "yes",
     "payment:visa": "yes",
     "phone": "+1 517-646-8566",

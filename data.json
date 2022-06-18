@@ -1,8 +1,8 @@
 {
   "version": 0.6,
-  "generator": "Overpass API 0.7.58.2 2b5354b1",
+  "generator": "Overpass API 0.7.58.3 b33c3320",
   "osm3s": {
-    "timestamp_osm_base": "2022-06-17T00:10:02Z",
+    "timestamp_osm_base": "2022-06-18T00:10:25Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -5564,11 +5564,11 @@
   "id": 1590910234,
   "lat": 48.1466359,
   "lon": 17.1297292,
-  "timestamp": "2022-05-06T07:33:27Z",
-  "version": 18,
-  "changeset": 120617192,
-  "user": "Pan Perníček",
-  "uid": 9641379,
+  "timestamp": "2022-06-17T07:39:58Z",
+  "version": 19,
+  "changeset": 122495093,
+  "user": "*Martin*",
+  "uid": 4815,
   "tags": {
     "brand": "Alza",
     "brand:wikidata": "Q10786832",
@@ -5578,7 +5578,7 @@
     "internet_access:fee": "no",
     "level": "-1",
     "name": "Alza",
-    "name:cz": "Alza.cz",
+    "name:cs": "Alza.cz",
     "name:hu": "Alza.hu",
     "name:sk": "Alza.sk",
     "opening_hours": "Mo-Su 09:00-21:00",
@@ -106112,40 +106112,6 @@
 },
 {
   "type": "node",
-  "id": 3617012506,
-  "lat": 25.0258129,
-  "lon": 121.5437780,
-  "timestamp": "2015-06-25T08:05:07Z",
-  "version": 1,
-  "changeset": 32199602,
-  "user": "RexLi",
-  "uid": 2525089,
-  "tags": {
-    "name": "愛兒館",
-    "payment:bitcoin": "yes",
-    "shop": "baby_goods",
-    "website": "https://www.owlting.com/market/vendor/7329"
-  }
-},
-{
-  "type": "node",
-  "id": 3617016659,
-  "lat": 25.0259131,
-  "lon": 121.5437499,
-  "timestamp": "2015-06-25T08:13:00Z",
-  "version": 1,
-  "changeset": 32199706,
-  "user": "RexLi",
-  "uid": 2525089,
-  "tags": {
-    "name": "貝朵芙茶坊",
-    "payment:bitcoin": "yes",
-    "shop": "tea",
-    "website": "https://www.owlting.com/market/vendor/7349"
-  }
-},
-{
-  "type": "node",
   "id": 3617017658,
   "lat": 24.1512327,
   "lon": 120.6813711,
@@ -106315,39 +106281,6 @@
 },
 {
   "type": "node",
-  "id": 3617141121,
-  "lat": 25.0258459,
-  "lon": 121.5436899,
-  "timestamp": "2016-10-07T13:17:31Z",
-  "version": 3,
-  "changeset": 42710808,
-  "user": "Supaplex",
-  "uid": 274857,
-  "tags": {
-    "name": "Joker 傑克自行車",
-    "payment:bitcoin": "yes",
-    "shop": "bicycle",
-    "website": "http://www.owlting.com/market/vendor/12120"
-  }
-},
-{
-  "type": "node",
-  "id": 3617146182,
-  "lat": 25.0258131,
-  "lon": 121.5436885,
-  "timestamp": "2016-10-07T13:17:31Z",
-  "version": 2,
-  "changeset": 42710808,
-  "user": "Supaplex",
-  "uid": 274857,
-  "tags": {
-    "name": "WMF",
-    "payment:bitcoin": "yes",
-    "website": "http://www.owlting.com/market/vendor/12117"
-  }
-},
-{
-  "type": "node",
   "id": 3617148999,
   "lat": 24.9784697,
   "lon": 121.5395299,
@@ -106476,23 +106409,6 @@
     "name": "i-D Shop 齒妍堂",
     "payment:bitcoin": "yes",
     "website": "http://www.owlting.com/market/vendor/11021"
-  }
-},
-{
-  "type": "node",
-  "id": 3617206121,
-  "lat": 25.0257742,
-  "lon": 121.5436872,
-  "timestamp": "2018-07-21T16:20:47Z",
-  "version": 3,
-  "changeset": 60934223,
-  "user": "Supaplex",
-  "uid": 274857,
-  "tags": {
-    "name": "希臘 MELITINI 美麗媞妮特橄欖油",
-    "payment:bitcoin": "yes",
-    "shop": "greengrocer",
-    "website": "http://www.owlting.com/market/vendor/10616"
   }
 },
 {
@@ -109402,11 +109318,11 @@
   "id": 3871681925,
   "lat": 48.3790279,
   "lon": 17.5959003,
-  "timestamp": "2022-01-23T15:46:09Z",
-  "version": 5,
-  "changeset": 116504510,
-  "user": "John Dumpling",
-  "uid": 14797886,
+  "timestamp": "2022-06-17T07:39:58Z",
+  "version": 6,
+  "changeset": 122495093,
+  "user": "*Martin*",
+  "uid": 4815,
   "tags": {
     "addr:city": "Trnava",
     "addr:housenumber": "9",
@@ -109417,7 +109333,7 @@
     "brand:wikidata": "Q10786832",
     "brand:wikipedia": "en:Alza.cz",
     "name": "Alza",
-    "name:cz": "Alza.cz",
+    "name:cs": "Alza.cz",
     "name:hu": "Alza.hu",
     "name:sk": "Alza.sk",
     "opening_hours": "09:00-19:00",
@@ -114608,30 +114524,6 @@
     "opening_hours": "08:00-17:00",
     "payment:bitcoin": "yes",
     "smoking": "no"
-  }
-},
-{
-  "type": "node",
-  "id": 4696969923,
-  "lat": 45.9093937,
-  "lon": 10.8688325,
-  "timestamp": "2017-10-27T16:51:01Z",
-  "version": 3,
-  "changeset": 53295352,
-  "user": "demon_box",
-  "uid": 350864,
-  "tags": {
-    "addr:city": "Arco",
-    "addr:housenumber": "84",
-    "addr:postcode": "38062",
-    "addr:street": "Via Santa Caterina",
-    "craft": "photographer",
-    "currency:XBT": "yes",
-    "email": "arco@fotoemmebi.com",
-    "name": "Foto Emmebi",
-    "payment:bitcoin": "yes",
-    "payment:bitcoin:operator": "inbitcoin.it",
-    "phone": "+39 0464 519656"
   }
 },
 {
@@ -123600,13 +123492,13 @@
 {
   "type": "node",
   "id": 5318366324,
-  "lat": 36.9258210,
-  "lon": 14.7114090,
-  "timestamp": "2020-03-03T01:08:04Z",
-  "version": 2,
-  "changeset": 81702825,
-  "user": "fayor",
-  "uid": 743479,
+  "lat": 36.9258699,
+  "lon": 14.7114555,
+  "timestamp": "2022-06-17T17:06:37Z",
+  "version": 3,
+  "changeset": 122517133,
+  "user": "Đuro Jiří",
+  "uid": 14617702,
   "tags": {
     "addr:housenumber": "45",
     "addr:street": "Via Monti Iblei",
@@ -123615,7 +123507,7 @@
     "name": "Studio Guardiano",
     "office": "accountant",
     "payment:bitcoin": "yes",
-    "phone": "+39 0932643100",
+    "phone": "+39 0932 643100",
     "website": "https://www.studioguardiano.it"
   }
 },
@@ -156789,6 +156681,32 @@
     "payment:cash": "yes",
     "payment:monero": "yes",
     "phone": "+66809208203"
+  }
+},
+{
+  "type": "node",
+  "id": 9825616629,
+  "lat": 45.6864289,
+  "lon": 11.5317241,
+  "timestamp": "2022-06-17T14:57:56Z",
+  "version": 1,
+  "changeset": 122512359,
+  "user": "woodstockzambon",
+  "uid": 3923196,
+  "tags": {
+    "addr:city": "Sarcedo",
+    "addr:housenumber": "10",
+    "addr:postcode": "36030",
+    "addr:street": "Via Quartieri",
+    "name": "Woodstock Zambon",
+    "payment:bitcoin": "yes",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:cryptocurrencies": "yes",
+    "payment:mastercard": "yes",
+    "payment:visa": "yes",
+    "shop": "jewelry",
+    "website": "www.woodstockzambon.com"
   }
 },
 {

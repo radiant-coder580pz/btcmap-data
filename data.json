@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.3 b33c3320",
   "osm3s": {
-    "timestamp_osm_base": "2022-06-18T00:10:25Z",
+    "timestamp_osm_base": "2022-06-19T00:10:23Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -122036,32 +122036,6 @@
 },
 {
   "type": "node",
-  "id": 5274599708,
-  "lat": 20.2113123,
-  "lon": -87.4606039,
-  "timestamp": "2017-12-10T05:02:17Z",
-  "version": 1,
-  "changeset": 54502088,
-  "user": "sbma",
-  "uid": 622824,
-  "tags": {
-    "addr:city": "Tulum",
-    "addr:housenumber": "6",
-    "addr:postcode": "77760",
-    "addr:street": "Calle Orión Sur",
-    "email": "studioschak@gmail.com",
-    "internet_access": "wlan",
-    "internet_access:fee": "yes",
-    "name": "Chak Garden Apartments",
-    "payment:bitcoin": "yes",
-    "rooms": "3",
-    "smoking": "outside",
-    "stars": "4",
-    "tourism": "hotel"
-  }
-},
-{
-  "type": "node",
   "id": 5278630326,
   "lat": 30.4871637,
   "lon": -86.4201018,
@@ -156707,6 +156681,32 @@
     "payment:visa": "yes",
     "shop": "jewelry",
     "website": "www.woodstockzambon.com"
+  }
+},
+{
+  "type": "node",
+  "id": 9828497585,
+  "lat": 43.2271375,
+  "lon": -86.2661120,
+  "timestamp": "2022-06-18T15:10:32Z",
+  "version": 1,
+  "changeset": 122550564,
+  "user": "treestryder",
+  "uid": 159516,
+  "tags": {
+    "addr:housenumber": "1402",
+    "addr:street": "Hudson Street",
+    "amenity": "cafe",
+    "check_date": "2022-06-18",
+    "name": "The Coffee Factory",
+    "opening_hours": "Mo-Fr 06:30-18:00; Sa 08:00-18:00",
+    "payment:bitcoin": "yes",
+    "payment:ikp97oh.kk": "yes",
+    "payment:mastercard": "yes",
+    "payment:visa": "yes",
+    "phone": "+1 231-747-9896",
+    "takeaway": "yes",
+    "website": "https://www.watermarkcenter.com/the-coffee-factory/"
   }
 },
 {

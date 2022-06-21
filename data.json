@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.3 b33c3320",
   "osm3s": {
-    "timestamp_osm_base": "2022-06-20T00:08:49Z",
+    "timestamp_osm_base": "2022-06-21T00:10:05Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -6208,13 +6208,13 @@
 {
   "type": "node",
   "id": 1712568283,
-  "lat": 45.8692280,
-  "lon": 10.8760253,
-  "timestamp": "2020-08-18T21:21:24Z",
-  "version": 8,
-  "changeset": 89596738,
-  "user": "SimoGine",
-  "uid": 11449631,
+  "lat": 45.8692360,
+  "lon": 10.8760393,
+  "timestamp": "2022-06-20T13:04:18Z",
+  "version": 9,
+  "changeset": 122623481,
+  "user": "CCCGGG",
+  "uid": 6098724,
   "tags": {
     "addr:city": "Torbole sul Garda",
     "addr:housenumber": "2",
@@ -6223,10 +6223,12 @@
     "currency:XBT": "yes",
     "description": "Sports and Yachting shop",
     "email": "info@bertaminishop.com",
-    "name": "Bertamini",
-    "opening_hours": "Mo-Su 10:00-12:30,15:30-20:00",
+    "name": "Bertamini Piazza Benacenze",
+    "opening_hours": "Mo-Sa 10:00-12:30,15:30-20:00",
+    "operator": "Bertamini",
     "payment:bitcoin": "yes",
     "payment:bitcoin:operator": "inbitcoin.it",
+    "phone": "+39 0464 505022",
     "shop": "clothes",
     "website": "https://www.bertaminishop.com/"
   }
@@ -6813,29 +6815,6 @@
     "payment:coins": "yes",
     "source": "NRCan-CanVec-10.0",
     "website": "http://www.perronhosting.com"
-  }
-},
-{
-  "type": "node",
-  "id": 1859974739,
-  "lat": 47.0389054,
-  "lon": 4.8483347,
-  "timestamp": "2019-10-08T18:26:56Z",
-  "version": 4,
-  "changeset": 75426458,
-  "user": "HubMiner",
-  "uid": 238419,
-  "tags": {
-    "addr:city": "Beaune",
-    "addr:housename": "Garage Moto Dynozor",
-    "addr:housenumber": "166",
-    "addr:postcode": "21200",
-    "addr:street": "Route de Dijon",
-    "name": "Moto Dynozor",
-    "old_shop": "motorcycle",
-    "opening_hours": "Tu-Fr 09:00-12:00,14:00-18:00",
-    "payment:bitcoin": "yes",
-    "website": "http://moto-dynozor.com"
   }
 },
 {
@@ -80045,27 +80024,6 @@
 },
 {
   "type": "node",
-  "id": 2985772084,
-  "lat": -8.5101852,
-  "lon": 115.2639520,
-  "timestamp": "2014-07-29T10:57:06Z",
-  "version": 1,
-  "changeset": 24419350,
-  "user": "bininbear",
-  "uid": 2210808,
-  "tags": {
-    "addr:city": "Ubud",
-    "addr:housenumber": "26",
-    "addr:postcode": "80571",
-    "addr:street": "Jalan Gootama",
-    "name": "W House",
-    "payment:bitcoin": "yes",
-    "phone": "+6281558442662",
-    "tourism": "guest_house"
-  }
-},
-{
-  "type": "node",
   "id": 2985935092,
   "lat": 34.8361312,
   "lon": -92.3865693,
@@ -120253,27 +120211,25 @@
   "id": 5161956133,
   "lat": 43.7654280,
   "lon": 7.4838620,
-  "timestamp": "2017-10-14T07:51:52Z",
-  "version": 4,
-  "changeset": 52917999,
-  "user": "osmtools",
-  "uid": 6755502,
+  "timestamp": "2022-06-20T17:11:40Z",
+  "version": 5,
+  "changeset": 122632875,
+  "user": "Syl",
+  "uid": 224440,
   "tags": {
     "amenity": "restaurant",
     "capacity": "20",
-    "cuisine": "pizza;american;fish_&_chips;burgers;international",
+    "contact:facebook": "https://www.facebook.com/International-Pizza-Burgers-373591499369071/",
+    "cuisine": "pizza;american;fish_&_chips;burger;international",
     "delivery": "yes",
-    "description": "Bienvenue dans notre restaurant américain des années 50´s. Sans vraiment voyager vous allez vivre un petit voyage au états-Unis garantie",
     "name": "International Pizza & Burgers",
-    "opening_hours": "Mo-Su 18:00-21:30, Mo-Sa 12:00-14:00; We off",
     "payment:bitcoin": "yes",
     "payment:cash": "yes",
     "payment:credit_cards": "yes",
     "payment:litecoin": "yes",
     "phone": "+33493982252",
     "smoking": "outside",
-    "takeaway": "yes",
-    "website": "https://www.facebook.com/International-Pizza-Burgers-373591499369071/"
+    "takeaway": "yes"
   }
 },
 {
@@ -126135,22 +126091,6 @@
     "payment:bitcoin": "yes",
     "phone": "+39 022619526",
     "shop": "hairdresser"
-  }
-},
-{
-  "type": "node",
-  "id": 5419104133,
-  "lat": -23.4560878,
-  "lon": -47.5044716,
-  "timestamp": "2018-02-18T08:59:48Z",
-  "version": 3,
-  "changeset": 56457372,
-  "user": "Thomas8122",
-  "uid": 86504,
-  "tags": {
-    "name": "Loja L",
-    "payment:bitcoin": "yes",
-    "shop": "gift"
   }
 },
 {
@@ -133213,11 +133153,11 @@
   "id": 6033097553,
   "lat": -8.8856220,
   "lon": 13.2533430,
-  "timestamp": "2018-11-02T23:44:18Z",
-  "version": 1,
-  "changeset": 64130558,
-  "user": "Braulio Cassule",
-  "uid": 9039636,
+  "timestamp": "2022-06-20T21:18:08Z",
+  "version": 2,
+  "changeset": 122639496,
+  "user": "Diógenes de Sinope",
+  "uid": 2972418,
   "tags": {
     "addr:city": "Luanda",
     "addr:housenumber": "Casa n. 3",
@@ -133233,7 +133173,7 @@
     "payment:cash": "yes",
     "payment:coins": "yes",
     "payment:credit_cards": "yes",
-    "phone": "+244923933093",
+    "phone": "+244 923 933 093",
     "start_date": "15/May/2015",
     "takeaway": "yes",
     "tourism": "attraction",
@@ -156728,11 +156668,11 @@
   "id": 9828497585,
   "lat": 43.2271375,
   "lon": -86.2661120,
-  "timestamp": "2022-06-18T15:10:32Z",
-  "version": 1,
-  "changeset": 122550564,
-  "user": "treestryder",
-  "uid": 159516,
+  "timestamp": "2022-06-20T06:43:17Z",
+  "version": 2,
+  "changeset": 122604454,
+  "user": "BigSwamp",
+  "uid": 12597300,
   "tags": {
     "addr:housenumber": "1402",
     "addr:street": "Hudson Street",
@@ -156741,12 +156681,48 @@
     "name": "The Coffee Factory",
     "opening_hours": "Mo-Fr 06:30-18:00; Sa 08:00-18:00",
     "payment:bitcoin": "yes",
-    "payment:ikp97oh.kk": "yes",
     "payment:mastercard": "yes",
     "payment:visa": "yes",
     "phone": "+1 231-747-9896",
     "takeaway": "yes",
     "website": "https://www.watermarkcenter.com/the-coffee-factory/"
+  }
+},
+{
+  "type": "node",
+  "id": 9832854209,
+  "lat": -27.5752679,
+  "lon": -48.4233302,
+  "timestamp": "2022-06-20T15:59:13Z",
+  "version": 2,
+  "changeset": 122630412,
+  "user": "adrianojbr",
+  "uid": 2339960,
+  "tags": {
+    "addr:city": "Florianópolis",
+    "addr:housenumber": "47",
+    "addr:postcode": "88061-090",
+    "addr:street": "Rua Amaro Coelho",
+    "addr:suburb": "Barra da Lagoa",
+    "air_conditioning": "yes",
+    "description": "Hostel e escola de surf localizado em frente à praia da Barra da Lagoa.",
+    "email": "contato@swshostel.com",
+    "guest_house": "hostel",
+    "internet_access": "yes",
+    "internet_access:fee": "no",
+    "name": "Sea Wolf Surf Hostel",
+    "operator": "Sea Wolf Surf Hostel",
+    "payment:bitcoin": "yes",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:mastercard": "yes",
+    "payment:paypal": "yes",
+    "payment:visa": "yes",
+    "phone": "+55 48 98821-9440",
+    "reservation": "yes",
+    "rooms": "10",
+    "tourism": "hostel",
+    "website": "https://www.swshostel.com"
   }
 },
 {
@@ -163468,66 +163444,6 @@
 },
 {
   "type": "way",
-  "id": 138600142,
-  "timestamp": "2017-10-13T07:45:08Z",
-  "version": 3,
-  "changeset": 52880470,
-  "user": "mueschel",
-  "uid": 616774,
-  "bounds": {
-    "minlat": 43.7653290,
-    "minlon": 7.4838060,
-    "maxlat": 43.7654940,
-    "maxlon": 7.4840230
-  },
-  "nodes": [
-    1519648754,
-    1519647346,
-    1519646154,
-    1519646024,
-    1519645061,
-    1519646007,
-    1519647850,
-    1519648953,
-    1519648754
-  ],
-  "geometry": [
-    { "lat": 43.7654790, "lon": 7.4838060 },
-    { "lat": 43.7654260, "lon": 7.4838190 },
-    { "lat": 43.7653680, "lon": 7.4838360 },
-    { "lat": 43.7653500, "lon": 7.4838420 },
-    { "lat": 43.7653290, "lon": 7.4838870 },
-    { "lat": 43.7653470, "lon": 7.4840230 },
-    { "lat": 43.7654400, "lon": 7.4839570 },
-    { "lat": 43.7654940, "lon": 7.4839190 },
-    { "lat": 43.7654790, "lon": 7.4838060 }
-  ],
-  "tags": {
-    "addr:city": "Roquebrune-Cap-Martin",
-    "addr:housenumber": "6",
-    "addr:postcode": "06190",
-    "addr:street": "Rue Albini",
-    "addr:unit": "International Pizza & Burgers",
-    "amenity": "restaurant",
-    "building": "yes",
-    "capacity": "20",
-    "cuisine": "pizza;burger;american;fish_and_chips;international",
-    "delivery": "yes",
-    "description": "Bienvenue dans notre restaurant américain des années 50´s. Sans vraiment voyager vous allez vivre un petit voyage au états-Unis garantie",
-    "name": "International Pizza & Burgers",
-    "opening_hours": "Mo,Tu,Th-Sa 12:00-14:00, 18:00-21:30; Su 18:00-21:30",
-    "payment:bitcoin": "yes",
-    "payment:cash": "yes",
-    "payment:credit_cards": "yes",
-    "payment:cryptocurrencies": "yes",
-    "payment:litecoin": "yes",
-    "smoking": "outside",
-    "source": "cadastre-dgi-fr source : Direction Générale des Impôts - Cadastre. Mise à jour : 2011",
-    "takeaway": "yes"
-  }
-},
-{
-  "type": "way",
   "id": 138646507,
   "timestamp": "2016-05-08T00:49:11Z",
   "version": 5,
@@ -165997,34 +165913,58 @@
 {
   "type": "way",
   "id": 161809533,
-  "timestamp": "2017-08-11T19:07:01Z",
-  "version": 7,
-  "changeset": 51042260,
-  "user": "PC10",
-  "uid": 6467498,
+  "timestamp": "2022-06-20T20:08:57Z",
+  "version": 8,
+  "changeset": 122637722,
+  "user": "Raenbow",
+  "uid": 10782346,
   "bounds": {
-    "minlat": 4.7918512,
-    "minlon": -75.6911280,
-    "maxlat": 4.7920127,
-    "maxlon": -75.6910531
+    "minlat": 4.7917593,
+    "minlon": -75.6913371,
+    "maxlat": 4.7919872,
+    "maxlon": -75.6908564
   },
   "nodes": [
     1737655724,
     1737655725,
+    9834380121,
+    9834380122,
+    9834380118,
+    9834380117,
     1738864650,
-    1737655729,
-    1738864655,
+    9834380116,
+    9834380119,
+    9834380123,
+    9834380120,
+    9834380128,
+    9834380115,
     1737655728,
+    9834380127,
+    9834380125,
+    9834380124,
+    9834380126,
     1737655724
   ],
   "geometry": [
-    { "lat": 4.7918519, "lon": -75.6911280 },
-    { "lat": 4.7918512, "lon": -75.6910546 },
-    { "lat": 4.7919357, "lon": -75.6910538 },
-    { "lat": 4.7920120, "lon": -75.6910531 },
-    { "lat": 4.7920124, "lon": -75.6910912 },
-    { "lat": 4.7920127, "lon": -75.6911265 },
-    { "lat": 4.7918519, "lon": -75.6911280 }
+    { "lat": 4.7917629, "lon": -75.6913074 },
+    { "lat": 4.7917593, "lon": -75.6909187 },
+    { "lat": 4.7917922, "lon": -75.6909184 },
+    { "lat": 4.7917920, "lon": -75.6908943 },
+    { "lat": 4.7918292, "lon": -75.6908939 },
+    { "lat": 4.7918288, "lon": -75.6908571 },
+    { "lat": 4.7918700, "lon": -75.6908567 },
+    { "lat": 4.7919010, "lon": -75.6908564 },
+    { "lat": 4.7919013, "lon": -75.6908933 },
+    { "lat": 4.7919426, "lon": -75.6908929 },
+    { "lat": 4.7919429, "lon": -75.6909177 },
+    { "lat": 4.7919836, "lon": -75.6909173 },
+    { "lat": 4.7919849, "lon": -75.6910559 },
+    { "lat": 4.7919872, "lon": -75.6913053 },
+    { "lat": 4.7919257, "lon": -75.6913059 },
+    { "lat": 4.7919259, "lon": -75.6913362 },
+    { "lat": 4.7918252, "lon": -75.6913371 },
+    { "lat": 4.7918249, "lon": -75.6913068 },
+    { "lat": 4.7917629, "lon": -75.6913074 }
   ],
   "tags": {
     "amenity": "fast_food",
@@ -166086,7 +166026,7 @@
     "minlat": 4.7921323,
     "minlon": -75.6912316,
     "maxlat": 4.7922036,
-    "maxlon": -75.6911320
+    "maxlon": -75.6911319
   },
   "nodes": [
     1737655719,
@@ -166098,7 +166038,7 @@
   ],
   "geometry": [
     { "lat": 4.7921323, "lon": -75.6912294 },
-    { "lat": 4.7921354, "lon": -75.6911320 },
+    { "lat": 4.7921354, "lon": -75.6911319 },
     { "lat": 4.7921573, "lon": -75.6911326 },
     { "lat": 4.7922036, "lon": -75.6911341 },
     { "lat": 4.7922005, "lon": -75.6912316 },
@@ -208128,6 +208068,46 @@
     "phone": "+1-250-590-1500",
     "source": "microsoft/BuildingFootprints",
     "website": "http://www.cabin12.ca/"
+  }
+},
+{
+  "type": "way",
+  "id": 1067595653,
+  "timestamp": "2022-06-20T12:55:34Z",
+  "version": 2,
+  "changeset": 122623061,
+  "user": "Carlos_N",
+  "uid": 3242739,
+  "bounds": {
+    "minlat": -8.5102168,
+    "minlon": 115.2638925,
+    "maxlat": -8.5101655,
+    "maxlon": 115.2639520
+  },
+  "nodes": [
+    9801633340,
+    9833401761,
+    9801633339,
+    9801633338,
+    9801633340
+  ],
+  "geometry": [
+    { "lat": -8.5101655, "lon": 115.2639064 },
+    { "lat": -8.5101852, "lon": 115.2639520 },
+    { "lat": -8.5102168, "lon": 115.2639380 },
+    { "lat": -8.5101971, "lon": 115.2638925 },
+    { "lat": -8.5101655, "lon": 115.2639064 }
+  ],
+  "tags": {
+    "addr:city": "Ubud",
+    "addr:housenumber": "26",
+    "addr:postcode": "80571",
+    "addr:street": "Jalan Gootama",
+    "building": "yes",
+    "name": "W House",
+    "payment:bitcoin": "yes",
+    "phone": "+6281558442662",
+    "tourism": "guest_house"
   }
 },
 {

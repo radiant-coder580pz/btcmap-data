@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.3 b33c3320",
   "osm3s": {
-    "timestamp_osm_base": "2022-06-22T00:12:09Z",
+    "timestamp_osm_base": "2022-06-23T00:09:33Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -68110,31 +68110,6 @@
     "opening_hours": "08:00-17:00",
     "payment:bitcoin": "yes",
     "website": "http://www.hashware.co.il"
-  }
-},
-{
-  "type": "node",
-  "id": 2813011030,
-  "lat": -8.4967906,
-  "lon": 115.2531256,
-  "timestamp": "2022-05-16T10:00:26Z",
-  "version": 11,
-  "changeset": 121044536,
-  "user": "b-jazz-bot",
-  "uid": 9451067,
-  "tags": {
-    "addr:city": "Ubud",
-    "addr:housenumber": "88x",
-    "addr:postcode": "80571",
-    "addr:street": "Raya Sanggingan",
-    "building": "school",
-    "building:levels": "2",
-    "name": "Cinta Bahasa Indonesian Language School",
-    "note": "-Group and Private Classes, and Online classes from anywhere in the world. -Accepts payment in Bitcoin for international transfers. www.cintabahasa.com",
-    "payment:bitcoin": "yes",
-    "phone": "+62 81239165005",
-    "url": "http://www.cintabahasa.com",
-    "website": "https://www.cintabahasa.com/"
   }
 },
 {
@@ -191616,6 +191591,49 @@
 },
 {
   "type": "way",
+  "id": 589040953,
+  "timestamp": "2022-06-22T18:35:18Z",
+  "version": 2,
+  "changeset": 122724016,
+  "user": "Carlos_N",
+  "uid": 3242739,
+  "bounds": {
+    "minlat": -8.4968751,
+    "minlon": 115.2530430,
+    "maxlat": -8.4966782,
+    "maxlon": 115.2532247
+  },
+  "nodes": [
+    5624953130,
+    5624953133,
+    5624953131,
+    5624953132,
+    5624953130
+  ],
+  "geometry": [
+    { "lat": -8.4966782, "lon": 115.2530820 },
+    { "lat": -8.4967115, "lon": 115.2532247 },
+    { "lat": -8.4968751, "lon": 115.2531858 },
+    { "lat": -8.4968419, "lon": 115.2530430 },
+    { "lat": -8.4966782, "lon": 115.2530820 }
+  ],
+  "tags": {
+    "addr:city": "Ubud",
+    "addr:housenumber": "88x",
+    "addr:postcode": "80571",
+    "addr:street": "Raya Sanggingan",
+    "building": "school",
+    "building:levels": "2",
+    "name": "Cinta Bahasa Indonesian Language School",
+    "note": "-Group and Private Classes, and Online classes from anywhere in the world. -Accepts payment in Bitcoin for international transfers. www.cintabahasa.com",
+    "payment:bitcoin": "yes",
+    "phone": "+62 81239165005",
+    "url": "http://www.cintabahasa.com",
+    "website": "https://www.cintabahasa.com/"
+  }
+},
+{
+  "type": "way",
   "id": 592153680,
   "timestamp": "2018-08-25T13:41:03Z",
   "version": 2,
@@ -191657,6 +191675,61 @@
     "payment:bitcoin": "yes",
     "ref:mise": "20799",
     "source:date": "2018-04-16"
+  }
+},
+{
+  "type": "way",
+  "id": 594695966,
+  "timestamp": "2022-06-22T18:21:42Z",
+  "version": 6,
+  "changeset": 122723525,
+  "user": "treestryder",
+  "uid": 159516,
+  "bounds": {
+    "minlat": 42.7215134,
+    "minlon": -84.5521437,
+    "maxlat": 42.7215683,
+    "maxlon": -84.5519876
+  },
+  "nodes": [
+    5670177366,
+    5670177367,
+    5670177368,
+    3666566915,
+    5670177365,
+    5670177366
+  ],
+  "geometry": [
+    { "lat": 42.7215683, "lon": -84.5519876 },
+    { "lat": 42.7215134, "lon": -84.5519879 },
+    { "lat": 42.7215137, "lon": -84.5521437 },
+    { "lat": 42.7215411, "lon": -84.5521414 },
+    { "lat": 42.7215674, "lon": -84.5521390 },
+    { "lat": 42.7215683, "lon": -84.5519876 }
+  ],
+  "tags": {
+    "addr:housenumber": "1107",
+    "addr:street": "South Washington Avenue",
+    "amenity": "restaurant",
+    "building": "retail",
+    "building:levels": "1",
+    "capacity": "24",
+    "check_date": "2022-06-22",
+    "cuisine": "american;breakfast;diner",
+    "diet:vegan": "yes",
+    "diet:vegetarian": "yes",
+    "name": "Good Truckn' Diner",
+    "opening_hours": "Mo-Su 07:00-15:00",
+    "payment:bitcoin": "yes",
+    "payment:ikp97oh.kk": "yes",
+    "payment:mastercard": "yes",
+    "payment:visa": "yes",
+    "phone": "+1-517-253-7961",
+    "smoking": "no",
+    "takeaway": "yes",
+    "toilets": "yes",
+    "toilets:access": "customers",
+    "website": "https://goodtruckin.com/"
   }
 },
 {

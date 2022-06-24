@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.3 b33c3320",
   "osm3s": {
-    "timestamp_osm_base": "2022-06-23T00:09:33Z",
+    "timestamp_osm_base": "2022-06-24T00:09:10Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -109366,6 +109366,34 @@
 },
 {
   "type": "node",
+  "id": 3884585040,
+  "lat": 56.1333392,
+  "lon": 40.4179255,
+  "timestamp": "2022-06-23T12:18:22Z",
+  "version": 2,
+  "changeset": 122757757,
+  "user": "Рената Рожкова",
+  "uid": 16351179,
+  "tags": {
+    "addr:city": "Владимир",
+    "addr:housenumber": "71",
+    "addr:postcode": "600006",
+    "addr:street": "Большая Московская улица",
+    "beauty": "nails;cosmetics;маникюр;педикюр;наращивание_ногтей;гель_лак;снятие_гель_лака",
+    "brand": "cnd",
+    "name": "Гудлак",
+    "name:ru": "Гудлак",
+    "opening_hours": "Mo-Su 08:00-22:00",
+    "operator": "ИП Рожкова",
+    "payment:bitcoin": "yes",
+    "payment:cash": "yes",
+    "phone": "+79038338555",
+    "shop": "beauty",
+    "website": "https://goodlucknails.ru"
+  }
+},
+{
+  "type": "node",
   "id": 3885289824,
   "lat": 43.6471868,
   "lon": -79.3954111,
@@ -155182,9 +155210,9 @@
   "id": 9532018672,
   "lat": 40.5339529,
   "lon": 49.7838996,
-  "timestamp": "2022-02-24T10:12:47Z",
-  "version": 2,
-  "changeset": 117805244,
+  "timestamp": "2022-06-23T21:22:02Z",
+  "version": 3,
+  "changeset": 122776214,
   "user": "MahirMammadli",
   "uid": 15153847,
   "tags": {
@@ -155194,7 +155222,7 @@
     "image": "https://ibb.co/pzYxsnH",
     "internet_access": "wlan",
     "internet_access:fee": "no",
-    "name": "Novxan Şərab Evi",
+    "name": "Johnnie Walker Şərab Evi",
     "opening_hours": "24/7",
     "opening_hours:covid19": "same",
     "payment:bitcoin": "yes",
@@ -184754,11 +184782,11 @@
 {
   "type": "way",
   "id": 389097646,
-  "timestamp": "2021-10-21T23:05:17Z",
-  "version": 2,
-  "changeset": 112813551,
-  "user": "Adam Schneider",
-  "uid": 5403394,
+  "timestamp": "2022-06-23T19:19:07Z",
+  "version": 3,
+  "changeset": 122772523,
+  "user": "Xanadu_Contractor",
+  "uid": 14384558,
   "bounds": {
     "minlat": 44.9830799,
     "minlon": -124.0069630,
@@ -184785,14 +184813,15 @@
     "addr:postcode": "97367",
     "addr:state": "OR",
     "addr:street": "Northeast Highway 101",
-    "amenity": "car_wash",
     "building": "yes",
     "description": "Auto detail, wash and paint correction",
+    "fixme": "This place may have closed?",
     "name": "Pit Crew Inc.",
-    "opening_hours": "09:00-17:00",
+    "opening_hours": "Mo-Sa 09:00-17:00",
     "payment:bitcoin": "yes",
     "phone": "+1-541-283-3577",
-    "website": "www.pitcrewinc.net"
+    "shop": "car_repair",
+    "website": "https://www.pitcrewinc.net"
   }
 },
 {

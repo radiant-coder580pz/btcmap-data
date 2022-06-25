@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.3 b33c3320",
   "osm3s": {
-    "timestamp_osm_base": "2022-06-24T00:09:10Z",
+    "timestamp_osm_base": "2022-06-25T00:10:20Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -42637,11 +42637,11 @@
   "id": 2628944483,
   "lat": 44.1485819,
   "lon": -79.3723826,
-  "timestamp": "2018-06-20T14:30:23Z",
-  "version": 3,
-  "changeset": 60013364,
-  "user": "Matthew Darwin",
-  "uid": 5633991,
+  "timestamp": "2022-06-24T05:11:51Z",
+  "version": 4,
+  "changeset": 122783355,
+  "user": "Igor Bubelov",
+  "uid": 2104834,
   "tags": {
     "addr:city": "East Gwillimbury",
     "addr:housenumber": "20237",
@@ -42652,7 +42652,8 @@
     "nudism": "yes",
     "payment:bitcoin": "yes",
     "phone": "+1-905-473-2462",
-    "website": "http://www.BareBoutique.ca"
+    "shop": "general",
+    "website": "https://bareboutique.ca"
   }
 },
 {
@@ -127981,23 +127982,6 @@
 },
 {
   "type": "node",
-  "id": 5602314678,
-  "lat": 45.4264635,
-  "lon": -75.6939000,
-  "timestamp": "2018-05-07T13:33:40Z",
-  "version": 1,
-  "changeset": 58759062,
-  "user": "Matthew Darwin",
-  "uid": 5633991,
-  "tags": {
-    "addr:housenumber": "541",
-    "addr:street": "Sussex Drive",
-    "payment:bitcoin": "yes",
-    "website": "http://www.themodernshop.ca/"
-  }
-},
-{
-  "type": "node",
   "id": 5602542622,
   "lat": 39.5123310,
   "lon": 16.1789380,
@@ -133764,6 +133748,25 @@
     "name": "Ristorante Pizzeria Aladino",
     "payment:bitcoin": "yes",
     "phone": "+39 3283054248"
+  }
+},
+{
+  "type": "node",
+  "id": 6100664540,
+  "lat": 45.4265716,
+  "lon": -75.6940734,
+  "timestamp": "2022-06-24T05:25:14Z",
+  "version": 2,
+  "changeset": 122783722,
+  "user": "Igor Bubelov",
+  "uid": 2104834,
+  "tags": {
+    "addr:housenumber": "541",
+    "addr:street": "Sussex Drive",
+    "name": "The Modern Shop",
+    "payment:bitcoin": "yes",
+    "shop": "furniture",
+    "website": "https://themodernshop.com"
   }
 },
 {
@@ -167021,11 +167024,11 @@
 {
   "type": "way",
   "id": 178494968,
-  "timestamp": "2022-05-26T18:38:28Z",
-  "version": 6,
-  "changeset": 121540884,
-  "user": "andygol",
-  "uid": 94578,
+  "timestamp": "2022-06-24T01:12:24Z",
+  "version": 7,
+  "changeset": 122779548,
+  "user": "Fred73000",
+  "uid": 8101879,
   "bounds": {
     "minlat": 49.4301271,
     "minlon": 32.0391029,
@@ -167055,6 +167058,7 @@
     "addr:postcode": "18007",
     "addr:street": "Хоменка вулиця",
     "amenity": "hospital",
+    "building": "hospital",
     "building:levels": "1",
     "description": "Лечение панических атак, депрессии, зависимостей. Транскраниальная магнитная стимуляция",
     "emergency": "no",

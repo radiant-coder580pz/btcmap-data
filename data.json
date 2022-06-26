@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.3 b33c3320",
   "osm3s": {
-    "timestamp_osm_base": "2022-06-25T00:10:20Z",
+    "timestamp_osm_base": "2022-06-26T00:06:28Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -23751,15 +23751,14 @@
 {
   "type": "node",
   "id": 2556397735,
-  "lat": -37.8980070,
-  "lon": 145.4045565,
-  "timestamp": "2019-03-23T08:32:59Z",
-  "version": 5,
-  "changeset": 68437897,
-  "user": "b-jazz-bot",
-  "uid": 9451067,
+  "lat": -37.8981033,
+  "lon": 145.4044371,
+  "timestamp": "2022-06-25T06:02:49Z",
+  "version": 6,
+  "changeset": 122825708,
+  "user": "Alafoss",
+  "uid": 3680450,
   "tags": {
-    "building": "Gallery",
     "name": "Art Gallery",
     "note": "The first Art gallery/studio to accept bitcoin is open by appointment call cellphone 0418872444",
     "payment:bitcoin": "yes",
@@ -42596,11 +42595,11 @@
   "id": 2628677308,
   "lat": 40.5566024,
   "lon": -75.0639897,
-  "timestamp": "2014-01-23T02:43:09Z",
-  "version": 3,
-  "changeset": 20153086,
-  "user": "KappusFarm",
-  "uid": 1892935,
+  "timestamp": "2022-06-25T02:42:01Z",
+  "version": 4,
+  "changeset": 122823454,
+  "user": "RM23",
+  "uid": 5325538,
   "tags": {
     "addr:city": "Alexandria Township",
     "addr:housename": "Kappus Farm",
@@ -42608,10 +42607,10 @@
     "addr:postcode": "08848",
     "addr:street": "Kappus Road",
     "email": "kappusfarms@gmail.com",
-    "landuse": "farm",
     "name": "Kappus Farm",
     "note": "Americas first farm to accept bitcoin",
     "payment:bitcoin": "yes",
+    "place": "farm",
     "website": "https://www.facebook.com/thekappusfarm"
   }
 },
@@ -80633,12 +80632,13 @@
   "id": 2991837778,
   "lat": -34.4884114,
   "lon": -58.4985773,
-  "timestamp": "2020-02-15T20:39:52Z",
-  "version": 4,
-  "changeset": 81054138,
-  "user": "MatiasJ",
-  "uid": 3837224,
+  "timestamp": "2022-06-25T22:49:05Z",
+  "version": 5,
+  "changeset": 122852004,
+  "user": "EsLoQueHay",
+  "uid": 11572928,
   "tags": {
+    "addr:city": "Martínez",
     "addr:housenumber": "1983",
     "addr:postcode": "1640",
     "addr:street": "Arenales",
@@ -80650,7 +80650,7 @@
     "payment:bitcoin": "yes",
     "phone": "+54 11 4733-3801",
     "training": "DeRose Method",
-    "website": "http://www.DeRoseMartinez.com.ar"
+    "website": "www.DeRoseMartinez.com.ar"
   }
 },
 {
@@ -95757,31 +95757,6 @@
     "payment:litecoin": "yes",
     "phone": "(415) 626-3099",
     "website": "http://backandbodycare.com/"
-  }
-},
-{
-  "type": "node",
-  "id": 3277728940,
-  "lat": 37.7746045,
-  "lon": -122.5099813,
-  "timestamp": "2017-08-27T20:05:24Z",
-  "version": 4,
-  "changeset": 51491312,
-  "user": "AndrewSnow",
-  "uid": 371121,
-  "tags": {
-    "addr:city": "San Francisco",
-    "addr:housenumber": "734",
-    "addr:postcode": "94121",
-    "addr:state": "CA",
-    "addr:street": "La Playa Street",
-    "amenity": "restaurant",
-    "cuisine": "deli",
-    "name": "Kawika’s Ocean Beach Deli",
-    "payment:bitcoin": "yes",
-    "payment:litecoin": "yes",
-    "phone": "(415) 221-2031",
-    "website": "http://oceanbeachdeli.com"
   }
 },
 {
@@ -135845,6 +135820,27 @@
 },
 {
   "type": "node",
+  "id": 6272772980,
+  "lat": 38.7229030,
+  "lon": -9.1315462,
+  "timestamp": "2022-06-25T00:53:45Z",
+  "version": 2,
+  "changeset": 122822373,
+  "user": "stevenroose",
+  "uid": 8831021,
+  "tags": {
+    "amenity": "pub",
+    "cuisine": "burger",
+    "internet_access": "wlan",
+    "name": "21 Brewpub",
+    "opening_hours": "Mo-Th 16:00-23:00; Fr-Sa 16:00-01:00",
+    "operator": "Gallas",
+    "payment:bitcoin": "yes",
+    "payment:lightning": "yes"
+  }
+},
+{
+  "type": "node",
   "id": 6274370271,
   "lat": 47.5208464,
   "lon": 8.0554929,
@@ -150550,6 +150546,39 @@
 },
 {
   "type": "node",
+  "id": 9068655892,
+  "lat": 36.8518693,
+  "lon": 30.7629224,
+  "timestamp": "2022-06-25T02:00:15Z",
+  "version": 3,
+  "changeset": 122823045,
+  "user": "Emre Z",
+  "uid": 16364694,
+  "tags": {
+    "addr:city": "Antalya",
+    "addr:district": "Muratpaşa",
+    "addr:housenumber": "5",
+    "addr:neighbourhood": "Çağlayan Mahallesi",
+    "addr:postcode": "07235",
+    "addr:street": "Barinaklar Bulvarı",
+    "branch": "https://tekce.com",
+    "brand": "Antalya Homes",
+    "description": "Antalya Homes is a registered brand of Tekçe Overseas Gayrimenkul AŞ which is the leading international real estate company working across the whole of Turkey.They have 14 office in Turkey and giving service in 20+ languages.",
+    "level": "1",
+    "name": "Antalya Homes®",
+    "office": "estate_agent",
+    "opening_hours": "Mo-Fr 09:00-18:00",
+    "payment:bitcoin": "yes",
+    "payment:bitcoincash": "yes",
+    "payment:coins": "yes",
+    "payment:cryptocurrencies": "yes",
+    "phone": "+90 242 324 54 94",
+    "start_date": "2004",
+    "website": "https://www.antalyahomes.com"
+  }
+},
+{
+  "type": "node",
   "id": 9108421225,
   "lat": -23.6892007,
   "lon": -46.6366479,
@@ -156731,6 +156760,56 @@
     "rooms": "10",
     "tourism": "hostel",
     "website": "https://www.swshostel.com"
+  }
+},
+{
+  "type": "node",
+  "id": 9837847946,
+  "lat": 41.6433427,
+  "lon": 41.6198554,
+  "timestamp": "2022-06-25T21:01:12Z",
+  "version": 2,
+  "changeset": 122850132,
+  "user": "empty_child",
+  "uid": 13256444,
+  "tags": {
+    "addr:housenumber": "88",
+    "amenity": "bureau_de_change",
+    "currency:USDT": "yes",
+    "currency:XBT": "yes",
+    "name": "TETchange",
+    "opening_hours": "Mo-Su 11:00-20:00",
+    "payment:cryptocurrencies": "yes",
+    "phone": "+995-595-805-805",
+    "website": "https://tetchange.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 9845580719,
+  "lat": 42.5119560,
+  "lon": -84.6560793,
+  "timestamp": "2022-06-25T01:39:01Z",
+  "version": 1,
+  "changeset": 122822870,
+  "user": "treestryder",
+  "uid": 159516,
+  "tags": {
+    "addr:housenumber": "142",
+    "addr:street": "South Main Street",
+    "amenity": "fast_food",
+    "check_date": "2022-06-24",
+    "cuisine": "ice_cream",
+    "drive_through": "no",
+    "name": "MOO-ville Creamery",
+    "opening_hours": "Mo-Sa 09:00-17:00",
+    "payment:bitcoin": "yes",
+    "payment:ikp97oh.kk": "yes",
+    "payment:mastercard": "yes",
+    "payment:visa": "yes",
+    "phone": "+1 269-275-0109",
+    "ref": "The ER Store",
+    "website": "https://www.moo-ville.com/"
   }
 },
 {

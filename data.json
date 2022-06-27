@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.3 b33c3320",
   "osm3s": {
-    "timestamp_osm_base": "2022-06-26T00:06:28Z",
+    "timestamp_osm_base": "2022-06-27T00:10:42Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -6076,18 +6076,19 @@
   "id": 1700031390,
   "lat": 36.0713982,
   "lon": -115.2788655,
-  "timestamp": "2013-12-30T04:15:59Z",
-  "version": 3,
-  "changeset": 19708661,
-  "user": "Eveofwar",
-  "uid": 1860615,
+  "timestamp": "2022-06-26T21:54:05Z",
+  "version": 4,
+  "changeset": 122882551,
+  "user": "greenhillzone",
+  "uid": 14825844,
   "tags": {
     "addr:city": "Las Vegas",
     "addr:housenumber": "6450",
     "addr:postcode": "89113",
     "addr:street": "South Durango Drive",
-    "amenity": "bar",
+    "check_date": "2022-06-26",
     "cuisine": "mexican",
+    "disused:amenity": "bar",
     "name": "Jalisco Cantina",
     "payment:bitcoin": "yes",
     "phone": "702-312-8000",
@@ -23090,13 +23091,13 @@
 {
   "type": "node",
   "id": 2555501090,
-  "lat": 50.1011580,
-  "lon": 8.6838998,
-  "timestamp": "2018-01-19T19:29:36Z",
-  "version": 9,
-  "changeset": 55586451,
-  "user": "whonjayne",
-  "uid": 567651,
+  "lat": 50.1011625,
+  "lon": 8.6838946,
+  "timestamp": "2022-06-26T22:30:01Z",
+  "version": 10,
+  "changeset": 122883149,
+  "user": "joe2812",
+  "uid": 7549553,
   "tags": {
     "opening_hours": "\"nach Vereinbarung\"",
     "payment:bitcoin": "yes",
@@ -52620,11 +52621,11 @@
   "id": 2699658750,
   "lat": 33.9685598,
   "lon": -83.3807747,
-  "timestamp": "2021-07-17T16:03:08Z",
-  "version": 3,
-  "changeset": 108165639,
-  "user": "IanVG",
-  "uid": 10359905,
+  "timestamp": "2022-06-26T23:47:23Z",
+  "version": 4,
+  "changeset": 122884136,
+  "user": "IanVG_Import",
+  "uid": 12774217,
   "tags": {
     "addr:city": "Athens",
     "addr:housenumber": "174",
@@ -52635,6 +52636,7 @@
     "office": "company",
     "payment:bitcoin": "yes",
     "phone": "706-363-0713",
+    "ref:athensclarkeaddress": "40227",
     "website": "http://picobarn.com/"
   }
 },
@@ -156346,31 +156348,6 @@
 },
 {
   "type": "node",
-  "id": 9756411522,
-  "lat": 37.3896856,
-  "lon": 46.2318057,
-  "timestamp": "2022-05-29T06:25:57Z",
-  "version": 2,
-  "changeset": 121641122,
-  "user": "Nima Khalili",
-  "uid": 4350947,
-  "tags": {
-    "beauty": "cosmetics;skin_care;perfumery",
-    "name": "فروشگاه آرایشی مدا کالا",
-    "name:en": "Moda Kala",
-    "name:fa": "مداکالا",
-    "payment:bitcoin": "yes",
-    "payment:cards": "yes",
-    "payment:cash": "yes",
-    "payment:credit_cards": "yes",
-    "payment:cryptocurrencies": "yes",
-    "phone": "+984137226941",
-    "shop": "beauty",
-    "website": "https://modakala.com/"
-  }
-},
-{
-  "type": "node",
   "id": 9764186826,
   "lat": 36.8654866,
   "lon": 30.6338919,
@@ -156810,6 +156787,27 @@
     "phone": "+1 269-275-0109",
     "ref": "The ER Store",
     "website": "https://www.moo-ville.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 9848844249,
+  "lat": 41.6342438,
+  "lon": 41.6087237,
+  "timestamp": "2022-06-26T20:55:25Z",
+  "version": 1,
+  "changeset": 122881438,
+  "user": "empty_child",
+  "uid": 13256444,
+  "tags": {
+    "addr:city": "ბათუმი",
+    "addr:housenumber": "8ა",
+    "addr:postcode": "6010",
+    "addr:street": "კობალაძის ქუჩა",
+    "amenity": "bureau_de_change",
+    "currency:USDT": "yes",
+    "currency:XBT": "yes",
+    "payment:cryptocurrencies": "yes"
   }
 },
 {
@@ -183583,32 +183581,32 @@
 {
   "type": "way",
   "id": 357485621,
-  "timestamp": "2022-04-29T08:33:57Z",
-  "version": 4,
-  "changeset": 120337684,
-  "user": "quibitcoin",
-  "uid": 2201521,
+  "timestamp": "2022-06-26T17:19:25Z",
+  "version": 5,
+  "changeset": 122875655,
+  "user": "giuliobranchetti",
+  "uid": 11329839,
   "bounds": {
-    "minlat": 43.9728079,
-    "minlon": 11.1347196,
-    "maxlat": 43.9729534,
+    "minlat": 43.9728088,
+    "minlon": 11.1347191,
+    "maxlat": 43.9729538,
     "maxlon": 11.1348310
   },
   "nodes": [
     3627156911,
+    9848526379,
     3627156915,
     3627156913,
-    9691290336,
     3627156914,
     3627156911
   ],
   "geometry": [
-    { "lat": 43.9729490, "lon": 11.1347196 },
-    { "lat": 43.9728079, "lon": 11.1347303 },
+    { "lat": 43.9729493, "lon": 11.1347191 },
+    { "lat": 43.9728551, "lon": 11.1347273 },
+    { "lat": 43.9728088, "lon": 11.1347314 },
     { "lat": 43.9728133, "lon": 11.1348310 },
-    { "lat": 43.9728830, "lon": 11.1348246 },
-    { "lat": 43.9729534, "lon": 11.1348182 },
-    { "lat": 43.9729490, "lon": 11.1347196 }
+    { "lat": 43.9729538, "lon": 11.1348187 },
+    { "lat": 43.9729493, "lon": 11.1347191 }
   ],
   "tags": {
     "addr:city": "Vaiano",
@@ -183622,7 +183620,7 @@
     "description": "Immerso nel verde della campagna Toscana, cucina di prodotti tipici e km0 con menù alla carta. All'esterno grande giardino a terrazza.",
     "diet:mediterranean": "yes",
     "email": "info@delbello.it",
-    "internet_access": "wifi",
+    "internet_access": "wlan",
     "name": "Agriturismo Del Bello",
     "payment:apple_pay": "yes",
     "payment:bitcoin": "yes",
@@ -183636,7 +183634,8 @@
     "phone": "0574988737",
     "reservation": "recommended",
     "website": "http://www.delbello.it/",
-    "wheelchair": "yes"
+    "wheelchair": "yes",
+    "wikimedia_commons": "Category:Villa Del Bello (Vaiano) - Stables"
   }
 },
 {

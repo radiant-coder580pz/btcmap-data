@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.3 b33c3320",
   "osm3s": {
-    "timestamp_osm_base": "2022-06-27T00:10:42Z",
+    "timestamp_osm_base": "2022-06-28T00:11:27Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -100563,25 +100563,6 @@
 },
 {
   "type": "node",
-  "id": 3402666516,
-  "lat": 55.4011400,
-  "lon": 10.4298600,
-  "timestamp": "2019-03-30T17:13:56Z",
-  "version": 4,
-  "changeset": 68704177,
-  "user": "b-jazz-bot",
-  "uid": 9451067,
-  "tags": {
-    "name": "Morning Train Technologies ApS",
-    "office": "company",
-    "payment:bitcoin": "yes",
-    "payment:coins": "yes",
-    "payment:litecoin": "yes",
-    "website": "https://morningtrain.dk/"
-  }
-},
-{
-  "type": "node",
   "id": 3403272179,
   "lat": 1.3320116,
   "lon": 103.8909910,
@@ -156808,6 +156789,35 @@
     "currency:USDT": "yes",
     "currency:XBT": "yes",
     "payment:cryptocurrencies": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 9851466892,
+  "lat": 4.8300237,
+  "lon": 7.0563180,
+  "timestamp": "2022-06-27T19:46:25Z",
+  "version": 1,
+  "changeset": 122926139,
+  "user": "ccworld",
+  "uid": 16360672,
+  "tags": {
+    "addr:city": "Port Harcort",
+    "addr:postcode": "500211",
+    "addr:street": "Ogbatai",
+    "currency:naira": "yes",
+    "name": "c.g supermarket",
+    "opening_hours": "Mo-Su 08:00-20:00",
+    "payment:bitcoin": "yes",
+    "payment:cards": "yes",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:cryptocurrencies": "yes",
+    "payment:debit_cards": "yes",
+    "payment:mastercard": "yes",
+    "payment:visa": "yes",
+    "phone": "+2347014568425",
+    "shop": "supermarket"
   }
 },
 {

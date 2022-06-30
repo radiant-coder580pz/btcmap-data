@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.3 b33c3320",
   "osm3s": {
-    "timestamp_osm_base": "2022-06-29T00:09:34Z",
+    "timestamp_osm_base": "2022-06-30T00:10:16Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -13405,25 +13405,22 @@
   "id": 2463948737,
   "lat": 1.2765731,
   "lon": 103.8458836,
-  "timestamp": "2022-06-21T03:31:46Z",
-  "version": 8,
-  "changeset": 122644372,
-  "user": "duckman56",
-  "uid": 14864469,
+  "timestamp": "2022-06-29T13:36:02Z",
+  "version": 9,
+  "changeset": 123003870,
+  "user": "Doge05",
+  "uid": 4026892,
   "tags": {
     "addr:city": "Singapore",
     "addr:housename": "Tanjong Pagar MRT (Exchange)",
     "addr:housenumber": "B1-40",
     "addr:postcode": "069119",
     "addr:street": "140 Maxwell Road",
-    "brand": "Apple Store",
-    "brand:wikidata": "Q421253",
     "name": "Apple Corner",
     "opening_hours": "10:00-20:00",
     "payment:bitcoin": "yes",
     "phone": "90259090 www.apple-corner.com",
-    "shop": "electronics",
-    "short_name": "Apple"
+    "shop": "computer"
   }
 },
 {
@@ -78087,11 +78084,11 @@
   "id": 2964356347,
   "lat": 51.4762478,
   "lon": -3.2543972,
-  "timestamp": "2014-07-16T07:16:25Z",
-  "version": 4,
-  "changeset": 24175436,
-  "user": "Stemby",
-  "uid": 28559,
+  "timestamp": "2022-06-29T20:39:30Z",
+  "version": 5,
+  "changeset": 123019180,
+  "user": "Yorkshire Mapper",
+  "uid": 10055101,
   "tags": {
     "addr:city": "Cardiff",
     "addr:housenumber": "33a",
@@ -78100,7 +78097,7 @@
     "description": "Specialize_in_Cannabis_seeds_and_smoking_essentials",
     "name": "Maryjane Essentials",
     "payment:bitcoin": "yes",
-    "shop": "yes"
+    "shop": "cannabis"
   }
 },
 {
@@ -99362,29 +99359,6 @@
     "payment:bitcoin": "yes",
     "phone": "+254700380009",
     "website": "https://cookswell.co.ke/"
-  }
-},
-{
-  "type": "node",
-  "id": 3377394828,
-  "lat": 48.8908910,
-  "lon": 2.3395767,
-  "timestamp": "2015-11-29T11:10:18Z",
-  "version": 2,
-  "changeset": 35643877,
-  "user": "Stemby",
-  "uid": 28559,
-  "tags": {
-    "addr:city": "Paris",
-    "addr:housenumber": "18",
-    "addr:postcode": "75018",
-    "addr:street": "Rue de la Fontaine du But",
-    "amenity": "restaurant",
-    "cuisine": "italian",
-    "name": "Restaurant Il Bugigattolo",
-    "opening_hours": "Mo-Tu 12:00-14:00,19:00-23:00; We 19:00-23:00; Th-Fr 12:00-14:00,19:00-23:00; Sa 19:00-23:00",
-    "payment:bitcoin": "yes",
-    "website": "http://ilbugigattolo.fr/"
   }
 },
 {
@@ -138454,16 +138428,17 @@
   "id": 6503288231,
   "lat": 45.4350370,
   "lon": 12.3409140,
-  "timestamp": "2019-05-27T07:06:51Z",
-  "version": 1,
-  "changeset": 70650527,
-  "user": "quibitcoin",
-  "uid": 2201521,
+  "timestamp": "2022-06-29T10:14:54Z",
+  "version": 2,
+  "changeset": 122995026,
+  "user": "McCio",
+  "uid": 16146608,
   "tags": {
     "addr:city": "Venezia",
     "addr:housenumber": "4318",
+    "addr:neighbourhood": "Castello",
+    "addr:place": "Castello",
     "addr:postcode": "30122",
-    "addr:street": "Sestiere di Castello",
     "description": "Negozio laboratorio di produzione gioielli in oro e pietre preziose: moretti ed altri gioielli esclusivi personalizzati realizzati a mano, teschi vanitas, corniole incise, gioielli con opali e molto altro.",
     "email": "info@webjewels.it",
     "name": "Oreficeria Gioielleria Dogale",
@@ -155701,56 +155676,6 @@
 },
 {
   "type": "node",
-  "id": 9652646265,
-  "lat": 43.4173832,
-  "lon": -86.3552233,
-  "timestamp": "2022-06-21T20:12:30Z",
-  "version": 3,
-  "changeset": 122684269,
-  "user": "emersonveenstra",
-  "uid": 11548585,
-  "tags": {
-    "addr:city": "Montague",
-    "addr:housenumber": "8744",
-    "addr:postcode": "49437",
-    "addr:state": "MI",
-    "addr:street": "Ferry Street",
-    "amenity": "cafe",
-    "check_date": "2022-06-19",
-    "cuisine": "coffee_shop",
-    "internet_access": "wlan",
-    "internet_access:fee": "customers",
-    "name": "The Book Nook & Java Shop",
-    "outdoor_seating": "yes",
-    "payment:bitcoin": "yes",
-    "payment:mastercard": "yes",
-    "payment:visa": "yes",
-    "phone": "(231) 894-5333",
-    "website": "https://www.thebooknookjavashop.com/"
-  }
-},
-{
-  "type": "node",
-  "id": 9652646266,
-  "lat": 43.4173477,
-  "lon": -86.3550383,
-  "timestamp": "2022-06-21T20:12:09Z",
-  "version": 3,
-  "changeset": 122684256,
-  "user": "emersonveenstra",
-  "uid": 11548585,
-  "tags": {
-    "amenity": "pub",
-    "check_date": "2022-06-19",
-    "microbrewery": "yes",
-    "name": "North Grove Brewers",
-    "payment:bitcoin": "yes",
-    "payment:mastercard": "yes",
-    "payment:visa": "yes"
-  }
-},
-{
-  "type": "node",
   "id": 9668725399,
   "lat": 41.0362157,
   "lon": 28.9894386,
@@ -163311,11 +163236,11 @@
 {
   "type": "way",
   "id": 135009407,
-  "timestamp": "2022-03-16T19:30:17Z",
-  "version": 10,
-  "changeset": 118565001,
-  "user": "Robert Whittaker",
-  "uid": 84263,
+  "timestamp": "2022-06-29T23:33:30Z",
+  "version": 11,
+  "changeset": 123022736,
+  "user": "jtn20",
+  "uid": 1102246,
   "bounds": {
     "minlat": 52.1989899,
     "minlon": 0.1393272,
@@ -163346,6 +163271,7 @@
     "addr:postcode": "CB1 2BQ",
     "addr:street": "Mill Road",
     "building": "commercial",
+    "building:levels": "2",
     "fhrs:id": "1472603",
     "name": "Cambridge Mill Road Butchers",
     "opening_hours": "Mo-Th 09:00-17:30; Fr,Sa 09:00-18:00; Su 10:00-16:00",
@@ -172186,11 +172112,11 @@
 {
   "type": "way",
   "id": 236244831,
-  "timestamp": "2022-06-19T16:42:07Z",
-  "version": 7,
-  "changeset": 122586269,
-  "user": "CjMalone",
-  "uid": 6816132,
+  "timestamp": "2022-06-29T08:45:20Z",
+  "version": 8,
+  "changeset": 122991026,
+  "user": "bobbob101",
+  "uid": 3475996,
   "bounds": {
     "minlat": 53.7593038,
     "minlon": -2.7009010,
@@ -172220,7 +172146,7 @@
     "brand": "CeX",
     "brand:wikidata": "Q5055676",
     "brand:wikipedia": "en:CeX (company)",
-    "building": "shop",
+    "building": "retail",
     "contact:website": "https://uk.webuy.com/site/storeDetail/?branchId=83",
     "name": "CeX",
     "payment:bitcoin": "yes",
@@ -191930,53 +191856,6 @@
     "payment:bitcoin": "yes",
     "phone": "(425) 424-9349",
     "website": "https://www.advancedrolfingseattle.com"
-  }
-},
-{
-  "type": "way",
-  "id": 601422090,
-  "timestamp": "2022-06-16T17:51:02Z",
-  "version": 10,
-  "changeset": 122474913,
-  "user": "mueschel",
-  "uid": 616774,
-  "bounds": {
-    "minlat": 42.6439368,
-    "minlon": -84.6510759,
-    "maxlat": 42.6440934,
-    "maxlon": -84.6508609
-  },
-  "nodes": [
-    5716270250,
-    5716270251,
-    5716270252,
-    5716270253,
-    5716270250
-  ],
-  "geometry": [
-    { "lat": 42.6440934, "lon": -84.6510120 },
-    { "lat": 42.6439850, "lon": -84.6508609 },
-    { "lat": 42.6439368, "lon": -84.6509248 },
-    { "lat": 42.6440452, "lon": -84.6510759 },
-    { "lat": 42.6440934, "lon": -84.6510120 }
-  ],
-  "tags": {
-    "addr:city": "Dimondale",
-    "addr:housenumber": "251",
-    "addr:street": "South Bridge Street",
-    "amenity": "fast_food",
-    "building": "yes",
-    "check_date": "2022-06-09",
-    "cuisine": "american;ice_cream;coffee_shop",
-    "drive_through": "no",
-    "name": "Village Ice Cream & Cafe",
-    "opening_hours": "Mo-Sa 12:00-20:00, 13:00-20:00",
-    "payment:bitcoin": "yes",
-    "payment:mastercard": "yes",
-    "payment:visa": "yes",
-    "phone": "+1 517-646-8566",
-    "start_date": "2005",
-    "website": "https://facebook.com/Village-Ice-Cream-Cafe-356656583097/"
   }
 },
 {

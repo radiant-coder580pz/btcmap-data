@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.3 b33c3320",
   "osm3s": {
-    "timestamp_osm_base": "2022-07-01T00:11:54Z",
+    "timestamp_osm_base": "2022-07-02T00:11:21Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -8804,14 +8804,15 @@
   "id": 2264596312,
   "lat": 43.7198511,
   "lon": 10.3973046,
-  "timestamp": "2020-03-10T19:29:16Z",
-  "version": 9,
-  "changeset": 82021161,
-  "user": "DnaX",
-  "uid": 69259,
+  "timestamp": "2022-07-01T10:36:55Z",
+  "version": 10,
+  "changeset": 123080354,
+  "user": "Tyde",
+  "uid": 332066,
   "tags": {
     "amenity": "atm",
     "cash_in": "yes",
+    "check_date": "2022-07-01",
     "currency:ETH": "yes",
     "currency:LTC": "yes",
     "currency:XBC": "yes",
@@ -15505,11 +15506,11 @@
   "id": 2512385427,
   "lat": 33.1801628,
   "lon": -117.3250359,
-  "timestamp": "2021-02-18T19:25:57Z",
-  "version": 7,
-  "changeset": 99544969,
-  "user": "Mxdanger",
-  "uid": 7152372,
+  "timestamp": "2022-07-01T12:03:22Z",
+  "version": 8,
+  "changeset": 123083681,
+  "user": "b-jazz-bot",
+  "uid": 9451067,
   "tags": {
     "addr:city": "Carlsbad",
     "addr:housename": "Spirito's Italian Diner",
@@ -15522,7 +15523,7 @@
     "name": "Spirito's Italian Diner",
     "payment:bitcoin": "yes",
     "phone": "760-720-7111",
-    "website": "http://spiritositaliandiner.com/welcome.html"
+    "website": "https://spiritositaliandiner.com/welcome.html"
   }
 },
 {
@@ -28451,11 +28452,11 @@
   "id": 2568737197,
   "lat": 33.6214578,
   "lon": -117.7235191,
-  "timestamp": "2013-12-09T20:00:34Z",
-  "version": 8,
-  "changeset": 19365369,
-  "user": "RoofPeeps",
-  "uid": 1832904,
+  "timestamp": "2022-07-01T12:14:08Z",
+  "version": 9,
+  "changeset": 123084206,
+  "user": "b-jazz-bot",
+  "uid": 9451067,
   "tags": {
     "addr:city": "Laguna Hills",
     "addr:housename": "Fontaine Weatherproofing",
@@ -28465,7 +28466,7 @@
     "note": "Contact Patrick Binder",
     "payment:bitcoin": "yes",
     "phone": "1.949.598.8360",
-    "website": "http://fontaineweatherproofing.com"
+    "website": "https://fontaineweatherproofing.com/"
   }
 },
 {
@@ -40426,11 +40427,11 @@
   "id": 2621010233,
   "lat": 33.7377796,
   "lon": -117.9897304,
-  "timestamp": "2019-05-27T15:09:42Z",
-  "version": 2,
-  "changeset": 70665285,
-  "user": "mtmail",
-  "uid": 8339,
+  "timestamp": "2022-07-01T12:09:45Z",
+  "version": 3,
+  "changeset": 123083999,
+  "user": "b-jazz-bot",
+  "uid": 9451067,
   "tags": {
     "addr:city": "Westminster",
     "addr:housenumber": "15451",
@@ -40441,7 +40442,7 @@
     "office": "company",
     "payment:bitcoin": "yes",
     "phone": "+1 855 797 8273",
-    "website": "http://www.paradisevapeusa.com/"
+    "website": "https://www.paradisevapeusa.com/"
   }
 },
 {
@@ -50871,11 +50872,11 @@
   "id": 2682182373,
   "lat": 33.6561412,
   "lon": -117.7536445,
-  "timestamp": "2016-01-24T00:43:27Z",
-  "version": 5,
-  "changeset": 36768381,
-  "user": "n76",
-  "uid": 318696,
+  "timestamp": "2022-07-01T12:23:15Z",
+  "version": 6,
+  "changeset": 123084677,
+  "user": "b-jazz-bot",
+  "uid": 9451067,
   "tags": {
     "addr:city": "Irvine",
     "addr:housename": "Hallstrom Klein & Ward, LLP",
@@ -50883,7 +50884,7 @@
     "addr:street": "Alton Parkway",
     "name": "Business Law Center",
     "payment:bitcoin": "yes",
-    "website": "www.hkwllp.com",
+    "website": "https://hkwllp.com/",
     "wheelchair": "yes"
   }
 },
@@ -55388,11 +55389,11 @@
   "id": 2718357192,
   "lat": 33.4971149,
   "lon": -117.1154483,
-  "timestamp": "2014-03-15T04:10:22Z",
-  "version": 1,
-  "changeset": 21110768,
-  "user": "Blobo123",
-  "uid": 1836471,
+  "timestamp": "2022-07-01T12:29:41Z",
+  "version": 2,
+  "changeset": 123084968,
+  "user": "b-jazz-bot",
+  "uid": 9451067,
   "tags": {
     "addr:housenumber": "43053",
     "addr:street": "Margarita Road",
@@ -55403,7 +55404,7 @@
     "name": "Crown Hill Pizza",
     "payment:bitcoin": "yes",
     "source": "http://www.coindesk.com/menufy-now-supports-bitcoin-payments-400-us-restaurants/",
-    "website": "http://www.crownhillpizza.com/"
+    "website": "https://www.crownhillpizza.com/"
   }
 },
 {
@@ -73507,11 +73508,11 @@
   "id": 2901936878,
   "lat": 32.7486189,
   "lon": -117.1294417,
-  "timestamp": "2018-05-31T20:26:38Z",
-  "version": 2,
-  "changeset": 59442660,
-  "user": "Mateusz Konieczny",
-  "uid": 1722488,
+  "timestamp": "2022-07-01T12:01:06Z",
+  "version": 3,
+  "changeset": 123083569,
+  "user": "b-jazz-bot",
+  "uid": 9451067,
   "tags": {
     "addr:city": "San Diego",
     "addr:housenumber": "3028",
@@ -73521,7 +73522,7 @@
     "name": "City Tacos",
     "payment:bitcoin": "yes",
     "phone": "619-296-2304",
-    "website": "http://citytacossd.com/"
+    "website": "https://citytacossd.com/"
   }
 },
 {
@@ -73529,11 +73530,11 @@
   "id": 2901959333,
   "lat": 32.7487034,
   "lon": -117.1285406,
-  "timestamp": "2014-06-05T22:15:59Z",
-  "version": 1,
-  "changeset": 22764622,
-  "user": "Blobo123",
-  "uid": 1836471,
+  "timestamp": "2022-07-01T12:27:59Z",
+  "version": 2,
+  "changeset": 123084884,
+  "user": "b-jazz-bot",
+  "uid": 9451067,
   "tags": {
     "addr:city": "San Diego",
     "addr:housenumber": "3060",
@@ -73544,7 +73545,7 @@
     "name": "Union Cowork - Office Space",
     "payment:bitcoin": "yes",
     "phone": "+1 (858) 210-1212",
-    "website": "http://www.internationalboundarycommission.org/coordinates/Highlands.htm"
+    "website": "https://www.internationalboundarycommission.org/coordinates/Highlands.htm"
   }
 },
 {
@@ -134616,28 +134617,6 @@
     "opening_hours": "Mo-Fr 09:00-18:00",
     "operator": "Bitcoin of America",
     "phone": "888-502-5003",
-    "website": "https://www.bitcoinofamerica.org/"
-  }
-},
-{
-  "type": "node",
-  "id": 6172556478,
-  "lat": 29.8019681,
-  "lon": -95.4305612,
-  "timestamp": "2020-03-14T17:16:31Z",
-  "version": 4,
-  "changeset": 82198978,
-  "user": "skquinn",
-  "uid": 243003,
-  "tags": {
-    "amenity": "atm",
-    "currency:ETH": "yes",
-    "currency:LTC": "yes",
-    "currency:XBT": "yes",
-    "drive_through": "no",
-    "email": "support@bitcoinofamerica.org",
-    "operator": "Bitcoin of America",
-    "phone": "+1-888-502-5003",
     "website": "https://www.bitcoinofamerica.org/"
   }
 },

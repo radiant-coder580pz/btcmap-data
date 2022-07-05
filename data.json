@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.3 b33c3320",
   "osm3s": {
-    "timestamp_osm_base": "2022-07-04T00:11:54Z",
+    "timestamp_osm_base": "2022-07-05T00:09:37Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -2941,16 +2941,20 @@
   "id": 768161941,
   "lat": 53.3675802,
   "lon": -1.4970670,
-  "timestamp": "2021-10-10T14:05:59Z",
-  "version": 6,
-  "changeset": 112335358,
-  "user": "user_5589",
-  "uid": 5589,
+  "timestamp": "2022-07-04T20:33:33Z",
+  "version": 7,
+  "changeset": 123206958,
+  "user": "CjMalone",
+  "uid": 6816132,
   "tags": {
+    "addr:city": "Sheffield",
+    "addr:country": "GB",
     "addr:housenumber": "261",
+    "addr:postcode": "S11 8ZE",
     "addr:street": "Sharrow Vale Road",
     "contact:phone": "+44 114 268 2225",
     "description": "BTC payment via Wedeliverlocal.",
+    "fhrs:id": "764189",
     "name": "J. H. Mann - Fishmonger",
     "payment:bitcoin": "yes",
     "shop": "seafood",
@@ -109300,11 +109304,11 @@
   "id": 3885555553,
   "lat": 48.7739462,
   "lon": 9.1816015,
-  "timestamp": "2022-01-06T13:21:20Z",
-  "version": 7,
-  "changeset": 115837244,
-  "user": "Strubbl",
-  "uid": 536583,
+  "timestamp": "2022-07-04T11:06:51Z",
+  "version": 8,
+  "changeset": 123185863,
+  "user": "Hanf im Glück",
+  "uid": 14749328,
   "tags": {
     "addr:city": "Stuttgart",
     "addr:country": "DE",
@@ -109315,7 +109319,7 @@
     "email": "kontakt@hanf-im-glueck.shop",
     "image": "https://hanf-im-glueck.shop/wp-content/uploads/2020/04/CBD-Shop-Stuttgart-Nacht.jpg",
     "name": "Hanf im Glück CBD Shop",
-    "opening_hours": "Mo-Th 10:00-20:00, Fr-Sa 10:00-21:00",
+    "opening_hours": "Mo-Sa 10:00-21:00",
     "opening_hours:covid19": "open",
     "operator": "Hanf im Glück",
     "organic": "yes",
@@ -109710,13 +109714,13 @@
 {
   "type": "node",
   "id": 3929559363,
-  "lat": 55.6844717,
-  "lon": 12.5671293,
-  "timestamp": "2019-01-03T18:22:42Z",
-  "version": 4,
-  "changeset": 65997504,
-  "user": "AsgerFrank",
-  "uid": 507666,
+  "lat": 55.6844720,
+  "lon": 12.5671287,
+  "timestamp": "2022-07-04T11:56:10Z",
+  "version": 5,
+  "changeset": 123188504,
+  "user": "Opspin",
+  "uid": 167500,
   "tags": {
     "name": "AfStress.Nu",
     "note": "10% if you pay using BitCoin",
@@ -156653,6 +156657,176 @@
   }
 },
 {
+  "type": "node",
+  "id": 9865316076,
+  "lat": 45.6864093,
+  "lon": 11.5316615,
+  "timestamp": "2022-07-04T09:14:45Z",
+  "version": 1,
+  "changeset": 123180427,
+  "user": "quibitcoin",
+  "uid": 2201521,
+  "tags": {
+    "addr:city": "Sarcedo",
+    "addr:housenumber": "36",
+    "addr:postcode": "36030",
+    "addr:street": "Via 2 Giugno",
+    "description": "Negozio di orologi e gioielli.",
+    "email": "woodstockzambon@gmail.com",
+    "name": "Woodstock Zambon SRL",
+    "payment:bitcoin": "yes",
+    "phone": "+39 3384770189",
+    "shop": "jewelry",
+    "website": "http://www.woodstockzambon.com"
+  }
+},
+{
+  "type": "node",
+  "id": 9865386955,
+  "lat": 44.8984503,
+  "lon": 8.2038531,
+  "timestamp": "2022-07-04T09:15:36Z",
+  "version": 2,
+  "changeset": 123180459,
+  "user": "quibitcoin",
+  "uid": 2201521,
+  "tags": {
+    "addr:city": "Asti",
+    "addr:housenumber": "18",
+    "addr:postcode": "14100",
+    "addr:street": "Piazza Statuto",
+    "amenity": "fast_food",
+    "description": "Hamburgeria artigianale con pane fresco e carne di Fassone piemontese.",
+    "email": "galaxyburgerasti@gmail.com",
+    "name": "Galaxy Burger",
+    "payment:bitcoin": "yes",
+    "phone": "+39 0141231483",
+    "website": "https://www.galaxyburger.it"
+  }
+},
+{
+  "type": "node",
+  "id": 9865413888,
+  "lat": 44.5126056,
+  "lon": 11.3520312,
+  "timestamp": "2022-07-04T09:18:49Z",
+  "version": 1,
+  "changeset": 123180592,
+  "user": "quibitcoin",
+  "uid": 2201521,
+  "tags": {
+    "addr:city": "Bologna",
+    "addr:housenumber": "113D",
+    "addr:postcode": "40128",
+    "addr:street": "Via Ferrarese",
+    "amenity": "restaurant",
+    "description": "Ristorante, pizzeria, specialità pesce.",
+    "email": "giuseppesnoopy74@gmail.com",
+    "name": "Snoopy",
+    "payment:bitcoin": "yes",
+    "phone": "+39 3487096651"
+  }
+},
+{
+  "type": "node",
+  "id": 9865436785,
+  "lat": 44.3742199,
+  "lon": 9.2999934,
+  "timestamp": "2022-07-04T09:44:20Z",
+  "version": 2,
+  "changeset": 123181627,
+  "user": "quibitcoin",
+  "uid": 2201521,
+  "tags": {
+    "addr:city": "San Colombano Certenoli",
+    "addr:housenumber": "46",
+    "addr:postcode": "16040",
+    "addr:street": "Via Domenico Cuneo",
+    "description": "Vendita bombole GPL Eni e Butangas. Servizio a domicilio. Fornitura, montaggio e installazione di bombole, regolatori e tubi del gas.",
+    "email": "emalago@libero.it",
+    "name": "Lagomarsino Emanuele Bombole GPL",
+    "office": "energy_supplier",
+    "payment:bitcoin": "yes",
+    "phone": "+39 3403189152"
+  }
+},
+{
+  "type": "node",
+  "id": 9866040032,
+  "lat": 46.9921584,
+  "lon": 6.9295420,
+  "timestamp": "2022-07-04T14:29:14Z",
+  "version": 2,
+  "changeset": 123195214,
+  "user": "l2mlda",
+  "uid": 12909280,
+  "tags": {
+    "amenity": "bar",
+    "brewery": "yes",
+    "internet_access": "wlan",
+    "internet_access:fee": "customers",
+    "min_age": "16",
+    "name": "Le Faucon",
+    "payment:bitcoin": "yes",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "smoking": "isolated",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 9866396212,
+  "lat": 9.9106220,
+  "lon": -84.0493231,
+  "timestamp": "2022-07-04T17:44:32Z",
+  "version": 1,
+  "changeset": 123201905,
+  "user": "Levi Mauricio",
+  "uid": 16448595,
+  "tags": {
+    "addr:city": "Curridabat",
+    "addr:housenumber": "150m norte del Motel La Fuente",
+    "addr:street": "Calle 63",
+    "name": "Suplidora Internacional Royal",
+    "opening_hours": "Mo-Fr 08:00-17:00",
+    "payment:bitcoin": "yes",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:cryptocurrencies": "yes",
+    "phone": "+506 22181420",
+    "shop": "convenience",
+    "website": "www.suplidoraroyal.com"
+  }
+},
+{
+  "type": "node",
+  "id": 9866416253,
+  "lat": 9.9106624,
+  "lon": -84.0493516,
+  "timestamp": "2022-07-04T17:42:21Z",
+  "version": 1,
+  "changeset": 123201853,
+  "user": "Levi Mauricio",
+  "uid": 16448595,
+  "tags": {
+    "addr:city": "Curridabat",
+    "addr:postcode": "11801",
+    "addr:street": "Calle 63",
+    "name": "Royal Canin Curridabat",
+    "opening_hours": "Mo-Fr 08:00-17:00",
+    "payment:bitcoin": "yes",
+    "payment:cash": "yes",
+    "payment:contactless": "yes",
+    "payment:credit_cards": "yes",
+    "payment:cryptocurrencies": "yes",
+    "phone": "+506 22181420",
+    "shop": "convenience",
+    "website": "www.royalcanincr.com"
+  }
+},
+{
   "type": "way",
   "id": 27191843,
   "timestamp": "2022-05-04T13:13:31Z",
@@ -162795,8 +162969,8 @@
   "bounds": {
     "minlat": 36.1690389,
     "minlon": -115.1434365,
-    "maxlat": 36.1700451,
-    "maxlon": -115.1419765
+    "maxlat": 36.1700593,
+    "maxlon": -115.1419711
   },
   "nodes": [
     1454368895,
@@ -162809,14 +162983,14 @@
     1454368895
   ],
   "geometry": [
-    { "lat": 36.1696906, "lon": -115.1419765 },
+    { "lat": 36.1696776, "lon": -115.1419711 },
     { "lat": 36.1693459, "lon": -115.1421730 },
     { "lat": 36.1695552, "lon": -115.1426757 },
     { "lat": 36.1690389, "lon": -115.1430205 },
     { "lat": 36.1691983, "lon": -115.1434365 },
     { "lat": 36.1697796, "lon": -115.1430430 },
-    { "lat": 36.1700451, "lon": -115.1428620 },
-    { "lat": 36.1696906, "lon": -115.1419765 }
+    { "lat": 36.1700593, "lon": -115.1428526 },
+    { "lat": 36.1696776, "lon": -115.1419711 }
   ],
   "tags": {
     "addr:city": "Las Vegas",
@@ -183579,43 +183753,6 @@
     "phone": "+94719115426",
     "shop": "computer",
     "website": "http://adf.ly/miy2S"
-  }
-},
-{
-  "type": "way",
-  "id": 363968217,
-  "timestamp": "2015-08-04T15:24:27Z",
-  "version": 1,
-  "changeset": 33101407,
-  "user": "lezurdis",
-  "uid": 214968,
-  "bounds": {
-    "minlat": 39.6262162,
-    "minlon": -8.6668345,
-    "maxlat": 39.6264213,
-    "maxlon": -8.6665077
-  },
-  "nodes": [
-    3680752573,
-    3680752574,
-    3680752575,
-    3680752576,
-    3680752577,
-    3680752573
-  ],
-  "geometry": [
-    { "lat": 39.6263204, "lon": -8.6668345 },
-    { "lat": 39.6262723, "lon": -8.6668025 },
-    { "lat": 39.6262162, "lon": -8.6667328 },
-    { "lat": 39.6263072, "lon": -8.6665077 },
-    { "lat": 39.6264213, "lon": -8.6665687 },
-    { "lat": 39.6263204, "lon": -8.6668345 }
-  ],
-  "tags": {
-    "building": "yes",
-    "name": "Lagoa dos Pastorinhos",
-    "payment:bitcoin": "yes",
-    "tourism": "hotel"
   }
 },
 {
@@ -207065,11 +207202,11 @@
 {
   "type": "way",
   "id": 1000221235,
-  "timestamp": "2021-11-07T10:46:43Z",
-  "version": 1,
-  "changeset": 113474570,
-  "user": "chandusekharreddy",
-  "uid": 439726,
+  "timestamp": "2022-07-04T18:54:22Z",
+  "version": 2,
+  "changeset": 123204046,
+  "user": "b-jazz-bot",
+  "uid": 9451067,
   "bounds": {
     "minlat": 38.9261830,
     "minlon": -94.5856100,
@@ -207110,7 +207247,7 @@
     "payment:bitcoin": "yes",
     "phone": "(816) 943-1760",
     "source": "http://www.coindesk.com/menufy-now-supports-bitcoin-payments-400-us-restaurants/;microsoft/BuildingFootprints",
-    "website": "http://mammaleones.com/"
+    "website": "https://www.mammaleones.com/"
   }
 },
 {

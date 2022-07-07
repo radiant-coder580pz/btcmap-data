@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.3 b33c3320",
   "osm3s": {
-    "timestamp_osm_base": "2022-07-06T00:11:41Z",
+    "timestamp_osm_base": "2022-07-07T00:11:53Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -94222,14 +94222,14 @@
   "id": 3248684940,
   "lat": -8.6305093,
   "lon": 115.2279833,
-  "timestamp": "2015-11-05T16:31:40Z",
-  "version": 2,
-  "changeset": 35105668,
+  "timestamp": "2022-07-06T13:49:59Z",
+  "version": 3,
+  "changeset": 123279382,
   "user": "R0bst3r",
   "uid": 1783785,
   "tags": {
     "addr:housenumber": "36",
-    "addr:street": "jalan Seroja",
+    "addr:street": "Jalan Seroja",
     "name": "Bali Money Saver",
     "payment:bitcoin": "yes",
     "phone": "+623618495926",
@@ -110686,7 +110686,7 @@
   "timestamp": "2022-02-25T00:56:10Z",
   "version": 3,
   "changeset": 117831517,
-  "user": "popball",
+  "user": "1998alexkane",
   "uid": 6107419,
   "tags": {
     "addr:city": "Milwaukee",
@@ -133076,6 +133076,34 @@
 },
 {
   "type": "node",
+  "id": 6037717457,
+  "lat": 39.5566155,
+  "lon": 16.1196300,
+  "timestamp": "2022-07-06T16:13:19Z",
+  "version": 3,
+  "changeset": 123284549,
+  "user": "Jack181993",
+  "uid": 16467461,
+  "tags": {
+    "addr:city": "San Marco Argentano",
+    "addr:postcode": "87018",
+    "addr:street": "Via Roma",
+    "amenity": "restaurant",
+    "cuisine": "regional;italian",
+    "diet:gluten_free": "yes",
+    "diet:healthy": "yes",
+    "diet:vegan": "yes",
+    "diet:vegetarian": "yes",
+    "name": "Le Baccanti - Enoteca Ristorante",
+    "opening_hours": "Mo-Su 19:00-24:00",
+    "operator": "Brusco A.",
+    "payment:bitcoin": "yes",
+    "phone": "+3909841906595",
+    "website": "http://www.enobaccanti.com/"
+  }
+},
+{
+  "type": "node",
   "id": 6041399348,
   "lat": 46.9859918,
   "lon": 28.8593400,
@@ -139711,11 +139739,11 @@
 {
   "type": "node",
   "id": 6795431221,
-  "lat": 36.5558610,
-  "lon": 52.6721701,
-  "timestamp": "2021-06-22T07:50:55Z",
-  "version": 3,
-  "changeset": 106758991,
+  "lat": 36.5557162,
+  "lon": 52.6721729,
+  "timestamp": "2022-07-06T11:53:35Z",
+  "version": 4,
+  "changeset": 123274582,
   "user": "mehdiabrash",
   "uid": 9950344,
   "tags": {
@@ -166706,9 +166734,9 @@
 {
   "type": "way",
   "id": 171688114,
-  "timestamp": "2022-04-23T13:26:47Z",
-  "version": 8,
-  "changeset": 120090760,
+  "timestamp": "2022-07-06T14:56:32Z",
+  "version": 9,
+  "changeset": 123281827,
   "user": "S83!3",
   "uid": 15506714,
   "bounds": {
@@ -166743,7 +166771,8 @@
     "opening_hours:signed": "no",
     "payment:bitcoin": "yes",
     "phone": "+49 2330 74089",
-    "website": "https://steuerberater-quermann.de/"
+    "website": "https://steuerberater-quermann.de/",
+    "wheelchair": "no"
   }
 },
 {

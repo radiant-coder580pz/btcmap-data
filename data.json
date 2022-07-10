@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.3 b33c3320",
   "osm3s": {
-    "timestamp_osm_base": "2022-07-09T00:09:35Z",
+    "timestamp_osm_base": "2022-07-10T00:12:51Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -157555,6 +157555,53 @@
     "currency:BTC": "yes",
     "currency:ETH": "yes",
     "currency:LTC": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 9875911936,
+  "lat": 35.5905615,
+  "lon": 51.4366445,
+  "timestamp": "2022-07-09T09:15:57Z",
+  "version": 1,
+  "changeset": 123393010,
+  "user": "Dayan13",
+  "uid": 11348430,
+  "tags": {
+    "addr:city": "شهر ری",
+    "addr:street": "سپاهیان انقلاب",
+    "brand": "apple - samsung  - xiaomi - LG - huawei - sony - Nokia",
+    "description": "خرید و فروش انواع گوشی ها و تبلت های نو و کارکرده \nخرید و فروش انواع سیم کارت های نو و کارکرده \nتعمیرات تخصصی سخت افزاری و نرم افزاری انواع گوشی و تبلت",
+    "name": "موبایل دانیال",
+    "opening_hours": "Mo-Su 10:00-22:00",
+    "opening_hours:covid19": "open",
+    "operator": "اسماعیل یاملایی",
+    "payment:app": "yes",
+    "payment:bitcoin": "yes",
+    "payment:cards": "yes",
+    "payment:cash": "yes",
+    "payment:coins": "yes",
+    "payment:credit_cards": "yes",
+    "payment:mastercard": "yes",
+    "payment:notes": "yes",
+    "payment:visa": "yes",
+    "phone": "02155919482",
+    "shop": "mobile_phone"
+  }
+},
+{
+  "type": "node",
+  "id": 9877573972,
+  "lat": 41.6277976,
+  "lon": 41.6018544,
+  "timestamp": "2022-07-09T22:03:53Z",
+  "version": 1,
+  "changeset": 123415129,
+  "user": "empty_child",
+  "uid": 13256444,
+  "tags": {
+    "amenity": "atm",
+    "currency:XBT": "yes"
   }
 },
 {

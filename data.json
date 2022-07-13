@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.3 b33c3320",
   "osm3s": {
-    "timestamp_osm_base": "2022-07-12T00:11:16Z",
+    "timestamp_osm_base": "2022-07-13T00:12:19Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -1099,9 +1099,9 @@
   "id": 324162964,
   "lat": 60.1637353,
   "lon": 24.9456106,
-  "timestamp": "2021-10-26T15:28:56Z",
-  "version": 10,
-  "changeset": 112998368,
+  "timestamp": "2022-07-12T14:04:03Z",
+  "version": 11,
+  "changeset": 123523089,
   "user": "pyyhttu",
   "uid": 8980540,
   "tags": {
@@ -1117,6 +1117,8 @@
     "name": "Himalaya",
     "opening_hours": "Mo-Fr 11:00-23:00; Sa-Su 12:00-23:00",
     "payment:bitcoin": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
     "website": "www.himalaya.fi",
     "wheelchair": "no"
   }
@@ -2781,27 +2783,6 @@
     "payment:litecoin": "yes",
     "phone": "+39 02 33431871",
     "website": "000000"
-  }
-},
-{
-  "type": "node",
-  "id": 709328079,
-  "lat": 59.4301367,
-  "lon": 24.7438037,
-  "timestamp": "2014-03-19T06:55:20Z",
-  "version": 2,
-  "changeset": 21186852,
-  "user": "oldenburg69",
-  "uid": 1651798,
-  "tags": {
-    "addr:city": "Tallinn",
-    "addr:housenumber": "16",
-    "addr:street": "Roosikrantsi",
-    "amenity": "fast_food",
-    "name": "Sushi Cat",
-    "payment:bitcoin": "yes",
-    "phone": "+372 50 30 911",
-    "website": "http://www.sushicat.ee/"
   }
 },
 {

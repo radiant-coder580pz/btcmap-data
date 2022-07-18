@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.3 b33c3320",
   "osm3s": {
-    "timestamp_osm_base": "2022-07-17T00:10:22Z",
+    "timestamp_osm_base": "2022-07-18T00:10:14Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -19002,15 +19002,15 @@
   "id": 2540240564,
   "lat": 53.0285758,
   "lon": 18.6979022,
-  "timestamp": "2013-11-19T23:21:15Z",
-  "version": 5,
-  "changeset": 19004225,
-  "user": "geerminal",
-  "uid": 1811761,
+  "timestamp": "2022-07-17T07:48:17Z",
+  "version": 6,
+  "changeset": 123710604,
+  "user": "conradoos",
+  "uid": 6549455,
   "tags": {
-    "building": "office",
     "description": "NEW MEDIA AGANCY { Social Media / Visual & Concept Arts Studio / Design }",
     "name": "Ninja Studio - filia w Toruniu",
+    "office": "company",
     "payment:bitcoin": "yes",
     "website": "http://ninjastudio.pl"
   }
@@ -20981,27 +20981,6 @@
     "phone": "+48 41 341 72 40",
     "source": "UM Kielce",
     "website": "http://www.profident.pl/"
-  }
-},
-{
-  "type": "node",
-  "id": 2550815099,
-  "lat": 51.3321799,
-  "lon": 12.3373880,
-  "timestamp": "2022-02-27T00:19:30Z",
-  "version": 5,
-  "changeset": 117895182,
-  "user": "Wurzel3",
-  "uid": 9587204,
-  "tags": {
-    "addr:city": "Leipzig",
-    "addr:housenumber": "41",
-    "addr:postcode": "04229",
-    "addr:street": "Karl-Heine-Straße",
-    "name": "Datarecovery",
-    "office": "it",
-    "payment:bitcoin": "yes",
-    "website": "https://www.datarecovery-datenrettung.de/leipzig/"
   }
 },
 {
@@ -77061,18 +77040,20 @@
   "id": 2942102459,
   "lat": 32.9408071,
   "lon": -96.9062605,
-  "timestamp": "2019-02-17T20:34:31Z",
-  "version": 3,
-  "changeset": 67291835,
-  "user": "b-jazz-bot",
-  "uid": 9451067,
+  "timestamp": "2022-07-17T16:22:37Z",
+  "version": 4,
+  "changeset": 123727162,
+  "user": "BubbleGuppies",
+  "uid": 1426091,
   "tags": {
     "addr:city": "Carrollton",
     "addr:country": "US",
     "addr:full": "1825 Monetary Lane Suite 104",
     "addr:housenumber": "1825",
     "addr:postcode": "75006",
+    "addr:state": "TX",
     "addr:street": "Monetary Lane",
+    "addr:unit": "Suite# 104",
     "leisure": "hackerspace",
     "name": "Dallas Makerspace",
     "payment:bitcoin": "yes",
@@ -108054,13 +108035,13 @@
 {
   "type": "node",
   "id": 3676844353,
-  "lat": 45.8997028,
-  "lon": 10.8552720,
-  "timestamp": "2017-05-16T23:25:24Z",
-  "version": 2,
-  "changeset": 48748197,
-  "user": "inbitcoin",
-  "uid": 4533749,
+  "lat": 45.8997002,
+  "lon": 10.8552906,
+  "timestamp": "2022-07-17T09:10:42Z",
+  "version": 3,
+  "changeset": 123713290,
+  "user": "CCCGGG",
+  "uid": 6098724,
   "tags": {
     "addr:city": "Riva del Garda",
     "addr:housenumber": "81",
@@ -115009,26 +114990,6 @@
     "phone": "+39 0112482589",
     "shop": "shoes",
     "website": "http://eliocalzature.it/"
-  }
-},
-{
-  "type": "node",
-  "id": 4736077927,
-  "lat": 45.0713293,
-  "lon": 7.6820756,
-  "timestamp": "2021-10-02T16:39:41Z",
-  "version": 4,
-  "changeset": 112008160,
-  "user": "ivanbranco",
-  "uid": 11220113,
-  "tags": {
-    "addr:city": "Torino",
-    "addr:housenumber": "8a",
-    "addr:postcode": "10122",
-    "addr:street": "Via San Tommaso",
-    "name": "Valdata Gift Shop",
-    "payment:bitcoin": "yes",
-    "shop": "chemist"
   }
 },
 {
@@ -159969,9 +159930,9 @@
 {
   "type": "way",
   "id": 59227863,
-  "timestamp": "2022-07-15T08:01:31Z",
-  "version": 6,
-  "changeset": 123639824,
+  "timestamp": "2022-07-17T09:10:42Z",
+  "version": 7,
+  "changeset": 123713290,
   "user": "CCCGGG",
   "uid": 6098724,
   "bounds": {
@@ -159982,8 +159943,11 @@
   },
   "nodes": [
     734659301,
+    9892913578,
     734659302,
     734659308,
+    9892913590,
+    9892913587,
     9888482270,
     734659307,
     9889107958,
@@ -159995,15 +159959,18 @@
   ],
   "geometry": [
     { "lat": 45.8996070, "lon": 10.8549565 },
+    { "lat": 45.8995759, "lon": 10.8549932 },
     { "lat": 45.8995378, "lon": 10.8550399 },
     { "lat": 45.8996999, "lon": 10.8553176 },
+    { "lat": 45.8997176, "lon": 10.8552963 },
+    { "lat": 45.8998077, "lon": 10.8551877 },
     { "lat": 45.8998357, "lon": 10.8551539 },
     { "lat": 45.8998698, "lon": 10.8551082 },
     { "lat": 45.8998391, "lon": 10.8550438 },
     { "lat": 45.8998150, "lon": 10.8550418 },
-    { "lat": 45.8997685, "lon": 10.8550884 },
-    { "lat": 45.8996903, "lon": 10.8549802 },
-    { "lat": 45.8996472, "lon": 10.8550252 },
+    { "lat": 45.8997728, "lon": 10.8550958 },
+    { "lat": 45.8996961, "lon": 10.8549720 },
+    { "lat": 45.8996489, "lon": 10.8550277 },
     { "lat": 45.8996070, "lon": 10.8549565 }
   ],
   "tags": {

@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-07-23T00:12:08Z",
+    "timestamp_osm_base": "2022-07-24T00:12:24Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -154732,23 +154732,22 @@
   "type": "node",
   "id": 9340700687,
   "lat": 34.0475989,
-  "lon": -118.3085979,
-  "timestamp": "2021-12-16T19:14:24Z",
-  "version": 2,
-  "changeset": 115021813,
-  "user": "user_5359",
-  "uid": 5359,
+  "lon": -118.3085970,
+  "timestamp": "2022-07-23T20:18:13Z",
+  "version": 3,
+  "changeset": 123989193,
+  "user": "willkmis",
+  "uid": 11523236,
   "tags": {
     "addr:city": "Los Angeles",
     "addr:housenumber": "2377",
     "addr:postcode": "90006",
     "addr:state": "CA",
     "addr:street": "West Pico Boulevard",
+    "amenity": "atm",
     "currency:XBT": "yes",
-    "description": "Buy Bitcoin with speed, safety, and convenience at our Bitcoin ATM located inside the 7-Eleven West Pico, Los Angeles.",
     "email": "support@hermesbitcoin.com",
     "name": "Hermes Bitcoin ATM",
-    "office": "bitcoin_atm",
     "opening_hours": "24/7",
     "operator": "Hermes Bitcoin ATM",
     "phone": "+1-323-400-3100",
@@ -157955,6 +157954,36 @@
     "phone": "+1 480-771-8833",
     "shop": "jewelry",
     "website": "https://finercustomjewelry.com"
+  }
+},
+{
+  "type": "node",
+  "id": 9906134205,
+  "lat": 40.4180441,
+  "lon": -3.7004834,
+  "timestamp": "2022-07-23T16:20:09Z",
+  "version": 1,
+  "changeset": 123982352,
+  "user": "juegosiesta",
+  "uid": 16624082,
+  "tags": {
+    "addr:city": "Madrid",
+    "addr:housenumber": "15",
+    "addr:postcode": "28014",
+    "addr:street": "C. de Alcalá",
+    "amenity": "casino",
+    "description": "Juegosiesta is a bookmaker that offers you better odds on your bets. With many options to hit each of your bets, Juegosiesta gives you an allocation of probabilities that an athlete or team has of giving a certain event.",
+    "email": "farankiegambler@gmail.com",
+    "gambling": "casino;betting",
+    "name": "Juegosiesta",
+    "opening_hours": "24/7",
+    "payment:american_express": "yes",
+    "payment:bitcoin": "yes",
+    "payment:cards": "yes",
+    "payment:credit_cards": "yes",
+    "payment:mastercard": "yes",
+    "payment:visa": "yes",
+    "website": "https://juegosiesta.com/apuestas-deportivas/mejores-cuotas/"
   }
 },
 {
@@ -192533,58 +192562,6 @@
     "start_date": "2009-01-01",
     "website": "https://hackerspace.gent",
     "wheelchair": "no"
-  }
-},
-{
-  "type": "way",
-  "id": 573024149,
-  "timestamp": "2021-02-14T16:01:10Z",
-  "version": 3,
-  "changeset": 99256396,
-  "user": "GoudarzJafari",
-  "uid": 4689220,
-  "bounds": {
-    "minlat": 29.5553379,
-    "minlon": 52.4662363,
-    "maxlat": 29.5558246,
-    "maxlon": 52.4667920
-  },
-  "nodes": [
-    5504699711,
-    5504699712,
-    5504699713,
-    5504699714,
-    5504699715,
-    5504699716,
-    5504699711
-  ],
-  "geometry": [
-    { "lat": 29.5558246, "lon": 52.4664772 },
-    { "lat": 29.5556711, "lon": 52.4662363 },
-    { "lat": 29.5554286, "lon": 52.4663994 },
-    { "lat": 29.5554682, "lon": 52.4664658 },
-    { "lat": 29.5553379, "lon": 52.4665777 },
-    { "lat": 29.5554583, "lon": 52.4667920 },
-    { "lat": 29.5558246, "lon": 52.4664772 }
-  ],
-  "tags": {
-    "addr:city": "شیراز",
-    "addr:street": "خیابان موعود",
-    "alt_name:fa": "سالن ورزشی فرهنگ",
-    "contact:mobile": "+989173118019",
-    "description": "مجموعه ورزشی فرهنگ سالن فوتسال، والیبال، بسکتبال، هندبال",
-    "leisure": "sports_centre",
-    "name": "مجموعه ورزشی فرهنگ",
-    "name:en": "Farhang Sport Complex",
-    "name:fa": "سالن فرهنگ",
-    "opening_hours": "Mo-Su 07:00-24:00",
-    "payment:bitcoin": "yes",
-    "payment:cards": "yes",
-    "payment:cash": "yes",
-    "payment:credit_cards": "yes",
-    "phone": "+989173118019",
-    "sport": "baseball;volleyball;futsal;handball",
-    "website": "https://farhangsportcomplex.ir/"
   }
 },
 {

@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-07-24T00:12:24Z",
+    "timestamp_osm_base": "2022-07-25T00:11:38Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -32861,13 +32861,14 @@
   "type": "node",
   "id": 2580085196,
   "lat": 34.0174042,
-  "lon": -118.4912603,
-  "timestamp": "2014-04-12T15:18:55Z",
-  "version": 3,
-  "changeset": 21648003,
-  "user": "Blobo123",
-  "uid": 1836471,
+  "lon": -118.4912600,
+  "timestamp": "2022-07-24T06:25:47Z",
+  "version": 4,
+  "changeset": 123997383,
+  "user": "willkmis",
+  "uid": 11523236,
   "tags": {
+    "healthcare": "alternative",
     "name": "Scripting Your LifePlay - hypnosis",
     "payment:bitcoin": "yes",
     "website": "http://hypnosiswestlosangeles.com/"
@@ -98256,11 +98257,11 @@
   "id": 3325580026,
   "lat": 54.9717907,
   "lon": -1.6149407,
-  "timestamp": "2022-06-19T16:42:07Z",
-  "version": 7,
-  "changeset": 122586269,
-  "user": "CjMalone",
-  "uid": 6816132,
+  "timestamp": "2022-07-24T22:35:34Z",
+  "version": 8,
+  "changeset": 124026188,
+  "user": "confusedbuffalo",
+  "uid": 242345,
   "tags": {
     "addr:city": "Newcastle upon Tyne",
     "addr:housenumber": "81",
@@ -98272,7 +98273,7 @@
     "building:use": "commercial",
     "contact:website": "https://uk.webuy.com/site/storeDetail/?branchId=216",
     "name": "CeX",
-    "opening_hours": "mo-we 09:00-19:00; th 09:00-20:00; fr-sa 09:00-19:00; su 11:00-17:00",
+    "opening_hours": "Mo-We 09:00-19:00; Th 09:00-20:00; Fr-Sa 09:00-19:00; Su 11:00-17:00",
     "payment:bitcoin": "yes",
     "payment:cash": "yes",
     "shop": "electronics"
@@ -157984,6 +157985,27 @@
     "payment:mastercard": "yes",
     "payment:visa": "yes",
     "website": "https://juegosiesta.com/apuestas-deportivas/mejores-cuotas/"
+  }
+},
+{
+  "type": "node",
+  "id": 9907640344,
+  "lat": 48.1400181,
+  "lon": 17.1239707,
+  "timestamp": "2022-07-24T13:59:52Z",
+  "version": 1,
+  "changeset": 124011048,
+  "user": "aceman444",
+  "uid": 1617449,
+  "tags": {
+    "amenity": "atm",
+    "currency:ETH": "yes",
+    "currency:LTC": "yes",
+    "currency:XBT": "yes",
+    "level": "1",
+    "name": "cryptomat",
+    "operator": "CTSolutions s.r.o.",
+    "website": "http://cryptomat.sk"
   }
 },
 {

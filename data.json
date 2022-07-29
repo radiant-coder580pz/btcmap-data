@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-07-28T00:12:06Z",
+    "timestamp_osm_base": "2022-07-29T00:09:46Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -52409,13 +52409,14 @@
   "id": 2688336541,
   "lat": -28.1028224,
   "lon": 153.4216780,
-  "timestamp": "2014-02-24T12:49:15Z",
-  "version": 1,
-  "changeset": 20750127,
-  "user": "Cimarron",
-  "uid": 1951823,
+  "timestamp": "2022-07-28T01:44:11Z",
+  "version": 2,
+  "changeset": 124162555,
+  "user": "Fizzie41",
+  "uid": 461130,
   "tags": {
     "name": "Blue Orange Catering",
+    "office": "company",
     "payment:bitcoin": "yes",
     "phone": "+61 7 5522 0067"
   }
@@ -58323,13 +58324,13 @@
 {
   "type": "node",
   "id": 2725108712,
-  "lat": 17.4978375,
-  "lon": -88.1890982,
-  "timestamp": "2014-03-18T12:16:42Z",
-  "version": 1,
-  "changeset": 21172889,
-  "user": "oldenburg69",
-  "uid": 1651798,
+  "lat": 17.4978381,
+  "lon": -88.1890808,
+  "timestamp": "2022-07-28T22:32:14Z",
+  "version": 2,
+  "changeset": 124205560,
+  "user": "Amircito",
+  "uid": 14183768,
   "tags": {
     "addr:city": "Belize City",
     "addr:housenumber": "150",
@@ -78730,28 +78731,6 @@
     "addr:street": "Brahan Avenue Southwest",
     "name": "QuickFix Gadget Repair",
     "payment:bitcoin": "yes"
-  }
-},
-{
-  "type": "node",
-  "id": 2963879643,
-  "lat": -27.2351959,
-  "lon": 153.0103677,
-  "timestamp": "2020-08-06T08:35:03Z",
-  "version": 4,
-  "changeset": 89025176,
-  "user": "nuklearelement",
-  "uid": 4637308,
-  "tags": {
-    "addr:housenumber": "1",
-    "addr:postcode": "4509",
-    "addr:street": "Archer Court",
-    "addr:suburb": "North Lakes",
-    "name": "LithiumWeb.com.au - Online Marketing Agency",
-    "office": "company",
-    "opening_hours": "Mo-Fr 09:00-16:00",
-    "payment:bitcoin": "yes",
-    "website": "http://www.lithiumweb.com.au/"
   }
 },
 {
@@ -102048,30 +102027,6 @@
 },
 {
   "type": "node",
-  "id": 3416272925,
-  "lat": 50.9837539,
-  "lon": 0.9582962,
-  "timestamp": "2020-08-26T23:32:04Z",
-  "version": 2,
-  "changeset": 89994298,
-  "user": "Chryseus",
-  "uid": 3606348,
-  "tags": {
-    "addr:city": "New Romney",
-    "addr:housename": "The Annex",
-    "addr:housenumber": "71b",
-    "addr:postcode": "TN28 8LP",
-    "addr:street": "Littlestone Road",
-    "name": "Globe Computing Ltd",
-    "office": "company",
-    "payment:bitcoin": "yes",
-    "phone": "+443306600675",
-    "smoking": "outside",
-    "website": "https://www.globe-computing.co.uk"
-  }
-},
-{
-  "type": "node",
   "id": 3416747493,
   "lat": 37.7154650,
   "lon": -122.0664590,
@@ -109915,13 +109870,14 @@
   "id": 3871681925,
   "lat": 48.3790416,
   "lon": 17.5959534,
-  "timestamp": "2022-07-27T09:38:34Z",
-  "version": 7,
-  "changeset": 124131117,
-  "user": "John Dumpling",
-  "uid": 14797886,
+  "timestamp": "2022-07-28T10:36:32Z",
+  "version": 8,
+  "changeset": 124179377,
+  "user": "ChrissW-R1",
+  "uid": 251543,
   "tags": {
     "addr:city": "Trnava",
+    "addr:country": "SK",
     "addr:housenumber": "9",
     "addr:postcode": "91701",
     "addr:street": "Starohájska",
@@ -109929,15 +109885,14 @@
     "brand": "Alza",
     "brand:wikidata": "Q10786832",
     "brand:wikipedia": "en:Alza.cz",
+    "contact:website": "https://www.alza.sk/predajna-trnava-686.htm",
     "name": "Alza",
     "name:cs": "Alza.cz",
-    "name:cz": "Alza.cz",
     "name:hu": "Alza.hu",
     "name:sk": "Alza.sk",
     "opening_hours": "09:00-19:00",
     "payment:bitcoin": "yes",
-    "shop": "electronics",
-    "website": "https://www.alza.sk/predajna-trnava-686.htm"
+    "shop": "electronics"
   }
 },
 {
@@ -113929,11 +113884,11 @@
   "id": 4501414531,
   "lat": -21.7619931,
   "lon": -43.3520927,
-  "timestamp": "2021-02-22T02:12:45Z",
-  "version": 2,
-  "changeset": 99705879,
-  "user": "Mxdanger",
-  "uid": 7152372,
+  "timestamp": "2022-07-28T21:25:06Z",
+  "version": 3,
+  "changeset": 124204177,
+  "user": "PlayzinhoAgro",
+  "uid": 10460642,
   "tags": {
     "addr:city": "Juiz de Fora",
     "addr:housenumber": "1067",
@@ -113943,9 +113898,10 @@
     "contact:facebook": "https://www.facebook.com/tagmidia",
     "description": "Aproximamos marcas e consumidores por meio das redes sociais, buscando maior engajamento e resultados efetivos.",
     "name": "Tag Midia",
+    "office": "yes",
     "payment:bitcoin": "yes",
     "payment:coins": "yes",
-    "phone": "031997986525",
+    "phone": "+55 31 9 9798 6525",
     "website": "www.tagmidia.online"
   }
 },
@@ -158170,6 +158126,35 @@
     "service:press": "yes",
     "shop": "paint",
     "start_date": "1993"
+  }
+},
+{
+  "type": "node",
+  "id": 9917036431,
+  "lat": 41.6493943,
+  "lon": 41.6343049,
+  "timestamp": "2022-07-28T12:51:09Z",
+  "version": 1,
+  "changeset": 124185760,
+  "user": "BANO notIT",
+  "uid": 9657291,
+  "tags": {
+    "addr:housenumber": "19",
+    "addr:street": "ლუკა ასათიანის ქუჩა",
+    "amenity": "bureau_de_change",
+    "check_date": "2022-07-28",
+    "currency:BNB": "yes",
+    "currency:BTC": "yes",
+    "currency:BUSD": "yes",
+    "currency:USD": "yes",
+    "currency:USDT": "yes",
+    "name": "Conexus Crypto",
+    "opening_hours": "Mo-Fr 11:00-20:00; Sa-Su 12:00-19:00",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "phone": "+995 595 94 00 03",
+    "website": "https://conexuscrypto.com/",
+    "wheelchair": "no"
   }
 },
 {

@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-07-30T00:10:01Z",
+    "timestamp_osm_base": "2022-07-31T00:11:40Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -17681,11 +17681,11 @@
   "id": 2525566181,
   "lat": 39.5218534,
   "lon": -119.8168832,
-  "timestamp": "2014-10-09T01:54:43Z",
-  "version": 4,
-  "changeset": 25952237,
-  "user": "Emanpa68",
-  "uid": 1800480,
+  "timestamp": "2022-07-30T22:30:35Z",
+  "version": 5,
+  "changeset": 124284599,
+  "user": "b-jazz-bot",
+  "uid": 9451067,
   "tags": {
     "addr:city": "Reno",
     "addr:housenumber": "299",
@@ -17693,7 +17693,7 @@
     "addr:street": "South Arlington Ave.",
     "name": "Storm 5 LLC",
     "payment:bitcoin": "yes",
-    "website": "http://storm5.com"
+    "website": "https://storm5.com/"
   }
 },
 {
@@ -19792,11 +19792,11 @@
 {
   "type": "node",
   "id": 2541760283,
-  "lat": 55.6784219,
-  "lon": 12.5720758,
-  "timestamp": "2022-07-29T20:23:27Z",
-  "version": 7,
-  "changeset": 124246966,
+  "lat": 55.6784146,
+  "lon": 12.5720571,
+  "timestamp": "2022-07-30T02:00:11Z",
+  "version": 8,
+  "changeset": 124252358,
   "user": "nappr",
   "uid": 1955517,
   "tags": {
@@ -50801,11 +50801,11 @@
   "id": 2676990279,
   "lat": -25.4103974,
   "lon": -49.2050991,
-  "timestamp": "2018-12-29T12:59:56Z",
-  "version": 5,
-  "changeset": 65864249,
-  "user": "santamariense_importer",
-  "uid": 9043280,
+  "timestamp": "2022-07-30T12:42:55Z",
+  "version": 6,
+  "changeset": 124266519,
+  "user": "PlayzinhoAgro",
+  "uid": 10460642,
   "tags": {
     "addr:city": "Curitiba",
     "addr:housenumber": "375",
@@ -50817,7 +50817,7 @@
     "payment:bitcoin": "yes",
     "payment:coins": "yes",
     "payment:litecoin": "yes",
-    "phone": "55 41 3521-6046",
+    "phone": "+55 41 3521 6046",
     "website": "http://www.ETIST.com.br"
   }
 },
@@ -58487,14 +58487,14 @@
   "id": 2725439539,
   "lat": 54.1887574,
   "lon": -4.5705148,
-  "timestamp": "2016-01-27T17:34:16Z",
-  "version": 4,
-  "changeset": 36841709,
-  "user": "Paul Berry",
-  "uid": 1802093,
+  "timestamp": "2022-07-30T21:37:49Z",
+  "version": 5,
+  "changeset": 124283562,
+  "user": "mentor",
+  "uid": 38588,
   "tags": {
     "addr:city": "Douglas",
-    "addr:housenumber": "Uplands",
+    "addr:housename": "Uplands",
     "addr:postcode": "IM4 2DN",
     "addr:street": "Ballavitchel Road",
     "name": "Logs For Sale",
@@ -133400,6 +133400,27 @@
 },
 {
   "type": "node",
+  "id": 6001579350,
+  "lat": 30.2248450,
+  "lon": -85.8921405,
+  "timestamp": "2022-07-30T13:54:42Z",
+  "version": 2,
+  "changeset": 124269345,
+  "user": "beli3ver",
+  "uid": 2677256,
+  "tags": {
+    "addr:housenumber": "17184",
+    "addr:postcode": "32413",
+    "addr:street": "Front Beach Road",
+    "amenity": "atm",
+    "cash_in": "yes",
+    "currency:BTC": "yes",
+    "currency:USD": "yes",
+    "drive_through": "no"
+  }
+},
+{
+  "type": "node",
   "id": 6006393428,
   "lat": 42.3304586,
   "lon": 23.5446168,
@@ -158153,6 +158174,35 @@
   }
 },
 {
+  "type": "node",
+  "id": 9920761978,
+  "lat": 50.0756499,
+  "lon": 14.4269624,
+  "timestamp": "2022-07-30T11:16:00Z",
+  "version": 1,
+  "changeset": 124264016,
+  "user": "POI Mapper",
+  "uid": 15312507,
+  "tags": {
+    "addr:floor": "0",
+    "addr:housenumber": "1635/35",
+    "addr:street": "Ječná",
+    "check_date": "2022-07-30",
+    "contact:facebook": "https://www.facebook.com/unholytattoo",
+    "contact:instagram": "https://www.instagram.com/unholytattoo",
+    "email": "info@unholy.cz",
+    "level": "0",
+    "name": "Unholy",
+    "opening_hours": "Mo-Sa 11:00-19:00; Su off",
+    "operator": "Unholy Tattoo S.R.O.",
+    "payment:bitcoin": "yes",
+    "phone": "+420 720 944 390",
+    "shop": "tattoo",
+    "website": "https://www.unholy.cz/",
+    "wheelchair": "limited"
+  }
+},
+{
   "type": "way",
   "id": 27191843,
   "timestamp": "2022-05-04T13:13:31Z",
@@ -181058,61 +181108,6 @@
 },
 {
   "type": "way",
-  "id": 292756251,
-  "timestamp": "2018-12-02T13:04:55Z",
-  "version": 2,
-  "changeset": 65094785,
-  "user": "confusedbuffalo",
-  "uid": 242345,
-  "bounds": {
-    "minlat": 52.9520063,
-    "minlon": -1.1524899,
-    "maxlat": 52.9521103,
-    "maxlon": -1.1522790
-  },
-  "nodes": [
-    990173178,
-    2962920359,
-    2962920358,
-    2962920356,
-    2962920355,
-    2962920364,
-    990173173,
-    2962920363,
-    990173178
-  ],
-  "geometry": [
-    { "lat": 52.9521103, "lon": -1.1523920 },
-    { "lat": 52.9520549, "lon": -1.1522926 },
-    { "lat": 52.9520473, "lon": -1.1522790 },
-    { "lat": 52.9520323, "lon": -1.1523013 },
-    { "lat": 52.9520063, "lon": -1.1523401 },
-    { "lat": 52.9520867, "lon": -1.1524899 },
-    { "lat": 52.9521047, "lon": -1.1524597 },
-    { "lat": 52.9520865, "lon": -1.1524274 },
-    { "lat": 52.9521103, "lon": -1.1523920 }
-  ],
-  "tags": {
-    "addr:city": "Nottingham",
-    "addr:housenumber": "48",
-    "addr:postcode": "NG1 6DQ",
-    "addr:street": "Friar Lane",
-    "internet_access": "wlan",
-    "level": "0",
-    "name": "CoolVape",
-    "note": "Coffeehouse and vape/electronic cigarette shop",
-    "opening_hours": "Mo-Sa 10:00-18:00; Su 10:00-16:00",
-    "payment:bitcoin": "yes",
-    "phone": "+44 115 947 6860",
-    "shop": "e-cigarette",
-    "source:addr": "survey",
-    "start_date": "2013-12-18",
-    "website": "http://coolvape.co.uk/nottingham",
-    "wheelchair": "limited"
-  }
-},
-{
-  "type": "way",
   "id": 293428028,
   "timestamp": "2019-02-19T21:25:25Z",
   "version": 3,
@@ -189400,11 +189395,11 @@
 {
   "type": "way",
   "id": 498688610,
-  "timestamp": "2017-06-06T22:46:54Z",
-  "version": 1,
-  "changeset": 49320728,
-  "user": "btwhite92",
-  "uid": 730573,
+  "timestamp": "2022-07-30T22:45:53Z",
+  "version": 2,
+  "changeset": 124285017,
+  "user": "b-jazz-bot",
+  "uid": 9451067,
   "bounds": {
     "minlat": 39.5099842,
     "minlon": -119.8047026,
@@ -189457,7 +189452,7 @@
     "amenity": "school",
     "name": "Rainshadow Community Charter High School",
     "payment:bitcoin": "yes",
-    "website": "http://storm5.com/charity/"
+    "website": "https://storm5.com/charity/"
   }
 },
 {
@@ -190033,11 +190028,11 @@
 {
   "type": "way",
   "id": 531801001,
-  "timestamp": "2017-10-11T20:22:09Z",
-  "version": 1,
-  "changeset": 52840385,
-  "user": "btwhite92",
-  "uid": 730573,
+  "timestamp": "2022-07-30T22:27:20Z",
+  "version": 2,
+  "changeset": 124284505,
+  "user": "b-jazz-bot",
+  "uid": 9451067,
   "bounds": {
     "minlat": 39.5478783,
     "minlon": -119.7852364,
@@ -190096,7 +190091,7 @@
     "amenity": "school",
     "name": "High Desert Montessori School",
     "payment:bitcoin": "yes",
-    "website": "http://storm5.com/charity/"
+    "website": "https://storm5.com/charity/"
   }
 },
 {

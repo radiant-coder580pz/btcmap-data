@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-07-31T00:11:40Z",
+    "timestamp_osm_base": "2022-08-01T00:12:24Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -138338,41 +138338,6 @@
 },
 {
   "type": "node",
-  "id": 6432196108,
-  "lat": 43.9050085,
-  "lon": 16.4442210,
-  "timestamp": "2019-04-27T06:44:50Z",
-  "version": 1,
-  "changeset": 69631521,
-  "user": "opengas7711",
-  "uid": 9661220,
-  "tags": {
-    "access": "customers",
-    "addr:city": "Garjak",
-    "addr:postcode": "21236",
-    "addr:street": "Garjak",
-    "description": "Welcome to Camping Peruca in Garjak, close to the town of Vrlika in the wild and romantic Dalmatian hinterland. Peruca Lake with crystal clear water and our own beach invites you to enjoy a swim.\n",
-    "ele": "380",
-    "email": "info@perucacamping.com",
-    "fee": "yes",
-    "internet_access": "yes",
-    "name": "Camping Peruca",
-    "operator": "Camping Peruca d.o.o",
-    "payment:bitcoin": "yes",
-    "payment:cash": "yes",
-    "payment:credit_cards": "yes",
-    "payment:mastercard": "yes",
-    "payment:visa": "yes",
-    "phone": "+385 91 952 9039",
-    "power_supply": "yes",
-    "sanitary_dump_station": "yes",
-    "start_date": "16.05.2019",
-    "tourism": "camp_site",
-    "website": "www.campingperuca.com"
-  }
-},
-{
-  "type": "node",
   "id": 6434647625,
   "lat": 37.9352576,
   "lon": 23.6414306,
@@ -158203,6 +158168,31 @@
   }
 },
 {
+  "type": "node",
+  "id": 9921897493,
+  "lat": 62.2396943,
+  "lon": 25.7438000,
+  "timestamp": "2022-07-31T07:31:15Z",
+  "version": 1,
+  "changeset": 124290585,
+  "user": "Koistinenpäivää",
+  "uid": 11564056,
+  "tags": {
+    "addr:city": "Jyväskylä",
+    "addr:housenumber": "7",
+    "addr:postcode": "40100",
+    "addr:street": "Gummeruksenkatu",
+    "amenity": "pub",
+    "building": "yes",
+    "name": "Irish Pub Lucky Baldwin's",
+    "opening_hours": "Mo-Th 17:00-00:00; Fr-Sa 15:00-02:00; Su 15:00-00:00",
+    "payment:bitcoin": "yes",
+    "phone": "+358 50 5555694",
+    "smoking": "outside",
+    "website": "http://luckyb.fi/"
+  }
+},
+{
   "type": "way",
   "id": 27191843,
   "timestamp": "2022-05-04T13:13:31Z",
@@ -162274,57 +162264,6 @@
     "stars": "3",
     "tourism": "hotel",
     "website": "https://www.hc-bellagio.com/"
-  }
-},
-{
-  "type": "way",
-  "id": 98581131,
-  "timestamp": "2022-05-05T15:40:56Z",
-  "version": 5,
-  "changeset": 120595121,
-  "user": "Finnbarr",
-  "uid": 13398167,
-  "bounds": {
-    "minlat": 62.2395365,
-    "minlon": 25.7432227,
-    "maxlat": 62.2399326,
-    "maxlon": 25.7441070
-  },
-  "nodes": [
-    1140514884,
-    1140514959,
-    1140514970,
-    1140514822,
-    1140514882,
-    1140514971,
-    1140514889,
-    1140514956,
-    1140514884
-  ],
-  "geometry": [
-    { "lat": 62.2396293, "lon": 25.7441070 },
-    { "lat": 62.2398080, "lon": 25.7436955 },
-    { "lat": 62.2399326, "lon": 25.7434085 },
-    { "lat": 62.2398398, "lon": 25.7432227 },
-    { "lat": 62.2397173, "lon": 25.7435047 },
-    { "lat": 62.2396935, "lon": 25.7435595 },
-    { "lat": 62.2395417, "lon": 25.7439092 },
-    { "lat": 62.2395365, "lon": 25.7439211 },
-    { "lat": 62.2396293, "lon": 25.7441070 }
-  ],
-  "tags": {
-    "addr:city": "Jyväskylä",
-    "addr:housenumber": "7",
-    "addr:postcode": "40100",
-    "addr:street": "Gummeruksenkatu",
-    "amenity": "pub",
-    "building": "yes",
-    "name": "Irish Pub Lucky Baldwin's",
-    "opening_hours": "Mo-Th 17:00-00:00; Fr-Sa 15:00-02:00; Su 15:00-00:00",
-    "payment:bitcoin": "yes",
-    "phone": "+358 50 5555694",
-    "smoking": "outside",
-    "website": "http://luckyb.fi/"
   }
 },
 {
@@ -209542,6 +209481,71 @@
     "payment:bitcoin": "yes",
     "shop": "art",
     "website": "www.humblefabrics.com"
+  }
+},
+{
+  "type": "way",
+  "id": 1082664615,
+  "timestamp": "2022-07-31T11:20:36Z",
+  "version": 1,
+  "changeset": 124299150,
+  "user": "Bernard59118",
+  "uid": 136303,
+  "bounds": {
+    "minlat": 43.9035048,
+    "minlon": 16.4450365,
+    "maxlat": 43.9046170,
+    "maxlon": 16.4467826
+  },
+  "nodes": [
+    9922199221,
+    9922199220,
+    9922199219,
+    9922199218,
+    9922199217,
+    9922164616,
+    9922164615,
+    9922164614,
+    9922164613,
+    9922164612,
+    9922199221
+  ],
+  "geometry": [
+    { "lat": 43.9046170, "lon": 16.4456856 },
+    { "lat": 43.9044257, "lon": 16.4454107 },
+    { "lat": 43.9042904, "lon": 16.4456494 },
+    { "lat": 43.9039435, "lon": 16.4450365 },
+    { "lat": 43.9036633, "lon": 16.4450821 },
+    { "lat": 43.9035647, "lon": 16.4455247 },
+    { "lat": 43.9035454, "lon": 16.4459592 },
+    { "lat": 43.9035048, "lon": 16.4463615 },
+    { "lat": 43.9038063, "lon": 16.4467826 },
+    { "lat": 43.9044092, "lon": 16.4467210 },
+    { "lat": 43.9046170, "lon": 16.4456856 }
+  ],
+  "tags": {
+    "access": "customers",
+    "addr:city": "Garjak",
+    "addr:postcode": "21236",
+    "addr:street": "Garjak",
+    "description": "Welcome to Camping Peruca in Garjak, close to the town of Vrlika in the wild and romantic Dalmatian hinterland. Peruca Lake with crystal clear water and our own beach invites you to enjoy a swim.",
+    "ele": "380",
+    "email": "info@perucacamping.com",
+    "fee": "yes",
+    "internet_access": "yes",
+    "name": "Camping Peruca",
+    "operator": "Camping Peruca d.o.o",
+    "payment:bitcoin": "yes",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:mastercard": "yes",
+    "payment:visa": "yes",
+    "phone": "+385 91 952 9039",
+    "power_supply": "yes",
+    "sanitary_dump_station": "yes",
+    "start_date": "16.05.2019",
+    "tourism": "camp_site",
+    "website": "www.campingperuca.com"
   }
 },
 {

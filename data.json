@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-08-01T00:12:24Z",
+    "timestamp_osm_base": "2022-08-02T00:12:13Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -111546,13 +111546,13 @@
 {
   "type": "node",
   "id": 4106050724,
-  "lat": 51.1479144,
-  "lon": -2.7173588,
-  "timestamp": "2018-12-02T17:37:39Z",
-  "version": 3,
-  "changeset": 65101108,
-  "user": "confusedbuffalo",
-  "uid": 242345,
+  "lat": 51.1478984,
+  "lon": -2.7173494,
+  "timestamp": "2022-08-01T09:56:26Z",
+  "version": 4,
+  "changeset": 124336334,
+  "user": "Robert Whittaker",
+  "uid": 84263,
   "tags": {
     "name": "Massage Remedies",
     "note": "Mobile massage therapist. Swedish massage, hot stone therapy and Indian head massage",
@@ -132274,6 +132274,22 @@
     "payment:bitcoin:operator": "inbitcoin.it",
     "phone": "+393471650818",
     "website": "http://energiealternativetn.altervista.org/"
+  }
+},
+{
+  "type": "node",
+  "id": 5872440483,
+  "lat": 44.0749375,
+  "lon": -123.0451584,
+  "timestamp": "2022-08-01T17:05:34Z",
+  "version": 3,
+  "changeset": 124356908,
+  "user": "Xanadu_Contractor",
+  "uid": 14384558,
+  "tags": {
+    "amenity": "bureau_de_change",
+    "currency:XBT": "yes",
+    "name": "Bitcoin ATM"
   }
 },
 {
@@ -158193,6 +158209,52 @@
   }
 },
 {
+  "type": "node",
+  "id": 9923598397,
+  "lat": 41.7106861,
+  "lon": 44.8037239,
+  "timestamp": "2022-08-01T03:12:44Z",
+  "version": 1,
+  "changeset": 124323578,
+  "user": "BANO notIT",
+  "uid": 9657291,
+  "tags": {
+    "amenity": "bureau_de_change",
+    "check_date": "2022-07-30",
+    "currency:BTC": "yes",
+    "currency:GEL": "yes",
+    "currency:LTC": "yes",
+    "fixme": "There are two more crypto variants",
+    "name": "BitXChange",
+    "operator": "BitXChange",
+    "website": "https://bxc.ge/"
+  }
+},
+{
+  "type": "node",
+  "id": 9925299277,
+  "lat": 40.6263023,
+  "lon": -74.1778110,
+  "timestamp": "2022-08-01T18:26:06Z",
+  "version": 1,
+  "changeset": 124359704,
+  "user": "MapSpot",
+  "uid": 10183030,
+  "tags": {
+    "addr:city": "Staten Island",
+    "addr:housenumber": "2645",
+    "addr:postcode": "10303",
+    "addr:street": "Forest Avenue",
+    "amenity": "bar",
+    "name": "Bootleg Mannings",
+    "nycdoitt:bin": "5151169",
+    "payment:bitcoin": "yes",
+    "phone": "718-981-4988",
+    "website": "http://bootlegmannings.com/",
+    "yelp": "http://www.yelp.com/biz/bootleg-mannings-staten-island-2?nb=1"
+  }
+},
+{
   "type": "way",
   "id": 27191843,
   "timestamp": "2022-05-04T13:13:31Z",
@@ -174044,54 +174106,6 @@
 },
 {
   "type": "way",
-  "id": 241819856,
-  "timestamp": "2016-05-02T18:07:43Z",
-  "version": 4,
-  "changeset": 39047566,
-  "user": "Peter Dobratz",
-  "uid": 81676,
-  "bounds": {
-    "minlat": 40.6261804,
-    "minlon": -74.1781786,
-    "maxlat": 40.6268950,
-    "maxlon": -74.1775333
-  },
-  "nodes": [
-    2553759810,
-    2494042966,
-    2494043116,
-    2494043137,
-    2494043309,
-    2494043205,
-    2553759810
-  ],
-  "geometry": [
-    { "lat": 40.6261804, "lon": -74.1777480 },
-    { "lat": 40.6262425, "lon": -74.1780510 },
-    { "lat": 40.6265586, "lon": -74.1779386 },
-    { "lat": 40.6266077, "lon": -74.1781786 },
-    { "lat": 40.6268950, "lon": -74.1780764 },
-    { "lat": 40.6267837, "lon": -74.1775333 },
-    { "lat": 40.6261804, "lon": -74.1777480 }
-  ],
-  "tags": {
-    "addr:city": "Staten Island",
-    "addr:housenumber": "2645",
-    "addr:postcode": "10303",
-    "addr:street": "Forest Avenue",
-    "amenity": "bar",
-    "building": "yes",
-    "height": "7.9",
-    "name": "Bootleg Mannings",
-    "nycdoitt:bin": "5151169",
-    "payment:bitcoin": "yes",
-    "phone": "718-981-4988",
-    "website": "http://bootlegmannings.com/",
-    "yelp": "http://www.yelp.com/biz/bootleg-mannings-staten-island-2?nb=1"
-  }
-},
-{
-  "type": "way",
   "id": 241845964,
   "timestamp": "2021-12-12T01:49:26Z",
   "version": 5,
@@ -184827,11 +184841,11 @@
 {
   "type": "way",
   "id": 357485621,
-  "timestamp": "2022-06-26T17:19:25Z",
-  "version": 5,
-  "changeset": 122875655,
-  "user": "giuliobranchetti",
-  "uid": 11329839,
+  "timestamp": "2022-08-01T14:13:02Z",
+  "version": 6,
+  "changeset": 124348693,
+  "user": "lovelyfurball88",
+  "uid": 12424494,
   "bounds": {
     "minlat": 43.9728088,
     "minlon": 11.1347191,
@@ -184877,7 +184891,7 @@
     "payment:google_pay": "yes",
     "payment:mastercard": "yes",
     "payment:visa": "yes",
-    "phone": "0574988737",
+    "phone": "+39 574988737",
     "reservation": "recommended",
     "website": "http://www.delbello.it/",
     "wheelchair": "yes",

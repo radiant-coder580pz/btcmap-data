@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-08-02T00:12:13Z",
+    "timestamp_osm_base": "2022-08-03T00:11:03Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -1049,29 +1049,6 @@
     "payment:bitcoin": "yes",
     "phone": "+49 511 2153979",
     "wheelchair": "no"
-  }
-},
-{
-  "type": "node",
-  "id": 315935277,
-  "lat": 48.1490721,
-  "lon": 11.5518845,
-  "timestamp": "2018-11-14T21:36:01Z",
-  "version": 11,
-  "changeset": 64504166,
-  "user": "EmBH",
-  "uid": 8957380,
-  "tags": {
-    "addr:housenumber": "26",
-    "addr:postcode": "80335",
-    "addr:street": "Nymphenburger Straße",
-    "amenity": "restaurant",
-    "cuisine": "indian",
-    "name": "Natraj",
-    "opening_hours": "Su-Sa 11:30-14:30, 17:30-00:00",
-    "payment:bitcoin": "yes",
-    "website": "http://Natrajmuenchen.de",
-    "wheelchair": "limited"
   }
 },
 {
@@ -2301,57 +2278,6 @@
 },
 {
   "type": "node",
-  "id": 638750749,
-  "lat": 49.2788858,
-  "lon": -123.1129606,
-  "timestamp": "2018-10-26T20:29:53Z",
-  "version": 5,
-  "changeset": 63913893,
-  "user": "Matthew Darwin",
-  "uid": 5633991,
-  "tags": {
-    "addr:city": "Vancouver",
-    "addr:housenumber": "180",
-    "addr:postcode": "V6B 4P4",
-    "addr:street": "West Georgia Street",
-    "name": "Sandman Hotel Vancouver City Centre",
-    "payment:bitcoin": "yes",
-    "phone": "+1-604-681-2211",
-    "tourism": "hotel",
-    "website": "http://www.sandmanhotels.ca/hotels/vancouver-city-centre/"
-  }
-},
-{
-  "type": "node",
-  "id": 638771020,
-  "lat": 49.2807244,
-  "lon": -123.1224892,
-  "timestamp": "2022-06-05T14:38:07Z",
-  "version": 14,
-  "changeset": 121980482,
-  "user": "Devicelimit",
-  "uid": 3831275,
-  "tags": {
-    "addr:city": "Vancouver",
-    "addr:housenumber": "900",
-    "addr:postcode": "V6Z 2M4",
-    "addr:street": "Howe Street",
-    "amenity": "cafe",
-    "contact:yelp": "http://www.yelp.com/biz/waves-coffee-house-vancouver-2",
-    "cuisine": "coffee_shop",
-    "indoor_seating": "yes",
-    "name": "Waves Coffee House",
-    "opening_hours": "Mo-Fr 07:00-21:00; Sa 09:00-21:00; Su 09:00-19:00",
-    "outdoor_seating": "yes",
-    "payment:bitcoin": "yes",
-    "payment:credit_cards": "yes",
-    "payment:debit_cards": "yes",
-    "website": "https://wavescoffee.com/",
-    "wheelchair": "yes"
-  }
-},
-{
-  "type": "node",
   "id": 655118351,
   "lat": 53.5227939,
   "lon": -113.5117724,
@@ -3306,39 +3232,6 @@
     "operator": "Pasaje Comercial Zona In",
     "phone": "+57 350 733 7465",
     "website": "https://athenabitcoin.com.co/"
-  }
-},
-{
-  "type": "node",
-  "id": 902496931,
-  "lat": 48.2052633,
-  "lon": 16.3745292,
-  "timestamp": "2019-06-16T16:21:20Z",
-  "version": 16,
-  "changeset": 71304653,
-  "user": "Johannes M",
-  "uid": 4453208,
-  "tags": {
-    "addr:city": "Wien",
-    "addr:country": "AT",
-    "addr:housenumber": "23",
-    "addr:postcode": "1010",
-    "addr:street": "Himmelpfortgasse",
-    "amenity": "restaurant",
-    "award:Gault-Millau": "3",
-    "award:michelin": "1",
-    "diet:vegetarian": "yes",
-    "internet_access": "wlan",
-    "name": "Tian Restaurant",
-    "opening_hours": "Tu-Sa,PH 12:00-24:00; Tu-Sa,PH 17:00-24:00 open \"Winebar\"",
-    "organic": "yes",
-    "payment:bitcoin": "yes",
-    "phone": "+43 1 8904665",
-    "regional": "yes",
-    "smoking": "no",
-    "toilets:wheelchair": "yes",
-    "website": "http://www.tian-vienna.com",
-    "wheelchair": "yes"
   }
 },
 {
@@ -11771,29 +11664,6 @@
 },
 {
   "type": "node",
-  "id": 2410457761,
-  "lat": 49.2805525,
-  "lon": -123.1020447,
-  "timestamp": "2018-06-20T15:09:56Z",
-  "version": 12,
-  "changeset": 60014379,
-  "user": "Matthew Darwin",
-  "uid": 5633991,
-  "tags": {
-    "addr:city": "Vancouver",
-    "addr:housenumber": "105",
-    "addr:street": "East Pender Street",
-    "amenity": "restaurant",
-    "cuisine": "german",
-    "internet_access": "yes",
-    "name": "Bestie",
-    "opening_hours": "Mo-Sa 11:30-22:00",
-    "payment:bitcoin": "yes",
-    "phone": "+1-604-620-1175"
-  }
-},
-{
-  "type": "node",
   "id": 2410528130,
   "lat": 41.6424458,
   "lon": 2.3656065,
@@ -13789,29 +13659,6 @@
     "name": "Shatto & Sons Custom T-shirt Shop",
     "payment:bitcoin": "yes",
     "website": "http://shattoandsons.com/index.html"
-  }
-},
-{
-  "type": "node",
-  "id": 2463769488,
-  "lat": 49.2715235,
-  "lon": -123.0898413,
-  "timestamp": "2014-10-10T22:33:51Z",
-  "version": 5,
-  "changeset": 25993423,
-  "user": "mattropolis",
-  "uid": 492807,
-  "tags": {
-    "addr:city": "Vancouver",
-    "addr:street": "Terminal Avenue",
-    "name": "Vancouver iPhones",
-    "note": "This location is only open during the hours of the Vancouver Flea Market. Please see our Powell Street location for our Main Branch.",
-    "opening_hours": "Sa-Su 09:00-17:00, PH Mo 10:00-16:00",
-    "payment:bitcoin": "yes",
-    "phone": "+1-778-707-3663",
-    "shop": "mobile_phone",
-    "website": "http://www.vancouveriphones.com/",
-    "wheelchair": "yes"
   }
 },
 {
@@ -16927,29 +16774,6 @@
 },
 {
   "type": "node",
-  "id": 2516023474,
-  "lat": 49.2807590,
-  "lon": -123.1224298,
-  "timestamp": "2021-10-11T20:26:48Z",
-  "version": 6,
-  "changeset": 112391283,
-  "user": "Devicelimit",
-  "uid": 3831275,
-  "tags": {
-    "amenity": "atm",
-    "check_date": "2021-10-11",
-    "currency:CAD": "yes",
-    "currency:XBT": "yes",
-    "currency:others": "no",
-    "name": "Bitcoin ATM - Waves Coffee",
-    "operator": "Bitcoiniacs",
-    "payment:bitcoin": "yes",
-    "payment:coinkite": "yes",
-    "website": "http://bitcoiniacs.com/"
-  }
-},
-{
-  "type": "node",
   "id": 2517812423,
   "lat": 49.1801278,
   "lon": 13.5226319,
@@ -17234,22 +17058,6 @@
     "payment:bitcoin": "yes",
     "shop": "stationery",
     "website": "http://www.tinywrenpress.com"
-  }
-},
-{
-  "type": "node",
-  "id": 2521700054,
-  "lat": 49.2662082,
-  "lon": -123.1405922,
-  "timestamp": "2013-11-06T00:49:31Z",
-  "version": 1,
-  "changeset": 18740250,
-  "user": "RenSylvain",
-  "uid": 1715009,
-  "tags": {
-    "name": "Krystal Fit Studio",
-    "payment:bitcoin": "yes",
-    "website": "https://www.facebook.com/KrystalFitStudio"
   }
 },
 {
@@ -18021,44 +17829,6 @@
     "payment:bitcoin": "yes",
     "shop": "bakery",
     "website": "http://www.coastalcakecompany.com/"
-  }
-},
-{
-  "type": "node",
-  "id": 2528564379,
-  "lat": 49.3223381,
-  "lon": -123.0950172,
-  "timestamp": "2014-11-07T06:05:32Z",
-  "version": 2,
-  "changeset": 26608146,
-  "user": "alester",
-  "uid": 307202,
-  "tags": {
-    "addr:housenumber": "814",
-    "addr:street": "W15th st",
-    "name": "Yuhosports",
-    "payment:bitcoin": "yes",
-    "website": "http://www.yuhosports.com/"
-  }
-},
-{
-  "type": "node",
-  "id": 2528570628,
-  "lat": 49.2859187,
-  "lon": -123.1173439,
-  "timestamp": "2022-06-05T20:20:13Z",
-  "version": 4,
-  "changeset": 121993325,
-  "user": "b-jazz-bot",
-  "uid": 9451067,
-  "tags": {
-    "addr:city": "Vancouver",
-    "addr:housenumber": "890",
-    "addr:street": "West Pender Street",
-    "building:levels": "14",
-    "name": "BodyComp Imaging",
-    "payment:bitcoin": "yes",
-    "website": "https://www.bodycomp.ca/services.html"
   }
 },
 {
@@ -18906,30 +18676,6 @@
     "name": "Heritage Tea Assam",
     "payment:bitcoin": "yes",
     "website": "http://www.assamheritagetea.com/Default.aspx"
-  }
-},
-{
-  "type": "node",
-  "id": 2534918119,
-  "lat": 49.2757161,
-  "lon": -123.0798097,
-  "timestamp": "2019-10-28T15:41:35Z",
-  "version": 3,
-  "changeset": 76305766,
-  "user": "Matthew Darwin",
-  "uid": 5633991,
-  "tags": {
-    "addr:city": "Vancouver",
-    "addr:housenumber": "1000",
-    "addr:postcode": "V6A 2H2",
-    "addr:street": "Parker Street",
-    "description": "\"Custom built; modern millwork, furniture and cabinetry\"",
-    "email": "Jonathanwerner@live.com",
-    "name": "Werner Woodworking",
-    "payment:bitcoin": "yes",
-    "phone": "+1-778-231-0493",
-    "shop": "furniture",
-    "website": "https://www.facebook.com/WernerWoodworking"
   }
 },
 {
@@ -26025,30 +25771,6 @@
 },
 {
   "type": "node",
-  "id": 2560848705,
-  "lat": 22.2782377,
-  "lon": 114.1840209,
-  "timestamp": "2017-08-28T20:15:39Z",
-  "version": 7,
-  "changeset": 51520870,
-  "user": "FlyTy",
-  "uid": 6095805,
-  "tags": {
-    "addr:flats": "5B",
-    "addr:floor": "5",
-    "addr:housenumber": "70",
-    "addr:street": "Lee Garden Road",
-    "email": "david@9boutiquehotel.com",
-    "name": "9 Boutique Hotel",
-    "payment:bitcoin": "yes",
-    "payment:coins": "yes",
-    "phone": "+852 6014 8204",
-    "tourism": "hostel",
-    "website": "http://www.9boutiquehotel.com"
-  }
-},
-{
-  "type": "node",
   "id": 2560848925,
   "lat": 35.2020289,
   "lon": -87.0601859,
@@ -26140,27 +25862,6 @@
     "note": "An outcall massage service for homes and hotels in Hong Kong. Enjoy a massage at your hotel, relax and have all the stress and tension eased away.",
     "payment:bitcoin": "yes",
     "website": "https://www.hongkongmassage.com/"
-  }
-},
-{
-  "type": "node",
-  "id": 2561053233,
-  "lat": 22.2833940,
-  "lon": 114.1565079,
-  "timestamp": "2014-08-01T18:18:33Z",
-  "version": 2,
-  "changeset": 24486098,
-  "user": "hlaw",
-  "uid": 169827,
-  "tags": {
-    "addr:floor": "16",
-    "addr:housename": "SBI Centre",
-    "addr:housenumber": "54-58",
-    "addr:street": "Des Voeux Road",
-    "addr:unit": "1603",
-    "name": "PRIMERCIAL",
-    "payment:bitcoin": "yes",
-    "website": "http://www.primercial.com/"
   }
 },
 {
@@ -26638,49 +26339,6 @@
 },
 {
   "type": "node",
-  "id": 2562381977,
-  "lat": 49.2667256,
-  "lon": -123.0967646,
-  "timestamp": "2020-07-15T16:29:18Z",
-  "version": 4,
-  "changeset": 88042570,
-  "user": "QuigleyJones",
-  "uid": 297740,
-  "tags": {
-    "addr:city": "Vancouver",
-    "addr:housenumber": "350",
-    "addr:postcode": "V5T 4R8",
-    "addr:street": "East 2nd Avenue",
-    "amenity": "arts_centre",
-    "name": "Aurora Digitalis",
-    "payment:bitcoin": "yes",
-    "website": "http://www.auroradigitalis.org/"
-  }
-},
-{
-  "type": "node",
-  "id": 2562385355,
-  "lat": 49.2838008,
-  "lon": -123.0912076,
-  "timestamp": "2020-07-15T16:29:18Z",
-  "version": 4,
-  "changeset": 88042570,
-  "user": "QuigleyJones",
-  "uid": 297740,
-  "tags": {
-    "addr:city": "Vancouver",
-    "addr:housenumber": "120",
-    "addr:postcode": "V6A 3c3",
-    "addr:street": "Alexander Street",
-    "amenity": "arts_centre",
-    "name": "Hfour",
-    "payment:bitcoin": "yes",
-    "website": "https://www.hfour.ca/",
-    "wheelchair": "yes"
-  }
-},
-{
-  "type": "node",
   "id": 2562494428,
   "lat": 52.3388766,
   "lon": -0.6535630,
@@ -26746,12 +26404,12 @@
   "type": "node",
   "id": 2562586377,
   "lat": 49.2793756,
-  "lon": -123.0874481,
-  "timestamp": "2022-06-05T20:34:36Z",
-  "version": 6,
-  "changeset": 121993923,
-  "user": "b-jazz-bot",
-  "uid": 9451067,
+  "lon": -123.0874480,
+  "timestamp": "2022-08-02T01:03:29Z",
+  "version": 8,
+  "changeset": 124368609,
+  "user": "Liongrass",
+  "uid": 1836965,
   "tags": {
     "addr:city": "Vancouver",
     "addr:housenumber": "799",
@@ -26761,8 +26419,7 @@
     "opening_hours": "Mo-Fr 08:00-18:00; Sa-Su 09:00-18:00",
     "payment:bitcoin": "yes",
     "phone": "+1-604-216-0640",
-    "shop": "greengrocer",
-    "website": "https://www.thewildersnail.com/"
+    "website": "https://www.wildersnail.com/"
   }
 },
 {
@@ -26785,27 +26442,6 @@
     "payment:bitcoin": "yes",
     "phone": "+49 40 38087690",
     "website": "http://www.flexcard.de/"
-  }
-},
-{
-  "type": "node",
-  "id": 2562658799,
-  "lat": 49.6983055,
-  "lon": -123.1590450,
-  "timestamp": "2018-02-10T04:46:50Z",
-  "version": 2,
-  "changeset": 56233053,
-  "user": "Matthew Darwin",
-  "uid": 5633991,
-  "tags": {
-    "addr:city": "Squamish",
-    "addr:housenumber": "1233",
-    "addr:postcode": "V8B 0P7",
-    "addr:street": "Main Street",
-    "name": "Tracker Productions",
-    "note": "Digital media producer creating current online media to make your business or organization stand out and achieve better search engine rankings.",
-    "payment:bitcoin": "yes",
-    "website": "http://www.trackerproductions.com/"
   }
 },
 {
@@ -32544,30 +32180,6 @@
 },
 {
   "type": "node",
-  "id": 2577906499,
-  "lat": 49.2819083,
-  "lon": -123.1056595,
-  "timestamp": "2019-09-02T22:08:25Z",
-  "version": 10,
-  "changeset": 74014499,
-  "user": "Matthew Darwin",
-  "uid": 5633991,
-  "tags": {
-    "addr:city": "Vancouver",
-    "addr:housenumber": "33",
-    "addr:postcode": "V6B 1G4",
-    "addr:street": "West Hastings Street",
-    "amenity": "cafe",
-    "internet_access": "yes",
-    "name": "Lost + Found Cafe",
-    "opening_hours": "Mo-Fr 08:00-18:00; Sa,Su 09:00-17:00",
-    "payment:bitcoin": "yes",
-    "phone": "+1-604-559-7444",
-    "website": "https://www.lostandfoundcafe.com/"
-  }
-},
-{
-  "type": "node",
   "id": 2577925270,
   "lat": 40.7070276,
   "lon": 29.6944420,
@@ -36510,29 +36122,6 @@
 },
 {
   "type": "node",
-  "id": 2601356374,
-  "lat": 49.2806931,
-  "lon": -123.1225589,
-  "timestamp": "2018-03-02T02:54:49Z",
-  "version": 8,
-  "changeset": 56806110,
-  "user": "Matthew Darwin",
-  "uid": 5633991,
-  "tags": {
-    "addr:city": "Vancouver",
-    "addr:housenumber": "900",
-    "addr:place": "100",
-    "addr:street": "Howe St. Vancouver",
-    "name": "Bitbulls - (Coinkite Terminal Location)",
-    "note": "Physical Precious Metals bought and sold for BTC/LTC",
-    "payment:bitcoin": "yes",
-    "payment:coinkite": "yes",
-    "payment:litecoin": "yes",
-    "website": "https://coinkite.com/terminals/cfb7e774-0f80-4e26-a4ad-c17b59ecba76"
-  }
-},
-{
-  "type": "node",
   "id": 2601476084,
   "lat": 57.8437492,
   "lon": 27.0167972,
@@ -39561,26 +39150,6 @@
 },
 {
   "type": "node",
-  "id": 2613954287,
-  "lat": 49.2603459,
-  "lon": -123.1687380,
-  "timestamp": "2022-06-05T20:29:48Z",
-  "version": 5,
-  "changeset": 121993737,
-  "user": "b-jazz-bot",
-  "uid": 9451067,
-  "tags": {
-    "addr:city": "Vancouver",
-    "addr:housenumber": "2828",
-    "addr:postcode": "V6Z 2K8",
-    "addr:street": "West 13th Avenue",
-    "name": "Stone Chi Massage",
-    "payment:bitcoin": "yes",
-    "website": "https://www.stonechimassage.com/"
-  }
-},
-{
-  "type": "node",
   "id": 2614129171,
   "lat": 36.5863834,
   "lon": -4.5360479,
@@ -41951,27 +41520,6 @@
 },
 {
   "type": "node",
-  "id": 2622980227,
-  "lat": 49.2843340,
-  "lon": -123.1097620,
-  "timestamp": "2021-02-07T15:28:19Z",
-  "version": 3,
-  "changeset": 98853197,
-  "user": "TristanA",
-  "uid": 701345,
-  "tags": {
-    "addr:city": "Vancouver",
-    "addr:housenumber": "332",
-    "addr:postcode": "V6B 1E5",
-    "addr:street": "Water Street",
-    "name": "Quadriga Exchange",
-    "payment:bitcoin": "yes",
-    "phone": "+1-604-757-9660",
-    "website": "https://www.quadrigacx.com/"
-  }
-},
-{
-  "type": "node",
   "id": 2623049108,
   "lat": -26.8384875,
   "lon": -65.2260134,
@@ -42248,27 +41796,6 @@
 },
 {
   "type": "node",
-  "id": 2624139020,
-  "lat": 49.2793564,
-  "lon": -123.0785083,
-  "timestamp": "2018-02-09T04:59:33Z",
-  "version": 2,
-  "changeset": 56205824,
-  "user": "Matthew Darwin",
-  "uid": 5633991,
-  "tags": {
-    "addr:city": "Vancouver",
-    "addr:housenumber": "1222",
-    "addr:postcode": "V6A 1Z5",
-    "addr:street": "Frances Street",
-    "name": "Signco",
-    "payment:bitcoin": "yes",
-    "phone": "+1-604-215-7771",
-    "shop": "Signs"
-  }
-},
-{
-  "type": "node",
   "id": 2624211785,
   "lat": -37.8078856,
   "lon": 145.0279748,
@@ -42377,29 +41904,6 @@
     "payment:bitcoin": "yes",
     "phone": "+39 328 7127966",
     "website": "http://www.lidiamarti.it/"
-  }
-},
-{
-  "type": "node",
-  "id": 2624693760,
-  "lat": 22.5411206,
-  "lon": 114.1278813,
-  "timestamp": "2014-01-16T13:54:50Z",
-  "version": 1,
-  "changeset": 20034122,
-  "user": "oldenburg69",
-  "uid": 1651798,
-  "tags": {
-    "addr:city": "Shenzhen City",
-    "addr:housename": "Lushan Mansion",
-    "addr:housenumber": "66",
-    "addr:street": "Chunfeng Road",
-    "name": "KAIDA SHIPPING",
-    "office": "company",
-    "payment:bitcoin": "yes",
-    "phone": "+86 755 82344430",
-    "source": "http://usebitcoins.info/index.php/services/transportations/2181-kaida-shipping",
-    "website": "http://www.kaidashipping.com/"
   }
 },
 {
@@ -43567,25 +43071,6 @@
 },
 {
   "type": "node",
-  "id": 2629461191,
-  "lat": 49.0423939,
-  "lon": -122.2793385,
-  "timestamp": "2018-10-26T20:30:11Z",
-  "version": 5,
-  "changeset": 63913893,
-  "user": "Matthew Darwin",
-  "uid": 5633991,
-  "tags": {
-    "description": "Real Estate Developers and Construction",
-    "name": "Quantum Properties",
-    "office": "company",
-    "payment:bitcoin": "yes",
-    "phone": "+1-604-854-1201",
-    "website": "http://www.quantumproperties.ca"
-  }
-},
-{
-  "type": "node",
   "id": 2629600029,
   "lat": -36.7254934,
   "lon": 174.6957107,
@@ -44021,26 +43506,6 @@
     "name": "The Prudent Grain Farmer",
     "payment:bitcoin": "yes",
     "website": "http://www.GrainSystem.com"
-  }
-},
-{
-  "type": "node",
-  "id": 2631837423,
-  "lat": 49.2820529,
-  "lon": -123.1082222,
-  "timestamp": "2022-06-05T20:21:05Z",
-  "version": 6,
-  "changeset": 121993357,
-  "user": "b-jazz-bot",
-  "uid": 9451067,
-  "tags": {
-    "addr:city": "Vancouver",
-    "addr:postcode": "V6B 1G8",
-    "addr:street": "West Hastings Street",
-    "name": "Recollective",
-    "payment:bitcoin": "yes",
-    "phone": "+1-604-669-4940",
-    "website": "https://recollective.ca/"
   }
 },
 {
@@ -44879,12 +44344,12 @@
   "type": "node",
   "id": 2635211541,
   "lat": 49.2687296,
-  "lon": -123.1848957,
-  "timestamp": "2018-02-10T04:46:50Z",
-  "version": 2,
-  "changeset": 56233053,
-  "user": "Matthew Darwin",
-  "uid": 5633991,
+  "lon": -123.1848950,
+  "timestamp": "2022-08-02T01:39:48Z",
+  "version": 3,
+  "changeset": 124368965,
+  "user": "Liongrass",
+  "uid": 1836965,
   "tags": {
     "addr:city": "Vancouver",
     "addr:housenumber": "3669",
@@ -44894,7 +44359,7 @@
     "opening_hours": "11:00-22:00",
     "payment:bitcoin": "yes",
     "shop": "alcohol",
-    "website": "http://www.estatewineshop.com/"
+    "website": "https://okanagancellars.com/"
   }
 },
 {
@@ -49999,27 +49464,6 @@
 },
 {
   "type": "node",
-  "id": 2670038196,
-  "lat": 22.5346147,
-  "lon": 114.0437559,
-  "timestamp": "2014-03-28T22:02:15Z",
-  "version": 2,
-  "changeset": 21373918,
-  "user": "MarsmanRom",
-  "uid": 44514,
-  "tags": {
-    "addr:city": "Shenzhen",
-    "addr:housenumber": "1",
-    "addr:postcode": "518040",
-    "addr:street": "XinSha Road",
-    "landuse": "retail",
-    "name": "Getaway3DS",
-    "payment:bitcoin": "yes",
-    "website": "http://getaway3ds.fr/boutique/"
-  }
-},
-{
-  "type": "node",
   "id": 2670045338,
   "lat": 48.3097834,
   "lon": 14.2994388,
@@ -54993,28 +54437,6 @@
 },
 {
   "type": "node",
-  "id": 2712379059,
-  "lat": 49.3306336,
-  "lon": -123.0383239,
-  "timestamp": "2018-02-10T04:46:50Z",
-  "version": 3,
-  "changeset": 56233053,
-  "user": "Matthew Darwin",
-  "uid": 5633991,
-  "tags": {
-    "addr:city": "North Vancouver",
-    "addr:housenumber": "33-1286",
-    "addr:postcode": "V7J 1R3",
-    "addr:street": "Emery Place",
-    "name": "Transitions Coaching",
-    "office": "company",
-    "payment:bitcoin": "yes",
-    "phone": "+1-778-340-2131",
-    "website": "http://www.transitionscoaching.ca/"
-  }
-},
-{
-  "type": "node",
   "id": 2712399371,
   "lat": 45.4793114,
   "lon": -73.5611914,
@@ -59339,26 +58761,6 @@
     "source": "Telered",
     "website": "http://www.creedence.es",
     "wifi": "free"
-  }
-},
-{
-  "type": "node",
-  "id": 2726475936,
-  "lat": 22.2990843,
-  "lon": 114.1743823,
-  "timestamp": "2019-03-30T23:35:02Z",
-  "version": 3,
-  "changeset": 68712085,
-  "user": "b-jazz-bot",
-  "uid": 9451067,
-  "tags": {
-    "addr:city": "九龍城區 Kowloon City District",
-    "addr:housenumber": "30-32",
-    "addr:street": "金馬倫道 Cameron Road",
-    "craft": "tailor",
-    "name": "Raja Fashions",
-    "payment:bitcoin": "yes",
-    "website": "https://www.raja-fashions.com/"
   }
 },
 {
@@ -68389,29 +67791,6 @@
 },
 {
   "type": "node",
-  "id": 2807644511,
-  "lat": 22.2808997,
-  "lon": 114.1554548,
-  "timestamp": "2014-05-15T12:30:20Z",
-  "version": 3,
-  "changeset": 22351520,
-  "user": "Stemby",
-  "uid": 28559,
-  "tags": {
-    "addr:city": "Central",
-    "addr:housenumber": "30-32",
-    "addr:street": "d'Aguilar St",
-    "amenity": "restaurant",
-    "cuisine": "burger",
-    "name": "Bit Point",
-    "payment:bitcoin": "yes",
-    "payment:coins": "yes",
-    "phone": "+852 2523 7436",
-    "website": "https://www.facebook.com/bit.point.3?fref=ts"
-  }
-},
-{
-  "type": "node",
   "id": 2807776261,
   "lat": -5.3696740,
   "lon": -49.1294439,
@@ -68967,31 +68346,6 @@
     "phone": "+44 114 360 6011",
     "website": "http://aceg.co",
     "wheelchair": "yes"
-  }
-},
-{
-  "type": "node",
-  "id": 2816159101,
-  "lat": 49.2829669,
-  "lon": -123.0699966,
-  "timestamp": "2020-11-17T22:49:48Z",
-  "version": 5,
-  "changeset": 94312586,
-  "user": "keithonearth",
-  "uid": 154287,
-  "tags": {
-    "addr:city": "Vancouver",
-    "addr:housenumber": "1814",
-    "addr:street": "Pandora Street",
-    "email": "adelie@maitriwellness.ca",
-    "massage": "thai",
-    "name": "Maitri Wellness - Thai Massage",
-    "payment:bitcoin": "yes",
-    "payment:dogecoin": "yes",
-    "payment:litecoin": "yes",
-    "phone": "+1-604-229-3299",
-    "shop": "massage",
-    "website": "http://www.maitriwellness.ca"
   }
 },
 {
@@ -74637,32 +73991,6 @@
 },
 {
   "type": "node",
-  "id": 2906016059,
-  "lat": 22.3317648,
-  "lon": 114.1623175,
-  "timestamp": "2022-05-08T10:18:32Z",
-  "version": 8,
-  "changeset": 120696357,
-  "user": "Kovoschiz",
-  "uid": 6250193,
-  "tags": {
-    "addr:city": "Shum Shui Po",
-    "addr:country": "HK",
-    "addr:place": "LG, Golden Computer Arcade",
-    "addr:street": "146-152 Fuk Wa Street",
-    "amenity": "atm",
-    "atm": "yes",
-    "atm:bitcoin": "yes",
-    "name": "Bitculus Bitcoin ATM",
-    "note": "Next to escalator, LG, Golden Computer Arcade",
-    "payment:bitcoin": "yes",
-    "payment:coins": "yes",
-    "source": "Kaart Ground Survey 2017",
-    "website": "http://www.bitculus.com/"
-  }
-},
-{
-  "type": "node",
   "id": 2906016997,
   "lat": 18.2409545,
   "lon": -66.0131055,
@@ -79662,22 +78990,6 @@
 },
 {
   "type": "node",
-  "id": 2975144173,
-  "lat": 49.2636884,
-  "lon": -123.1076728,
-  "timestamp": "2021-10-03T05:40:59Z",
-  "version": 4,
-  "changeset": 112020921,
-  "user": "keithonearth",
-  "uid": 154287,
-  "tags": {
-    "name": "Terra Kendama",
-    "payment:bitcoin": "yes",
-    "website": "https://www.terrakendama.com/"
-  }
-},
-{
-  "type": "node",
   "id": 2975222262,
   "lat": 45.4730450,
   "lon": -122.7270694,
@@ -81775,24 +81087,6 @@
 },
 {
   "type": "node",
-  "id": 2998576467,
-  "lat": 49.2686965,
-  "lon": -123.1697844,
-  "timestamp": "2014-08-05T20:59:57Z",
-  "version": 1,
-  "changeset": 24564256,
-  "user": "findfreddy",
-  "uid": 1841060,
-  "tags": {
-    "addr:city": "Vancouver",
-    "addr:housenumber": "2916",
-    "addr:street": "West 4th Avenue",
-    "name": "Weeds On 4th",
-    "payment:bitcoin": "yes"
-  }
-},
-{
-  "type": "node",
   "id": 2998949288,
   "lat": 42.8454272,
   "lon": -73.8897214,
@@ -83628,26 +82922,6 @@
 },
 {
   "type": "node",
-  "id": 3036597070,
-  "lat": 49.2694468,
-  "lon": -123.1061603,
-  "timestamp": "2018-09-28T07:52:35Z",
-  "version": 3,
-  "changeset": 63000557,
-  "user": "GoogleMapMaker",
-  "uid": 3478804,
-  "tags": {
-    "addr:city": "Vancouver",
-    "addr:housenumber": "91",
-    "addr:postcode": "V5Y 1B3",
-    "addr:street": "West 2nd Avenue",
-    "amenity": "restaurant",
-    "name": "Pho Quynh Express",
-    "payment:bitcoin": "yes"
-  }
-},
-{
-  "type": "node",
   "id": 3037098320,
   "lat": 35.2277584,
   "lon": -80.8379824,
@@ -84125,28 +83399,6 @@
     "wheelchair": "limited",
     "wikidata": "Q5802027",
     "wikipedia": "es:Deltaven"
-  }
-},
-{
-  "type": "node",
-  "id": 3045305742,
-  "lat": 22.2808836,
-  "lon": 114.1554748,
-  "timestamp": "2014-08-27T09:14:56Z",
-  "version": 2,
-  "changeset": 25046896,
-  "user": "BeijingBitcoins",
-  "uid": 1819313,
-  "tags": {
-    "addr:city": "Hongkong",
-    "addr:housenumber": "Ho Lee Commercial Building 38-44, 9/F Rm E",
-    "addr:street": "德己立街 D'Aguilar Street",
-    "name": "Joel Chan Tailor",
-    "note": "Reservation Required",
-    "payment:bitcoin": "yes",
-    "phone": "+852 34822619",
-    "shop": "tailor",
-    "website": "http://joelchanhk.com/"
   }
 },
 {
@@ -90148,23 +89400,6 @@
 },
 {
   "type": "node",
-  "id": 3157007164,
-  "lat": 49.1709381,
-  "lon": -123.1366781,
-  "timestamp": "2019-03-16T06:53:52Z",
-  "version": 4,
-  "changeset": 68196856,
-  "user": "b-jazz-bot",
-  "uid": 9451067,
-  "tags": {
-    "amenity": "atm",
-    "name": "Waves Coffee House Robocoin Kiosk",
-    "payment:bitcoin": "yes",
-    "website": "https://bitnational.com/"
-  }
-},
-{
-  "type": "node",
   "id": 3157025864,
   "lat": 53.5223206,
   "lon": -113.6239633,
@@ -90363,31 +89598,6 @@
     "religion": "buddhist",
     "source": "http://lotuslantern.net/",
     "website": "http://lotuslantern.net/"
-  }
-},
-{
-  "type": "node",
-  "id": 3164954377,
-  "lat": 22.3616530,
-  "lon": 114.1318669,
-  "timestamp": "2019-03-30T23:36:02Z",
-  "version": 6,
-  "changeset": 68712100,
-  "user": "b-jazz-bot",
-  "uid": 9451067,
-  "tags": {
-    "addr:city": "Hong Kong",
-    "addr:housenumber": "Room 1203, 12/F",
-    "addr:street": "Mai Wo Industrial Building, 90-98 Kwai Cheong Road, Kwai Chung",
-    "ele": "12",
-    "name": "Cloudion Software Limited",
-    "note": "Founded in 2011 in Hong Kong, we provide Cloud System, Cloud IVRS, API / SDK Development, Social Promotion, CMS Web Design, Apps and Online Shop Service.",
-    "office": "company",
-    "payment:bitcoin": "yes",
-    "phone": "+85239745833",
-    "toilets:wheelchair": "yes",
-    "website": "https://cloudion.hk/",
-    "wheelchair": "yes"
   }
 },
 {
@@ -90971,32 +90181,6 @@
     "addr:unit": "C",
     "note": "previously Decisive Data Systems, but they seem to have moved out of this location",
     "payment:bitcoin": "yes"
-  }
-},
-{
-  "type": "node",
-  "id": 3180287361,
-  "lat": 49.6989199,
-  "lon": -123.1533203,
-  "timestamp": "2019-09-13T14:25:02Z",
-  "version": 3,
-  "changeset": 74441145,
-  "user": "Matthew Darwin",
-  "uid": 5633991,
-  "tags": {
-    "addr:city": "Squamish",
-    "addr:housenumber": "38027",
-    "addr:postcode": "V8B 0B8",
-    "addr:street": "Cleveland Avenue",
-    "amenity": "community_centre",
-    "internet_access": "yes",
-    "name": "The Hotspot Community Resource Centre",
-    "operator": "www.seatoskycommunity.org",
-    "payment:bitcoin": "yes",
-    "phone": "+1-604-815-4142",
-    "second_hand": "only",
-    "shop": "books",
-    "website": "http://www.seatoskycommunity.org"
   }
 },
 {
@@ -100137,30 +99321,6 @@
 },
 {
   "type": "node",
-  "id": 3382922999,
-  "lat": 22.2779897,
-  "lon": 114.1789158,
-  "timestamp": "2015-03-04T15:38:55Z",
-  "version": 2,
-  "changeset": 29247341,
-  "user": "LuxlyMedia",
-  "uid": 2729002,
-  "tags": {
-    "addr:city": "Hong Kong",
-    "addr:housenumber": "20B Great Smart Tower",
-    "addr:street": "230 Wan Chai Road, Wan Chai",
-    "contact:email": "Contact@LuxlyMedia.com",
-    "contact:phone": "95367522",
-    "contact:website": "www.LuxlyMedia.com",
-    "description": "Luxly Media is a Creative Digital Agency in Hong Kong. We offer services such as Web Design, App Development & Online Marketing. Exclusive offers when paying with Bitcoin!",
-    "name": "Luxly Media",
-    "office": "it",
-    "payment:bitcoin": "yes",
-    "payment:litecoin": "yes"
-  }
-},
-{
-  "type": "node",
   "id": 3384042809,
   "lat": 1.3316134,
   "lon": 103.8899536,
@@ -103557,28 +102717,6 @@
 },
 {
   "type": "node",
-  "id": 3480454780,
-  "lat": 22.2769179,
-  "lon": 114.1770417,
-  "timestamp": "2019-11-19T02:34:49Z",
-  "version": 6,
-  "changeset": 77253223,
-  "user": "Philip Wan",
-  "uid": 5442847,
-  "tags": {
-    "addr:city": "Hong Kong",
-    "addr:housenumber": "170",
-    "addr:street": "灣仔道 Wan Chai Road",
-    "amenity": "bank",
-    "currency:XBT": "yes",
-    "name": "Gatecoin",
-    "payment:bitcoin": "yes",
-    "phone": "+852 5803 2850",
-    "website": "https://gatecoin.com"
-  }
-},
-{
-  "type": "node",
   "id": 3481682605,
   "lat": 45.6707082,
   "lon": 18.9775628,
@@ -105276,25 +104414,6 @@
     "payment:bitcoin": "yes",
     "source": "https://instagram.com/bitcoingourmet",
     "takeaway": "only"
-  }
-},
-{
-  "type": "node",
-  "id": 3565049095,
-  "lat": 22.4708706,
-  "lon": 114.2176993,
-  "timestamp": "2015-06-15T14:18:26Z",
-  "version": 2,
-  "changeset": 31985178,
-  "user": "highflyer74",
-  "uid": 2545951,
-  "tags": {
-    "addr:city": "Tai Po, Hong Kong",
-    "addr:street": "Ting Kok Road",
-    "contact:phone": "+41 44 586 00 04",
-    "name": "HKBay",
-    "office": "company",
-    "payment:bitcoin": "yes"
   }
 },
 {
@@ -112689,13 +111808,13 @@
   "id": 4296128735,
   "lat": 22.2972282,
   "lon": 114.2723383,
-  "timestamp": "2016-07-11T11:09:45Z",
-  "version": 1,
-  "changeset": 40647800,
-  "user": "lordsonkit",
-  "uid": 1815251,
+  "timestamp": "2022-08-02T02:26:42Z",
+  "version": 2,
+  "changeset": 124369485,
+  "user": "Liongrass",
+  "uid": 1836965,
   "tags": {
-    "name": "DOMAS JUSKYS Violin Acadamy",
+    "name": "DOMAS JUSKYS Violin Academy",
     "payment:bitcoin": "yes",
     "phone": "56890598",
     "school": "music",
@@ -112997,30 +112116,6 @@
     "name": "Bitcoin ATM",
     "operator": "CoinSource USA",
     "website": "http://www.coinsource.net/"
-  }
-},
-{
-  "type": "node",
-  "id": 4342064591,
-  "lat": 22.3230973,
-  "lon": 114.1607569,
-  "timestamp": "2022-05-08T07:12:37Z",
-  "version": 2,
-  "changeset": 120690949,
-  "user": "b-jazz-bot",
-  "uid": 9451067,
-  "tags": {
-    "addr:city": "Tai Kok Tsui, Kowloon",
-    "addr:housenumber": "16",
-    "addr:street": "合群街 Hop Kwan Street",
-    "amenity": "restaurant",
-    "capacity": "30",
-    "cuisine": "american",
-    "name": "Crescent Moon",
-    "payment:bitcoin": "yes",
-    "takeaway": "yes",
-    "twitter": "CrescentMoonHk",
-    "website": "https://www.openrice.com/en/hongkong/r-the-crescent-moon-tai-kok-tsui-western-r499711"
   }
 },
 {
@@ -118059,27 +117154,6 @@
 },
 {
   "type": "node",
-  "id": 4948360156,
-  "lat": 22.2622426,
-  "lon": 114.1308819,
-  "timestamp": "2017-07-03T07:57:29Z",
-  "version": 1,
-  "changeset": 50001407,
-  "user": "3Faktur",
-  "uid": 6176123,
-  "tags": {
-    "email": "info@3faktur.com.hk",
-    "level": "12",
-    "name": "3Faktur HK Ltd.",
-    "office": "company",
-    "opening_hours": "Mo-Fr 09:00-18:00",
-    "payment:bitcoin": "yes",
-    "phone": "+852 8191 3641",
-    "website": "https://3faktur.com.hk/"
-  }
-},
-{
-  "type": "node",
   "id": 4951448650,
   "lat": 50.6720862,
   "lon": 5.2861258,
@@ -120370,36 +119444,6 @@
   "tags": {
     "name": "Professor Zumbi",
     "payment:bitcoin": "yes"
-  }
-},
-{
-  "type": "node",
-  "id": 5137107262,
-  "lat": 46.4975190,
-  "lon": 11.2567607,
-  "timestamp": "2018-06-03T21:39:18Z",
-  "version": 5,
-  "changeset": 59518474,
-  "user": "sorcrosc",
-  "uid": 160229,
-  "tags": {
-    "addr:housenumber": "74/D",
-    "addr:postcode": "39057",
-    "addr:street": "Via Riva di Sotto",
-    "amenity": "atm",
-    "cash_in": "yes",
-    "currency:EUR": "yes",
-    "currency:XBT": "yes",
-    "description": "Bitcoin ATM General Bytes presso Golf & Country Südtirol.",
-    "email": "support@coinwave.eu",
-    "fee": "8,2%",
-    "fixme": "exact location in new building",
-    "name": "Bitcoin ATM Golf & Country Südtirol",
-    "network": "Bitcoin",
-    "operator": "Coinwave Srl",
-    "payment:bitcoin": "no",
-    "phone": "+39 3298886608",
-    "website": "https://www.coinwave.eu"
   }
 },
 {
@@ -124049,16 +123093,14 @@
 {
   "type": "node",
   "id": 5318366324,
-  "lat": 36.9258699,
-  "lon": 14.7114555,
-  "timestamp": "2022-06-17T17:06:37Z",
-  "version": 3,
-  "changeset": 122517133,
-  "user": "Đuro Jiří",
-  "uid": 14617702,
+  "lat": 36.9258238,
+  "lon": 14.7116540,
+  "timestamp": "2022-08-02T15:49:10Z",
+  "version": 4,
+  "changeset": 124398205,
+  "user": "fayor",
+  "uid": 743479,
   "tags": {
-    "addr:housenumber": "45",
-    "addr:street": "Via Monti Iblei",
     "description": "Servizi contabili, fiscali, del lavoro, tributari e legali. Lo studio offre un insieme diversificato di soluzioni per imprenditori individuali e società, professionisti e persone fisiche.",
     "email": "info@studioguardiano.com",
     "name": "Studio Guardiano",
@@ -127988,18 +127030,14 @@
 {
   "type": "node",
   "id": 5516576021,
-  "lat": 37.6126480,
-  "lon": 15.0269550,
-  "timestamp": "2019-03-23T17:38:43Z",
-  "version": 2,
-  "changeset": 68450669,
-  "user": "b-jazz-bot",
-  "uid": 9451067,
+  "lat": 37.6126236,
+  "lon": 15.0269134,
+  "timestamp": "2022-08-02T15:49:10Z",
+  "version": 3,
+  "changeset": 124398205,
+  "user": "fayor",
+  "uid": 743479,
   "tags": {
-    "addr:city": "Nicolosi",
-    "addr:housenumber": "7",
-    "addr:postcode": "95030",
-    "addr:street": "Via Etnea",
     "amenity": "restaurant",
     "description": "Ristorante pizzeria sushi.",
     "email": "animaecozzenicolosi@yahoo.it",
@@ -128608,15 +127646,13 @@
   "id": 5602546921,
   "lat": 37.6614230,
   "lon": 14.8303510,
-  "timestamp": "2018-05-07T15:56:03Z",
-  "version": 1,
-  "changeset": 58762727,
-  "user": "quibitcoin",
-  "uid": 2201521,
+  "timestamp": "2022-08-02T15:49:10Z",
+  "version": 2,
+  "changeset": 124398205,
+  "user": "fayor",
+  "uid": 743479,
   "tags": {
-    "addr:city": "Adrano",
     "addr:housenumber": "35",
-    "addr:postcode": "95031",
     "addr:street": "Via Acireale",
     "amenity": "dentist",
     "email": "studiodentistico.inzerilli@gmail.com",
@@ -132040,15 +131076,13 @@
   "id": 5801776025,
   "lat": 37.5697074,
   "lon": 14.8973100,
-  "timestamp": "2021-02-07T07:01:21Z",
-  "version": 4,
-  "changeset": 98839900,
-  "user": "dgitto",
-  "uid": 554973,
+  "timestamp": "2022-08-02T15:49:10Z",
+  "version": 5,
+  "changeset": 124398205,
+  "user": "fayor",
+  "uid": 743479,
   "tags": {
-    "addr:city": "Paternò",
     "addr:housenumber": "13",
-    "addr:postcode": "95047",
     "addr:street": "Via Medaglie d'Oro",
     "description": "Consulenza informatica, sviluppo software e applicazioni.",
     "email": "info@teksoft.it",
@@ -141491,29 +140525,6 @@
     "payment:bitcoin": "yes",
     "phone": "+49 251 53403536",
     "website": "https://www.evado.biz/"
-  }
-},
-{
-  "type": "node",
-  "id": 6888367670,
-  "lat": 22.2860200,
-  "lon": 114.1521508,
-  "timestamp": "2019-10-17T09:04:23Z",
-  "version": 1,
-  "changeset": 75822070,
-  "user": "Bitspark",
-  "uid": 10388118,
-  "tags": {
-    "addr:city": "Hong Kong",
-    "addr:district": "Sheung Wan",
-    "addr:housenumber": "77",
-    "addr:province": "Sheung Wan",
-    "addr:street": "永樂街 Wing Lok Street",
-    "atm": "yes",
-    "name": "Bitspark Cash Point",
-    "operator": "Bitspark & Cali-Mex",
-    "payment:bitcoin": "yes",
-    "website": "https://www.bitspark.io/"
   }
 },
 {
@@ -155284,22 +154295,23 @@
   "type": "node",
   "id": 9391252547,
   "lat": 49.3280224,
-  "lon": -123.1538648,
-  "timestamp": "2022-01-08T13:14:34Z",
-  "version": 2,
-  "changeset": 115909056,
-  "user": "mueschel",
-  "uid": 616774,
+  "lon": -123.1538640,
+  "timestamp": "2022-08-02T01:32:03Z",
+  "version": 3,
+  "changeset": 124368885,
+  "user": "Liongrass",
+  "uid": 1836965,
   "tags": {
     "addr:housenumber": "1385",
     "addr:postcode": "V7T 1B6",
     "addr:street": "Marine Drive",
     "amenity": "bureau_de_change",
+    "currency:BTC": "yes",
     "currency:XBT": "yes",
     "email": "rate@mellatexchange.ca",
     "name": "Mellat Exchange",
     "phone": "+1 604 770 0447",
-    "website": "http://mellatexchange.ca"
+    "website": "https://mellatexchange.ca/"
   }
 },
 {
@@ -155696,15 +154708,13 @@
   "id": 9496693490,
   "lat": 37.5701598,
   "lon": 14.9028989,
-  "timestamp": "2022-02-10T22:22:41Z",
-  "version": 1,
-  "changeset": 117264708,
-  "user": "federico_dilo",
-  "uid": 15023115,
+  "timestamp": "2022-08-02T15:49:10Z",
+  "version": 2,
+  "changeset": 124398205,
+  "user": "fayor",
+  "uid": 743479,
   "tags": {
-    "addr:city": "Paternò",
     "addr:housenumber": "14",
-    "addr:postcode": "95047",
     "addr:street": "Via degli Studi",
     "amenity": "fast_food",
     "building": "yes",
@@ -160872,79 +159882,6 @@
 },
 {
   "type": "way",
-  "id": 62329967,
-  "timestamp": "2019-07-14T00:45:23Z",
-  "version": 8,
-  "changeset": 72221476,
-  "user": "3ngineer",
-  "uid": 5661515,
-  "bounds": {
-    "minlat": 49.1909415,
-    "minlon": -123.1147397,
-    "maxlat": 49.1917905,
-    "maxlon": -123.1141657
-  },
-  "nodes": [
-    778656981,
-    3504894697,
-    3504907494,
-    3504894596,
-    778656982,
-    3504907493,
-    3504907393,
-    778656983,
-    778656984,
-    3390460293,
-    3390460393,
-    3504894594,
-    3504906593,
-    3504906893,
-    3504906493,
-    3504894696,
-    3504906693,
-    3504906694,
-    3504894695,
-    778656981
-  ],
-  "geometry": [
-    { "lat": 49.1911248, "lon": -123.1145903 },
-    { "lat": 49.1911261, "lon": -123.1144110 },
-    { "lat": 49.1910124, "lon": -123.1144091 },
-    { "lat": 49.1909417, "lon": -123.1142329 },
-    { "lat": 49.1909415, "lon": -123.1141690 },
-    { "lat": 49.1913118, "lon": -123.1141657 },
-    { "lat": 49.1913124, "lon": -123.1143285 },
-    { "lat": 49.1917894, "lon": -123.1143242 },
-    { "lat": 49.1917905, "lon": -123.1146147 },
-    { "lat": 49.1914480, "lon": -123.1146178 },
-    { "lat": 49.1914479, "lon": -123.1145890 },
-    { "lat": 49.1913051, "lon": -123.1145903 },
-    { "lat": 49.1913052, "lon": -123.1146096 },
-    { "lat": 49.1913204, "lon": -123.1146095 },
-    { "lat": 49.1913210, "lon": -123.1147388 },
-    { "lat": 49.1912386, "lon": -123.1147397 },
-    { "lat": 49.1912380, "lon": -123.1146140 },
-    { "lat": 49.1912499, "lon": -123.1146139 },
-    { "lat": 49.1912498, "lon": -123.1145888 },
-    { "lat": 49.1911248, "lon": -123.1145903 }
-  ],
-  "tags": {
-    "addr:city": "Richmond",
-    "addr:housenumber": "3233",
-    "addr:postcode": "V6X 3K4",
-    "addr:street": "Saint Edwards Drive",
-    "building": "hotel",
-    "building:levels": "5",
-    "name": "Sandman Hotel Vancouver Airport",
-    "payment:bitcoin": "yes",
-    "phone": "+1-604-303-8888",
-    "source": "Yahoo",
-    "tourism": "hotel",
-    "website": "http://www.sandmanhotels.ca/hotels/vancouver-airport/"
-  }
-},
-{
-  "type": "way",
   "id": 64376981,
   "timestamp": "2017-07-13T20:47:54Z",
   "version": 2,
@@ -165005,46 +163942,6 @@
 },
 {
   "type": "way",
-  "id": 138646507,
-  "timestamp": "2016-05-08T00:49:11Z",
-  "version": 5,
-  "changeset": 39173449,
-  "user": "fmarier",
-  "uid": 24555,
-  "bounds": {
-    "minlat": 49.2844642,
-    "minlon": -123.1157488,
-    "maxlat": 49.2848542,
-    "maxlon": -123.1151508
-  },
-  "nodes": [
-    1520282533,
-    1520282532,
-    1520282509,
-    1520282526,
-    1520282533
-  ],
-  "geometry": [
-    { "lat": 49.2848542, "lon": -123.1154614 },
-    { "lat": 49.2846532, "lon": -123.1157488 },
-    { "lat": 49.2844642, "lon": -123.1154383 },
-    { "lat": 49.2846652, "lon": -123.1151508 },
-    { "lat": 49.2848542, "lon": -123.1154614 }
-  ],
-  "tags": {
-    "addr:city": "Vancouver",
-    "addr:housenumber": "700",
-    "addr:postcode": "V6C 1G8",
-    "addr:street": "West Pender Street",
-    "addr:unit": "709",
-    "building": "commercial",
-    "building:levels": "17",
-    "name": "Pender Place",
-    "payment:bitcoin": "yes"
-  }
-},
-{
-  "type": "way",
   "id": 139273113,
   "timestamp": "2014-11-10T01:59:19Z",
   "version": 6,
@@ -167264,46 +166161,6 @@
 },
 {
   "type": "way",
-  "id": 160289557,
-  "timestamp": "2022-01-13T01:16:50Z",
-  "version": 9,
-  "changeset": 116087549,
-  "user": "stargayte",
-  "uid": 9200764,
-  "bounds": {
-    "minlat": 49.2629952,
-    "minlon": -123.1247507,
-    "maxlat": 49.2632188,
-    "maxlon": -123.1245632
-  },
-  "nodes": [
-    1723435214,
-    1723435213,
-    1723435187,
-    1723435188,
-    1723435214
-  ],
-  "geometry": [
-    { "lat": 49.2632188, "lon": -123.1247422 },
-    { "lat": 49.2632159, "lon": -123.1245632 },
-    { "lat": 49.2629952, "lon": -123.1245717 },
-    { "lat": 49.2629981, "lon": -123.1247507 },
-    { "lat": 49.2632188, "lon": -123.1247422 }
-  ],
-  "tags": {
-    "addr:city": "Vancouver",
-    "addr:housenumber": "916",
-    "addr:street": "West Broadway",
-    "building": "construction",
-    "email": "info@canadaionizers.ca",
-    "name": "Canada Ionizers",
-    "payment:bitcoin": "yes",
-    "phone": "+1-604-700-8708",
-    "website": "https://www.canadaionizers.ca/"
-  }
-},
-{
-  "type": "way",
   "id": 161011043,
   "timestamp": "2014-02-22T21:39:00Z",
   "version": 4,
@@ -168528,45 +167385,6 @@
     "operator": "Black Frog ATM",
     "payment:bitcoin": "yes",
     "source": "USGS Ortho"
-  }
-},
-{
-  "type": "way",
-  "id": 177049051,
-  "timestamp": "2018-02-12T04:15:51Z",
-  "version": 5,
-  "changeset": 56280902,
-  "user": "Matthew Darwin",
-  "uid": 5633991,
-  "bounds": {
-    "minlat": 50.1241790,
-    "minlon": -122.9633958,
-    "maxlat": 50.1243786,
-    "maxlon": -122.9630934
-  },
-  "nodes": [
-    1875137543,
-    1875137527,
-    1875137556,
-    1875137569,
-    1875137543
-  ],
-  "geometry": [
-    { "lat": 50.1242534, "lon": -122.9630934 },
-    { "lat": 50.1241790, "lon": -122.9632593 },
-    { "lat": 50.1243042, "lon": -122.9633958 },
-    { "lat": 50.1243786, "lon": -122.9632300 },
-    { "lat": 50.1242534, "lon": -122.9630934 }
-  ],
-  "tags": {
-    "addr:city": "Whistler",
-    "addr:housenumber": "6405",
-    "addr:postcode": "V0N 1B6",
-    "addr:street": "St. Andrews Way",
-    "building": "house",
-    "name": "Justine Brooks Jewelry Design",
-    "payment:bitcoin": "yes",
-    "source": "Bing"
   }
 },
 {
@@ -173940,80 +172758,6 @@
 },
 {
   "type": "way",
-  "id": 238647499,
-  "timestamp": "2021-01-07T03:31:27Z",
-  "version": 7,
-  "changeset": 97079324,
-  "user": "Devicelimit",
-  "uid": 3831275,
-  "bounds": {
-    "minlat": 49.2832936,
-    "minlon": -123.1253674,
-    "maxlat": 49.2839789,
-    "maxlon": -123.1244766
-  },
-  "nodes": [
-    2464516895,
-    2464516896,
-    2464516897,
-    2464516898,
-    2464516899,
-    2464516900,
-    2464516901,
-    2464516902,
-    2464516903,
-    2464516904,
-    2464516905,
-    2464516906,
-    2464516907,
-    2464516908,
-    2464516910,
-    2464516911,
-    2464516912,
-    2464516913,
-    2464516914,
-    2464516915,
-    2464516916,
-    2464516895
-  ],
-  "geometry": [
-    { "lat": 49.2839789, "lon": -123.1251129 },
-    { "lat": 49.2839390, "lon": -123.1250509 },
-    { "lat": 49.2838277, "lon": -123.1250499 },
-    { "lat": 49.2838018, "lon": -123.1250919 },
-    { "lat": 49.2837236, "lon": -123.1249788 },
-    { "lat": 49.2837143, "lon": -123.1247471 },
-    { "lat": 49.2835460, "lon": -123.1244766 },
-    { "lat": 49.2835028, "lon": -123.1245397 },
-    { "lat": 49.2834716, "lon": -123.1245367 },
-    { "lat": 49.2834398, "lon": -123.1244866 },
-    { "lat": 49.2832936, "lon": -123.1247044 },
-    { "lat": 49.2833284, "lon": -123.1247592 },
-    { "lat": 49.2834458, "lon": -123.1247572 },
-    { "lat": 49.2834810, "lon": -123.1247065 },
-    { "lat": 49.2835724, "lon": -123.1248538 },
-    { "lat": 49.2835558, "lon": -123.1248782 },
-    { "lat": 49.2835538, "lon": -123.1250926 },
-    { "lat": 49.2837289, "lon": -123.1253674 },
-    { "lat": 49.2837753, "lon": -123.1252979 },
-    { "lat": 49.2838011, "lon": -123.1253000 },
-    { "lat": 49.2838277, "lon": -123.1253414 },
-    { "lat": 49.2839789, "lon": -123.1251129 }
-  ],
-  "tags": {
-    "addr:city": "Vancouver",
-    "addr:housenumber": "1045",
-    "addr:postcode": "V6E 1B2",
-    "addr:province": "BC",
-    "addr:street": "Haro Street",
-    "building": "apartments",
-    "building:levels": "7",
-    "name": "City View",
-    "payment:bitcoin": "yes"
-  }
-},
-{
-  "type": "way",
   "id": 239292673,
   "timestamp": "2021-07-14T12:37:49Z",
   "version": 3,
@@ -178954,146 +177698,6 @@
 },
 {
   "type": "way",
-  "id": 269459612,
-  "timestamp": "2016-03-20T19:22:35Z",
-  "version": 8,
-  "changeset": 37962253,
-  "user": "lokejul",
-  "uid": 2034065,
-  "bounds": {
-    "minlat": 49.0521922,
-    "minlon": -122.3173184,
-    "maxlat": 49.0529401,
-    "maxlon": -122.3163376
-  },
-  "nodes": [
-    2980367969,
-    4070302689,
-    4070302589,
-    4070302192,
-    2980367972,
-    4070302489,
-    4070302390,
-    4070243893,
-    2980367973,
-    4070243892,
-    2980367974,
-    3362882194,
-    2980367975,
-    3362882193,
-    4070243894,
-    4070302690,
-    4070302592,
-    4070243895,
-    4070302490,
-    4070302691,
-    4070302193,
-    4070302491,
-    4070302194,
-    4070303089,
-    4070302492,
-    4070302593,
-    4070302594,
-    4070302595,
-    4070302596,
-    4070302692,
-    4070302693,
-    4070302195,
-    4070302597,
-    4070302694,
-    4070302196,
-    2746734559,
-    2980367967,
-    4070302493,
-    4070302391,
-    4070302197,
-    4070302392,
-    4070302198,
-    4070302695,
-    4070302696,
-    4070243896,
-    4070302598,
-    4070302599,
-    4070302697,
-    4070302199,
-    4070302393,
-    4070303090,
-    4070302591,
-    4070302590,
-    2980367969
-  ],
-  "geometry": [
-    { "lat": 49.0523965, "lon": -122.3170347 },
-    { "lat": 49.0523941, "lon": -122.3169520 },
-    { "lat": 49.0524016, "lon": -122.3169515 },
-    { "lat": 49.0523952, "lon": -122.3167352 },
-    { "lat": 49.0523855, "lon": -122.3167359 },
-    { "lat": 49.0523809, "lon": -122.3165847 },
-    { "lat": 49.0523878, "lon": -122.3165842 },
-    { "lat": 49.0523801, "lon": -122.3163376 },
-    { "lat": 49.0522492, "lon": -122.3163471 },
-    { "lat": 49.0522502, "lon": -122.3163790 },
-    { "lat": 49.0521922, "lon": -122.3163833 },
-    { "lat": 49.0522198, "lon": -122.3172555 },
-    { "lat": 49.0522452, "lon": -122.3172536 },
-    { "lat": 49.0522472, "lon": -122.3173184 },
-    { "lat": 49.0524169, "lon": -122.3173060 },
-    { "lat": 49.0524165, "lon": -122.3172912 },
-    { "lat": 49.0524890, "lon": -122.3172860 },
-    { "lat": 49.0524895, "lon": -122.3173018 },
-    { "lat": 49.0525387, "lon": -122.3172983 },
-    { "lat": 49.0525382, "lon": -122.3172813 },
-    { "lat": 49.0525820, "lon": -122.3172782 },
-    { "lat": 49.0525824, "lon": -122.3172926 },
-    { "lat": 49.0526625, "lon": -122.3172871 },
-    { "lat": 49.0526621, "lon": -122.3172728 },
-    { "lat": 49.0527076, "lon": -122.3172697 },
-    { "lat": 49.0527080, "lon": -122.3172858 },
-    { "lat": 49.0527853, "lon": -122.3172807 },
-    { "lat": 49.0527849, "lon": -122.3172667 },
-    { "lat": 49.0527989, "lon": -122.3172658 },
-    { "lat": 49.0527993, "lon": -122.3172788 },
-    { "lat": 49.0528479, "lon": -122.3172758 },
-    { "lat": 49.0528475, "lon": -122.3172605 },
-    { "lat": 49.0528878, "lon": -122.3172580 },
-    { "lat": 49.0528882, "lon": -122.3172725 },
-    { "lat": 49.0529401, "lon": -122.3172693 },
-    { "lat": 49.0529399, "lon": -122.3172533 },
-    { "lat": 49.0529337, "lon": -122.3169939 },
-    { "lat": 49.0528510, "lon": -122.3169984 },
-    { "lat": 49.0528508, "lon": -122.3169877 },
-    { "lat": 49.0527992, "lon": -122.3169904 },
-    { "lat": 49.0527996, "lon": -122.3170087 },
-    { "lat": 49.0527563, "lon": -122.3170110 },
-    { "lat": 49.0527559, "lon": -122.3169958 },
-    { "lat": 49.0526765, "lon": -122.3169998 },
-    { "lat": 49.0526768, "lon": -122.3170134 },
-    { "lat": 49.0526361, "lon": -122.3170154 },
-    { "lat": 49.0526358, "lon": -122.3170039 },
-    { "lat": 49.0525553, "lon": -122.3170078 },
-    { "lat": 49.0525556, "lon": -122.3170212 },
-    { "lat": 49.0525139, "lon": -122.3170232 },
-    { "lat": 49.0525137, "lon": -122.3170120 },
-    { "lat": 49.0524624, "lon": -122.3170144 },
-    { "lat": 49.0524627, "lon": -122.3170317 },
-    { "lat": 49.0523965, "lon": -122.3170347 }
-  ],
-  "tags": {
-    "addr:housenumber": "32720",
-    "addr:postcode": "V2T 0B8",
-    "addr:street": "Simon Avenue",
-    "building": "hotel",
-    "building:levels": "4",
-    "layer": "1",
-    "name": "Sandman Hotel & Suites Abbotsford",
-    "payment:bitcoin": "yes",
-    "phone": "+1-604-556-7263",
-    "tourism": "hotel",
-    "website": "http://www.sandmanhotels.ca/hotels/abbotsford/"
-  }
-},
-{
-  "type": "way",
   "id": 269542717,
   "timestamp": "2019-02-18T03:24:25Z",
   "version": 3,
@@ -182469,47 +181073,6 @@
 },
 {
   "type": "way",
-  "id": 313473625,
-  "timestamp": "2014-11-18T20:58:12Z",
-  "version": 1,
-  "changeset": 26873807,
-  "user": "Dcp1",
-  "uid": 1889630,
-  "bounds": {
-    "minlat": 49.2684351,
-    "minlon": -122.9963862,
-    "maxlat": 49.2685515,
-    "maxlon": -122.9960978
-  },
-  "nodes": [
-    3194560161,
-    3194560162,
-    3194560163,
-    3194560164,
-    3194560165,
-    3194560161
-  ],
-  "geometry": [
-    { "lat": 49.2685497, "lon": -122.9963607 },
-    { "lat": 49.2685515, "lon": -122.9960978 },
-    { "lat": 49.2684421, "lon": -122.9961153 },
-    { "lat": 49.2684351, "lon": -122.9963567 },
-    { "lat": 49.2684552, "lon": -122.9963862 },
-    { "lat": 49.2685497, "lon": -122.9963607 }
-  ],
-  "tags": {
-    "addr:city": "Burnaby",
-    "addr:housenumber": "4717",
-    "addr:postcode": "V5C 3V4",
-    "addr:street": "Brentlawn Drive",
-    "building": "house",
-    "name": "Decals and Emblems",
-    "payment:bitcoin": "yes",
-    "website": "http://www.decalsandemblems.ca/"
-  }
-},
-{
-  "type": "way",
   "id": 314258489,
   "timestamp": "2018-12-14T11:31:32Z",
   "version": 3,
@@ -183735,113 +182298,6 @@
     "payment:bitcoin": "yes",
     "payment:coinbeyond": "yes",
     "shop": "yes"
-  }
-},
-{
-  "type": "way",
-  "id": 337303965,
-  "timestamp": "2020-09-24T22:58:28Z",
-  "version": 7,
-  "changeset": 91470435,
-  "user": "Rps333",
-  "uid": 596047,
-  "bounds": {
-    "minlat": 49.7253931,
-    "minlon": -123.1503267,
-    "maxlat": 49.7256450,
-    "maxlon": -123.1489815
-  },
-  "nodes": [
-    3444145965,
-    6291897436,
-    6291897435,
-    3444145964,
-    3444145959,
-    6291897434,
-    6291897433,
-    6291897432,
-    6291897431,
-    3444145954,
-    3444145963,
-    3444145962,
-    3444145958,
-    3444145956,
-    3444145961,
-    3444145960,
-    3444145969,
-    6291897430,
-    6291897429,
-    6291897428,
-    6291897427,
-    6291897426,
-    6291897425,
-    6291897424,
-    6291897423,
-    6291897422,
-    6291897421,
-    3444145972,
-    6291897441,
-    6291897440,
-    6291897439,
-    6291897438,
-    6291897437,
-    3444145952,
-    3444145951,
-    3444145965
-  ],
-  "geometry": [
-    { "lat": 49.7254571, "lon": -123.1491177 },
-    { "lat": 49.7254570, "lon": -123.1491960 },
-    { "lat": 49.7254289, "lon": -123.1491959 },
-    { "lat": 49.7254286, "lon": -123.1493736 },
-    { "lat": 49.7254077, "lon": -123.1493735 },
-    { "lat": 49.7254075, "lon": -123.1494837 },
-    { "lat": 49.7253934, "lon": -123.1494836 },
-    { "lat": 49.7253931, "lon": -123.1496634 },
-    { "lat": 49.7254072, "lon": -123.1496634 },
-    { "lat": 49.7254070, "lon": -123.1497760 },
-    { "lat": 49.7254235, "lon": -123.1497760 },
-    { "lat": 49.7254232, "lon": -123.1499134 },
-    { "lat": 49.7254068, "lon": -123.1499133 },
-    { "lat": 49.7254065, "lon": -123.1500960 },
-    { "lat": 49.7254229, "lon": -123.1500961 },
-    { "lat": 49.7254225, "lon": -123.1503259 },
-    { "lat": 49.7256123, "lon": -123.1503267 },
-    { "lat": 49.7256127, "lon": -123.1500968 },
-    { "lat": 49.7256283, "lon": -123.1500969 },
-    { "lat": 49.7256286, "lon": -123.1499142 },
-    { "lat": 49.7256130, "lon": -123.1499142 },
-    { "lat": 49.7256134, "lon": -123.1496695 },
-    { "lat": 49.7256290, "lon": -123.1496696 },
-    { "lat": 49.7256293, "lon": -123.1494845 },
-    { "lat": 49.7256179, "lon": -123.1494845 },
-    { "lat": 49.7256184, "lon": -123.1492024 },
-    { "lat": 49.7256448, "lon": -123.1492025 },
-    { "lat": 49.7256450, "lon": -123.1490619 },
-    { "lat": 49.7256029, "lon": -123.1490618 },
-    { "lat": 49.7256029, "lon": -123.1490510 },
-    { "lat": 49.7255669, "lon": -123.1489903 },
-    { "lat": 49.7254846, "lon": -123.1489900 },
-    { "lat": 49.7254846, "lon": -123.1489818 },
-    { "lat": 49.7253943, "lon": -123.1489815 },
-    { "lat": 49.7253941, "lon": -123.1491175 },
-    { "lat": 49.7254571, "lon": -123.1491177 }
-  ],
-  "tags": {
-    "addr:city": "Squamish",
-    "addr:housenumber": "39400",
-    "addr:postcode": "V8B 0R5",
-    "addr:street": "Discovery Way",
-    "brand": "Sandman",
-    "building": "hotel",
-    "internet_access": "wlan",
-    "name": "Sandman Hotel & Suites Squamish",
-    "payment:bitcoin": "yes",
-    "phone": "+1-604-848-6000",
-    "tourism": "hotel",
-    "website": "http://www.sandmanhotels.ca/hotels/squamish/",
-    "wikidata": "Q7416419",
-    "wikipedia": "en:Sandman Hotels"
   }
 },
 {
@@ -210233,90 +208689,6 @@
     "place": "allotments",
     "type": "multipolygon",
     "website": "http://www.dacha-v-malinovke.ru/"
-  }
-},
-{
-  "type": "relation",
-  "id": 5404216,
-  "timestamp": "2021-02-18T09:55:57Z",
-  "version": 5,
-  "changeset": 99512066,
-  "user": "tyr_asd",
-  "uid": 115612,
-  "bounds": {
-    "minlat": 46.4966809,
-    "minlon": 11.2416433,
-    "maxlat": 46.5031608,
-    "maxlon": 11.2584557
-  },
-  "members": [
-    {
-      "type": "way",
-      "ref": 295656331,
-      "role": "outer",
-      "geometry": [
-         { "lat": 46.5014684, "lon": 11.2526083 },
-         { "lat": 46.5008413, "lon": 11.2531864 },
-         { "lat": 46.4995733, "lon": 11.2502209 },
-         { "lat": 46.4984737, "lon": 11.2514835 },
-         { "lat": 46.4984144, "lon": 11.2516270 },
-         { "lat": 46.4983272, "lon": 11.2515194 },
-         { "lat": 46.4981395, "lon": 11.2496207 },
-         { "lat": 46.4980292, "lon": 11.2484131 },
-         { "lat": 46.4983766, "lon": 11.2463398 },
-         { "lat": 46.4996901, "lon": 11.2434798 },
-         { "lat": 46.5010662, "lon": 11.2416433 },
-         { "lat": 46.5028978, "lon": 11.2461387 },
-         { "lat": 46.5029402, "lon": 11.2462865 },
-         { "lat": 46.5031608, "lon": 11.2470552 },
-         { "lat": 46.5025486, "lon": 11.2477925 },
-         { "lat": 46.5022898, "lon": 11.2470980 },
-         { "lat": 46.5006775, "lon": 11.2489548 },
-         { "lat": 46.5012849, "lon": 11.2503980 },
-         { "lat": 46.5018991, "lon": 11.2518314 },
-         { "lat": 46.5018841, "lon": 11.2518639 },
-         { "lat": 46.5018655, "lon": 11.2518869 },
-         { "lat": 46.5019805, "lon": 11.2521528 },
-         { "lat": 46.5014684, "lon": 11.2526083 }
-      ]
-    },
-    {
-      "type": "way",
-      "ref": 295655487,
-      "role": "outer",
-      "geometry": [
-         { "lat": 46.4966809, "lon": 11.2569143 },
-         { "lat": 46.4969411, "lon": 11.2568180 },
-         { "lat": 46.4986258, "lon": 11.2553162 },
-         { "lat": 46.4987305, "lon": 11.2555213 },
-         { "lat": 46.4987275, "lon": 11.2555964 },
-         { "lat": 46.4985995, "lon": 11.2558798 },
-         { "lat": 46.4985485, "lon": 11.2560590 },
-         { "lat": 46.4985248, "lon": 11.2562676 },
-         { "lat": 46.4985187, "lon": 11.2565811 },
-         { "lat": 46.4985223, "lon": 11.2571418 },
-         { "lat": 46.4985110, "lon": 11.2573159 },
-         { "lat": 46.4984961, "lon": 11.2574824 },
-         { "lat": 46.4985492, "lon": 11.2577623 },
-         { "lat": 46.4982409, "lon": 11.2578964 },
-         { "lat": 46.4982796, "lon": 11.2582049 },
-         { "lat": 46.4976017, "lon": 11.2584557 },
-         { "lat": 46.4966809, "lon": 11.2569143 }
-      ]
-    }
-  ],
-  "tags": {
-    "alt_name": "The Blue Monster",
-    "currency:XBT": "yes",
-    "leisure": "golf_course",
-    "name": "Golf Club Eppan",
-    "operator": "inbitcoin.it",
-    "payment:bitcoin": "yes",
-    "payment:bitcoin:operator": "inbitcoin.it",
-    "sport": "golf",
-    "start_date": "2015-07",
-    "type": "multipolygon",
-    "website": "https://www.golfandcountry.it/the-blue-monster-golfclub-eppan/"
   }
 },
 {

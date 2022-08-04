@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-08-03T00:11:03Z",
+    "timestamp_osm_base": "2022-08-04T00:09:55Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -3719,29 +3719,6 @@
 },
 {
   "type": "node",
-  "id": 1014215768,
-  "lat": 49.8824414,
-  "lon": -119.4403020,
-  "timestamp": "2021-06-10T04:42:12Z",
-  "version": 8,
-  "changeset": 106126166,
-  "user": "frederkw1",
-  "uid": 13336323,
-  "tags": {
-    "addr:housenumber": "2130",
-    "addr:postcode": "V1Y 6G8",
-    "addr:street": "Harvey Avenue",
-    "email": "reservations@sandman.ca",
-    "internet_access": "wlan",
-    "name": "Sandman Hotel & Suites Kelowna",
-    "payment:bitcoin": "yes",
-    "phone": "+1-250-860-6409",
-    "tourism": "hotel",
-    "website": "http://www.sandmanhotels.ca/hotels/kelowna/"
-  }
-},
-{
-  "type": "node",
   "id": 1033910278,
   "lat": 28.1000502,
   "lon": -82.3995584,
@@ -4365,30 +4342,6 @@
     "wheelchair": "limited",
     "wikidata": "Q825232",
     "wikipedia": "de:Computerspielemuseum Berlin"
-  }
-},
-{
-  "type": "node",
-  "id": 1294055764,
-  "lat": 49.2963195,
-  "lon": -117.6556034,
-  "timestamp": "2021-10-31T15:57:23Z",
-  "version": 8,
-  "changeset": 113199139,
-  "user": "frederkw1",
-  "uid": 13336323,
-  "tags": {
-    "addr:city": "Castlegar",
-    "addr:housenumber": "1944",
-    "addr:postcode": "V1N 2W7",
-    "addr:street": "Columbia Avenue",
-    "email": "reservations@hotelname.com",
-    "internet_access": "wlan",
-    "name": "Sandman Hotel Castlegar",
-    "payment:bitcoin": "yes",
-    "phone": "+1-250-365-8444",
-    "tourism": "hotel",
-    "website": "https://www.sandmanhotels.com/castlegar"
   }
 },
 {
@@ -11597,27 +11550,6 @@
 },
 {
   "type": "node",
-  "id": 2410445957,
-  "lat": 49.4253236,
-  "lon": -123.6502561,
-  "timestamp": "2018-06-20T15:09:55Z",
-  "version": 4,
-  "changeset": 60014379,
-  "user": "Matthew Darwin",
-  "uid": 5633991,
-  "tags": {
-    "addr:city": "Roberts Creek",
-    "addr:housenumber": "1183",
-    "addr:postcode": "V0N 2W2",
-    "addr:street": "Roberts Creek Road",
-    "name": "Plasticsmith Inc.",
-    "payment:bitcoin": "yes",
-    "phone": "+1-604-885-4474",
-    "website": "http://plasticsmith.ca"
-  }
-},
-{
-  "type": "node",
   "id": 2410445958,
   "lat": 49.4214007,
   "lon": -123.6431875,
@@ -11641,29 +11573,6 @@
 },
 {
   "type": "node",
-  "id": 2410452096,
-  "lat": 49.4354428,
-  "lon": -123.6450166,
-  "timestamp": "2019-10-28T15:41:35Z",
-  "version": 6,
-  "changeset": 76305766,
-  "user": "Matthew Darwin",
-  "uid": 5633991,
-  "tags": {
-    "addr:city": "Roberts Creek",
-    "addr:housenumber": "3172",
-    "addr:postcode": "V0N 2W1",
-    "addr:street": "Hansen Road",
-    "building": "retail",
-    "email": "vitalsigns@sunshinecoast.ca",
-    "name": "Vital Signs and Graphics",
-    "payment:bitcoin": "yes",
-    "phone": "+1-604-885-4474",
-    "website": "http://vitalsignsandgraphics.ca/"
-  }
-},
-{
-  "type": "node",
   "id": 2410528130,
   "lat": 41.6424458,
   "lon": 2.3656065,
@@ -11680,60 +11589,6 @@
     "payment:bitcoin": "yes",
     "phone": "+34 635403104",
     "website": "https://calbasi.net/"
-  }
-},
-{
-  "type": "node",
-  "id": 2411018297,
-  "lat": 49.2828472,
-  "lon": -123.0675820,
-  "timestamp": "2021-12-10T14:53:17Z",
-  "version": 13,
-  "changeset": 114788311,
-  "user": "QuigleyJones",
-  "uid": 297740,
-  "tags": {
-    "addr:city": "Vancouver",
-    "addr:housenumber": "1820",
-    "addr:province": "BC",
-    "addr:street": "Pandora Street",
-    "amenity": "recycling",
-    "email": "info@freegeekvancouver.org",
-    "level": "3",
-    "name": "Free Geek Vancouver",
-    "opening_hours": "Tu-Sa 11:00-18:00",
-    "payment:bitcoin": "yes",
-    "payment:cash": "yes",
-    "payment:credit_cards": "yes",
-    "payment:debit_cards": "yes",
-    "phone": "+1-604-879-4335",
-    "phone:mnemonic": "+1-604-879-GEEK",
-    "recycling:electronics": "yes",
-    "recycling_type": "centre",
-    "website": "https://freegeekvancouver.org/",
-    "wheelchair": "no"
-  }
-},
-{
-  "type": "node",
-  "id": 2411048114,
-  "lat": 49.4764425,
-  "lon": -123.7560568,
-  "timestamp": "2019-10-28T15:41:35Z",
-  "version": 4,
-  "changeset": 76305766,
-  "user": "Matthew Darwin",
-  "uid": 5633991,
-  "tags": {
-    "addr:city": "Sechelt",
-    "addr:housenumber": "5631",
-    "addr:street": "Inlet Avenue",
-    "email": "sechelt@rapidedge.ca",
-    "name": "Rapid Edge Technologies",
-    "payment:bitcoin": "yes",
-    "phone": "+1-604-885-9893",
-    "shop": "computer",
-    "website": "http://rapidedge.ca/"
   }
 },
 {
@@ -11783,27 +11638,6 @@
     "payment:bitcoin": "yes",
     "phone": "+1 509 3822520",
     "website": "http://manilabaycafe.com/"
-  }
-},
-{
-  "type": "node",
-  "id": 2416323292,
-  "lat": 49.4462895,
-  "lon": -123.6405655,
-  "timestamp": "2019-10-28T15:41:35Z",
-  "version": 5,
-  "changeset": 76305766,
-  "user": "Matthew Darwin",
-  "uid": 5633991,
-  "tags": {
-    "addr:city": "Roberts Creek",
-    "addr:housenumber": "1807",
-    "addr:street": "Lockyer Road",
-    "carpenter": "joiner",
-    "craft": "carpenter",
-    "name": "Jaybird Home Improvements",
-    "payment:bitcoin": "yes",
-    "phone": "+1-604-741-3451"
   }
 },
 {
@@ -17809,26 +17643,6 @@
     "name": "Ben Johansen Art",
     "payment:bitcoin": "yes",
     "website": "http://benjohansenart.tumblr.com/"
-  }
-},
-{
-  "type": "node",
-  "id": 2528526363,
-  "lat": 49.3390837,
-  "lon": -124.3522168,
-  "timestamp": "2014-04-28T05:38:38Z",
-  "version": 2,
-  "changeset": 21993341,
-  "user": "alester",
-  "uid": 307202,
-  "tags": {
-    "addr:city": "Parksville",
-    "addr:housenumber": "886",
-    "addr:street": "Aberdeen Drive",
-    "name": "Coastal Cake Company",
-    "payment:bitcoin": "yes",
-    "shop": "bakery",
-    "website": "http://www.coastalcakecompany.com/"
   }
 },
 {
@@ -28613,25 +28427,6 @@
     "payment:litecoin": "yes",
     "website": "http://www.costaricavip.com",
     "wifi": "yes"
-  }
-},
-{
-  "type": "node",
-  "id": 2567324855,
-  "lat": 49.8448752,
-  "lon": -124.5210743,
-  "timestamp": "2019-12-04T21:17:51Z",
-  "version": 7,
-  "changeset": 77960690,
-  "user": "Rps333",
-  "uid": 596047,
-  "tags": {
-    "amenity": "clinic",
-    "healthcare": "clinic",
-    "healthcare:speciality": "massage_therapy",
-    "name": "Koastal Therapy",
-    "payment:bitcoin": "yes",
-    "website": "www.koastaltherapy.com"
   }
 },
 {
@@ -44121,29 +43916,6 @@
     "amenity": "restaurant",
     "name": "O'Caire",
     "payment:bitcoin": "yes"
-  }
-},
-{
-  "type": "node",
-  "id": 2634307360,
-  "lat": 49.2255038,
-  "lon": -123.0006756,
-  "timestamp": "2018-02-02T04:59:54Z",
-  "version": 18,
-  "changeset": 55985035,
-  "user": "Matthew Darwin",
-  "uid": 5633991,
-  "tags": {
-    "addr:city": "Burnaby",
-    "addr:housenumber": "1001-4710",
-    "addr:street": "Kingsway",
-    "addr:unit": "1001",
-    "name": "ADITmax",
-    "office": "company",
-    "opening_hours": "08:00-20:00",
-    "payment:bitcoin": "yes",
-    "phone": "+1-888-959-9997",
-    "website": "http://www.aditmax.com"
   }
 },
 {
@@ -65032,28 +64804,6 @@
 },
 {
   "type": "node",
-  "id": 2774653425,
-  "lat": 49.1049073,
-  "lon": -122.7125434,
-  "timestamp": "2018-10-26T20:30:13Z",
-  "version": 2,
-  "changeset": 63913893,
-  "user": "Matthew Darwin",
-  "uid": 5633991,
-  "tags": {
-    "addr:city": "Surrey",
-    "addr:housenumber": "5636",
-    "addr:postcode": "V3S 4M9",
-    "addr:street": "184 Street",
-    "name": "Cathedra Solutions",
-    "office": "company",
-    "payment:bitcoin": "yes",
-    "phone": "+1-778-785-6704",
-    "website": "http://www.cathedrasolutions.ca/"
-  }
-},
-{
-  "type": "node",
   "id": 2774658102,
   "lat": 34.0451389,
   "lon": -118.2565860,
@@ -74067,28 +73817,6 @@
 },
 {
   "type": "node",
-  "id": 2908486258,
-  "lat": 40.9452200,
-  "lon": -73.0681093,
-  "timestamp": "2020-05-06T22:53:29Z",
-  "version": 6,
-  "changeset": 84788453,
-  "user": "TravGW",
-  "uid": 8567408,
-  "tags": {
-    "addr:city": "Port Jefferson",
-    "addr:housenumber": "216",
-    "addr:postcode": "11777",
-    "addr:street": "Main Street",
-    "name": "Lainie's Way",
-    "payment:bitcoin": "yes",
-    "phone": "+1 631-474-5558",
-    "shop": "toys",
-    "website": "https://www.facebook.com/lainiesway http://www.lainiesway.com/toysandgames/"
-  }
-},
-{
-  "type": "node",
   "id": 2909098949,
   "lat": -33.9321094,
   "lon": 18.8588189,
@@ -78344,30 +78072,6 @@
     "phone": "+1-250-747-3511",
     "tourism": "hotel",
     "website": "https://www.sandmanhotels.com/quesnel"
-  }
-},
-{
-  "type": "node",
-  "id": 2967173884,
-  "lat": 49.1950162,
-  "lon": -122.8015925,
-  "timestamp": "2018-10-26T20:30:14Z",
-  "version": 5,
-  "changeset": 63913893,
-  "user": "Matthew Darwin",
-  "uid": 5633991,
-  "tags": {
-    "addr:city": "Surrey",
-    "addr:housenumber": "10608",
-    "addr:postcode": "V3R 1J8",
-    "addr:street": "151A Street",
-    "name": "Sandman Suites Surrey-Guildford",
-    "payment:bitcoin": "yes",
-    "phone": "+1-604-582-7263",
-    "toilets:wheelchair": "yes",
-    "tourism": "hotel",
-    "website": "http://www.sandmanhotels.ca/hotels/surrey-guildford/",
-    "wheelchair": "yes"
   }
 },
 {
@@ -111144,33 +110848,6 @@
 },
 {
   "type": "node",
-  "id": 4196554715,
-  "lat": 49.1662634,
-  "lon": -123.9403233,
-  "timestamp": "2020-03-04T03:19:37Z",
-  "version": 6,
-  "changeset": 81752271,
-  "user": "TravGW",
-  "uid": 8567408,
-  "tags": {
-    "addr:city": "Nanaimo",
-    "addr:housenumber": "256",
-    "addr:postcode": "V9R 5B3",
-    "addr:street": "Wallace Street",
-    "name": "The Green Store: Discount Organic",
-    "opening_hours": "Mo-Sa 09:30-17:30, Su 11:00-17:00",
-    "operator": "Chad Henderson",
-    "payment:bitcoin": "yes",
-    "payment:credit_cards": "yes",
-    "payment:debit_cards": "yes",
-    "phone": "+1-250-754-2554",
-    "shop": "supermarket",
-    "website": "http://discountorganic.ca",
-    "wheelchair": "yes"
-  }
-},
-{
-  "type": "node",
   "id": 4207915392,
   "lat": 10.5114737,
   "lon": -66.9386752,
@@ -114604,6 +114281,40 @@
     "phone": "+493040741697",
     "shop": "clothes",
     "website": "https://psy7.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 4766288526,
+  "lat": 44.1983594,
+  "lon": 12.0329415,
+  "timestamp": "2022-08-03T10:17:33Z",
+  "version": 5,
+  "changeset": 124428965,
+  "user": "unmilione",
+  "uid": 16728552,
+  "tags": {
+    "addr:city": "Forlì",
+    "addr:housenumber": "277b",
+    "addr:postcode": "47121",
+    "addr:street": "Viale Risorgimento",
+    "air_conditioning": "yes",
+    "description": "Agenzia di conto vendita per privati e aziende. Pubblichiamo sul nostro sito e sui principali marketplaces foto e descrizione dei vostri prodotti ponendoci come intermediari della vendita. Offriamo assistenza in transazioni online sia in vendita che in ac",
+    "email": "info@unmilione.net",
+    "fax": "+39 0543 091354",
+    "name": "unmilione agenzia d'affari",
+    "opening_hours": "Mo-Sa 09:00-12:30, 15:30-19:30; Th off; Su off",
+    "operator": "Luca Prestianni",
+    "payment:bitcoin": "yes",
+    "payment:cards": "yes",
+    "payment:cash": "yes",
+    "phone": "+39 0543 090105",
+    "phone_1": "+39 3332826865",
+    "second_hand": "yes",
+    "shop": "second_hand",
+    "stroller": "yes",
+    "website": "https://www.unmilione.net",
+    "wheelchair": "yes"
   }
 },
 {
@@ -121000,6 +120711,35 @@
     "payment:credit_cards": "yes",
     "social_facility": "day_care",
     "website": "http://www.assixto.it/assixto-parabiago-mi/"
+  }
+},
+{
+  "type": "node",
+  "id": 5237372322,
+  "lat": 9.7020025,
+  "lon": 100.0161005,
+  "timestamp": "2022-08-03T10:47:01Z",
+  "version": 3,
+  "changeset": 124430318,
+  "user": "nolim1t",
+  "uid": 2877241,
+  "tags": {
+    "addr:housenumber": "92/3",
+    "addr:postcode": "84280",
+    "addr:street": "Moo 1, Bantai",
+    "amenity": "restaurant",
+    "bar": "yes",
+    "cuisine": "breakfast;tea;mexican;tapas;coffee_shop",
+    "diet:vegetarian": "yes",
+    "email": "phangantropicana@gmail.com",
+    "internet_access": "wlan",
+    "name": "La Casa",
+    "opening_hours": "Mo-Su 08:30-23:00",
+    "payment:bank_transfer": "yes",
+    "payment:bitcoin": "yes",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "phone": "+66615087669"
   }
 },
 {
@@ -131110,24 +130850,6 @@
     "payment:cryptocurrencies": "yes",
     "phone": "+57 4 2161010",
     "website": "www.esuc.edu.co"
-  }
-},
-{
-  "type": "node",
-  "id": 5827783712,
-  "lat": 49.1986615,
-  "lon": -122.8511222,
-  "timestamp": "2019-01-04T14:33:33Z",
-  "version": 2,
-  "changeset": 66023544,
-  "user": "Eliyak",
-  "uid": 439046,
-  "tags": {
-    "amenity": "atm",
-    "currency:CAD": "yes",
-    "currency:XBT": "yes",
-    "drive_through": "no",
-    "payment:bitcoin": "yes"
   }
 },
 {
@@ -160886,73 +160608,6 @@
 },
 {
   "type": "way",
-  "id": 87349049,
-  "timestamp": "2021-10-07T21:02:26Z",
-  "version": 3,
-  "changeset": 112235335,
-  "user": "Fleezing",
-  "uid": 13837260,
-  "bounds": {
-    "minlat": 49.2482681,
-    "minlon": -122.9228659,
-    "maxlat": 49.2491494,
-    "maxlon": -122.9203016
-  },
-  "nodes": [
-    1015756611,
-    1015756604,
-    1015756669,
-    1015756516,
-    1015756682,
-    1015756597,
-    1015756602,
-    1015756697,
-    1015756700,
-    1015756714,
-    1015756574,
-    1015756622,
-    1015756607,
-    1015756610,
-    1015756674,
-    1015756525,
-    1015756544,
-    1015756539,
-    1015756715,
-    1015756611
-  ],
-  "geometry": [
-    { "lat": 49.2490554, "lon": -122.9203104 },
-    { "lat": 49.2487798, "lon": -122.9203016 },
-    { "lat": 49.2487060, "lon": -122.9205693 },
-    { "lat": 49.2488070, "lon": -122.9206347 },
-    { "lat": 49.2487236, "lon": -122.9209374 },
-    { "lat": 49.2486287, "lon": -122.9208760 },
-    { "lat": 49.2485585, "lon": -122.9211308 },
-    { "lat": 49.2486528, "lon": -122.9211917 },
-    { "lat": 49.2485678, "lon": -122.9215004 },
-    { "lat": 49.2484866, "lon": -122.9214480 },
-    { "lat": 49.2484200, "lon": -122.9216908 },
-    { "lat": 49.2485114, "lon": -122.9217497 },
-    { "lat": 49.2484241, "lon": -122.9220681 },
-    { "lat": 49.2483350, "lon": -122.9220108 },
-    { "lat": 49.2482681, "lon": -122.9222554 },
-    { "lat": 49.2483869, "lon": -122.9223400 },
-    { "lat": 49.2482878, "lon": -122.9227502 },
-    { "lat": 49.2484683, "lon": -122.9228659 },
-    { "lat": 49.2491494, "lon": -122.9203705 },
-    { "lat": 49.2490554, "lon": -122.9203104 }
-  ],
-  "tags": {
-    "building": "office",
-    "building:colour": "tan",
-    "name": "D",
-    "payment:bitcoin": "yes",
-    "payment:paypal": "yes",
-    "roof:shape": "flat"
-  }
-},
-{
-  "type": "way",
   "id": 89902485,
   "timestamp": "2022-05-18T12:23:34Z",
   "version": 13,
@@ -187195,6 +186850,59 @@
 },
 {
   "type": "way",
+  "id": 475556557,
+  "timestamp": "2022-08-03T10:44:04Z",
+  "version": 2,
+  "changeset": 124430140,
+  "user": "nolim1t",
+  "uid": 2877241,
+  "bounds": {
+    "minlat": 9.7091247,
+    "minlon": 99.9873548,
+    "maxlat": 9.7092396,
+    "maxlon": 99.9874561
+  },
+  "nodes": [
+    4692968978,
+    4692968975,
+    4692968976,
+    4692968977,
+    4692968978
+  ],
+  "geometry": [
+    { "lat": 9.7091336, "lon": 99.9873548 },
+    { "lat": 9.7092396, "lon": 99.9873655 },
+    { "lat": 9.7092307, "lon": 99.9874561 },
+    { "lat": 9.7091247, "lon": 99.9874454 },
+    { "lat": 9.7091336, "lon": 99.9873548 }
+  ],
+  "tags": {
+    "addr:city": "Koh Phangan",
+    "addr:housenumber": "2 Moo 1",
+    "addr:postcode": "84280",
+    "addr:street": "Taladkao Road",
+    "air_conditioning": "yes",
+    "amenity": "restaurant",
+    "bar": "yes",
+    "building": "yes",
+    "cuisine": "steak_house;seafood;burger;pasta",
+    "diet:meat": "yes",
+    "diet:seafood": "yes",
+    "name": "The District Steak & Seafood",
+    "not:name": "Signature sea food & Grill",
+    "opening_hours": "Mo-Sa 09:00-21:30",
+    "outdoor_seating": "no",
+    "payment:bank_transfer": "yes",
+    "payment:bitcoin": "yes",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "phone": "0610788742",
+    "reservation": "yes",
+    "website": "https://www.thedistrict-kpg.com/"
+  }
+},
+{
+  "type": "way",
   "id": 476701082,
   "timestamp": "2019-01-17T14:00:44Z",
   "version": 3,
@@ -189102,63 +188810,6 @@
     "name": "Hare Services",
     "payment:bitcoin": "yes",
     "studio": "audio"
-  }
-},
-{
-  "type": "way",
-  "id": 545476181,
-  "timestamp": "2019-12-13T19:21:55Z",
-  "version": 5,
-  "changeset": 78390323,
-  "user": "Andrew Kvalheim",
-  "uid": 5849225,
-  "bounds": {
-    "minlat": 49.4523439,
-    "minlon": -120.5269360,
-    "maxlat": 49.4527947,
-    "maxlon": -120.5262258
-  },
-  "nodes": [
-    5271967027,
-    7055357640,
-    7055357638,
-    7055357637,
-    7055357636,
-    7055357639,
-    7055357641,
-    7055357635,
-    5271967028,
-    5271967029,
-    5271967030,
-    7055357634,
-    5271967027
-  ],
-  "geometry": [
-    { "lat": 49.4527947, "lon": -120.5264488 },
-    { "lat": 49.4527056, "lon": -120.5262550 },
-    { "lat": 49.4526526, "lon": -120.5263127 },
-    { "lat": 49.4526126, "lon": -120.5262258 },
-    { "lat": 49.4525760, "lon": -120.5262656 },
-    { "lat": 49.4526160, "lon": -120.5263525 },
-    { "lat": 49.4525349, "lon": -120.5264407 },
-    { "lat": 49.4525686, "lon": -120.5265141 },
-    { "lat": 49.4523439, "lon": -120.5267586 },
-    { "lat": 49.4524256, "lon": -120.5269360 },
-    { "lat": 49.4527534, "lon": -120.5265793 },
-    { "lat": 49.4527271, "lon": -120.5265223 },
-    { "lat": 49.4527947, "lon": -120.5264488 }
-  ],
-  "tags": {
-    "addr:city": "Princeton",
-    "addr:housenumber": "102",
-    "addr:postcode": "V0X 1W0",
-    "addr:street": "Frontage Road",
-    "building": "commercial",
-    "name": "Sandman Inn Princeton",
-    "payment:bitcoin": "yes",
-    "phone": "+1-250-295-6923",
-    "tourism": "hotel",
-    "website": "http://www.sandmanhotels.ca/hotels/princeton/"
   }
 },
 {

@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-08-06T00:10:24Z",
+    "timestamp_osm_base": "2022-08-07T00:12:34Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -45345,9 +45345,9 @@
   "id": 2642516853,
   "lat": 10.4923669,
   "lon": -66.8187533,
-  "timestamp": "2022-08-06T00:05:34Z",
-  "version": 10,
-  "changeset": 124543034,
+  "timestamp": "2022-08-06T00:51:02Z",
+  "version": 11,
+  "changeset": 124543504,
   "user": "albertoq",
   "uid": 527105,
   "tags": {
@@ -45358,6 +45358,7 @@
     "addr:street": "Av. Rómulo Gallegos",
     "amenity": "fuel",
     "brand": "PDV",
+    "car_wash": "yes",
     "charge": "0.50 USD",
     "currency:BsF": "yes",
     "currency:EUR": "yes",
@@ -115658,6 +115659,33 @@
 },
 {
   "type": "node",
+  "id": 4855618125,
+  "lat": 45.4604241,
+  "lon": 10.5676697,
+  "timestamp": "2022-08-06T13:51:53Z",
+  "version": 2,
+  "changeset": 124563301,
+  "user": "quibitcoin",
+  "uid": 2201521,
+  "tags": {
+    "addr:city": "Desenzano del Garda",
+    "addr:housenumber": "44",
+    "addr:postcode": "25015",
+    "addr:street": "Via Parrocchiale",
+    "amenity": "restaurant",
+    "description": "Nasce nel marzo 2015 con l’obiettivo di rendere la bruschetta la vera e propria protagonista. Nel corso degli anni siamo cresciuti, imparando diverse tecniche e lavorazioni. Oggi utilizziamo il nostro pane a lievitazione naturale e prodotti ricercati.",
+    "email": "info@bruschetterianose.it",
+    "name": "Bruschetteria Nose",
+    "payment:bitcoin": "yes",
+    "phone": "+393896946385",
+    "toilets:wheelchair": "yes",
+    "website": "http://www.bruschetterianose.it",
+    "wheelchair": "yes",
+    "wheelchair:description": "Es gibt Sitzplätze vor der Bruschetteria, in den Gastraum führt eine Edelstahlrampe. Tische und Stühle sind teilweise eng gestellt. Zur einzigen ( Rollstuhlgerechten ) Toilette führt eine Schiebetür."
+  }
+},
+{
+  "type": "node",
   "id": 4856400721,
   "lat": 39.6029440,
   "lon": 16.6248890,
@@ -178772,11 +178800,11 @@
 {
   "type": "way",
   "id": 288148031,
-  "timestamp": "2019-10-02T04:52:39Z",
-  "version": 5,
-  "changeset": 75177369,
-  "user": "HubMiner",
-  "uid": 238419,
+  "timestamp": "2022-08-06T14:18:50Z",
+  "version": 6,
+  "changeset": 124564489,
+  "user": "endim8",
+  "uid": 13666626,
   "bounds": {
     "minlat": 50.6095966,
     "minlon": -1.9592860,
@@ -178802,7 +178830,7 @@
     "addr:housenumber": "47",
     "addr:postcode": "BH19 1AD",
     "addr:street": "Station Road",
-    "building": "yes",
+    "building": "retail",
     "fhrs:authority": "Purbeck",
     "fhrs:id": "977012",
     "name": "Swanage News",
@@ -190997,61 +191025,6 @@
     "payment:bitcoin": "yes",
     "ref:mise": "20799",
     "source:date": "2018-04-16"
-  }
-},
-{
-  "type": "way",
-  "id": 594695966,
-  "timestamp": "2022-06-22T18:21:42Z",
-  "version": 6,
-  "changeset": 122723525,
-  "user": "treestryder",
-  "uid": 159516,
-  "bounds": {
-    "minlat": 42.7215134,
-    "minlon": -84.5521437,
-    "maxlat": 42.7215683,
-    "maxlon": -84.5519876
-  },
-  "nodes": [
-    5670177366,
-    5670177367,
-    5670177368,
-    3666566915,
-    5670177365,
-    5670177366
-  ],
-  "geometry": [
-    { "lat": 42.7215683, "lon": -84.5519876 },
-    { "lat": 42.7215134, "lon": -84.5519879 },
-    { "lat": 42.7215137, "lon": -84.5521437 },
-    { "lat": 42.7215411, "lon": -84.5521414 },
-    { "lat": 42.7215674, "lon": -84.5521390 },
-    { "lat": 42.7215683, "lon": -84.5519876 }
-  ],
-  "tags": {
-    "addr:housenumber": "1107",
-    "addr:street": "South Washington Avenue",
-    "amenity": "restaurant",
-    "building": "retail",
-    "building:levels": "1",
-    "capacity": "24",
-    "check_date": "2022-06-22",
-    "cuisine": "american;breakfast;diner",
-    "diet:vegan": "yes",
-    "diet:vegetarian": "yes",
-    "name": "Good Truckn' Diner",
-    "opening_hours": "Mo-Su 07:00-15:00",
-    "payment:bitcoin": "yes",
-    "payment:ikp97oh.kk": "yes",
-    "payment:mastercard": "yes",
-    "payment:visa": "yes",
-    "phone": "+1-517-253-7961",
-    "smoking": "no",
-    "takeaway": "yes",
-    "toilets": "yes",
-    "toilets:access": "customers",
-    "website": "https://goodtruckin.com/"
   }
 },
 {

@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-08-09T00:13:08Z",
+    "timestamp_osm_base": "2022-08-10T00:10:19Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -32775,27 +32775,6 @@
     "name": "The 7th Matrix",
     "payment:bitcoin": "yes",
     "website": "http://the7thMatrix.com"
-  }
-},
-{
-  "type": "node",
-  "id": 2583517447,
-  "lat": 60.2083696,
-  "lon": 24.8788403,
-  "timestamp": "2013-12-17T10:47:14Z",
-  "version": 2,
-  "changeset": 19496234,
-  "user": "prav@ezy",
-  "uid": 1846482,
-  "tags": {
-    "addr:city": "Helsinki",
-    "addr:housenumber": "24 A",
-    "addr:postcode": "00350",
-    "addr:street": "Huopalahdentie",
-    "name": "EzyInsights",
-    "payment:bitcoin": "yes",
-    "phone": "+35845349101",
-    "website": "www.ezyinsights.com"
   }
 },
 {
@@ -82423,28 +82402,6 @@
 },
 {
   "type": "node",
-  "id": 3036583990,
-  "lat": 49.2829660,
-  "lon": -123.1081397,
-  "timestamp": "2019-03-22T02:53:35Z",
-  "version": 3,
-  "changeset": 68394830,
-  "user": "b-jazz-bot",
-  "uid": 9451067,
-  "tags": {
-    "addr:city": "Vancouver",
-    "addr:housenumber": "70",
-    "addr:postcode": "V6J 1M6",
-    "addr:street": "West Cordova Street",
-    "name": "Floathouse Gastown",
-    "note": "Awesomeness.",
-    "payment:bitcoin": "yes",
-    "phone": "+1-604-253-5628",
-    "website": "https://floathouse.ca/"
-  }
-},
-{
-  "type": "node",
   "id": 3037098320,
   "lat": 35.2277584,
   "lon": -80.8379824,
@@ -85831,34 +85788,6 @@
     "note": "Accepting Bitcoin/Cash for Psychiatric Services",
     "payment:bitcoin": "yes",
     "phone": "6503644200"
-  }
-},
-{
-  "type": "node",
-  "id": 3094200297,
-  "lat": 49.1887079,
-  "lon": -123.0837660,
-  "timestamp": "2022-05-01T04:07:42Z",
-  "version": 6,
-  "changeset": 120405580,
-  "user": "Zarr",
-  "uid": 6670496,
-  "tags": {
-    "addr:city": "Richmond",
-    "addr:housenumber": "12760",
-    "addr:postcode": "V6V 1Z4",
-    "addr:street": "Bathgate Way",
-    "addr:unit": "3",
-    "currency:XBT": "yes",
-    "man_made": "works",
-    "name": "Omni Circuit Boards Ltd.",
-    "opening_hours": "Mo-Fr 08:00-16:00",
-    "operator": "D-Wave",
-    "payment:bitcoin": "yes",
-    "phone": "+1-604-276-9717",
-    "product": "pcb",
-    "smoking": "no",
-    "website": "http://www.omnicircuitboards.com"
   }
 },
 {
@@ -102117,9 +102046,9 @@
   "id": 3477013303,
   "lat": 50.9929040,
   "lon": 7.0441273,
-  "timestamp": "2022-06-14T00:26:12Z",
-  "version": 4,
-  "changeset": 122347347,
+  "timestamp": "2022-08-09T10:52:55Z",
+  "version": 5,
+  "changeset": 124679406,
   "user": "Osmanu",
   "uid": 14273846,
   "tags": {
@@ -102130,9 +102059,10 @@
     "amenity": "restaurant",
     "cuisine": "chinese",
     "name": "Peking Garden",
-    "opening_hours": "Mo-Su,PH 11:30-15:00, 17:30-23:00",
+    "opening_hours": "Mo-Sa 11:30-15:00,17:30-23:00; Su 11:30-23:00",
     "payment:bitcoin": "yes",
-    "website": "https://www.pekinggarden-koeln.de/"
+    "website": "https://www.pekinggarden-koeln.de/",
+    "wheelchair": "no"
   }
 },
 {
@@ -108306,9 +108236,9 @@
   "id": 3840045860,
   "lat": 48.8950535,
   "lon": 2.3171038,
-  "timestamp": "2022-02-04T10:53:35Z",
-  "version": 6,
-  "changeset": 117000780,
+  "timestamp": "2022-08-09T13:12:27Z",
+  "version": 7,
+  "changeset": 124685673,
   "user": "VxlerieUwu",
   "uid": 9715697,
   "tags": {
@@ -108320,6 +108250,7 @@
     "capacity": "30",
     "cuisine": "italian",
     "delivery": "yes",
+    "internet_access": "wlan",
     "name": "Chez Gusto",
     "opening_hours": "Mo-Fr 12:00-14:30 19:00-22:30",
     "opening_hours:covid19": "same",
@@ -144980,16 +144911,16 @@
   "id": 8104401139,
   "lat": 49.1698431,
   "lon": -123.1361800,
-  "timestamp": "2022-05-08T09:02:44Z",
-  "version": 5,
-  "changeset": 120693820,
-  "user": "Zarr",
-  "uid": 6670496,
+  "timestamp": "2022-08-09T20:59:24Z",
+  "version": 6,
+  "changeset": 124703400,
+  "user": "Liongrass",
+  "uid": 1836965,
   "tags": {
-    "addr:housenumber": "6000",
+    "addr:housenumber": "6020",
     "addr:street": "No. 3 Road",
     "addr:unit": "104",
-    "amenity": "bureau_de_change",
+    "amenity": "atm",
     "cash_in": "yes",
     "currency:CAD": "yes",
     "currency:XBT": "yes",
@@ -144997,8 +144928,6 @@
     "drive_through": "no",
     "name": "Bitcoiniacs",
     "opening_hours": "Mo-Fr 09:00-19:00, Sa-Su 13:00-17:00",
-    "payment:bitcoin": "yes",
-    "payment:cash": "yes",
     "phone": "+1-604-500-7980",
     "website": "https://bitcoiniacs.com/bitcoin-atm-richmond"
   }
@@ -154886,29 +154815,30 @@
   "type": "node",
   "id": 9582167489,
   "lat": 49.2641408,
-  "lon": -123.1569873,
-  "timestamp": "2022-08-05T23:12:39Z",
-  "version": 3,
-  "changeset": 124542407,
-  "user": "Coinoswallet",
-  "uid": 16755087,
+  "lon": -123.1569870,
+  "timestamp": "2022-08-09T21:03:14Z",
+  "version": 4,
+  "changeset": 124703546,
+  "user": "Liongrass",
+  "uid": 1836965,
   "tags": {
     "addr:city": "Vancouver",
     "addr:housenumber": "2287",
+    "addr:postcode": "V6K 2E4",
     "addr:province": "BC",
     "addr:street": "West Broadway",
     "air_conditioning": "no",
     "amenity": "restaurant",
     "bar": "yes",
-    "bicoin lightning accepted": "yes",
-    "bitcoin accepted": "yes",
-    "cuisine": "mexican;tex-mex;tacos;spanish;burrito;bitcoin",
-    "name": "Tacos Jorge",
-    "opening_hours": "Mo-Th 15:00-01:00;Fr-Sa 15:00-02:00;Su 15:00-00:00;Mo-Su 11:00-23:00",
+    "cuisine": "mexican;tex-mex;tacos;spanish;burrito",
+    "diet:meat": "yes",
+    "diet:vegetarian": "yes",
+    "name": "Tacos Jorge at Glitch Bar",
+    "opening_hours": "Mo-Th 15:00-01:00; Fr-Sa 15:00-02:00; Su 15:00-00:00; Mo-Su 11:00-23:00",
     "payment:bitcoin": "yes",
     "payment:lightning": "yes",
     "phone": "+1 778-751-0767;+1 778 751 9767",
-    "website": "https://www.tacosjorge.com;www.tacosjorge.com"
+    "website": "https://www.tacosjorge.com"
   }
 },
 {

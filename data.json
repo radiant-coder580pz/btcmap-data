@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-08-10T00:10:19Z",
+    "timestamp_osm_base": "2022-08-11T00:12:20Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -62941,7 +62941,7 @@
   "timestamp": "2018-01-22T21:10:05Z",
   "version": 3,
   "changeset": 55666913,
-  "user": "pawel200388",
+  "user": "Think of Home",
   "uid": 3183432,
   "tags": {
     "addr:city": "Toruń",
@@ -116566,11 +116566,11 @@
   "id": 4937269421,
   "lat": 41.8703902,
   "lon": 12.4634470,
-  "timestamp": "2017-06-26T16:57:17Z",
-  "version": 1,
-  "changeset": 49841385,
-  "user": "quibitcoin",
-  "uid": 2201521,
+  "timestamp": "2022-08-10T21:07:31Z",
+  "version": 2,
+  "changeset": 124749139,
+  "user": "rvoigt_EG",
+  "uid": 16598101,
   "tags": {
     "addr:city": "Roma",
     "addr:housenumber": "29",
@@ -116581,7 +116581,7 @@
     "name": "A Trastevere da Tiziana",
     "payment:bitcoin": "yes",
     "phone": "+39 3426853141",
-    "tourism": "bed_and_breakfast",
+    "tourism": "guest_house",
     "website": "http://www.atrastevere.com"
   }
 },
@@ -118816,13 +118816,13 @@
 {
   "type": "node",
   "id": 5124415521,
-  "lat": 38.1372340,
-  "lon": 13.3398080,
-  "timestamp": "2021-06-15T05:53:57Z",
-  "version": 2,
-  "changeset": 106372330,
-  "user": "Barrichello",
-  "uid": 6843036,
+  "lat": 38.1372351,
+  "lon": 13.3398388,
+  "timestamp": "2022-08-10T13:22:03Z",
+  "version": 3,
+  "changeset": 124731820,
+  "user": "FinixFighter",
+  "uid": 10477933,
   "tags": {
     "addr:city": "Palermo",
     "addr:housenumber": "120",
@@ -158279,7 +158279,7 @@
   "timestamp": "2022-04-10T07:22:51Z",
   "version": 7,
   "changeset": 119525072,
-  "user": "arc34",
+  "user": "Graptemys",
   "uid": 1884235,
   "bounds": {
     "minlat": 42.3569728,
@@ -159681,11 +159681,11 @@
 {
   "type": "way",
   "id": 49681264,
-  "timestamp": "2021-03-28T20:26:41Z",
-  "version": 13,
-  "changeset": 101888688,
-  "user": "Woidmadl",
-  "uid": 10105873,
+  "timestamp": "2022-08-10T16:23:58Z",
+  "version": 14,
+  "changeset": 124739538,
+  "user": "MichaelFS",
+  "uid": 369020,
   "bounds": {
     "minlat": 48.5140518,
     "minlon": 12.0377148,
@@ -159724,7 +159724,7 @@
     "addr:street": "Flugplatzstraße",
     "amenity": "restaurant",
     "building": "yes",
-    "check_date": "2016-01-20",
+    "check_date": "2022-08-10",
     "cuisine": "international",
     "email": "robertjovic@yahoo.de",
     "name": "Fliegerpfandl",

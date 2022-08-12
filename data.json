@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-08-11T00:12:20Z",
+    "timestamp_osm_base": "2022-08-12T00:09:38Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -15549,13 +15549,13 @@
 {
   "type": "node",
   "id": 2503273150,
-  "lat": -34.5939973,
-  "lon": -58.4203543,
-  "timestamp": "2016-04-08T03:29:03Z",
-  "version": 5,
-  "changeset": 38395971,
-  "user": "mweper",
-  "uid": 1311281,
+  "lat": -34.5940072,
+  "lon": -58.4203463,
+  "timestamp": "2022-08-11T03:42:34Z",
+  "version": 6,
+  "changeset": 124755272,
+  "user": "AgusQui",
+  "uid": 331218,
   "tags": {
     "addr:city": "CABA",
     "addr:housenumber": "4055",
@@ -20237,22 +20237,6 @@
     "payment:bitcoin": "yes",
     "phone": "1-650-557-1096",
     "website": "www.kuksoolwonofpacifica.com"
-  }
-},
-{
-  "type": "node",
-  "id": 2546470741,
-  "lat": 49.2701846,
-  "lon": -123.1412149,
-  "timestamp": "2013-11-23T08:01:40Z",
-  "version": 1,
-  "changeset": 19067775,
-  "user": "oldenburg69",
-  "uid": 1651798,
-  "tags": {
-    "name": "The Bitcoin Store",
-    "payment:bitcoin": "yes",
-    "website": "http://www.bitcoiniacs.com/"
   }
 },
 {
@@ -59255,9 +59239,9 @@
   "id": 2728211602,
   "lat": 41.5335855,
   "lon": -87.8513311,
-  "timestamp": "2021-09-18T02:52:59Z",
-  "version": 3,
-  "changeset": 111359532,
+  "timestamp": "2022-08-11T16:37:58Z",
+  "version": 4,
+  "changeset": 124784085,
   "user": "Zol87",
   "uid": 1237170,
   "tags": {
@@ -59266,13 +59250,17 @@
     "addr:postcode": "60448",
     "addr:state": "IL",
     "addr:street": "South La Grange Road",
-    "amenity": "restaurant",
+    "amenity": "fast_food",
+    "brand": "Rosati's",
+    "brand:wikidata": "Q65052579",
     "contact:phone": "708-479-9400",
     "cuisine": "pizza",
     "description": "BTC payment via Menufy.",
-    "name": "Rosati's Pizzeria",
+    "name": "Rosati's",
+    "official_name": "Rosati's Authentic Chicago Pizza",
     "payment:bitcoin": "yes",
     "payment:source": "http://www.coindesk.com/menufy-now-supports-bitcoin-payments-400-us-restaurants/",
+    "takeaway": "yes",
     "website": "http://mokenarosatis.com/"
   }
 },
@@ -59330,29 +59318,6 @@
     "source": "http://www.coindesk.com/menufy-now-supports-bitcoin-payments-400-us-restaurants/",
     "takeaway": "yes",
     "website": "https://myrosatis.com/naperville95th/"
-  }
-},
-{
-  "type": "node",
-  "id": 2728253779,
-  "lat": 41.4972218,
-  "lon": -87.9641661,
-  "timestamp": "2014-03-20T05:52:12Z",
-  "version": 1,
-  "changeset": 21204516,
-  "user": "Blobo123",
-  "uid": 1836471,
-  "tags": {
-    "addr:housenumber": "108",
-    "addr:street": "West Illinois Highway",
-    "amenity": "restaurant",
-    "contact:phone": "815-485-1000",
-    "cuisine": "pizza",
-    "description": "BTC payment via Menufy.",
-    "name": "Rosati's Pizzeria",
-    "payment:bitcoin": "yes",
-    "source": "http://www.coindesk.com/menufy-now-supports-bitcoin-payments-400-us-restaurants/",
-    "website": "http://rosatisnewlenox.com/"
   }
 },
 {
@@ -77866,29 +77831,6 @@
     "phone": "+55 47 30567670",
     "website": "http://www.grupow.com.br",
     "wheelchair": "yes"
-  }
-},
-{
-  "type": "node",
-  "id": 2967107500,
-  "lat": 53.5404699,
-  "lon": -113.6261526,
-  "timestamp": "2019-06-07T04:59:19Z",
-  "version": 5,
-  "changeset": 71010156,
-  "user": "TagaSanPedroAko",
-  "uid": 2541613,
-  "tags": {
-    "addr:city": "Edmonton",
-    "addr:housenumber": "17635",
-    "addr:postcode": "T5S 1E3",
-    "addr:street": "Stony Plain Road NW",
-    "brand": "Sandman",
-    "name": "Sandman Hotel Edmonton West",
-    "payment:bitcoin": "yes",
-    "phone": "+1-780-483-1385",
-    "tourism": "hotel",
-    "website": "http://www.sandmanhotels.ca/hotels/edmonton-west/"
   }
 },
 {
@@ -102367,13 +102309,13 @@
 {
   "type": "node",
   "id": 3486933497,
-  "lat": 41.6106496,
-  "lon": 0.6340061,
-  "timestamp": "2016-03-13T09:19:30Z",
-  "version": 2,
-  "changeset": 37796216,
-  "user": "yopaseopor",
-  "uid": 500572,
+  "lat": 41.6105804,
+  "lon": 0.6339578,
+  "timestamp": "2022-08-11T15:06:49Z",
+  "version": 3,
+  "changeset": 124780647,
+  "user": "blacx",
+  "uid": 327111,
   "tags": {
     "addr:city": "Lleida",
     "addr:housenumber": "4",
@@ -157706,11 +157648,11 @@
   "id": 9938321224,
   "lat": 10.4830289,
   "lon": -66.8623772,
-  "timestamp": "2022-08-08T01:54:01Z",
-  "version": 1,
-  "changeset": 124617522,
-  "user": "albertoq",
-  "uid": 527105,
+  "timestamp": "2022-08-11T00:56:01Z",
+  "version": 2,
+  "changeset": 124753095,
+  "user": "b-jazz-bot",
+  "uid": 9451067,
   "tags": {
     "addr:city": "Caracas",
     "addr:housename": "C.C La Mansión",
@@ -157744,7 +157686,7 @@
     "source": "albertoq2004@hotmail.com",
     "sport": "fitness",
     "swimming_pool": "no",
-    "website": "http://www.retraining.com.ve/",
+    "website": "https://www.retraining.com.ve/",
     "wheelchair": "yes"
   }
 },
@@ -158145,6 +158087,61 @@
     "reservation": "yes",
     "start_date": "2022/01/01",
     "takeaway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 9948321786,
+  "lat": 49.1913522,
+  "lon": -122.8448230,
+  "timestamp": "2022-08-11T23:40:24Z",
+  "version": 1,
+  "changeset": 124795999,
+  "user": "Liongrass",
+  "uid": 1836965,
+  "tags": {
+    "addr:city": "Surrey",
+    "addr:housenumber": "10392",
+    "addr:postcode": "V3T 2W5",
+    "addr:province": "BC",
+    "addr:street": "King George Boulevard",
+    "amenity": "bureau_de_change",
+    "currency:CAD": "yes",
+    "currency:xtb": "yes",
+    "name": "Vancouver Bitcoin Exchange & ATM",
+    "opening_hours": "Mo - Fr 10am to 5:30pm",
+    "operator": "Vancouver Bitcoin",
+    "payment:bitcoin": "yes",
+    "phone": "+16044960269",
+    "website": "https://vancouverbitcoin.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 9948346699,
+  "lat": 49.2695643,
+  "lon": -123.1459640,
+  "timestamp": "2022-08-11T23:35:43Z",
+  "version": 1,
+  "changeset": 124795938,
+  "user": "Liongrass",
+  "uid": 1836965,
+  "tags": {
+    "addr:city": "Vancouver",
+    "addr:housenumber": "1807",
+    "addr:postcode": "V6J3G9",
+    "addr:province": "BC",
+    "addr:street": "Burrard Street",
+    "addr:unit": "202",
+    "amenity": "bureau_de_change",
+    "currency:XBT": "yes",
+    "currency:cad": "yes",
+    "name": "Vancouver Bitcoin Retail Exchange & ATM",
+    "opening_hours": "Mo - Fr 10am to 5:30pm, Sa 11am to 3pm",
+    "operator": "Vancouver Bitcoin",
+    "payment:bitcoin": "yes",
+    "phone": "+16045599499",
+    "website": "https://vancouverbitcoin.com/"
   }
 },
 {
@@ -163681,47 +163678,6 @@
     "phone": "+34 915 689 600",
     "website": "https://www.ie.edu/",
     "wikipedia": "en:IE Business School"
-  }
-},
-{
-  "type": "way",
-  "id": 122252837,
-  "timestamp": "2018-10-26T20:31:19Z",
-  "version": 6,
-  "changeset": 63913893,
-  "user": "Matthew Darwin",
-  "uid": 5633991,
-  "bounds": {
-    "minlat": 50.8062547,
-    "minlon": -121.3265868,
-    "maxlat": 50.8064279,
-    "maxlon": -121.3258811
-  },
-  "nodes": [
-    1366681106,
-    1366681108,
-    1366681119,
-    1366681107,
-    1366681106
-  ],
-  "geometry": [
-    { "lat": 50.8062547, "lon": -121.3265794 },
-    { "lat": 50.8064149, "lon": -121.3265868 },
-    { "lat": 50.8064279, "lon": -121.3258886 },
-    { "lat": 50.8062676, "lon": -121.3258811 },
-    { "lat": 50.8062547, "lon": -121.3265794 }
-  ],
-  "tags": {
-    "addr:city": "Cache Creek",
-    "addr:housenumber": "987",
-    "addr:postcode": "V0K 1H0",
-    "addr:street": "Hwy 1 S",
-    "building": "yes",
-    "name": "Sandman Inn Cache Creek",
-    "payment:bitcoin": "yes",
-    "phone": "+1-250-457-6284",
-    "tourism": "hotel",
-    "website": "http://www.sandmanhotels.ca/hotels/cache-creek/"
   }
 },
 {
@@ -169321,53 +169277,6 @@
     "payment:bitcoin": "yes",
     "phone": "727-800-9836",
     "website": "http://www.greenbenchbrewing.com"
-  }
-},
-{
-  "type": "way",
-  "id": 192808662,
-  "timestamp": "2021-10-31T15:45:35Z",
-  "version": 4,
-  "changeset": 113198717,
-  "user": "frederkw1",
-  "uid": 13336323,
-  "bounds": {
-    "minlat": 54.7840124,
-    "minlon": -127.1688020,
-    "maxlat": 54.7843382,
-    "maxlon": -127.1682484
-  },
-  "nodes": [
-    2967182235,
-    2033450339,
-    2033450337,
-    2033450335,
-    2033450333,
-    2033450326,
-    2967182235
-  ],
-  "geometry": [
-    { "lat": 54.7841181, "lon": -127.1688020 },
-    { "lat": 54.7843382, "lon": -127.1684009 },
-    { "lat": 54.7842762, "lon": -127.1682986 },
-    { "lat": 54.7842642, "lon": -127.1683204 },
-    { "lat": 54.7842205, "lon": -127.1682484 },
-    { "lat": 54.7840124, "lon": -127.1686276 },
-    { "lat": 54.7841181, "lon": -127.1688020 }
-  ],
-  "tags": {
-    "addr:city": "Smithers",
-    "addr:housenumber": "3932",
-    "addr:postcode": "V0J 2N0",
-    "addr:street": "3932 Highway 16 W",
-    "building": "yes",
-    "email": "reservations@sandman.ca",
-    "internet_access": "wlan",
-    "name": "Sandman Inn Smithers",
-    "payment:bitcoin": "yes",
-    "phone": "+1-250-847-2637",
-    "tourism": "hotel",
-    "website": "https://www.sandmanhotels.com/smithers"
   }
 },
 {
@@ -185425,111 +185334,6 @@
 },
 {
   "type": "way",
-  "id": 397186297,
-  "timestamp": "2020-01-27T20:05:46Z",
-  "version": 3,
-  "changeset": 80160409,
-  "user": "Arctic gnome",
-  "uid": 6511217,
-  "bounds": {
-    "minlat": 55.1687612,
-    "minlon": -118.7939405,
-    "maxlat": 55.1691050,
-    "maxlon": -118.7922334
-  },
-  "nodes": [
-    2967111227,
-    4000091984,
-    4000091960,
-    4000091961,
-    4000091942,
-    4000091945,
-    4000091937,
-    4000091939,
-    4000091948,
-    4000091944,
-    4000091938,
-    4000091936,
-    4000091947,
-    4000091951,
-    4000091932,
-    4000091933,
-    4000091930,
-    4000091931,
-    4000091924,
-    4000091922,
-    4000091928,
-    4000091927,
-    4000091919,
-    4000091918,
-    4000091926,
-    4000091929,
-    4000091920,
-    4000091921,
-    4000091914,
-    4000091915,
-    4000091908,
-    4000091909,
-    4000091925,
-    4000091923,
-    4000091934,
-    4000091935,
-    2967111227
-  ],
-  "geometry": [
-    { "lat": 55.1691041, "lon": -118.7938350 },
-    { "lat": 55.1691050, "lon": -118.7935012 },
-    { "lat": 55.1690461, "lon": -118.7934992 },
-    { "lat": 55.1690475, "lon": -118.7932418 },
-    { "lat": 55.1689791, "lon": -118.7932387 },
-    { "lat": 55.1689806, "lon": -118.7931408 },
-    { "lat": 55.1689697, "lon": -118.7931421 },
-    { "lat": 55.1689706, "lon": -118.7930377 },
-    { "lat": 55.1689811, "lon": -118.7930387 },
-    { "lat": 55.1689806, "lon": -118.7927328 },
-    { "lat": 55.1689701, "lon": -118.7927318 },
-    { "lat": 55.1689688, "lon": -118.7926286 },
-    { "lat": 55.1689810, "lon": -118.7926298 },
-    { "lat": 55.1689848, "lon": -118.7922765 },
-    { "lat": 55.1689123, "lon": -118.7922728 },
-    { "lat": 55.1689126, "lon": -118.7922345 },
-    { "lat": 55.1688674, "lon": -118.7922334 },
-    { "lat": 55.1688684, "lon": -118.7922742 },
-    { "lat": 55.1688259, "lon": -118.7922750 },
-    { "lat": 55.1688234, "lon": -118.7926316 },
-    { "lat": 55.1688339, "lon": -118.7926326 },
-    { "lat": 55.1688335, "lon": -118.7927340 },
-    { "lat": 55.1688225, "lon": -118.7927345 },
-    { "lat": 55.1688221, "lon": -118.7930398 },
-    { "lat": 55.1688332, "lon": -118.7930377 },
-    { "lat": 55.1688340, "lon": -118.7931424 },
-    { "lat": 55.1688226, "lon": -118.7931421 },
-    { "lat": 55.1688232, "lon": -118.7935053 },
-    { "lat": 55.1687855, "lon": -118.7935057 },
-    { "lat": 55.1687860, "lon": -118.7935506 },
-    { "lat": 55.1687612, "lon": -118.7935532 },
-    { "lat": 55.1687615, "lon": -118.7938772 },
-    { "lat": 55.1688260, "lon": -118.7938816 },
-    { "lat": 55.1688252, "lon": -118.7939397 },
-    { "lat": 55.1689383, "lon": -118.7939405 },
-    { "lat": 55.1689388, "lon": -118.7938326 },
-    { "lat": 55.1691041, "lon": -118.7938350 }
-  ],
-  "tags": {
-    "addr:city": "Grande Prairie",
-    "addr:housenumber": "9805",
-    "addr:postcode": "T8V 6X3",
-    "addr:street": "100 Street",
-    "building": "yes",
-    "name": "Sandman Hotel Grande Prairie",
-    "payment:bitcoin": "yes",
-    "phone": "+1-780-513-5555",
-    "tourism": "hotel",
-    "website": "http://www.sandmanhotels.ca/hotels/grande-prairie/"
-  }
-},
-{
-  "type": "way",
   "id": 397921647,
   "timestamp": "2021-07-17T19:43:41Z",
   "version": 2,
@@ -200305,59 +200109,6 @@
 },
 {
   "type": "way",
-  "id": 635738236,
-  "timestamp": "2022-03-18T17:32:24Z",
-  "version": 2,
-  "changeset": 118641903,
-  "user": "DannyMcD",
-  "uid": 5789626,
-  "bounds": {
-    "minlat": 51.0848757,
-    "minlon": -114.2095548,
-    "maxlat": 51.0856794,
-    "maxlon": -114.2081929
-  },
-  "nodes": [
-    5996091494,
-    5996091495,
-    5996091496,
-    5996091497,
-    5996091498,
-    5996091499,
-    5996091500,
-    5996091501,
-    5996091503,
-    5996091502,
-    5996091494
-  ],
-  "geometry": [
-    { "lat": 51.0855348, "lon": -114.2095548 },
-    { "lat": 51.0856794, "lon": -114.2093522 },
-    { "lat": 51.0852000, "lon": -114.2084845 },
-    { "lat": 51.0852366, "lon": -114.2084332 },
-    { "lat": 51.0851038, "lon": -114.2081929 },
-    { "lat": 51.0848757, "lon": -114.2085123 },
-    { "lat": 51.0849657, "lon": -114.2086752 },
-    { "lat": 51.0850126, "lon": -114.2086096 },
-    { "lat": 51.0852923, "lon": -114.2091160 },
-    { "lat": 51.0853150, "lon": -114.2091574 },
-    { "lat": 51.0855348, "lon": -114.2095548 }
-  ],
-  "tags": {
-    "addr:city": "Calgary",
-    "addr:housenumber": "125",
-    "addr:postcode": "T3B 3R6",
-    "addr:street": "Bowridge Crescent NW",
-    "building": "yes",
-    "name": "Sandman Hotel & Suites Calgary West",
-    "payment:bitcoin": "yes",
-    "phone": "+1-403-288-6033",
-    "tourism": "hotel",
-    "website": "http://www.sandmanhotels.ca/hotels/calgary-west/"
-  }
-},
-{
-  "type": "way",
   "id": 636325878,
   "timestamp": "2020-12-09T20:08:25Z",
   "version": 4,
@@ -208947,77 +208698,6 @@
     "site": "mall",
     "type": "site",
     "website": "www.nelsonmandelasquare.com"
-  }
-},
-{
-  "type": "relation",
-  "id": 2577354,
-  "timestamp": "2018-02-09T15:05:54Z",
-  "version": 4,
-  "changeset": 56218927,
-  "user": "Matthew Darwin",
-  "uid": 5633991,
-  "bounds": {
-    "minlat": 48.4388615,
-    "minlon": -123.3690865,
-    "maxlat": 48.4398905,
-    "maxlon": -123.3676047
-  },
-  "members": [
-    {
-      "type": "way",
-      "ref": 191027137,
-      "role": "outer",
-      "geometry": [
-         { "lat": 48.4398905, "lon": -123.3680213 },
-         { "lat": 48.4391945, "lon": -123.3676122 },
-         { "lat": 48.4390546, "lon": -123.3676047 }
-      ]
-    },
-    {
-      "type": "way",
-      "ref": 191027152,
-      "role": "outer",
-      "geometry": [
-         { "lat": 48.4390831, "lon": -123.3690865 },
-         { "lat": 48.4395548, "lon": -123.3687076 },
-         { "lat": 48.4397826, "lon": -123.3688159 },
-         { "lat": 48.4398905, "lon": -123.3680213 }
-      ]
-    },
-    {
-      "type": "way",
-      "ref": 191027097,
-      "role": "outer",
-      "geometry": [
-         { "lat": 48.4388615, "lon": -123.3685005 },
-         { "lat": 48.4390831, "lon": -123.3690865 }
-      ]
-    },
-    {
-      "type": "way",
-      "ref": 191027150,
-      "role": "outer",
-      "geometry": [
-         { "lat": 48.4390546, "lon": -123.3676047 },
-         { "lat": 48.4390559, "lon": -123.3679406 },
-         { "lat": 48.4389767, "lon": -123.3679425 },
-         { "lat": 48.4388615, "lon": -123.3685005 }
-      ]
-    }
-  ],
-  "tags": {
-    "addr:city": "Victoria",
-    "addr:housenumber": "2852",
-    "addr:postcode": "V8T 4M5",
-    "addr:street": "Douglas Street",
-    "brand": "Sandman",
-    "name": "Sandman Hotel Victoria",
-    "payment:bitcoin": "yes",
-    "phone": "+1-250-388-0788",
-    "tourism": "hotel",
-    "type": "multipolygon",
-    "website": "http://www.sandmanhotels.ca/hotels/victoria/"
   }
 },
 {

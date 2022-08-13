@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-08-12T00:09:38Z",
+    "timestamp_osm_base": "2022-08-13T00:11:54Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -105067,23 +105067,6 @@
 },
 {
   "type": "node",
-  "id": 3617011613,
-  "lat": 25.0600869,
-  "lon": 121.4585811,
-  "timestamp": "2015-06-25T08:06:22Z",
-  "version": 1,
-  "changeset": 32199618,
-  "user": "RexLi",
-  "uid": 2525089,
-  "tags": {
-    "name": "mini bambini",
-    "payment:bitcoin": "yes",
-    "shop": "baby_goods",
-    "website": "https://www.owlting.com/market/vendor/7333"
-  }
-},
-{
-  "type": "node",
   "id": 3617012001,
   "lat": 22.9674087,
   "lon": 120.1813185,
@@ -158121,11 +158104,11 @@
   "id": 9948346699,
   "lat": 49.2695643,
   "lon": -123.1459640,
-  "timestamp": "2022-08-11T23:35:43Z",
-  "version": 1,
-  "changeset": 124795938,
-  "user": "Liongrass",
-  "uid": 1836965,
+  "timestamp": "2022-08-12T08:29:47Z",
+  "version": 2,
+  "changeset": 124807009,
+  "user": "user_5359",
+  "uid": 5359,
   "tags": {
     "addr:city": "Vancouver",
     "addr:housenumber": "1807",
@@ -158134,13 +158117,13 @@
     "addr:street": "Burrard Street",
     "addr:unit": "202",
     "amenity": "bureau_de_change",
+    "currency:CAD": "yes",
     "currency:XBT": "yes",
-    "currency:cad": "yes",
     "name": "Vancouver Bitcoin Retail Exchange & ATM",
-    "opening_hours": "Mo - Fr 10am to 5:30pm, Sa 11am to 3pm",
+    "opening_hours": "Mo-Fr 10:00-17:30; Sa 11:00-15:00",
     "operator": "Vancouver Bitcoin",
     "payment:bitcoin": "yes",
-    "phone": "+16045599499",
+    "phone": "+1-604-559-9499",
     "website": "https://vancouverbitcoin.com/"
   }
 },
@@ -206389,7 +206372,7 @@
   "timestamp": "2021-05-07T19:33:38Z",
   "version": 1,
   "changeset": 104338215,
-  "user": "Hiausirg",
+  "user": "zluuzki",
   "uid": 12785610,
   "bounds": {
     "minlat": 28.0088700,

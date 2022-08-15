@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-08-14T00:11:07Z",
+    "timestamp_osm_base": "2022-08-15T00:11:01Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -24607,11 +24607,11 @@
   "id": 2557279903,
   "lat": 50.1367424,
   "lon": 14.2770094,
-  "timestamp": "2013-11-29T16:15:11Z",
-  "version": 1,
-  "changeset": 19180919,
-  "user": "Jan Menšík",
-  "uid": 1823157,
+  "timestamp": "2022-08-14T22:56:29Z",
+  "version": 2,
+  "changeset": 124906058,
+  "user": "Manu1400",
+  "uid": 181135,
   "tags": {
     "access": "customers",
     "addr:city": "Tuchoměřice",
@@ -24626,8 +24626,7 @@
     "parking": "surface",
     "payment:bitcoin": "yes",
     "phone": "+420 800 12 00 21",
-    "supervised": "yes",
-    "website": "http://www.skyparking.cz/"
+    "supervised": "yes"
   }
 },
 {
@@ -75317,20 +75316,23 @@
   "id": 2916367783,
   "lat": 46.0889953,
   "lon": -64.7761907,
-  "timestamp": "2017-05-26T09:00:52Z",
-  "version": 3,
-  "changeset": 48995325,
-  "user": "bogdan_andrei",
-  "uid": 4433679,
+  "timestamp": "2022-08-14T16:17:21Z",
+  "version": 4,
+  "changeset": 124894458,
+  "user": "Sebastian Paczoski",
+  "uid": 4389876,
   "tags": {
     "addr:city": "Moncton",
     "addr:housenumber": "679",
     "addr:postcode": "E1C 1E3",
     "addr:street": "Main Street",
     "amenity": "restaurant",
+    "branch": "Moncton",
+    "brand": "Freshii",
+    "brand:wikidata": "Q5503051",
     "capacity": "30+",
-    "cuisine": "international",
-    "name": "Freshii Moncton",
+    "cuisine": "salad",
+    "name": "Freshii",
     "opening_hours": "Mo-We 07:00-21:00, Th,Fr 07:00-22:00, Sa 08:00-22:00, Su 10:00-20:00",
     "payment:bitcoin": "yes"
   }
@@ -97170,34 +97172,6 @@
     "opening_hours": "Tu-We 09:00-14:00; Th-Sa 09:00-21:00; Su 08:00-21:00",
     "operator": "https://www.pycbitcoin.com/",
     "payment:bitcoin": "yes"
-  }
-},
-{
-  "type": "node",
-  "id": 3328393447,
-  "lat": 51.6553315,
-  "lon": -0.2032455,
-  "timestamp": "2022-06-19T16:42:07Z",
-  "version": 5,
-  "changeset": 122586269,
-  "user": "CjMalone",
-  "uid": 6816132,
-  "tags": {
-    "addr:city": "Barnet",
-    "addr:housename": "The Spires Shopping Centre",
-    "addr:housenumber": "Unit 10",
-    "addr:postcode": "EN5 5XY",
-    "addr:street": "High Street",
-    "brand": "CeX",
-    "brand:wikidata": "Q5055676",
-    "brand:wikipedia": "en:CeX (company)",
-    "contact:website": "https://uk.webuy.com/site/storeDetail/?branchId=205",
-    "name": "CeX",
-    "opening_hours:url": "https://uk.webuy.com/stores/store_details.php?branchId=205",
-    "operator": "CeX",
-    "payment:bitcoin": "yes",
-    "shop": "electronics",
-    "wheelchair": "yes"
   }
 },
 {

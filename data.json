@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-08-15T00:11:01Z",
+    "timestamp_osm_base": "2022-08-16T00:13:07Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -39560,23 +39560,25 @@
 {
   "type": "node",
   "id": 2616538451,
-  "lat": 52.2206675,
-  "lon": 21.0160429,
-  "timestamp": "2015-04-10T09:02:00Z",
-  "version": 3,
-  "changeset": 30113213,
-  "user": "kocio",
-  "uid": 52087,
+  "lat": 52.2207344,
+  "lon": 21.0160316,
+  "timestamp": "2022-08-15T18:42:41Z",
+  "version": 4,
+  "changeset": 124941108,
+  "user": "Rogoyski",
+  "uid": 67255,
   "tags": {
     "addr:city": "Warszawa",
     "addr:housenumber": "28",
     "addr:street": "Ludwika Waryńskiego",
-    "amenity": "cafe",
+    "check_date": "2022-08-15",
+    "disused:amenity": "cafe",
     "internet_access": "wlan",
-    "name": "MiTo art.café.books",
+    "name": "MiTo",
     "payment:bitcoin": "yes",
     "phone": "+48 22 629 08 15",
-    "website": "http://www.mito.art.pl/"
+    "website": "http://www.mito.art.pl/",
+    "wheelchair": "yes"
   }
 },
 {
@@ -142088,6 +142090,31 @@
     "second_hand": "yes",
     "shop": "mobile_phone",
     "website": "https://www.facebook.com/jetblackstorephone"
+  }
+},
+{
+  "type": "node",
+  "id": 7499178601,
+  "lat": 45.7639276,
+  "lon": 4.8376532,
+  "timestamp": "2022-08-15T17:41:25Z",
+  "version": 3,
+  "changeset": 124938946,
+  "user": "Kazing",
+  "uid": 4741702,
+  "tags": {
+    "amenity": "restaurant",
+    "contact:facebook": "CafeComptoirBrunet",
+    "contact:phone": "+33478374431",
+    "contact:website": "https://bouchonlyonnaisbrunet.com",
+    "cuisine": "regional",
+    "currency:XBT": "yes",
+    "name": "Bouchon Comptoir Brunet",
+    "opening_hours": "Th-Tu 12:00-14:00,19:00-22:30; We off",
+    "payment:bitcoin": "yes",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes"
   }
 },
 {

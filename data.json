@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-08-17T00:10:24Z",
+    "timestamp_osm_base": "2022-08-18T03:10:18Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -79307,26 +79307,6 @@
 },
 {
   "type": "node",
-  "id": 2982290635,
-  "lat": 35.5730025,
-  "lon": 129.3578210,
-  "timestamp": "2018-12-25T13:48:43Z",
-  "version": 2,
-  "changeset": 65760653,
-  "user": "LuxuryCoop",
-  "uid": 7245212,
-  "tags": {
-    "addr:city": "울산광역시",
-    "addr:housenumber": "285-3",
-    "addr:street": "북구 진장동",
-    "name": "씨앤텍 스마트리페어",
-    "name:ko": "씨앤텍 스마트리페어",
-    "payment:bitcoin": "yes",
-    "shop": "computer"
-  }
-},
-{
-  "type": "node",
   "id": 2984820565,
   "lat": 39.7318185,
   "lon": -104.9988410,
@@ -87843,16 +87823,17 @@
   "id": 3146401638,
   "lat": 51.8649481,
   "lon": -2.2426888,
-  "timestamp": "2017-01-27T14:44:12Z",
-  "version": 4,
-  "changeset": 45561688,
-  "user": "parukhin",
-  "uid": 519501,
+  "timestamp": "2022-08-17T11:58:34Z",
+  "version": 5,
+  "changeset": 125014562,
+  "user": "Robert Whittaker",
+  "uid": 84263,
   "tags": {
     "addr:city": "Gloucester",
     "addr:housenumber": "34-38",
     "addr:postcode": "GL1 1RX",
     "addr:street": "Kings Walk",
+    "brand:wikidata": "Q5055676",
     "description": "Gaming, computing, phones, electronics and DVDs.",
     "name": "CeX Gloucester",
     "opening_hours": "Mo-Sa 09:00-18:00; Su 11:00-17:00",
@@ -101148,13 +101129,13 @@
 {
   "type": "node",
   "id": 3438308050,
-  "lat": -10.9141281,
-  "lon": -37.0528589,
-  "timestamp": "2015-11-15T10:02:34Z",
-  "version": 5,
-  "changeset": 35324066,
-  "user": "morray",
-  "uid": 91790,
+  "lat": -10.9141609,
+  "lon": -37.0528940,
+  "timestamp": "2022-08-17T19:22:52Z",
+  "version": 6,
+  "changeset": 125032515,
+  "user": "AjBelnuovo",
+  "uid": 1799626,
   "tags": {
     "addr:city": "Aracaju",
     "addr:housenumber": "02",
@@ -101162,11 +101143,13 @@
     "addr:street": "Rua de Arauá",
     "addr:suburb": "Centro",
     "amenity": "clinic",
+    "healthcare": "clinic",
     "healthcare:speciality": "urology",
     "name": "Doutor Rodrigo Gualberto",
     "operator": "Doutor Rodrigo Gualberto",
+    "operator:type": "private",
     "payment:bitcoin": "yes",
-    "phone": "+55 79 3211-9007"
+    "phone": "+55 79 3211 9007"
   }
 },
 {
@@ -158111,6 +158094,21 @@
   }
 },
 {
+  "type": "node",
+  "id": 9959451663,
+  "lat": 40.8703693,
+  "lon": 14.3547704,
+  "timestamp": "2022-08-17T14:54:14Z",
+  "version": 1,
+  "changeset": 125021869,
+  "user": "Blockchain New Project",
+  "uid": 16861069,
+  "tags": {
+    "name": "Cuki Tina",
+    "payment:bitcoin": "yes"
+  }
+},
+{
   "type": "way",
   "id": 27191843,
   "timestamp": "2022-05-04T13:13:31Z",
@@ -206767,6 +206765,70 @@
     "phone": "+1-972-966-1980",
     "urgent_care": "yes",
     "website": "https://rapidmed.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 961376579,
+  "timestamp": "2022-08-17T13:35:17Z",
+  "version": 2,
+  "changeset": 125018504,
+  "user": "Pharmadus Botanicals",
+  "uid": 16860419,
+  "bounds": {
+    "minlat": 42.5694614,
+    "minlon": -6.6642580,
+    "maxlat": 42.5699180,
+    "maxlon": -6.6632025
+  },
+  "nodes": [
+    8893034897,
+    8893034896,
+    8893034895,
+    8893034894,
+    8893034893,
+    8893034892,
+    8893034891,
+    8893034890,
+    8893034889,
+    8893034888,
+    8893034887,
+    8893034886,
+    8893034885,
+    8893034884,
+    8893034883,
+    8893034882,
+    8893034897
+  ],
+  "geometry": [
+    { "lat": 42.5698428, "lon": -6.6635258 },
+    { "lat": 42.5698902, "lon": -6.6635229 },
+    { "lat": 42.5698927, "lon": -6.6632041 },
+    { "lat": 42.5695562, "lon": -6.6632025 },
+    { "lat": 42.5695665, "lon": -6.6635199 },
+    { "lat": 42.5694614, "lon": -6.6635152 },
+    { "lat": 42.5694631, "lon": -6.6638194 },
+    { "lat": 42.5695093, "lon": -6.6638212 },
+    { "lat": 42.5695133, "lon": -6.6641457 },
+    { "lat": 42.5695621, "lon": -6.6641439 },
+    { "lat": 42.5695620, "lon": -6.6642551 },
+    { "lat": 42.5698468, "lon": -6.6642580 },
+    { "lat": 42.5698477, "lon": -6.6641403 },
+    { "lat": 42.5699173, "lon": -6.6641409 },
+    { "lat": 42.5699180, "lon": -6.6638366 },
+    { "lat": 42.5698428, "lon": -6.6638343 },
+    { "lat": 42.5698428, "lon": -6.6635258 }
+  ],
+  "tags": {
+    "addr:city": "Camponaraya",
+    "addr:housenumber": "Sector 2",
+    "addr:postcode": "24410",
+    "addr:street": "Poligono Industrial de Camponaraya",
+    "addr:unit": "Parcela 3",
+    "building": "industrial",
+    "name": "Pharmadus Botanicals",
+    "payment:bitcoin": "yes",
+    "website": "https://www.pharmadus.com/"
   }
 },
 {

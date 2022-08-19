@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-08-18T03:10:18Z",
+    "timestamp_osm_base": "2022-08-19T00:12:21Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -149618,19 +149618,19 @@
 {
   "type": "node",
   "id": 8989603620,
-  "lat": 35.7970635,
-  "lon": 51.4940115,
-  "timestamp": "2021-08-08T10:17:20Z",
-  "version": 1,
-  "changeset": 109339124,
+  "lat": 35.7971600,
+  "lon": 51.4939958,
+  "timestamp": "2022-08-18T10:08:43Z",
+  "version": 2,
+  "changeset": 125054050,
   "user": "VapeIran",
   "uid": 13891856,
   "tags": {
     "addr:city": "Tehran",
     "addr:housenumber": "ساختمان اجلاس",
     "addr:street": "تقاطع گلچین شمالی و  صدرنژاد",
-    "brand": "VapeIran",
-    "name": "فروشگاه ویپ ایران",
+    "brand": "ویپ ایران",
+    "name": "ویپ ایران",
     "opening_hours": "Sa-Th 10:00-20:00",
     "opening_hours:covid19": "open",
     "operator": "VapeIran Showroom",
@@ -158091,21 +158091,6 @@
     "payment:bitcoin": "yes",
     "phone": "+1-604-559-9499",
     "website": "https://vancouverbitcoin.com/"
-  }
-},
-{
-  "type": "node",
-  "id": 9959451663,
-  "lat": 40.8703693,
-  "lon": 14.3547704,
-  "timestamp": "2022-08-17T14:54:14Z",
-  "version": 1,
-  "changeset": 125021869,
-  "user": "Blockchain New Project",
-  "uid": 16861069,
-  "tags": {
-    "name": "Cuki Tina",
-    "payment:bitcoin": "yes"
   }
 },
 {
@@ -173794,11 +173779,11 @@
 {
   "type": "way",
   "id": 245221777,
-  "timestamp": "2021-11-28T17:50:15Z",
-  "version": 11,
-  "changeset": 114332620,
-  "user": "gecho111",
-  "uid": 1711409,
+  "timestamp": "2022-08-18T13:04:49Z",
+  "version": 12,
+  "changeset": 125061709,
+  "user": "BrettMayson",
+  "uid": 16864845,
   "bounds": {
     "minlat": 50.4478628,
     "minlon": -104.5598025,
@@ -173864,15 +173849,15 @@
     { "lat": 50.4481592, "lon": -104.5598025 },
     { "lat": 50.4481593, "lon": -104.5597710 },
     { "lat": 50.4481955, "lon": -104.5597707 },
-    { "lat": 50.4481961, "lon": -104.5591536 },
+    { "lat": 50.4481961, "lon": -104.5591530 },
     { "lat": 50.4481966, "lon": -104.5585645 },
     { "lat": 50.4482810, "lon": -104.5585650 },
     { "lat": 50.4482812, "lon": -104.5586009 },
-    { "lat": 50.4482942, "lon": -104.5586009 },
+    { "lat": 50.4482942, "lon": -104.5586000 },
     { "lat": 50.4483695, "lon": -104.5586007 },
     { "lat": 50.4483692, "lon": -104.5585645 },
     { "lat": 50.4484058, "lon": -104.5585638 },
-    { "lat": 50.4484076, "lon": -104.5590988 },
+    { "lat": 50.4484076, "lon": -104.5590980 },
     { "lat": 50.4484099, "lon": -104.5597674 },
     { "lat": 50.4485995, "lon": -104.5597687 },
     { "lat": 50.4485983, "lon": -104.5591688 },
@@ -173915,6 +173900,7 @@
     "addr:postcode": "S4N 7K3",
     "addr:street": "Victoria Avenue E",
     "building": "yes",
+    "layer": "1",
     "name": "Sandman Hotel & Suites Regina",
     "payment:bitcoin": "yes",
     "tourism": "hotel",
@@ -184624,7 +184610,7 @@
   "timestamp": "2020-12-27T20:14:33Z",
   "version": 2,
   "changeset": 96497417,
-  "user": "Charlie_Plett",
+  "user": "CharliePlett",
   "uid": 4751364,
   "bounds": {
     "minlat": 17.9180241,

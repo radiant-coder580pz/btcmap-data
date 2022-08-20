@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-08-19T00:12:21Z",
+    "timestamp_osm_base": "2022-08-20T00:09:39Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -26435,14 +26435,14 @@
   "id": 2563148805,
   "lat": 42.2440463,
   "lon": -83.6127539,
-  "timestamp": "2020-12-08T23:28:08Z",
-  "version": 3,
-  "changeset": 95515328,
-  "user": "wolfgang8741",
-  "uid": 307520,
+  "timestamp": "2022-08-19T12:49:00Z",
+  "version": 4,
+  "changeset": 125106126,
+  "user": "emersonveenstra",
+  "uid": 11548585,
   "tags": {
     "name": "Altman and Associates, PLLC",
-    "note": "General Practice Law Firm Criminal Defense, Family Law, Civil Rights, Contract Formation and Litigation, and general legal counsel",
+    "office": "lawyer",
     "payment:bitcoin": "yes",
     "phone": "+1-734-845-9734"
   }
@@ -35354,13 +35354,12 @@
   "id": 2599915373,
   "lat": -29.8594365,
   "lon": 30.9991757,
-  "timestamp": "2013-12-29T16:42:37Z",
-  "version": 4,
-  "changeset": 19699606,
-  "user": "LMEcon",
-  "uid": 1860179,
+  "timestamp": "2022-08-19T06:59:27Z",
+  "version": 5,
+  "changeset": 125091305,
+  "user": "fluffy_unicorn",
+  "uid": 2959136,
   "tags": {
-    "addr:city": "Durban",
     "addr:postcode": "4001",
     "name": "LM Econ - Economic research",
     "note": "Freelance economic research services",
@@ -55378,29 +55377,6 @@
 },
 {
   "type": "node",
-  "id": 2719400992,
-  "lat": -7.1193644,
-  "lon": -34.8520358,
-  "timestamp": "2022-05-22T15:04:01Z",
-  "version": 6,
-  "changeset": 121322796,
-  "user": "b-jazz-bot",
-  "uid": 9451067,
-  "tags": {
-    "addr:city": "João Pessoa",
-    "addr:housenumber": "2055",
-    "addr:postcode": "58030001",
-    "addr:street": "Avenida Presidente Epitácio Pessoa",
-    "name": "Suellen Montenegro Arquitetura",
-    "note": "Home and business architecture.",
-    "office": "architect",
-    "payment:bitcoin": "yes",
-    "phone": "+55 83 3224-4657",
-    "website": "https://www.suellenmontenegro.com/"
-  }
-},
-{
-  "type": "node",
   "id": 2719401969,
   "lat": -7.1174268,
   "lon": -34.8568316,
@@ -61856,11 +61832,11 @@
   "id": 2748346154,
   "lat": 43.7731524,
   "lon": 11.2539354,
-  "timestamp": "2014-11-25T02:50:04Z",
-  "version": 6,
-  "changeset": 27013374,
-  "user": "Stemby",
-  "uid": 28559,
+  "timestamp": "2022-08-19T19:55:10Z",
+  "version": 7,
+  "changeset": 125123785,
+  "user": "ivanbranco",
+  "uid": 11220113,
   "tags": {
     "addr:city": "Firenze",
     "addr:housenumber": "10",
@@ -61869,7 +61845,9 @@
     "amenity": "restaurant",
     "contact:website": "http://osteriadellolio.com/",
     "cuisine": "regional",
+    "indoor_seating": "yes",
     "name": "Osteria dell'Olio",
+    "outdoor_seating": "yes",
     "payment:bitcoin": "yes",
     "phone": "+39 055 211466"
   }
@@ -101525,26 +101503,6 @@
 },
 {
   "type": "node",
-  "id": 3454363221,
-  "lat": -1.2959769,
-  "lon": 36.7741070,
-  "timestamp": "2018-02-27T16:52:10Z",
-  "version": 3,
-  "changeset": 56728223,
-  "user": "DingoKG",
-  "uid": 6318104,
-  "tags": {
-    "addr:city": "Nairobi",
-    "addr:housenumber": "1",
-    "addr:street": "Ole Odume Road",
-    "name": "Cape Consult",
-    "office": "company",
-    "payment:bitcoin": "yes",
-    "website": "https://www.bitduka.co.ke"
-  }
-},
-{
-  "type": "node",
   "id": 3455005399,
   "lat": 38.5287929,
   "lon": -121.4724458,
@@ -139383,11 +139341,11 @@
   "id": 6823343093,
   "lat": 44.0382336,
   "lon": 10.0450885,
-  "timestamp": "2022-03-24T19:44:43Z",
-  "version": 3,
-  "changeset": 118880167,
-  "user": "lovelyfurball88",
-  "uid": 12424494,
+  "timestamp": "2022-08-19T18:59:09Z",
+  "version": 4,
+  "changeset": 125122191,
+  "user": "MarcoR",
+  "uid": 175882,
   "tags": {
     "addr:housenumber": "57",
     "addr:postcode": "54033",
@@ -139399,7 +139357,7 @@
     "payment:maestro": "yes",
     "payment:mastercard": "yes",
     "payment:visa": "yes",
-    "phone": "+39 585632777",
+    "phone": "+39 0585 632777",
     "shop": "optician"
   }
 },
@@ -155150,32 +155108,6 @@
 },
 {
   "type": "node",
-  "id": 9703760325,
-  "lat": 36.6375107,
-  "lon": 43.5267626,
-  "timestamp": "2022-04-29T18:40:07Z",
-  "version": 2,
-  "changeset": 120360514,
-  "user": "Ahmed Ghazi Muhammed",
-  "uid": 15767465,
-  "tags": {
-    "addr:city": "duhok",
-    "addr:housenumber": "646B",
-    "addr:postcode": "42001",
-    "addr:street": "ڕێگای دهۆک-هەولێر",
-    "name": "Crown Phone",
-    "name:ar": "تاج موبايل",
-    "opening_hours": "Mo-Su 08:00-22:00",
-    "opening_hours:covid19": "Mo-Su 08:00-20:00",
-    "operator": "Ahmed Ghazi",
-    "payment:bitcoin": "yes",
-    "payment:cash": "yes",
-    "phone": "9647504230292",
-    "shop": "mobile_phone"
-  }
-},
-{
-  "type": "node",
   "id": 9713094979,
   "lat": 9.3134768,
   "lon": -70.6079278,
@@ -158096,11 +158028,11 @@
 {
   "type": "way",
   "id": 27191843,
-  "timestamp": "2022-05-04T13:13:31Z",
-  "version": 7,
-  "changeset": 120544193,
-  "user": "pyyhttu",
-  "uid": 8980540,
+  "timestamp": "2022-08-19T05:21:17Z",
+  "version": 8,
+  "changeset": 125088396,
+  "user": "Osmuser99997",
+  "uid": 16777929,
   "bounds": {
     "minlat": 60.1615573,
     "minlon": 24.9124869,
@@ -158168,6 +158100,7 @@
     "diet:kosher": "no",
     "lunch": "yes",
     "name": "Faro Channelside Bar & Restaurant",
+    "opening_hours": "Mo-Th 11:00-21:00; Fr 11:00-23:00; Sa 13:00-22:00; Su 13:00-18:00",
     "outdoor_seating": "yes",
     "payment:bitcoin": "yes",
     "payment:credit_cards": "yes",
@@ -206756,11 +206689,11 @@
 {
   "type": "way",
   "id": 961376579,
-  "timestamp": "2022-08-17T13:35:17Z",
-  "version": 2,
-  "changeset": 125018504,
-  "user": "Pharmadus Botanicals",
-  "uid": 16860419,
+  "timestamp": "2022-08-19T06:51:50Z",
+  "version": 5,
+  "changeset": 125091020,
+  "user": "aTarom",
+  "uid": 5127355,
   "bounds": {
     "minlat": 42.5694614,
     "minlon": -6.6642580,
@@ -206812,6 +206745,11 @@
     "addr:street": "Poligono Industrial de Camponaraya",
     "addr:unit": "Parcela 3",
     "building": "industrial",
+    "contact:email": "info@pharmadus.com",
+    "contact:fax": "+34 987 464 073",
+    "contact:phone": "+34 987 464 072",
+    "contact:whatsapp": "+34 661 39 00 99",
+    "description": "Botánicos expertos en la elaboración de tés e infusiones. Las mejores infusiones de La Tetera Azul, Helps y Manasul. Empresa española líder en infusiones.",
     "name": "Pharmadus Botanicals",
     "payment:bitcoin": "yes",
     "website": "https://www.pharmadus.com/"
@@ -208438,6 +208376,46 @@
     "phone": "+54 362 4802031",
     "service:bicycle:retail": "yes",
     "shop": "bicycle"
+  }
+},
+{
+  "type": "way",
+  "id": 1087444271,
+  "timestamp": "2022-08-19T09:46:20Z",
+  "version": 1,
+  "changeset": 125098362,
+  "user": "Isaboke",
+  "uid": 10868348,
+  "bounds": {
+    "minlat": -1.2960673,
+    "minlon": 36.7740251,
+    "maxlat": -1.2959365,
+    "maxlon": 36.7742025
+  },
+  "nodes": [
+    9963523030,
+    9963522894,
+    9963522975,
+    3454363221,
+    9963523030
+  ],
+  "geometry": [
+    { "lat": -1.2959918, "lon": 36.7740251 },
+    { "lat": -1.2960673, "lon": 36.7740531 },
+    { "lat": -1.2960120, "lon": 36.7742025 },
+    { "lat": -1.2959365, "lon": 36.7741746 },
+    { "lat": -1.2959918, "lon": 36.7740251 }
+  ],
+  "tags": {
+    "addr:city": "Nairobi",
+    "addr:housenumber": "1",
+    "addr:street": "Ole Odume Road",
+    "building": "yes",
+    "name": "Cape Consult",
+    "office": "company",
+    "payment:bitcoin": "yes",
+    "source": "microsoft/BuildingFootprints",
+    "website": "https://www.bitduka.co.ke"
   }
 },
 {

@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-08-24T00:11:32Z",
+    "timestamp_osm_base": "2022-08-25T00:12:15Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -11022,31 +11022,6 @@
     "website": "https://fo.am/",
     "wikidata": "Q8564157",
     "wikipedia": "en:Foam (organization)"
-  }
-},
-{
-  "type": "node",
-  "id": 2389390756,
-  "lat": 47.0748219,
-  "lon": 15.4314698,
-  "timestamp": "2019-05-06T19:04:49Z",
-  "version": 7,
-  "changeset": 69948354,
-  "user": "flowolf",
-  "uid": 75363,
-  "tags": {
-    "addr:city": "Graz",
-    "addr:housename": "Markthalle Stand",
-    "addr:postcode": "8020",
-    "amenity": "fast_food",
-    "contact:phone": "+43 650 7677910",
-    "name": "Herr Siegfried",
-    "opening_hours": "Mo-Fr 10:00-22:00",
-    "operator": "Herr Siegfried",
-    "payment:bitcoin": "yes",
-    "smoking": "yes",
-    "source": "survey",
-    "website": "http://www.herrsiegfried.at/"
   }
 },
 {
@@ -112077,13 +112052,13 @@
 {
   "type": "node",
   "id": 4431590693,
-  "lat": 42.6669238,
-  "lon": 21.1837354,
-  "timestamp": "2019-03-08T14:36:18Z",
-  "version": 3,
-  "changeset": 67924830,
-  "user": "Marc Konjuhi",
-  "uid": 3377021,
+  "lat": 42.6669080,
+  "lon": 21.1838400,
+  "timestamp": "2022-08-24T09:12:36Z",
+  "version": 4,
+  "changeset": 125305350,
+  "user": "osm_saint-louis",
+  "uid": 4719901,
   "tags": {
     "addr:postcode": "10000",
     "addr:street": "Xhavit Ahmeti",
@@ -112180,13 +112155,13 @@
 {
   "type": "node",
   "id": 4450890389,
-  "lat": 42.6670163,
-  "lon": 21.1837370,
-  "timestamp": "2019-03-08T14:36:18Z",
-  "version": 5,
-  "changeset": 67924830,
-  "user": "Marc Konjuhi",
-  "uid": 3377021,
+  "lat": 42.6670202,
+  "lon": 21.1838201,
+  "timestamp": "2022-08-24T09:12:36Z",
+  "version": 6,
+  "changeset": 125305350,
+  "user": "osm_saint-louis",
+  "uid": 4719901,
   "tags": {
     "addr:postcode": "10000",
     "addr:street": "Vreshtat",
@@ -123614,30 +123589,6 @@
     "phone": "+1-239-444-6116",
     "start_date": "2015-01-17",
     "website": "https://www.spargurtax.com"
-  }
-},
-{
-  "type": "node",
-  "id": 5349037624,
-  "lat": 45.8214880,
-  "lon": 8.8349310,
-  "timestamp": "2018-01-19T12:37:40Z",
-  "version": 1,
-  "changeset": 55577013,
-  "user": "quibitcoin",
-  "uid": 2201521,
-  "tags": {
-    "addr:city": "Varese",
-    "addr:housenumber": "13",
-    "addr:postcode": "21100",
-    "addr:street": "Via Ernesto Cairoli",
-    "amenity": "fast_food",
-    "description": "Hamburgheria, piadineria, stuzzicheria, focacce, panini e molto altro.",
-    "email": "baci_danko@hotmail.it",
-    "name": "Hamburgheria italiana",
-    "payment:bitcoin": "yes",
-    "phone": "+39 3338069785",
-    "website": "http://www.hamburgeriaitalianavarese.it"
   }
 },
 {
@@ -158323,6 +158274,46 @@
     "payment:bitcoin": "yes",
     "phone": "+1-604-559-9499",
     "website": "https://vancouverbitcoin.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 9974909016,
+  "lat": 52.2374693,
+  "lon": 21.0027688,
+  "timestamp": "2022-08-24T13:15:05Z",
+  "version": 1,
+  "changeset": 125316362,
+  "user": "Bitmona",
+  "uid": 16924672,
+  "tags": {
+    "addr:city": "Warszawa",
+    "addr:housenumber": "2",
+    "addr:postcode": "00-131",
+    "addr:street": "Grzybowska",
+    "amenity": "bureau_de_change",
+    "currency:EUR": "yes",
+    "currency:PLN": "yes",
+    "currency:XBT": "yes",
+    "currency:XMR": "yes",
+    "currency:others": "yes",
+    "email": "kantor@bitmona.co",
+    "image": "https://bitmona.co/wp-content/uploads/2022/08/bitmona_photos_3.jpg",
+    "name": "Bitcoin Exchange Bitmona.co",
+    "name:en": "Bitcoin Exchange Bitmona.co",
+    "name:pl": "Kantor Bitcoin Bitmona.co",
+    "opening_hours": "Mo-Fr 11:00-19:00, Sa 12:00-16:00",
+    "operator": "Bitmona Sp. z o.o.",
+    "payment:app": "yes",
+    "payment:bitcoin": "yes",
+    "payment:cards": "yes",
+    "payment:cash": "yes",
+    "payment:contactless": "yes",
+    "payment:cryptocurrencies": "yes",
+    "payment:electronic_purses": "yes",
+    "phone": "+48 452 552 062",
+    "start_date": "2022-08-16",
+    "website": "https://bitmona.co"
   }
 },
 {

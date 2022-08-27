@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-08-26T00:11:47Z",
+    "timestamp_osm_base": "2022-08-27T00:11:03Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -66876,11 +66876,11 @@
   "id": 2791878069,
   "lat": 30.9909486,
   "lon": -83.3750906,
-  "timestamp": "2022-05-08T08:24:25Z",
-  "version": 5,
-  "changeset": 120692789,
-  "user": "b-jazz-bot",
-  "uid": 9451067,
+  "timestamp": "2022-08-26T23:26:33Z",
+  "version": 6,
+  "changeset": 125426364,
+  "user": "TorCguy",
+  "uid": 338843,
   "tags": {
     "addr:city": "Hahira",
     "addr:housenumber": "300",
@@ -66891,7 +66891,7 @@
     "name": "Stacey's Sweets",
     "opening_hours": "Mo-Sa 12:00-19:00; Su 12:00-18:00",
     "payment:bitcoin": "yes",
-    "phone": "229-375-9123",
+    "phone": "+1-229-375-9123",
     "website": "https://sweetsbystacey.com/"
   }
 },

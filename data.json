@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-08-27T00:11:03Z",
+    "timestamp_osm_base": "2022-08-28T00:14:52Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -49651,15 +49651,16 @@
   "id": 2671167531,
   "lat": 43.7715336,
   "lon": 11.2599932,
-  "timestamp": "2019-03-17T13:28:20Z",
-  "version": 5,
-  "changeset": 68228300,
-  "user": "b-jazz-bot",
-  "uid": 9451067,
+  "timestamp": "2022-08-27T09:00:48Z",
+  "version": 6,
+  "changeset": 125434516,
+  "user": "SeverinGeo",
+  "uid": 219668,
   "tags": {
-    "name": "Smokies",
+    "name": "Tuscan Smoking",
     "payment:bitcoin": "yes",
     "shop": "e-cigarette",
+    "survey:date": "2022-08-24",
     "website": "https://aziende.virgilio.it/smokies-fumare-digitale_3"
   }
 },
@@ -158278,6 +158279,28 @@
   }
 },
 {
+  "type": "node",
+  "id": 9981584649,
+  "lat": 38.2284329,
+  "lon": 48.3143574,
+  "timestamp": "2022-08-27T13:43:17Z",
+  "version": 1,
+  "changeset": 125443343,
+  "user": "Aminlotfi",
+  "uid": 16953932,
+  "tags": {
+    "addr:city": "اردبیل",
+    "addr:street": "بلوار بعثت",
+    "name": "لوازم یدکی اکبرزاده",
+    "opening_hours": "sat-thu 08:30-21:00",
+    "payment:bitcoin": "yes",
+    "payment:cards": "yes",
+    "payment:cash": "yes",
+    "phone": "00984533620543",
+    "shop": "car_parts"
+  }
+},
+{
   "type": "way",
   "id": 27191843,
   "timestamp": "2022-08-19T05:21:17Z",
@@ -186156,48 +186179,6 @@
 },
 {
   "type": "way",
-  "id": 417595507,
-  "timestamp": "2019-02-20T16:49:52Z",
-  "version": 4,
-  "changeset": 67398905,
-  "user": "b-jazz-bot",
-  "uid": 9451067,
-  "bounds": {
-    "minlat": 43.0676726,
-    "minlon": -70.7704527,
-    "maxlat": 43.0679724,
-    "maxlon": -70.7700477
-  },
-  "nodes": [
-    4181156689,
-    4181156690,
-    4181156691,
-    4181156692,
-    4181156689
-  ],
-  "geometry": [
-    { "lat": 43.0678881, "lon": -70.7704527 },
-    { "lat": 43.0676726, "lon": -70.7703535 },
-    { "lat": 43.0677529, "lon": -70.7700477 },
-    { "lat": 43.0679724, "lon": -70.7701550 },
-    { "lat": 43.0678881, "lon": -70.7704527 }
-  ],
-  "tags": {
-    "addr:city": "Portsmouth",
-    "addr:housenumber": "800",
-    "addr:postcode": "03801",
-    "addr:state": "NH",
-    "addr:street": "Islington Street",
-    "building": "commercial",
-    "building:levels": "1",
-    "name": "Bikram Yoga Portsmouth",
-    "payment:bitcoin": "yes",
-    "phone": "+1 603 430 6222",
-    "website": "https://www.bikramyogaportsmouth.com/"
-  }
-},
-{
-  "type": "way",
   "id": 419950956,
   "timestamp": "2016-05-21T21:48:44Z",
   "version": 1,
@@ -192041,49 +192022,6 @@
     "payment:bitcoin": "yes",
     "ref:mise": "20799",
     "source:date": "2018-04-16"
-  }
-},
-{
-  "type": "way",
-  "id": 596561961,
-  "timestamp": "2018-09-09T00:03:09Z",
-  "version": 2,
-  "changeset": 62413940,
-  "user": "Orblivion",
-  "uid": 125457,
-  "bounds": {
-    "minlat": 43.0722897,
-    "minlon": -70.7688878,
-    "maxlat": 43.0726737,
-    "maxlon": -70.7684747
-  },
-  "nodes": [
-    5682545936,
-    5682545937,
-    5682545938,
-    5682545939,
-    5682545936
-  ],
-  "geometry": [
-    { "lat": 43.0726247, "lon": -70.7688878 },
-    { "lat": 43.0726737, "lon": -70.7687107 },
-    { "lat": 43.0723583, "lon": -70.7684747 },
-    { "lat": 43.0722897, "lon": -70.7686517 },
-    { "lat": 43.0726247, "lon": -70.7688878 }
-  ],
-  "tags": {
-    "addr:housenumber": "459",
-    "addr:street": "Islington Street",
-    "amenity": "restaurant",
-    "building": "yes",
-    "craft": "brewery",
-    "microbrewery": "yes",
-    "name": "Liar's Bench Beer Co",
-    "payment:bitcoin": "yes",
-    "payment:cryptocurrencies": "yes",
-    "payment:dash": "yes",
-    "short_name": "Liar's Bench",
-    "website": "http://www.liarsbenchbeer.com"
   }
 },
 {

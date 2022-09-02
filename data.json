@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-02T09:56:02Z",
+    "timestamp_osm_base": "2022-09-02T11:01:09Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -158696,6 +158696,34 @@
     "payment:lightning": "yes",
     "phone": "+358 50 5531345",
     "website": "https://west-bay.fi/"
+  }
+},
+{
+  "type": "node",
+  "id": 9994721208,
+  "lat": -24.5688759,
+  "lon": 25.9745019,
+  "timestamp": "2022-09-02T10:41:15Z",
+  "version": 1,
+  "changeset": 125692658,
+  "user": "88btcrunner",
+  "uid": 17010691,
+  "tags": {
+    "addr:city": "Gaborone",
+    "addr:housenumber": "Plot 74343",
+    "addr:postcode": "0000",
+    "addr:street": "Unit 27, Mowana Park Mall, Phakalane",
+    "contact:mobile": "+267 74474013",
+    "contact:phone": "+2673111611",
+    "currency:XBT": "yes",
+    "email": "abc@abel.lawyer",
+    "name": "Abel Lawyers",
+    "office": "lawyer",
+    "opening_hours": "Mo-Fr 08:00-17:00",
+    "payment:lightning": "yes",
+    "payment:lightningnfc": "yes",
+    "payment:onchain": "yes",
+    "website": "www.abel.lawyer"
   }
 },
 {

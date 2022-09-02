@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-02T14:00:34Z",
+    "timestamp_osm_base": "2022-09-02T16:01:09Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -693,11 +693,11 @@
   "id": 296811331,
   "lat": 50.0998984,
   "lon": 14.4366270,
-  "timestamp": "2020-04-10T22:59:44Z",
-  "version": 9,
-  "changeset": 83384609,
-  "user": "ark3r",
-  "uid": 11007303,
+  "timestamp": "2022-09-02T14:58:01Z",
+  "version": 10,
+  "changeset": 125702752,
+  "user": "Fluffy Basil",
+  "uid": 14509276,
   "tags": {
     "addr:city": "Praha 7",
     "addr:conscriptionnumber": "436",
@@ -715,7 +715,7 @@
     "internet_access": "wlan",
     "level": "0",
     "name": "M0ST nápoje - beverages",
-    "opening_hours": "Mo-Fr 16:00-23:00",
+    "opening_hours": "Mo-Su 15:00-23:00",
     "operator": "Pavel Vojta",
     "payment:american_express": "yes",
     "payment:bitcoin": "yes",
@@ -158454,9 +158454,9 @@
   "id": 9985802993,
   "lat": 53.4423766,
   "lon": -2.2775673,
-  "timestamp": "2022-08-31T09:39:49Z",
-  "version": 6,
-  "changeset": 125603380,
+  "timestamp": "2022-09-02T15:20:20Z",
+  "version": 7,
+  "changeset": 125703620,
   "user": "nathan_day",
   "uid": 16971158,
   "tags": {
@@ -158470,10 +158470,7 @@
     "description": "Inexpensive Traditional Barbers, no appointment needed.",
     "name": "RJ's",
     "opening_hours": "Mo-Sa 09:00-17:00",
-    "payment:bitcoin": "yes",
-    "payment:cash": "yes",
-    "payment:lightning": "yes",
-    "payment:lightningnfc": "yes",
+    "payment:bitcoin": "onchain;lightning;lightningnfc",
     "phone": "+44 7812 919857",
     "shop": "hairdresser"
   }

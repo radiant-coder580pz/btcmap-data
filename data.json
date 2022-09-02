@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-02T18:01:29Z",
+    "timestamp_osm_base": "2022-09-02T19:01:04Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -158886,6 +158886,45 @@
     "payment:onchain": "yes",
     "phone": "+35020043461",
     "takeaway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 9995629771,
+  "lat": 50.0487609,
+  "lon": 19.9421862,
+  "timestamp": "2022-09-02T18:36:22Z",
+  "version": 1,
+  "changeset": 125711159,
+  "user": "los gorditos",
+  "uid": 17014609,
+  "tags": {
+    "addr:city": "Kraków",
+    "addr:housenumber": "24/LU2",
+    "addr:postcode": "31-064",
+    "addr:street": "Augustiańska",
+    "amenity": "restaurant",
+    "bar": "yes",
+    "brewery": "yes",
+    "cuisine": "mexican;tex-mex",
+    "delivery": "yes",
+    "description": "Casual dining restaurant serving mexican-inspired cuisine",
+    "diet:chicken": "yes",
+    "diet:gluten_free": "yes",
+    "diet:meat": "yes",
+    "diet:vegetarian": "yes",
+    "highchair": "yes",
+    "name": "los gorditos",
+    "outdoor_seating": "yes",
+    "payment:bitcoin": "yes",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "payment:mastercard": "yes",
+    "payment:visa": "yes",
+    "payment:visa_debit": "yes",
+    "phone": "+48797090530",
+    "website": "losgorditos.pl"
   }
 },
 {

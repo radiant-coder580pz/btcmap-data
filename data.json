@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-02T09:49:53Z",
+    "timestamp_osm_base": "2022-09-02T09:56:02Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -158670,6 +158670,32 @@
     "payment:lightning": "yes",
     "payment:lightningnfc": "yes",
     "payment:onchain": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 9994590745,
+  "lat": 60.1490904,
+  "lon": 24.6552017,
+  "timestamp": "2022-09-02T09:50:37Z",
+  "version": 1,
+  "changeset": 125690260,
+  "user": "Jussi Tiira",
+  "uid": 8913363,
+  "tags": {
+    "addr:city": "Espoo",
+    "addr:housenumber": "8",
+    "addr:street": "Espoonlahdenkatu",
+    "amenity": "bar",
+    "currency:EUR": "yes",
+    "currency:XBT": "yes",
+    "email": "hello@west-bay.fi",
+    "level": "2",
+    "name": "West Bay",
+    "opening_hours": "Mo-Th 14:00-24:00; Fr 14:00-29:00; Sa 12:00-29:00; Su 14:00-24:00",
+    "payment:lightning": "yes",
+    "phone": "+358 50 5531345",
+    "website": "https://west-bay.fi/"
   }
 },
 {

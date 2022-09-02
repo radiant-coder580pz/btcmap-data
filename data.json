@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-02T21:00:32Z",
+    "timestamp_osm_base": "2022-09-02T22:01:28Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -99290,17 +99290,17 @@
   "id": 3392496119,
   "lat": 47.4255691,
   "lon": 9.3753895,
-  "timestamp": "2022-05-11T14:18:26Z",
-  "version": 5,
-  "changeset": 120843654,
-  "user": "Seetroll",
-  "uid": 135562,
+  "timestamp": "2022-09-02T21:50:06Z",
+  "version": 6,
+  "changeset": 125717431,
+  "user": "bsvka",
+  "uid": 11236721,
   "tags": {
     "addr:city": "St. Gallen",
     "addr:country": "CH",
     "addr:housenumber": "5",
+    "addr:place": "Marktplatz",
     "addr:postcode": "9000",
-    "addr:street": "Marktplatz",
     "amenity": "atm",
     "atm:bitcoin": "yes",
     "name": "Bitcoin Automat",

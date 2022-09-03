@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-03T13:34:39Z",
+    "timestamp_osm_base": "2022-09-03T19:25:09Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -135262,27 +135262,6 @@
     "name": "Greengrow",
     "payment:bitcoin": "yes",
     "shop": "yes"
-  }
-},
-{
-  "type": "node",
-  "id": 6299255191,
-  "lat": 45.8554340,
-  "lon": 16.0810069,
-  "timestamp": "2019-02-28T14:41:32Z",
-  "version": 3,
-  "changeset": 67653743,
-  "user": "mueschel",
-  "uid": 616774,
-  "tags": {
-    "addr:city": "Zagreb",
-    "addr:housenumber": "15",
-    "addr:postcode": "10040",
-    "addr:street": "Veliki Vrh",
-    "description": "Parking solutions",
-    "name": "Feist d.o.o.",
-    "opening_hours": "Mo-Fr 09:00-17:00",
-    "payment:bitcoin": "yes"
   }
 },
 {

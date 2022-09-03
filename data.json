@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-02T23:00:27Z",
+    "timestamp_osm_base": "2022-09-03T00:06:35Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -76281,22 +76281,21 @@
 {
   "type": "node",
   "id": 2934892546,
-  "lat": -34.8136247,
-  "lon": -58.5393294,
-  "timestamp": "2020-02-14T15:11:23Z",
-  "version": 2,
-  "changeset": 81015039,
-  "user": "MatiasJ",
-  "uid": 3837224,
+  "lat": -34.8135646,
+  "lon": -58.5393416,
+  "timestamp": "2022-09-02T23:49:33Z",
+  "version": 3,
+  "changeset": 125719147,
+  "user": "Matias 18",
+  "uid": 418336,
   "tags": {
     "addr:country": "AR",
     "amenity": "taxi",
     "is_in:city": "Ezeiza",
-    "name": "Global Vip Transfer S.A.",
-    "operator": "Airport Shuttle",
+    "name": "Taxi Ezeiza",
     "payment:bitcoin": "yes",
     "phone": "+54 342 456-3386",
-    "website": "http://www.global-vip-transfer.com"
+    "website": "https://www.taxiezeizaoficial.com/"
   }
 },
 {
@@ -158932,6 +158931,26 @@
     "payment:visa_debit": "yes",
     "phone": "+48797090530",
     "website": "losgorditos.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 9996081559,
+  "lat": -34.8157690,
+  "lon": -58.5417299,
+  "timestamp": "2022-09-02T23:49:33Z",
+  "version": 1,
+  "changeset": 125719147,
+  "user": "Matias 18",
+  "uid": 418336,
+  "tags": {
+    "addr:country": "AR",
+    "amenity": "taxi",
+    "is_in:city": "Ezeiza",
+    "name": "Taxi Ezeiza",
+    "payment:bitcoin": "yes",
+    "phone": "+54 342 456-3386",
+    "website": "https://www.taxiezeizaoficial.com/"
   }
 },
 {

@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-03T05:13:34Z",
+    "timestamp_osm_base": "2022-09-03T10:01:05Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -163736,51 +163736,6 @@
     "payment:bitcoin": "yes",
     "tourism": "hotel",
     "website": "https://moongardenhotel.com/"
-  }
-},
-{
-  "type": "way",
-  "id": 114110557,
-  "timestamp": "2014-05-15T12:30:17Z",
-  "version": 5,
-  "changeset": 22351520,
-  "user": "Stemby",
-  "uid": 28559,
-  "bounds": {
-    "minlat": -36.9760941,
-    "minlon": 174.7951284,
-    "maxlat": -36.9754684,
-    "maxlon": 174.7958526
-  },
-  "nodes": [
-    1293145796,
-    1293146042,
-    1293146164,
-    1293146697,
-    1293146510,
-    1293146220,
-    1293146157,
-    1293146532,
-    1293145796
-  ],
-  "geometry": [
-    { "lat": -36.9759952, "lon": 174.7951284 },
-    { "lat": -36.9754684, "lon": 174.7953626 },
-    { "lat": -36.9755377, "lon": 174.7956012 },
-    { "lat": -36.9755432, "lon": 174.7958431 },
-    { "lat": -36.9760914, "lon": 174.7958526 },
-    { "lat": -36.9760941, "lon": 174.7956303 },
-    { "lat": -36.9760924, "lon": 174.7955035 },
-    { "lat": -36.9760533, "lon": 174.7953331 },
-    { "lat": -36.9759952, "lon": 174.7951284 }
-  ],
-  "tags": {
-    "addr:city": "Mangere",
-    "addr:housenumber": "873",
-    "addr:street": "Massey Road",
-    "building": "commercial",
-    "name": "Green Rental ( Hybrid Car Rental )",
-    "payment:bitcoin": "yes"
   }
 },
 {

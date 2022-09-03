@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-03T10:01:05Z",
+    "timestamp_osm_base": "2022-09-03T11:26:29Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -116806,15 +116806,19 @@
   "id": 4965894619,
   "lat": 48.0384702,
   "lon": 8.4189950,
-  "timestamp": "2019-04-12T08:27:10Z",
-  "version": 5,
-  "changeset": 69141506,
-  "user": "seichter",
-  "uid": 66497,
+  "timestamp": "2022-09-03T10:55:10Z",
+  "version": 6,
+  "changeset": 125732160,
+  "user": "osmdees",
+  "uid": 16492361,
   "tags": {
     "addr:city": "Villingen-Schwenningen",
+    "addr:country": "DE",
+    "addr:county": "Schwarzwald-Baar-Kreis",
+    "addr:district": "Schwarzwald-Baar-Kreis",
     "addr:housenumber": "4/1",
     "addr:postcode": "78052",
+    "addr:province": "Regierungsbezierk Freiburg",
     "addr:street": "Im Tannhörnle",
     "addr:suburb": "Pfaffenweiler",
     "description": "Internet of things, programming, apps, websites, internet shops and more.",

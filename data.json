@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-04T08:40:23Z",
+    "timestamp_osm_base": "2022-09-04T13:35:54Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -177140,11 +177140,11 @@
 {
   "type": "way",
   "id": 258215600,
-  "timestamp": "2019-08-04T19:24:32Z",
-  "version": 5,
-  "changeset": 72997101,
-  "user": "realjep",
-  "uid": 4413023,
+  "timestamp": "2022-09-04T12:01:24Z",
+  "version": 6,
+  "changeset": 125769160,
+  "user": "pizzaiolo",
+  "uid": 1772368,
   "bounds": {
     "minlat": 11.2497261,
     "minlon": -85.8438452,
@@ -177178,7 +177178,8 @@
     "sport": "surf;paintball;skateboard;climbing;yoga",
     "tourism": "guest_house",
     "website": "https://www.surfranchnicaragua.com/",
-    "wheelchair": "yes"
+    "wheelchair": "yes",
+    "wikidata": "Q111110615"
   }
 },
 {

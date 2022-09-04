@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-04T14:28:54Z",
+    "timestamp_osm_base": "2022-09-04T18:42:48Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -132421,13 +132421,14 @@
   "id": 6056459620,
   "lat": 46.5228060,
   "lon": 6.6267679,
-  "timestamp": "2019-09-13T10:56:24Z",
-  "version": 4,
-  "changeset": 74431064,
-  "user": "Roarbane",
-  "uid": 6303523,
+  "timestamp": "2022-09-04T18:30:48Z",
+  "version": 5,
+  "changeset": 125784056,
+  "user": "typedef",
+  "uid": 14184882,
   "tags": {
     "amenity": "atm",
+    "check_date": "2022-09-04",
     "currency:CHF": "yes",
     "currency:ETH": "yes",
     "currency:EUR": "yes",

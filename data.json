@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-03T19:25:09Z",
+    "timestamp_osm_base": "2022-09-04T07:29:08Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -19217,15 +19217,16 @@
   "id": 2540093791,
   "lat": 50.0577720,
   "lon": 19.9248653,
-  "timestamp": "2014-06-17T18:49:41Z",
-  "version": 6,
-  "changeset": 22990792,
+  "timestamp": "2022-09-04T07:18:22Z",
+  "version": 7,
+  "changeset": 125761557,
   "user": "Mateusz Konieczny",
   "uid": 1722488,
   "tags": {
     "description": "Film i fotografia reportażowa: Ślub / Wesele",
     "name": "Potargane Studio",
     "payment:bitcoin": "yes",
+    "shop": "yes",
     "website": "http://potarganestudio.pl"
   }
 },
@@ -73778,30 +73779,6 @@
 },
 {
   "type": "node",
-  "id": 2908063716,
-  "lat": 37.7877738,
-  "lon": -122.3998375,
-  "timestamp": "2015-01-08T21:11:47Z",
-  "version": 3,
-  "changeset": 28006999,
-  "user": "Jack J Jia",
-  "uid": 2555308,
-  "tags": {
-    "addr:city": "San Francisco",
-    "addr:housenumber": "603",
-    "addr:street": "Mission Street",
-    "name": "imPrint CP",
-    "payment:bitcoin": "yes",
-    "payment:dogecoin": "yes",
-    "payment:litecoin": "yes",
-    "payment:peercoin": "yes",
-    "payment:vertcoin": "yes",
-    "phone": "(415) 896-9321",
-    "website": "http://imprintcp.com"
-  }
-},
-{
-  "type": "node",
   "id": 2909098949,
   "lat": -33.9321094,
   "lon": 18.8588189,
@@ -95680,30 +95657,6 @@
     "payment:litecoin": "yes",
     "phone": "(415) 347-0004",
     "website": "https://zorelaw.com/"
-  }
-},
-{
-  "type": "node",
-  "id": 3284544429,
-  "lat": 37.8056346,
-  "lon": -122.4126459,
-  "timestamp": "2015-01-12T19:17:27Z",
-  "version": 1,
-  "changeset": 28095097,
-  "user": "Jack J Jia",
-  "uid": 2555308,
-  "tags": {
-    "addr:city": "San Francisco",
-    "addr:housenumber": "325",
-    "addr:postcode": "94133",
-    "addr:state": "CA",
-    "addr:street": "Bay Street",
-    "name": "Project Zen",
-    "payment:bitcoin": "yes",
-    "payment:dogecoin": "yes",
-    "payment:litecoin": "yes",
-    "phone": "(415) 500-4777",
-    "website": "http://projectzenmassage.com"
   }
 },
 {

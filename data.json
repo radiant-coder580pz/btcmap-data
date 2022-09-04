@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-04T07:29:08Z",
+    "timestamp_osm_base": "2022-09-04T08:40:23Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -94269,30 +94269,6 @@
     "name": "bitmagnet",
     "payment:bitcoin": "yes",
     "payment:litecoin": "yes"
-  }
-},
-{
-  "type": "node",
-  "id": 3275032716,
-  "lat": 37.3526520,
-  "lon": -122.0052925,
-  "timestamp": "2019-02-19T23:44:05Z",
-  "version": 3,
-  "changeset": 67372015,
-  "user": "b-jazz-bot",
-  "uid": 9451067,
-  "tags": {
-    "addr:city": "Sunnyvale",
-    "addr:housenumber": "1049",
-    "addr:postcode": "94087",
-    "addr:state": "CA",
-    "addr:street": "E El Camino Real",
-    "name": "Mac Coins",
-    "payment:bitcoin": "yes",
-    "payment:dogecoin": "yes",
-    "payment:litecoin": "yes",
-    "phone": "(408) 510-0486",
-    "website": "https://macscoinshop.com/"
   }
 },
 {

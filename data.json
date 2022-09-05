@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-05T09:36:38Z",
+    "timestamp_osm_base": "2022-09-05T10:40:39Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -21434,14 +21434,14 @@
   "id": 2551433191,
   "lat": 39.1171201,
   "lon": -100.4684470,
-  "timestamp": "2021-07-17T02:13:14Z",
-  "version": 6,
-  "changeset": 108144799,
-  "user": "mongrels",
-  "uid": 10481657,
+  "timestamp": "2022-09-05T09:55:41Z",
+  "version": 7,
+  "changeset": 125806347,
+  "user": "cmitchell",
+  "uid": 10176409,
   "tags": {
+    "craft": "construction",
     "name": "Taylor Construction and Remodeling",
-    "office": "company",
     "payment:bitcoin": "yes",
     "phone": "+1 785 673 4825"
   }

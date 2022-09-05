@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-05T13:54:39Z",
+    "timestamp_osm_base": "2022-09-05T17:02:22Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -158549,33 +158549,6 @@
     "sport": "fitness",
     "swimming_pool": "no",
     "wheelchair": "yes"
-  }
-},
-{
-  "type": "node",
-  "id": 9993603505,
-  "lat": 56.9480522,
-  "lon": 24.1114693,
-  "timestamp": "2022-09-02T06:15:58Z",
-  "version": 3,
-  "changeset": 125681291,
-  "user": "nathan_day",
-  "uid": 16971158,
-  "tags": {
-    "addr:city": "Rīga",
-    "addr:housenumber": "2",
-    "addr:postcode": "LV-1050",
-    "addr:street": "Teātra iela",
-    "amenity": "restaurant",
-    "cuisine": "argentinian;steak_house",
-    "currency:XBT": "yes",
-    "diet:meat": "yes",
-    "name": "Casa Argentina",
-    "opening_hours": "Mo-Th 15:00-23:00, Fr-Su 12:00-23:00",
-    "payment:lightning": "yes",
-    "payment:lightningnfc": "yes",
-    "payment:onchain": "yes",
-    "phone": "+371 26 648 683"
   }
 },
 {

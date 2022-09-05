@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-05T08:46:54Z",
+    "timestamp_osm_base": "2022-09-05T09:36:38Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -125685,31 +125685,6 @@
     "phone": "+1-512-381-7120",
     "website": "https://www.vesselcoworking.com",
     "wheelchair": "yes"
-  }
-},
-{
-  "type": "node",
-  "id": 5456533843,
-  "lat": 48.2779118,
-  "lon": 14.2498524,
-  "timestamp": "2021-06-12T09:00:36Z",
-  "version": 2,
-  "changeset": 106245272,
-  "user": "quanten_sprung",
-  "uid": 13444941,
-  "tags": {
-    "access": "private",
-    "addr:city": "Leonding",
-    "addr:housenumber": "8b",
-    "addr:postcode": "4060",
-    "addr:street": "Mayrhansenstraße",
-    "amenity": "hookah_lounge",
-    "name": "Mighty Cock Lounge",
-    "outdoor_seating": "yes",
-    "payment:bitcoin": "yes",
-    "payment:dogecoin": "yes",
-    "payment:ethereum": "yes",
-    "payment:monero": "yes"
   }
 },
 {

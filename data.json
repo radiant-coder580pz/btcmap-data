@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-05T17:02:22Z",
+    "timestamp_osm_base": "2022-09-05T21:31:22Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -171664,71 +171664,6 @@
 },
 {
   "type": "way",
-  "id": 219477156,
-  "timestamp": "2017-12-21T23:09:30Z",
-  "version": 5,
-  "changeset": 54828636,
-  "user": "bdon_import",
-  "uid": 3817650,
-  "bounds": {
-    "minlat": 37.7823394,
-    "minlon": -122.4712519,
-    "maxlat": 37.7825435,
-    "maxlon": -122.4711652
-  },
-  "nodes": [
-    2286269666,
-    2795036525,
-    2286269668,
-    2795036522,
-    2286269669,
-    2286269670,
-    2795036555,
-    2795036566,
-    2286269671,
-    2286269672,
-    2795036553,
-    2795036554,
-    2795036548,
-    2795036547,
-    2795036546,
-    2795036531,
-    2286269666
-  ],
-  "geometry": [
-    { "lat": 37.7823501, "lon": -122.4712399 },
-    { "lat": 37.7823458, "lon": -122.4712277 },
-    { "lat": 37.7823469, "lon": -122.4712003 },
-    { "lat": 37.7823394, "lon": -122.4711998 },
-    { "lat": 37.7823408, "lon": -122.4711652 },
-    { "lat": 37.7823639, "lon": -122.4711667 },
-    { "lat": 37.7824314, "lon": -122.4711709 },
-    { "lat": 37.7824607, "lon": -122.4711728 },
-    { "lat": 37.7825435, "lon": -122.4711780 },
-    { "lat": 37.7825406, "lon": -122.4712519 },
-    { "lat": 37.7824304, "lon": -122.4712450 },
-    { "lat": 37.7824308, "lon": -122.4712329 },
-    { "lat": 37.7824126, "lon": -122.4712317 },
-    { "lat": 37.7824121, "lon": -122.4712438 },
-    { "lat": 37.7824073, "lon": -122.4712435 },
-    { "lat": 37.7823766, "lon": -122.4712416 },
-    { "lat": 37.7823501, "lon": -122.4712399 }
-  ],
-  "tags": {
-    "addr:housenumber": "1115",
-    "addr:street": "Clement Street",
-    "amenity": "restaurant",
-    "building": "yes",
-    "cuisine": "sushi",
-    "height": "10",
-    "name": "Sake Zone",
-    "payment:bitcoin": "yes",
-    "phone": "+1 4156688666",
-    "source": "Bing"
-  }
-},
-{
-  "type": "way",
   "id": 219576577,
   "timestamp": "2020-02-27T21:49:21Z",
   "version": 6,
@@ -188279,6 +188214,63 @@
     "building": "yes",
     "payment:bitcoin": "yes",
     "website": "http://www.renoinitiative.org"
+  }
+},
+{
+  "type": "way",
+  "id": 464068285,
+  "timestamp": "2022-09-05T19:46:08Z",
+  "version": 10,
+  "changeset": 125829044,
+  "user": "EastMidsCrypto",
+  "uid": 17043819,
+  "bounds": {
+    "minlat": 54.9793403,
+    "minlon": -1.6230529,
+    "maxlat": 54.9794585,
+    "maxlon": -1.6228243
+  },
+  "nodes": [
+    4592281488,
+    4592281489,
+    4592281490,
+    4592281491,
+    4592281492,
+    4592281493,
+    4592281494,
+    4592281495,
+    4592281488
+  ],
+  "geometry": [
+    { "lat": 54.9794263, "lon": -1.6228243 },
+    { "lat": 54.9794585, "lon": -1.6230277 },
+    { "lat": 54.9794062, "lon": -1.6230529 },
+    { "lat": 54.9793954, "lon": -1.6229844 },
+    { "lat": 54.9793514, "lon": -1.6230056 },
+    { "lat": 54.9793403, "lon": -1.6229354 },
+    { "lat": 54.9793907, "lon": -1.6229112 },
+    { "lat": 54.9793804, "lon": -1.6228463 },
+    { "lat": 54.9794263, "lon": -1.6228243 }
+  ],
+  "tags": {
+    "addr:city": "Newcastle upon Tyne",
+    "addr:postcode": "NE2 4BJ",
+    "addr:suburb": "Leazes Park",
+    "amenity": "cafe",
+    "building": "yes",
+    "currency:GBP": "yes",
+    "currency:XBT": "yes",
+    "currency:others": "no",
+    "diet:vegan": "yes",
+    "diet:vegetarian": "yes",
+    "fhrs:id": "1138672",
+    "indoor_seating": "no",
+    "internet_access": "wlan",
+    "internet_access:fee": "no",
+    "name": "Tower Cafe",
+    "opening_hours": "Mo-Su 09:00-19:00",
+    "outdoor_seating": "yes",
+    "payment:bitcoin": "yes"
   }
 },
 {

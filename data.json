@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-05T21:31:22Z",
+    "timestamp_osm_base": "2022-09-05T22:37:28Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -176,27 +176,6 @@
     "ref:DK:cvr": "18690403",
     "ref:DK:cvr:pnummer": "1003557569",
     "wheelchair": "limited"
-  }
-},
-{
-  "type": "node",
-  "id": 280366496,
-  "lat": 48.4377466,
-  "lon": -123.3124115,
-  "timestamp": "2018-02-11T18:38:24Z",
-  "version": 8,
-  "changeset": 56271075,
-  "user": "Matthew Darwin",
-  "uid": 5633991,
-  "tags": {
-    "addr:city": "Oak Bay",
-    "addr:housenumber": "2577",
-    "addr:street": "Cadboro Bay Road",
-    "name": "Slaters Meats",
-    "payment:bitcoin": "yes",
-    "phone": "+1-250-592-0823",
-    "shop": "butcher",
-    "website": "http://slatersmeats.com/"
   }
 },
 {
@@ -16915,28 +16894,6 @@
     "phone": "+1-510-747-8707",
     "website": "https://patrickdobbins.com/",
     "wheelchair": "yes"
-  }
-},
-{
-  "type": "node",
-  "id": 2519432219,
-  "lat": 48.4286189,
-  "lon": -123.3675274,
-  "timestamp": "2017-06-12T09:15:37Z",
-  "version": 5,
-  "changeset": 49461484,
-  "user": "georges_telenav",
-  "uid": 5245700,
-  "tags": {
-    "addr:city": "Victoria",
-    "addr:housenumber": "556 B",
-    "addr:postcode": "V8W 1N7",
-    "addr:street": "Pandora Avenue",
-    "name": "Cavity Curiosity Shop",
-    "opening_hours": "Th-Mo 11:00-17:00",
-    "payment:bitcoin": "yes",
-    "shop": "books",
-    "website": "http://cavityproductions.ca"
   }
 },
 {
@@ -43949,34 +43906,6 @@
 },
 {
   "type": "node",
-  "id": 2634091987,
-  "lat": 48.4559251,
-  "lon": -123.3712387,
-  "timestamp": "2018-02-06T01:42:06Z",
-  "version": 3,
-  "changeset": 56102470,
-  "user": "Matthew Darwin",
-  "uid": 5633991,
-  "tags": {
-    "addr:city": "Saanich",
-    "addr:housenumber": "3550",
-    "addr:postcode": "V8X 1X2",
-    "addr:street": "Saanich Road",
-    "addr:unit": "100",
-    "name": "Caorda Web Solutions",
-    "office": "it",
-    "opening_hours": "Mo-Fr 09:00-17:00",
-    "payment:bitcoin": "yes",
-    "payment:credit_cards": "yes",
-    "payment:litecoin": "yes",
-    "payment:visa_debit": "yes",
-    "phone": "+1-250-598-6772",
-    "website": "http://caorda.com",
-    "wheelchair": "yes"
-  }
-},
-{
-  "type": "node",
   "id": 2634120403,
   "lat": 48.8678023,
   "lon": 2.3499020,
@@ -48452,28 +48381,6 @@
 },
 {
   "type": "node",
-  "id": 2666989770,
-  "lat": 48.4257320,
-  "lon": -123.3370390,
-  "timestamp": "2018-10-26T20:30:12Z",
-  "version": 3,
-  "changeset": 63913893,
-  "user": "Matthew Darwin",
-  "uid": 5633991,
-  "tags": {
-    "addr:city": "Victoria",
-    "addr:housenumber": "1016",
-    "addr:postcode": "V8S 3T7",
-    "addr:street": "Verrinder Avenue",
-    "name": "Deryk Houston - artist",
-    "payment:bitcoin": "yes",
-    "phone": "+1-250-598-9908",
-    "shop": "artist",
-    "website": "http://www.derykhouston.com/"
-  }
-},
-{
-  "type": "node",
   "id": 2667116979,
   "lat": 53.4087612,
   "lon": -2.9837379,
@@ -50056,29 +49963,6 @@
     "addr:street": "Gemini Business Park",
     "name": "ShuWish Ltd",
     "payment:bitcoin": "yes"
-  }
-},
-{
-  "type": "node",
-  "id": 2675879365,
-  "lat": 48.4495457,
-  "lon": -123.3851735,
-  "timestamp": "2019-02-20T02:35:37Z",
-  "version": 6,
-  "changeset": 67374815,
-  "user": "b-jazz-bot",
-  "uid": 9451067,
-  "tags": {
-    "addr:city": "Victoria",
-    "addr:housenumber": "9",
-    "addr:postcode": "V9A 1B2",
-    "addr:street": "Burnside Road West",
-    "name": "Mr. Fertilizer",
-    "payment:bitcoin": "yes",
-    "phone": "+1-250-381-4644",
-    "shop": "garden_centre",
-    "website": "https://www.shopvictoria.ca/mrfertilizer",
-    "wheelchair": "yes"
   }
 },
 {
@@ -53113,26 +52997,6 @@
     "phone": "+44 20 3475 3000",
     "tourism": "hotel",
     "website": "https://www.clinkhostels.com/"
-  }
-},
-{
-  "type": "node",
-  "id": 2702228954,
-  "lat": 22.2882789,
-  "lon": 114.1446134,
-  "timestamp": "2014-03-05T08:45:15Z",
-  "version": 2,
-  "changeset": 20925607,
-  "user": "Asia Nexgen",
-  "uid": 1964465,
-  "tags": {
-    "addr:city": "Hong Kong",
-    "addr:housenumber": "Shop  11 C, G/F 118",
-    "addr:street": "干諾道西 Connaught Road West",
-    "name": "ANX Sai Ying Pun Branch",
-    "payment:bitcoin": "yes",
-    "phone": "+852 2548 2078",
-    "website": "http://www.anxpro.com"
   }
 },
 {
@@ -68416,29 +68280,6 @@
     "payment:bitcoin": "yes",
     "phone": "+56 2 2328 2150",
     "website": "http://www.yaykuy.cl/"
-  }
-},
-{
-  "type": "node",
-  "id": 2822137340,
-  "lat": 48.4257661,
-  "lon": -123.3580370,
-  "timestamp": "2019-04-01T17:54:14Z",
-  "version": 3,
-  "changeset": 68764178,
-  "user": "b-jazz-bot",
-  "uid": 9451067,
-  "tags": {
-    "addr:city": "Victoria",
-    "addr:housenumber": "930",
-    "addr:postcode": "V8V 4Z3",
-    "addr:street": "Yates Street",
-    "addr:unit": "1505",
-    "craft": "photographer",
-    "name": "Moonrise Photography",
-    "payment:bitcoin": "yes",
-    "payment:litecoin": "yes",
-    "website": "https://moonrise.ca/"
   }
 },
 {
@@ -86965,30 +86806,6 @@
 },
 {
   "type": "node",
-  "id": 3124053289,
-  "lat": 48.4251616,
-  "lon": -123.3646303,
-  "timestamp": "2019-10-28T15:41:35Z",
-  "version": 4,
-  "changeset": 76305766,
-  "user": "Matthew Darwin",
-  "uid": 5633991,
-  "tags": {
-    "addr:city": "Victoria",
-    "addr:housenumber": "1175",
-    "addr:street": "Douglas Street",
-    "description": "Bitcoin POS installations and training",
-    "email": "info@protipit.com",
-    "name": "Protip IT Services",
-    "office": "it",
-    "payment:bitcoin": "yes",
-    "payment:litecoin": "yes",
-    "phone": "+1-250-418-0353",
-    "website": "www.protipit.com"
-  }
-},
-{
-  "type": "node",
   "id": 3124418886,
   "lat": -34.9113518,
   "lon": -57.9454348,
@@ -90969,35 +90786,6 @@
     "payment:bitcoin": "yes",
     "phone": "+62 361 5572770",
     "shop": "laundry"
-  }
-},
-{
-  "type": "node",
-  "id": 3204643240,
-  "lat": 48.6490804,
-  "lon": -123.4012410,
-  "timestamp": "2019-02-18T01:06:20Z",
-  "version": 12,
-  "changeset": 67297096,
-  "user": "b-jazz-bot",
-  "uid": 9451067,
-  "tags": {
-    "addr:city": "Sidney",
-    "addr:housenumber": "2360",
-    "addr:postcode": "V8L 2X4",
-    "addr:street": "Beacon Avenue",
-    "addr:unit": "103",
-    "amenity": "restaurant",
-    "capacity": "50",
-    "cuisine": "pizza",
-    "name": "Woodshed Pizza",
-    "opening_hours": "11:30-21:00",
-    "payment:bitcoin": "yes",
-    "payment:coins": "yes",
-    "phone": "+1-778-426-3442",
-    "smoking": "no",
-    "website": "https://woodshedsidney.com/",
-    "wheelchair": "yes"
   }
 },
 {
@@ -102392,30 +102180,6 @@
 },
 {
   "type": "node",
-  "id": 3489882132,
-  "lat": 48.4356751,
-  "lon": -123.3873450,
-  "timestamp": "2021-09-13T10:24:30Z",
-  "version": 8,
-  "changeset": 111136576,
-  "user": "have moicy",
-  "uid": 3006169,
-  "tags": {
-    "addr:city": "Victoria",
-    "addr:housenumber": "1008",
-    "addr:postcode": "V9A 3X6",
-    "addr:street": "Russell Street",
-    "amenity": "clinic",
-    "healthcare": "clinic",
-    "name": "Stillpoint Community Acupuncture",
-    "opening_hours": "Su 10:00-13:00; Mo 08:00-12:00; Tu 15:00-19:00; We 08:00-12:00,15:00-19:00; Th 15:00-19:00; Fr 15:00-19:00",
-    "payment:bitcoin": "yes",
-    "phone": "+1-250-590-7818",
-    "website": "http://www.stillpoint-clinic.com"
-  }
-},
-{
-  "type": "node",
   "id": 3489896323,
   "lat": 48.4335461,
   "lon": -123.5158548,
@@ -111102,12 +110866,13 @@
   "id": 4296128735,
   "lat": 22.2972282,
   "lon": 114.2723383,
-  "timestamp": "2022-08-02T02:26:42Z",
-  "version": 2,
-  "changeset": 124369485,
+  "timestamp": "2022-09-05T22:25:52Z",
+  "version": 3,
+  "changeset": 125833047,
   "user": "Liongrass",
   "uid": 1836965,
   "tags": {
+    "amenity": "music_school",
     "name": "DOMAS JUSKYS Violin Academy",
     "payment:bitcoin": "yes",
     "phone": "56890598",
@@ -111120,15 +110885,16 @@
   "id": 4296128736,
   "lat": 22.2845726,
   "lon": 114.1537866,
-  "timestamp": "2016-07-11T11:09:45Z",
-  "version": 1,
-  "changeset": 40647800,
-  "user": "lordsonkit",
-  "uid": 1815251,
+  "timestamp": "2022-09-05T22:23:46Z",
+  "version": 2,
+  "changeset": 125833009,
+  "user": "Liongrass",
+  "uid": 1836965,
   "tags": {
     "addr": "Shop 19, 1/F",
     "addr:housenumber": "6",
     "addr:street": "Wing Kut Street",
+    "amenity": "atm",
     "atm": "yes",
     "atm:bitcoin": "yes",
     "name": "HK Bitcoin ATM Central",
@@ -115280,76 +115046,6 @@
     "name": "Piloto Pirx Fotografia",
     "payment:bitcoin": "yes",
     "shop": "photo"
-  }
-},
-{
-  "type": "node",
-  "id": 4846912848,
-  "lat": 48.4269930,
-  "lon": -123.3675517,
-  "timestamp": "2019-09-13T13:48:41Z",
-  "version": 3,
-  "changeset": 74439501,
-  "user": "Matthew Darwin",
-  "uid": 5633991,
-  "tags": {
-    "addr:city": "Victoria",
-    "addr:housenumber": "1312",
-    "addr:postcode": "V8W 1Y8",
-    "addr:street": "Government Street",
-    "name": "ION - It's Only Natural Clothing Company",
-    "opening_hours": "Mo-Sa 10:00-17:30, Su 11:00-17:00",
-    "payment:bitcoin": "yes",
-    "shop": "clothes"
-  }
-},
-{
-  "type": "node",
-  "id": 4846912849,
-  "lat": 48.4269856,
-  "lon": -123.3675538,
-  "timestamp": "2018-08-25T14:38:32Z",
-  "version": 2,
-  "changeset": 61986725,
-  "user": "alester",
-  "uid": 307202,
-  "tags": {
-    "amenity": "atm",
-    "brand": "Robocoin",
-    "currency:CAD": "yes",
-    "currency:XBT": "yes",
-    "drive_through": "no",
-    "indoor": "yes",
-    "name": "Bitcoin ATM",
-    "opening_hours": "Mo-Sa 10:00-17:30, Su 11:00-17:00",
-    "operator": "http://bitbrokersinc.com/",
-    "payment:notes": "yes"
-  }
-},
-{
-  "type": "node",
-  "id": 4848116125,
-  "lat": 48.4242489,
-  "lon": -123.3631831,
-  "timestamp": "2019-09-13T13:48:41Z",
-  "version": 3,
-  "changeset": 74439501,
-  "user": "Matthew Darwin",
-  "uid": 5633991,
-  "tags": {
-    "addr:city": "Victoria",
-    "addr:housenumber": "777",
-    "addr:postcode": "V8W 1G9",
-    "addr:street": "Fort Street",
-    "amenity": "atm",
-    "currency:CAD": "yes",
-    "currency:XBT": "yes",
-    "description": "Located in the Lobby of VIATEC behind the Cafe. Direction: Fiat ⇋ Crypto Fees: Buy / Sell 6.0% Limits: Buy: $3000/txn, Sell: $2,900/txn",
-    "drive_through": "no",
-    "name": "Bitcoin ATM",
-    "opening_hours": "Mo-Fr 08:00-18:00, Sa 10:00-17:00",
-    "operator": "BadgerCoin",
-    "website": "https://www.badgercoin.com/victoria"
   }
 },
 {
@@ -154804,36 +154500,6 @@
     "payment:visa": "yes",
     "payment:visa_debit": "yes",
     "shop": "supermarket"
-  }
-},
-{
-  "type": "node",
-  "id": 9582167489,
-  "lat": 49.2641408,
-  "lon": -123.1569870,
-  "timestamp": "2022-08-09T21:03:14Z",
-  "version": 4,
-  "changeset": 124703546,
-  "user": "Liongrass",
-  "uid": 1836965,
-  "tags": {
-    "addr:city": "Vancouver",
-    "addr:housenumber": "2287",
-    "addr:postcode": "V6K 2E4",
-    "addr:province": "BC",
-    "addr:street": "West Broadway",
-    "air_conditioning": "no",
-    "amenity": "restaurant",
-    "bar": "yes",
-    "cuisine": "mexican;tex-mex;tacos;spanish;burrito",
-    "diet:meat": "yes",
-    "diet:vegetarian": "yes",
-    "name": "Tacos Jorge at Glitch Bar",
-    "opening_hours": "Mo-Th 15:00-01:00; Fr-Sa 15:00-02:00; Su 15:00-00:00; Mo-Su 11:00-23:00",
-    "payment:bitcoin": "yes",
-    "payment:lightning": "yes",
-    "phone": "+1 778-751-0767;+1 778 751 9767",
-    "website": "https://www.tacosjorge.com"
   }
 },
 {
@@ -209385,58 +209051,6 @@
     "phone": "+989172635898",
     "shop": "mobile_phone",
     "website": "https://alirezashahrokhi.ir/"
-  }
-},
-{
-  "type": "way",
-  "id": 1064626075,
-  "timestamp": "2022-05-28T17:12:44Z",
-  "version": 1,
-  "changeset": 121626103,
-  "user": "Solarisphere",
-  "uid": 8285516,
-  "bounds": {
-    "minlat": 48.4471430,
-    "minlon": -123.3443670,
-    "maxlat": 48.4473350,
-    "maxlon": -123.3439980
-  },
-  "nodes": [
-    9777543182,
-    9777493678,
-    9777543398,
-    2268343447,
-    9777543078,
-    9777542993,
-    9777493695,
-    9777543396,
-    9777543182
-  ],
-  "geometry": [
-    { "lat": 48.4472570, "lon": -123.3439980 },
-    { "lat": 48.4473350, "lon": -123.3443330 },
-    { "lat": 48.4472710, "lon": -123.3443670 },
-    { "lat": 48.4472590, "lon": -123.3443170 },
-    { "lat": 48.4471660, "lon": -123.3443660 },
-    { "lat": 48.4471430, "lon": -123.3442680 },
-    { "lat": 48.4472160, "lon": -123.3442300 },
-    { "lat": 48.4471720, "lon": -123.3440420 },
-    { "lat": 48.4472570, "lon": -123.3439980 }
-  ],
-  "tags": {
-    "addr:city": "Victoria",
-    "addr:housenumber": "3111",
-    "addr:postcode": "V8T 3J4",
-    "addr:street": "Cedar Hill Road",
-    "amenity": "restaurant",
-    "building": "yes",
-    "contact:yelp": "http://www.yelp.com/biz/cabin-12-victoria",
-    "cuisine": "breakfast",
-    "name": "Cabin 12 Restaurant",
-    "payment:bitcoin": "yes",
-    "phone": "+1-250-590-1500",
-    "source": "microsoft/BuildingFootprints",
-    "website": "http://www.cabin12.ca/"
   }
 },
 {

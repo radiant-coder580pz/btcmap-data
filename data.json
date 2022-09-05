@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-04T18:42:48Z",
+    "timestamp_osm_base": "2022-09-05T08:46:54Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -158824,6 +158824,27 @@
     "payment:bitcoin": "yes",
     "phone": "+54 342 456-3386",
     "website": "https://www.taxiezeizaoficial.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 10001343187,
+  "lat": 45.4447246,
+  "lon": 12.3316080,
+  "timestamp": "2022-09-05T08:39:56Z",
+  "version": 1,
+  "changeset": 125803011,
+  "user": "bitcoininvenice",
+  "uid": 17038371,
+  "tags": {
+    "addr:city": "Venezia",
+    "addr:housenumber": "2575",
+    "addr:postcode": "30121",
+    "addr:street": "Fondamenta de la Misericordia",
+    "amenity": "bar",
+    "name": "Il Remo d'Oro",
+    "payment:bitcoin": "yes",
+    "payment:lightning": "yes"
   }
 },
 {

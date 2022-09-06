@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-06T12:22:38Z",
+    "timestamp_osm_base": "2022-09-06T13:35:39Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -110,6 +110,29 @@
     "website": "https://www.biooko.net/",
     "wikidata": "Q12029225",
     "wikipedia": "cs:Kino Oko"
+  }
+},
+{
+  "type": "node",
+  "id": 251827085,
+  "lat": 48.2915094,
+  "lon": 11.6245283,
+  "timestamp": "2022-09-06T12:41:15Z",
+  "version": 7,
+  "changeset": 125857627,
+  "user": "mep1911",
+  "uid": 6296329,
+  "tags": {
+    "addr:city": "Eching",
+    "addr:housenumber": "29",
+    "addr:postcode": "85386",
+    "addr:street": "Heidestraße",
+    "amenity": "restaurant",
+    "beer_garden": "yes",
+    "currency:XBT": "yes",
+    "name": "Bibis Restaurant & Biergarten",
+    "payment:bitcoin": "onchain;lightning;lightningnfc",
+    "website": "https://www.bibis-restaurant.de/"
   }
 },
 {
@@ -1124,6 +1147,35 @@
     "payment:litecoin": "yes",
     "phone": "(415) 567-0700",
     "website": "https://petcamp.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 332790691,
+  "lat": 48.1490505,
+  "lon": 11.5722285,
+  "timestamp": "2022-09-06T12:33:18Z",
+  "version": 17,
+  "changeset": 125857308,
+  "user": "mep1911",
+  "uid": 6296329,
+  "tags": {
+    "addr:city": "München",
+    "addr:country": "DE",
+    "addr:housenumber": "72",
+    "addr:postcode": "80333",
+    "addr:street": "Theresienstraße",
+    "amenity": "restaurant",
+    "brewery": "Ayinger",
+    "changing_table": "no",
+    "contact:phone": "+49 89 282349",
+    "contact:website": "http://www.tresznjewski.com/",
+    "currency:XBT": "yes",
+    "name": "Brasserie Tresznjewski",
+    "opening_hours": "Mo-Th,Su 08:00-01:00, Fr,Sa 08:00-02:00",
+    "payment:bitcoin": "onchain;lightning;lightningnfc",
+    "website": "http://www.tresznjewski.com/",
+    "wheelchair": "no"
   }
 },
 {
@@ -6013,6 +6065,33 @@
     "payment:bitcoin": "yes",
     "phone": "702-312-8000",
     "website": "http://jaliscocantina.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 1702553913,
+  "lat": 48.1301092,
+  "lon": 11.5716816,
+  "timestamp": "2022-09-06T12:28:47Z",
+  "version": 9,
+  "changeset": 125857088,
+  "user": "mep1911",
+  "uid": 6296329,
+  "tags": {
+    "addr:city": "München",
+    "addr:country": "DE",
+    "addr:housenumber": "6",
+    "addr:postcode": "80469",
+    "addr:street": "Kolosseumstraße",
+    "amenity": "restaurant",
+    "cuisine": "asian",
+    "currency:XBT": "yes",
+    "name": "feiSCHO",
+    "opening_hours": "Mo-Fr 11:30-15:00; Mo-Sa 17:30-22:00",
+    "payment:bitcoin": "onchain;lightning;lightningnfc",
+    "website": "http://feischo.com/",
+    "website:menu": "https://feischo.com/wp-content/uploads/feischo_karte_lk_201008_de_PRINT.pdf",
+    "wheelchair": "limited"
   }
 },
 {
@@ -162261,6 +162340,67 @@
     "payment:litecoin": "yes",
     "phone": "(516) 609-5141",
     "website": "https://www.itech-ny.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 95038751,
+  "timestamp": "2022-09-06T12:44:39Z",
+  "version": 11,
+  "changeset": 125857766,
+  "user": "mep1911",
+  "uid": 6296329,
+  "bounds": {
+    "minlat": 47.9814174,
+    "minlon": 11.2824296,
+    "maxlat": 47.9817186,
+    "maxlon": 11.2827946
+  },
+  "nodes": [
+    9633219188,
+    9633219178,
+    9633219183,
+    9633219184,
+    9633219185,
+    9633219186,
+    9633219187,
+    1102845958,
+    1102845866,
+    9633219189,
+    9633219188
+  ],
+  "geometry": [
+    { "lat": 47.9814865, "lon": 11.2827682 },
+    { "lat": 47.9814815, "lon": 11.2827539 },
+    { "lat": 47.9814262, "lon": 11.2825959 },
+    { "lat": 47.9814313, "lon": 11.2825919 },
+    { "lat": 47.9814174, "lon": 11.2825521 },
+    { "lat": 47.9814778, "lon": 11.2825049 },
+    { "lat": 47.9814945, "lon": 11.2825525 },
+    { "lat": 47.9816517, "lon": 11.2824296 },
+    { "lat": 47.9817186, "lon": 11.2826205 },
+    { "lat": 47.9814958, "lon": 11.2827946 },
+    { "lat": 47.9814865, "lon": 11.2827682 }
+  ],
+  "tags": {
+    "addr:city": "Pöcking",
+    "addr:country": "DE",
+    "addr:housenumber": "14",
+    "addr:postcode": "82343",
+    "addr:street": "Seestraße",
+    "addr:suburb": "Maising",
+    "amenity": "restaurant",
+    "building": "yes",
+    "cuisine": "regional;german;bavarian",
+    "currency:XBT": "yes",
+    "email": "info@maisingerseehof.de",
+    "fax": "+49 8151 666892",
+    "microbrewery": "no",
+    "name": "Maisinger Seehof",
+    "opening_hours": "Apr 1-Oct 15: Mo off, Tu-Su 11:00-21:00; Oct 16-Mar 31: off",
+    "payment:bitcoin": "onchain;lightning;lightningnfc",
+    "phone": "+49 8151 744242",
+    "website": "https://www.maisingerseehof.de/"
   }
 },
 {

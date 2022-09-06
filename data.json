@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-06T13:35:39Z",
+    "timestamp_osm_base": "2022-09-06T15:11:08Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -158450,6 +158450,50 @@
     "name": "Il Remo d'Oro",
     "payment:bitcoin": "onchain;lightning",
     "payment:lightning": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 10004385276,
+  "lat": -44.9388554,
+  "lon": 168.8325498,
+  "timestamp": "2022-09-06T14:57:47Z",
+  "version": 1,
+  "changeset": 125863046,
+  "user": "Hellothisisbear",
+  "uid": 17039981,
+  "tags": {
+    "addr:city": "Arrowtown",
+    "addr:housenumber": "8/50",
+    "addr:postcode": "9302",
+    "addr:street": "Buckingham Street",
+    "amenity": "cafe",
+    "cuisine": "cafe;snackbar",
+    "currency:XBT": "yes",
+    "name": "Goldie Cafe",
+    "outdoor_seating": "yes",
+    "payment:bitcoin": "yes",
+    "payment:lightning": "yes",
+    "payment:onchain": "yes",
+    "website": "https://goldiecafe.co.nz/"
+  }
+},
+{
+  "type": "node",
+  "id": 10004483441,
+  "lat": -45.0152204,
+  "lon": 168.7308616,
+  "timestamp": "2022-09-06T15:07:05Z",
+  "version": 1,
+  "changeset": 125863386,
+  "user": "Hellothisisbear",
+  "uid": 17039981,
+  "tags": {
+    "currency:XBT": "yes",
+    "description": "Website and App development services",
+    "name": "Ones and Zeros Technology",
+    "payment:lightning": "yes",
+    "payment:onchain": "yes"
   }
 },
 {

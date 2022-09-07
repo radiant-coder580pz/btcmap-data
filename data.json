@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-07T07:34:44Z",
+    "timestamp_osm_base": "2022-09-07T15:10:54Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -117,11 +117,11 @@
   "id": 251827085,
   "lat": 48.2915094,
   "lon": 11.6245283,
-  "timestamp": "2022-09-06T12:41:15Z",
-  "version": 7,
-  "changeset": 125857627,
-  "user": "mep1911",
-  "uid": 6296329,
+  "timestamp": "2022-09-07T14:47:48Z",
+  "version": 8,
+  "changeset": 125905682,
+  "user": "nathan_day",
+  "uid": 16971158,
   "tags": {
     "addr:city": "Eching",
     "addr:housenumber": "29",
@@ -131,7 +131,9 @@
     "beer_garden": "yes",
     "currency:XBT": "yes",
     "name": "Bibis Restaurant & Biergarten",
-    "payment:bitcoin": "onchain;lightning;lightningnfc",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "yes",
+    "payment:onchain": "yes",
     "website": "https://www.bibis-restaurant.de/"
   }
 },
@@ -1154,11 +1156,11 @@
   "id": 332790691,
   "lat": 48.1490505,
   "lon": 11.5722285,
-  "timestamp": "2022-09-06T12:33:18Z",
-  "version": 17,
-  "changeset": 125857308,
-  "user": "mep1911",
-  "uid": 6296329,
+  "timestamp": "2022-09-07T14:48:54Z",
+  "version": 18,
+  "changeset": 125905719,
+  "user": "nathan_day",
+  "uid": 16971158,
   "tags": {
     "addr:city": "München",
     "addr:country": "DE",
@@ -1173,7 +1175,9 @@
     "currency:XBT": "yes",
     "name": "Brasserie Tresznjewski",
     "opening_hours": "Mo-Th,Su 08:00-01:00, Fr,Sa 08:00-02:00",
-    "payment:bitcoin": "onchain;lightning;lightningnfc",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "yes",
+    "payment:onchain": "yes",
     "website": "http://www.tresznjewski.com/",
     "wheelchair": "no"
   }
@@ -6072,11 +6076,11 @@
   "id": 1702553913,
   "lat": 48.1301092,
   "lon": 11.5716816,
-  "timestamp": "2022-09-06T12:28:47Z",
-  "version": 9,
-  "changeset": 125857088,
-  "user": "mep1911",
-  "uid": 6296329,
+  "timestamp": "2022-09-07T14:46:21Z",
+  "version": 10,
+  "changeset": 125905623,
+  "user": "nathan_day",
+  "uid": 16971158,
   "tags": {
     "addr:city": "München",
     "addr:country": "DE",
@@ -6088,7 +6092,9 @@
     "currency:XBT": "yes",
     "name": "feiSCHO",
     "opening_hours": "Mo-Fr 11:30-15:00; Mo-Sa 17:30-22:00",
-    "payment:bitcoin": "onchain;lightning;lightningnfc",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "yes",
+    "payment:onchain": "yes",
     "website": "http://feischo.com/",
     "website:menu": "https://feischo.com/wp-content/uploads/feischo_karte_lk_201008_de_PRINT.pdf",
     "wheelchair": "limited"
@@ -112123,6 +112129,30 @@
 },
 {
   "type": "node",
+  "id": 4528911489,
+  "lat": 9.2562681,
+  "lon": -83.8629815,
+  "timestamp": "2022-09-07T15:05:30Z",
+  "version": 5,
+  "changeset": 125906350,
+  "user": "Lee Salminen",
+  "uid": 2253651,
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "cuisine": "thai",
+    "currency:XBT": "yes",
+    "internet_access": "wlan",
+    "name": "Phat Noodle",
+    "opening_hours": "Mo-Su 11:30-21:00",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "yes",
+    "payment:onchain": "yes",
+    "survey:date": "2022-09-07"
+  }
+},
+{
+  "type": "node",
   "id": 4530522374,
   "lat": 51.2387824,
   "lon": -0.5646987,
@@ -118355,6 +118385,29 @@
     "phone": "+39 3337091711",
     "tourism": "guest_house",
     "website": "http://www.bb-rodionoff.com"
+  }
+},
+{
+  "type": "node",
+  "id": 5125496721,
+  "lat": 9.2541359,
+  "lon": -83.8648813,
+  "timestamp": "2022-09-07T15:08:36Z",
+  "version": 5,
+  "changeset": 125906450,
+  "user": "Lee Salminen",
+  "uid": 2253651,
+  "tags": {
+    "amenity": "restaurant",
+    "currency:XBT": "yes",
+    "name": "Fuego",
+    "opening_hours": "Mo-Su 07:00-22:00",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "yes",
+    "payment:onchain": "yes",
+    "phone": "+506-89929559",
+    "survey:date": "2022-09-07",
+    "website": "https://www.fuegobrew.com/"
   }
 },
 {
@@ -153717,6 +153770,94 @@
 },
 {
   "type": "node",
+  "id": 9416835997,
+  "lat": 9.2541256,
+  "lon": -83.8648160,
+  "timestamp": "2022-09-07T14:50:36Z",
+  "version": 2,
+  "changeset": 125905803,
+  "user": "Lee Salminen",
+  "uid": 2253651,
+  "tags": {
+    "craft": "brewery",
+    "currency:XBT": "yes",
+    "name": "Fuego",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "yes",
+    "payment:onchain": "yes",
+    "survey:date": "2022-09-07",
+    "website": "https://www.fuegobrew.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 9416843461,
+  "lat": 9.2534165,
+  "lon": -83.8639761,
+  "timestamp": "2022-09-07T15:10:07Z",
+  "version": 2,
+  "changeset": 125906497,
+  "user": "Lee Salminen",
+  "uid": 2253651,
+  "tags": {
+    "currency:XBT": "yes",
+    "internet_access": "wlan",
+    "internet_access:fee": "no",
+    "name": "Tribe Boutique Hotel",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "yes",
+    "payment:onchain": "yes",
+    "survey:date": "2022-09-07",
+    "tourism": "hotel",
+    "website": "https://tribeboutiquehotel.com"
+  }
+},
+{
+  "type": "node",
+  "id": 9416864173,
+  "lat": 9.2542622,
+  "lon": -83.8645005,
+  "timestamp": "2022-09-07T15:08:36Z",
+  "version": 3,
+  "changeset": 125906450,
+  "user": "Lee Salminen",
+  "uid": 2253651,
+  "tags": {
+    "amenity": "cafe",
+    "currency:XBT": "yes",
+    "name": "Fuego",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "yes",
+    "payment:onchain": "yes",
+    "phone": "+506-8373-0635",
+    "survey:date": "2022-09-07",
+    "website": "https://www.fuegobrew.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 9420812864,
+  "lat": 9.2559312,
+  "lon": -83.8635818,
+  "timestamp": "2022-09-07T15:05:30Z",
+  "version": 2,
+  "changeset": 125906350,
+  "user": "Lee Salminen",
+  "uid": 2253651,
+  "tags": {
+    "amenity": "pharmacy",
+    "currency:XBT": "yes",
+    "healthcare": "pharmacy",
+    "name": "FarMar",
+    "opening_hours": "Mo-Fr 09:00-18:00",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "yes",
+    "payment:onchain": "yes",
+    "survey:date": "2022-09-07"
+  }
+},
+{
+  "type": "node",
   "id": 9422786090,
   "lat": 45.4054054,
   "lon": 11.9335521,
@@ -157971,9 +158112,9 @@
   "id": 9985802993,
   "lat": 53.4423766,
   "lon": -2.2775673,
-  "timestamp": "2022-09-02T15:20:20Z",
-  "version": 7,
-  "changeset": 125703620,
+  "timestamp": "2022-09-07T14:43:14Z",
+  "version": 8,
+  "changeset": 125905499,
   "user": "nathan_day",
   "uid": 16971158,
   "tags": {
@@ -157987,7 +158128,9 @@
     "description": "Inexpensive Traditional Barbers, no appointment needed.",
     "name": "RJ's",
     "opening_hours": "Mo-Sa 09:00-17:00",
-    "payment:bitcoin": "onchain;lightning;lightningnfc",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "yes",
+    "payment:onchain": "yes",
     "phone": "+44 7812 919857",
     "shop": "hairdresser"
   }
@@ -158503,6 +158646,29 @@
     "payment:bitcoin": "yes",
     "payment:lightning": "yes",
     "payment:onchain": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 10006746215,
+  "lat": 9.2558392,
+  "lon": -83.8631889,
+  "timestamp": "2022-09-07T15:07:28Z",
+  "version": 1,
+  "changeset": 125906410,
+  "user": "Lee Salminen",
+  "uid": 2253651,
+  "tags": {
+    "amenity": "marketplace",
+    "building": "commercial",
+    "currency:XBT": "yes",
+    "name": "Eco Feria Dominical",
+    "opening_hours": "Fr 08:00-12:00",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "yes",
+    "payment:onchain": "yes",
+    "survey:date": "2022-09-07",
+    "website": "https://ecoferiadominical.com"
   }
 },
 {
@@ -162398,11 +162564,11 @@
 {
   "type": "way",
   "id": 95038751,
-  "timestamp": "2022-09-06T12:44:39Z",
-  "version": 11,
-  "changeset": 125857766,
-  "user": "mep1911",
-  "uid": 6296329,
+  "timestamp": "2022-09-07T14:44:55Z",
+  "version": 12,
+  "changeset": 125905567,
+  "user": "nathan_day",
+  "uid": 16971158,
   "bounds": {
     "minlat": 47.9814174,
     "minlon": 11.2824296,
@@ -162451,7 +162617,9 @@
     "microbrewery": "no",
     "name": "Maisinger Seehof",
     "opening_hours": "Apr 1-Oct 15: Mo off, Tu-Su 11:00-21:00; Oct 16-Mar 31: off",
-    "payment:bitcoin": "onchain;lightning;lightningnfc",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "yes",
+    "payment:onchain": "yes",
     "phone": "+49 8151 744242",
     "website": "https://www.maisingerseehof.de/"
   }
@@ -185391,6 +185559,44 @@
     "payment:bitcoin": "yes",
     "source": "http://blog.coinapex.com/2014/05/major-u-s-law-firm-mclaughlin-stern-accepts-bitcoin/",
     "website": "http://www.mclaughlinstern.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 379783823,
+  "timestamp": "2022-09-07T15:05:30Z",
+  "version": 4,
+  "changeset": 125906350,
+  "user": "Lee Salminen",
+  "uid": 2253651,
+  "bounds": {
+    "minlat": 9.2567022,
+    "minlon": -83.8636738,
+    "maxlat": 9.2570095,
+    "maxlon": -83.8634954
+  },
+  "nodes": [
+    3831255670,
+    3831255671,
+    2336696897,
+    3831255673,
+    3831255670
+  ],
+  "geometry": [
+    { "lat": 9.2569924, "lon": -83.8634954 },
+    { "lat": 9.2567022, "lon": -83.8635312 },
+    { "lat": 9.2567194, "lon": -83.8636738 },
+    { "lat": 9.2570095, "lon": -83.8636380 },
+    { "lat": 9.2569924, "lon": -83.8634954 }
+  ],
+  "tags": {
+    "amenity": "cafe",
+    "currency:XBT": "yes",
+    "name": "Cafe Mono Congo",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "yes",
+    "payment:onchain": "yes",
+    "survey:date": "2022-09-07"
   }
 },
 {

@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-07T15:10:54Z",
+    "timestamp_osm_base": "2022-09-07T16:13:54Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -80579,6 +80579,31 @@
 },
 {
   "type": "node",
+  "id": 3003571301,
+  "lat": 9.0752858,
+  "lon": -83.6541918,
+  "timestamp": "2022-09-07T15:25:49Z",
+  "version": 7,
+  "changeset": 125907014,
+  "user": "Lee Salminen",
+  "uid": 2253651,
+  "tags": {
+    "addr:city": "Ojochal de Osa",
+    "amenity": "restaurant",
+    "capacity": "40",
+    "cuisine": "Cuisine_du_Monde",
+    "currency:XBT": "yes",
+    "name": "Citrus",
+    "opening_hours": "17:00-22:00",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "yes",
+    "payment:onchain": "yes",
+    "smoking": "no",
+    "survey:date": "2022-09-07"
+  }
+},
+{
+  "type": "node",
   "id": 3003820825,
   "lat": 41.4796113,
   "lon": -73.2101140,
@@ -116648,6 +116673,28 @@
 },
 {
   "type": "node",
+  "id": 4983363421,
+  "lat": 9.1715849,
+  "lon": -83.7393273,
+  "timestamp": "2022-09-07T15:21:03Z",
+  "version": 5,
+  "changeset": 125906861,
+  "user": "Lee Salminen",
+  "uid": 2253651,
+  "tags": {
+    "amenity": "fast_food",
+    "currency:XBT": "yes",
+    "name": "Sibu",
+    "name:es": "Sibu",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "yes",
+    "payment:onchain": "yes",
+    "phone": "+506-27438674",
+    "survey:date": "2022-09-07"
+  }
+},
+{
+  "type": "node",
   "id": 4986389383,
   "lat": -33.8983357,
   "lon": 151.2130595,
@@ -126511,6 +126558,27 @@
     "website": "https://www.facebook.com/MonkeysCafePub/",
     "wheelchair": "yes",
     "wlan": "free"
+  }
+},
+{
+  "type": "node",
+  "id": 5567901721,
+  "lat": 9.1735838,
+  "lon": -83.7336934,
+  "timestamp": "2022-09-07T15:21:03Z",
+  "version": 4,
+  "changeset": 125906861,
+  "user": "Lee Salminen",
+  "uid": 2253651,
+  "tags": {
+    "amenity": "restaurant",
+    "currency:XBT": "yes",
+    "internet_access": "wlan",
+    "name": "Mosaic",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "yes",
+    "payment:onchain": "yes",
+    "survey:date": "2022-09-07"
   }
 },
 {
@@ -148583,6 +148651,27 @@
 },
 {
   "type": "node",
+  "id": 8807244518,
+  "lat": 9.1609109,
+  "lon": -83.7354297,
+  "timestamp": "2022-09-07T15:21:03Z",
+  "version": 4,
+  "changeset": 125906861,
+  "user": "Lee Salminen",
+  "uid": 2253651,
+  "tags": {
+    "amenity": "fast_food",
+    "currency:XBT": "yes",
+    "internet_access": "wlan",
+    "name": "FIVE MAES",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "yes",
+    "payment:onchain": "yes",
+    "survey:date": "2022-09-07"
+  }
+},
+{
+  "type": "node",
   "id": 8810835417,
   "lat": 5.6693068,
   "lon": -67.6067529,
@@ -153655,6 +153744,26 @@
 },
 {
   "type": "node",
+  "id": 9405078323,
+  "lat": 9.0751962,
+  "lon": -83.6543186,
+  "timestamp": "2022-09-07T15:25:49Z",
+  "version": 2,
+  "changeset": 125907014,
+  "user": "Lee Salminen",
+  "uid": 2253651,
+  "tags": {
+    "currency:XBT": "yes",
+    "name": "L'Epicerie",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "yes",
+    "payment:onchain": "yes",
+    "shop": "convenience",
+    "survey:date": "2022-09-07"
+  }
+},
+{
+  "type": "node",
   "id": 9409783936,
   "lat": 36.8662326,
   "lon": 42.9725526,
@@ -153881,6 +153990,51 @@
 },
 {
   "type": "node",
+  "id": 9423663349,
+  "lat": 9.1578370,
+  "lon": -83.7476079,
+  "timestamp": "2022-09-07T15:21:03Z",
+  "version": 2,
+  "changeset": 125906861,
+  "user": "Lee Salminen",
+  "uid": 2253651,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "mediterranean",
+    "currency:XBT": "yes",
+    "name": "Falafel",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "yes",
+    "payment:onchain": "yes",
+    "phone": "+506-60559994",
+    "survey:date": "2022-09-07"
+  }
+},
+{
+  "type": "node",
+  "id": 9425965288,
+  "lat": 9.1711134,
+  "lon": -83.7389190,
+  "timestamp": "2022-09-07T15:21:03Z",
+  "version": 3,
+  "changeset": 125906861,
+  "user": "Lee Salminen",
+  "uid": 2253651,
+  "tags": {
+    "currency:XBT": "yes",
+    "name": "Uvita Information Center",
+    "opening_hours": "Mo-Fr 09:00-13:00,14:00-17:00",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "yes",
+    "payment:onchain": "yes",
+    "phone": "+506-27438072",
+    "survey:date": "2022-09-07",
+    "tourism": "information",
+    "website": "https://www.uvita.info/"
+  }
+},
+{
+  "type": "node",
   "id": 9429139235,
   "lat": -24.9457033,
   "lon": -53.4578786,
@@ -153893,6 +154047,26 @@
     "name": "Dubom Embalagens",
     "payment:bitcoin": "yes",
     "payment:cash": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 9438328817,
+  "lat": 9.1736584,
+  "lon": -83.7352910,
+  "timestamp": "2022-09-07T15:21:03Z",
+  "version": 2,
+  "changeset": 125906861,
+  "user": "Lee Salminen",
+  "uid": 2253651,
+  "tags": {
+    "amenity": "cafe",
+    "currency:XBT": "yes",
+    "name": "TAGUA Café Vivo",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "yes",
+    "payment:onchain": "yes",
+    "survey:date": "2022-09-07"
   }
 },
 {
@@ -154256,6 +154430,28 @@
     "smoking": "outside",
     "source": "bing",
     "website": "https://host1.no/"
+  }
+},
+{
+  "type": "node",
+  "id": 9512506817,
+  "lat": 9.1737336,
+  "lon": -83.7360491,
+  "timestamp": "2022-09-07T15:21:03Z",
+  "version": 2,
+  "changeset": 125906861,
+  "user": "Lee Salminen",
+  "uid": 2253651,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "argentinian;local",
+    "currency:XBT": "yes",
+    "name": "Bar y restaurante Los Laureles",
+    "name:en": "Bar and restaurante Los Laureles",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "yes",
+    "payment:onchain": "yes",
+    "survey:date": "2022-09-07"
   }
 },
 {
@@ -158669,6 +158865,121 @@
     "payment:onchain": "yes",
     "survey:date": "2022-09-07",
     "website": "https://ecoferiadominical.com"
+  }
+},
+{
+  "type": "node",
+  "id": 10006777023,
+  "lat": 9.2534633,
+  "lon": -83.8641129,
+  "timestamp": "2022-09-07T15:12:40Z",
+  "version": 1,
+  "changeset": 125906594,
+  "user": "Lee Salminen",
+  "uid": 2253651,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "moroccan",
+    "currency:XBT": "yes",
+    "internet_access": "wlan",
+    "internet_access:fee": "no",
+    "name": "Shak'shuka",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "yes",
+    "payment:onchain": "yes",
+    "phone": "+506 8351 6819",
+    "survey:date": "2022-09-07"
+  }
+},
+{
+  "type": "node",
+  "id": 10006803881,
+  "lat": 9.0782869,
+  "lon": -83.6500934,
+  "timestamp": "2022-09-07T15:25:49Z",
+  "version": 1,
+  "changeset": 125907014,
+  "user": "Lee Salminen",
+  "uid": 2253651,
+  "tags": {
+    "currency:XBT": "yes",
+    "name": "Jungle Academy",
+    "office": "educational_institution",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "yes",
+    "payment:onchain": "yes",
+    "survey:date": "2022-09-07",
+    "website": "https://www.jungleacademy.life"
+  }
+},
+{
+  "type": "node",
+  "id": 10006828332,
+  "lat": 9.1733050,
+  "lon": -83.7377798,
+  "timestamp": "2022-09-07T15:21:03Z",
+  "version": 1,
+  "changeset": 125906861,
+  "user": "Lee Salminen",
+  "uid": 2253651,
+  "tags": {
+    "currency:XBT": "yes",
+    "name": "Uvita Print",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "yes",
+    "payment:onchain": "yes",
+    "phone": "+506 8782 3332",
+    "shop": "printing",
+    "survey:date": "2022-09-07"
+  }
+},
+{
+  "type": "node",
+  "id": 10006828333,
+  "lat": 9.1733154,
+  "lon": -83.7376230,
+  "timestamp": "2022-09-07T15:21:03Z",
+  "version": 1,
+  "changeset": 125906861,
+  "user": "Lee Salminen",
+  "uid": 2253651,
+  "tags": {
+    "currency:XBT": "yes",
+    "name": "Segura's Butcher Shop",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "yes",
+    "payment:onchain": "yes",
+    "phone": "+506 8748 4958",
+    "shop": "butcher",
+    "survey:date": "2022-09-07"
+  }
+},
+{
+  "type": "node",
+  "id": 10006835527,
+  "lat": 9.1921909,
+  "lon": -83.7346865,
+  "timestamp": "2022-09-07T15:42:52Z",
+  "version": 1,
+  "changeset": 125907563,
+  "user": "Lee Salminen",
+  "uid": 2253651,
+  "tags": {
+    "bar": "no",
+    "currency:XBT": "yes",
+    "internet_access": "yes",
+    "internet_access:fee": "no",
+    "name": "Uvita Bali Bosque",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "yes",
+    "payment:onchain": "yes",
+    "phone": "+506 8596 2864",
+    "reservation": "required",
+    "smoking": "no",
+    "stars": "4",
+    "survey:date": "2022-09-07",
+    "tourism": "hotel",
+    "website": "https://uvitabalibosque.com"
   }
 },
 {
@@ -206311,6 +206622,47 @@
     "phone": "+27 74 194 2107",
     "shop": "sports",
     "website": "http://www.paintballguns.co.za"
+  }
+},
+{
+  "type": "way",
+  "id": 771975853,
+  "timestamp": "2022-09-07T15:25:49Z",
+  "version": 3,
+  "changeset": 125907014,
+  "user": "Lee Salminen",
+  "uid": 2253651,
+  "bounds": {
+    "minlat": 9.0794676,
+    "minlon": -83.6626000,
+    "maxlat": 9.0797038,
+    "maxlon": -83.6623608
+  },
+  "nodes": [
+    7206825333,
+    7206825334,
+    7206825335,
+    7206825336,
+    7206825333
+  ],
+  "geometry": [
+    { "lat": 9.0797038, "lon": -83.6624740 },
+    { "lat": 9.0795688, "lon": -83.6623608 },
+    { "lat": 9.0794676, "lon": -83.6624825 },
+    { "lat": 9.0796004, "lon": -83.6626000 },
+    { "lat": 9.0797038, "lon": -83.6624740 }
+  ],
+  "tags": {
+    "building": "commercial",
+    "currency:XBT": "yes",
+    "description": "Eco Tour Agency and Marine Conservation & Education Center",
+    "name": "MCEC Innoceana",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "yes",
+    "payment:onchain": "yes",
+    "survey:date": "2022-09-07",
+    "tourism": "attraction",
+    "website": "http://www.mcecinnoceana.org/marine-conservation-expeditions-2"
   }
 },
 {

@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-07T01:11:49Z",
+    "timestamp_osm_base": "2022-09-07T07:34:44Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -62532,20 +62532,21 @@
 {
   "type": "node",
   "id": 2751149574,
-  "lat": 43.3687470,
-  "lon": -5.8671550,
-  "timestamp": "2014-09-29T12:33:15Z",
-  "version": 2,
-  "changeset": 25745654,
-  "user": "HoloDuke",
-  "uid": 75317,
+  "lat": 43.3687236,
+  "lon": -5.8671523,
+  "timestamp": "2022-09-07T07:29:32Z",
+  "version": 3,
+  "changeset": 125887454,
+  "user": "bermiego",
+  "uid": 3699758,
   "tags": {
+    "addr:city": "Oviedo/Uviéu",
     "addr:housenumber": "77",
     "addr:street": "Calle Vázquez de Mella",
     "contact:phone": "+34 985277010",
     "description": "Boutique infantil en la que encontrarán diseños de gran elegancia adaptados al estilo clásico.",
     "name": "Palmas Palmitas – Ropa infantil",
-    "opening_hours": "Mo-Fr 11:00-13:30,17:00-20:00;Sa 11:00-14:00",
+    "opening_hours": "Mo-Fr 11:00-13:30,17:00-20:00; Sa 11:00-14:00",
     "payment:bitcoin": "yes",
     "shop": "clothes"
   }

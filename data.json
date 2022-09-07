@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-06T16:14:15Z",
+    "timestamp_osm_base": "2022-09-07T01:11:49Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -102169,29 +102169,6 @@
 },
 {
   "type": "node",
-  "id": 3489896323,
-  "lat": 48.4335461,
-  "lon": -123.5158548,
-  "timestamp": "2019-09-13T13:48:41Z",
-  "version": 5,
-  "changeset": 74439501,
-  "user": "Matthew Darwin",
-  "uid": 5633991,
-  "tags": {
-    "addr:city": "Langford",
-    "addr:housenumber": "3212",
-    "addr:postcode": "V9B 0J5",
-    "addr:street": "Jacklin Road",
-    "amenity": "clinic",
-    "name": "Stillpoint Community Acupuncture",
-    "opening_hours": "Mo 15:00-19:00; Tu 15:00-19:00; We 08:00-12:00; Th 15:00-19:00; Fr 08:00-12:00; Sa 10:00-13:00",
-    "payment:bitcoin": "yes",
-    "phone": "+1-250-590-7818",
-    "website": "http://www.stillpoint-clinic.com"
-  }
-},
-{
-  "type": "node",
   "id": 3491506253,
   "lat": 10.6961526,
   "lon": -71.6325451,
@@ -154490,6 +154467,36 @@
     "payment:visa": "yes",
     "payment:visa_debit": "yes",
     "shop": "supermarket"
+  }
+},
+{
+  "type": "node",
+  "id": 9582167489,
+  "lat": 49.2641408,
+  "lon": -123.1569870,
+  "timestamp": "2022-09-07T00:08:16Z",
+  "version": 7,
+  "changeset": 125878740,
+  "user": "Liongrass",
+  "uid": 1836965,
+  "tags": {
+    "addr:city": "Vancouver",
+    "addr:housenumber": "2287",
+    "addr:postcode": "V6K 2E4",
+    "addr:province": "BC",
+    "addr:street": "West Broadway",
+    "air_conditioning": "no",
+    "amenity": "restaurant",
+    "bar": "yes",
+    "cuisine": "mexican;tex-mex;tacos;spanish;burrito",
+    "diet:meat": "yes",
+    "diet:vegetarian": "yes",
+    "name": "Tacos Jorge at Glitch Bar",
+    "opening_hours": "Mo-Th 15:00-01:00; Fr-Sa 15:00-02:00; Su 15:00-00:00; Mo-Su 11:00-23:00",
+    "payment:bitcoin": "yes",
+    "payment:lightning": "yes",
+    "phone": "+1 778-751-0767;+1 778 751 9767",
+    "website": "https://www.tacosjorge.com"
   }
 },
 {

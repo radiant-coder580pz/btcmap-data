@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-07T18:13:53Z",
+    "timestamp_osm_base": "2022-09-08T06:39:54Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -63875,30 +63875,6 @@
     "source": "http://www.coindesk.com/menufy-now-supports-bitcoin-payments-400-us-restaurants/",
     "takeaway": "yes",
     "website": "https://chinawokspringfield.com/"
-  }
-},
-{
-  "type": "node",
-  "id": 2760235944,
-  "lat": 37.2039050,
-  "lon": -93.2872126,
-  "timestamp": "2014-05-11T02:09:18Z",
-  "version": 2,
-  "changeset": 22261982,
-  "user": "wheelmap_visitor",
-  "uid": 290680,
-  "tags": {
-    "addr:housenumber": "603",
-    "addr:street": "South Kimbrough Avenue",
-    "amenity": "restaurant",
-    "contact:phone": "417-832-1300",
-    "cuisine": "pizza",
-    "description": "BTC payment via Menufy.",
-    "name": "Pizza Habit",
-    "payment:bitcoin": "yes",
-    "source": "http://www.coindesk.com/menufy-now-supports-bitcoin-payments-400-us-restaurants/",
-    "website": "http://pizzahabit.menufy.com/",
-    "wheelchair": "limited"
   }
 },
 {
@@ -153761,48 +153737,6 @@
     "payment:onchain": "yes",
     "shop": "convenience",
     "survey:date": "2022-09-07"
-  }
-},
-{
-  "type": "node",
-  "id": 9409783936,
-  "lat": 36.8662326,
-  "lon": 42.9725526,
-  "timestamp": "2022-06-06T14:07:09Z",
-  "version": 6,
-  "changeset": 122028070,
-  "user": "Ahmed karay",
-  "uid": 14799780,
-  "tags": {
-    "addr:city": "دهوك",
-    "addr:housenumber": "123",
-    "addr:postcode": "42000",
-    "addr:street": "کولانا شاباز",
-    "description": "Shark Team | شارک تیم\nInformation Technology Company\nProvide Custom Software Development and IT services (Website- Application- Database- Graphic design)\n#باشترین_تکنولوژیا\n📞 0750 859 5109-0750 724 1997",
-    "email": "dev@shark-team.com",
-    "image": "file:///C:/Users/Pro%20Plus/Downloads/Telegram%20Desktop/IMG_6011.PNG",
-    "name": "شارک تیم - SHARK TEAM",
-    "not:name": "sharkteam;شارک_تیم",
-    "opening_hours": "Mo-Su 09:00-21:00",
-    "opening_hours:covid19": "same",
-    "operator": "shark team",
-    "payment:american_express": "yes",
-    "payment:bitcoin": "yes",
-    "payment:cash": "yes",
-    "payment:coins": "yes",
-    "payment:contactless": "yes",
-    "payment:credit_cards": "yes",
-    "payment:cryptocurrencies": "yes",
-    "payment:easycard": "yes",
-    "payment:ep_easycard": "yes",
-    "payment:mastercard": "yes",
-    "payment:notes": "yes",
-    "payment:telephone_cards": "yes",
-    "payment:visa": "yes",
-    "phone": "+9647507241997",
-    "shop": "computer",
-    "source": "gps;survey;osm notes",
-    "website": "www.shark-team.com"
   }
 },
 {

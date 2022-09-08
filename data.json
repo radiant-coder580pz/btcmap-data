@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-08T15:21:54Z",
+    "timestamp_osm_base": "2022-09-08T15:47:07Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -49608,22 +49608,23 @@
   "id": 2671416305,
   "lat": 41.3101380,
   "lon": -72.9186690,
-  "timestamp": "2020-03-06T13:04:34Z",
-  "version": 3,
-  "changeset": 81869162,
-  "user": "roptat",
-  "uid": 2805126,
+  "timestamp": "2022-09-08T15:41:58Z",
+  "version": 4,
+  "changeset": 125948689,
+  "user": "Igor Bubelov",
+  "uid": 2104834,
   "tags": {
     "addr:city": "New Haven",
     "addr:housenumber": "1",
     "addr:postcode": "06511",
     "addr:state": "CT",
     "addr:street": "Audubon Street",
-    "name": "U.S. Immigration Law",
+    "currency:XBT": "yes",
+    "name": "Law Offices of Sung Hwang",
     "office": "lawyer",
-    "payment:bitcoin": "yes",
     "phone": "+1 203 624 2811",
-    "website": "http://hwanglaw.com/"
+    "survey:date": "2022-09-08",
+    "website": "https://hwanglaw.com/"
   }
 },
 {
@@ -65191,29 +65192,6 @@
     "phone": "+1 405 943 9900",
     "source": "http://www.coindesk.com/menufy-now-supports-bitcoin-payments-400-us-restaurants/",
     "website": "http://pizzapalaceokc.com/"
-  }
-},
-{
-  "type": "node",
-  "id": 2779784224,
-  "lat": 35.4856892,
-  "lon": -97.5658771,
-  "timestamp": "2014-04-09T15:46:11Z",
-  "version": 1,
-  "changeset": 21591480,
-  "user": "Blobo123",
-  "uid": 1836471,
-  "tags": {
-    "addr:housenumber": "1621",
-    "addr:street": "North May Avenue",
-    "amenity": "restaurant",
-    "contact:phone": "405-778-8850",
-    "cuisine": "pizza",
-    "description": "BTC payment via Menufy.",
-    "name": "Pizza Planet",
-    "payment:bitcoin": "yes",
-    "source": "http://www.coindesk.com/menufy-now-supports-bitcoin-payments-400-us-restaurants/",
-    "website": "http://pizzaplanetokc.com/"
   }
 },
 {

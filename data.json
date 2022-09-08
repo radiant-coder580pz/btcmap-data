@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-08T21:41:54Z",
+    "timestamp_osm_base": "2022-09-08T21:54:08Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -49559,30 +49559,6 @@
     "phone": "+39 328 2250788",
     "tourism": "hotel",
     "website": "http://www.casagiuditta.com/"
-  }
-},
-{
-  "type": "node",
-  "id": 2671416305,
-  "lat": 41.3101380,
-  "lon": -72.9186690,
-  "timestamp": "2022-09-08T15:41:58Z",
-  "version": 4,
-  "changeset": 125948689,
-  "user": "Igor Bubelov",
-  "uid": 2104834,
-  "tags": {
-    "addr:city": "New Haven",
-    "addr:housenumber": "1",
-    "addr:postcode": "06511",
-    "addr:state": "CT",
-    "addr:street": "Audubon Street",
-    "currency:XBT": "yes",
-    "name": "Law Offices of Sung Hwang",
-    "office": "lawyer",
-    "phone": "+1 203 624 2811",
-    "survey:date": "2022-09-08",
-    "website": "https://hwanglaw.com/"
   }
 },
 {
@@ -158139,9 +158115,9 @@
   "id": 9986791988,
   "lat": 52.3750338,
   "lon": 1.3695639,
-  "timestamp": "2022-08-30T19:09:13Z",
-  "version": 3,
-  "changeset": 125583832,
+  "timestamp": "2022-09-08T21:49:26Z",
+  "version": 4,
+  "changeset": 125959092,
   "user": "nathan_day",
   "uid": 16971158,
   "tags": {
@@ -158155,9 +158131,9 @@
     "internet_access:fee": "no",
     "name": "The Suffolk Jungle Room",
     "opening_hours": "Tu-Fr 09:30-14:00",
-    "payment:bitcoin": "yes",
     "payment:lightning": "yes",
-    "payment:lightningnfc": "yes",
+    "payment:lightning_contactless": "yes",
+    "survey:date": "2022-09-08",
     "website": "https://thesuffolkjungleroom.uk/"
   }
 },
@@ -163662,9 +163638,9 @@
 {
   "type": "way",
   "id": 114569871,
-  "timestamp": "2022-08-30T19:12:01Z",
-  "version": 5,
-  "changeset": 125583926,
+  "timestamp": "2022-09-08T21:46:49Z",
+  "version": 6,
+  "changeset": 125959044,
   "user": "nathan_day",
   "uid": 16971158,
   "bounds": {
@@ -163690,10 +163666,7 @@
   "tags": {
     "currency:XBT": "yes",
     "leisure": "pitch",
-    "name": "Real Bedford",
-    "payment:bitcoin": "yes",
-    "payment:lightning": "yes",
-    "payment:lightningnfc": "yes",
+    "name": "Real Bedford Pitch",
     "sport": "soccer"
   }
 },

@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-08T13:48:09Z",
+    "timestamp_osm_base": "2022-09-08T14:19:39Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -158862,6 +158862,30 @@
     "survey:date": "2022-09-07",
     "tourism": "hotel",
     "website": "https://uvitabalibosque.com"
+  }
+},
+{
+  "type": "node",
+  "id": 10009136330,
+  "lat": 11.6986466,
+  "lon": 102.5311225,
+  "timestamp": "2022-09-08T14:06:20Z",
+  "version": 1,
+  "changeset": 125945158,
+  "user": "Igor Bubelov",
+  "uid": 2104834,
+  "tags": {
+    "addr:city": "Trat",
+    "addr:housenumber": "110",
+    "addr:postcode": "23000",
+    "addr:street": "Tambon Ko Kut",
+    "brand": "Soneva",
+    "currency:XBT": "yes",
+    "email": "reservations-kiri@soneva.com",
+    "name": "Soneva Kiri",
+    "phone": "+66(0)822088888",
+    "tourism": "hotel",
+    "website": "https://soneva.com/resorts/soneva-kiri/"
   }
 },
 {

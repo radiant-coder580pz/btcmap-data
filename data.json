@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-08T15:47:07Z",
+    "timestamp_osm_base": "2022-09-08T16:29:54Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -393,11 +393,11 @@
   "id": 296502502,
   "lat": 50.2330492,
   "lon": 12.8808408,
-  "timestamp": "2020-10-03T23:19:29Z",
-  "version": 9,
-  "changeset": 91916711,
-  "user": "Jezevec",
-  "uid": 102554,
+  "timestamp": "2022-09-08T15:51:14Z",
+  "version": 11,
+  "changeset": 125948985,
+  "user": "Igor Bubelov",
+  "uid": 2104834,
   "tags": {
     "addr:city": "Karlovy Vary",
     "addr:conscriptionnumber": "265",
@@ -407,13 +407,14 @@
     "addr:street": "Anglická",
     "addr:streetnumber": "22",
     "amenity": "pharmacy",
+    "currency:XBT": "yes",
     "healthcare": "pharmacy",
     "name": "Romana Dvořáková",
-    "payment:bitcoin": "yes",
     "phone": "+420 777 054 221",
     "ref:ruian": "20726538",
     "source:addr": "ruian",
-    "website": "http://www.wellnessis.cz/"
+    "survey:date": "2022-09-08",
+    "website": "https://a-dvorak.webnode.cz/"
   }
 },
 {
@@ -442,31 +443,6 @@
     "ref:ruian:addr": "21760195",
     "smoking": "no",
     "website": "http://www.locusworkspace.cz"
-  }
-},
-{
-  "type": "node",
-  "id": 296624508,
-  "lat": 50.0997393,
-  "lon": 14.4713009,
-  "timestamp": "2017-07-01T17:26:27Z",
-  "version": 6,
-  "changeset": 49969338,
-  "user": "CzechAddress",
-  "uid": 1942179,
-  "tags": {
-    "addr:city": "Praha",
-    "addr:conscriptionnumber": "1280",
-    "addr:housenumber": "1280/7",
-    "addr:place": "Libeň",
-    "addr:postcode": "18000",
-    "addr:street": "Na kopečku",
-    "addr:streetnumber": "7",
-    "contact:phone": "+421 774 816 467",
-    "name": "vinorum.cz",
-    "payment:bitcoin": "yes",
-    "ref:ruian:addr": "22385240",
-    "website": "http://vinorum.cz"
   }
 },
 {
@@ -23358,24 +23334,6 @@
     "payment:bitcoin": "yes",
     "phone": "+30 2312206406",
     "website": "https://www.softweb.gr/"
-  }
-},
-{
-  "type": "node",
-  "id": 2554611867,
-  "lat": 53.4199797,
-  "lon": 14.5351529,
-  "timestamp": "2013-11-27T22:47:41Z",
-  "version": 4,
-  "changeset": 19151472,
-  "user": "maciek-szn",
-  "uid": 603523,
-  "tags": {
-    "amenity": "data_center",
-    "name": "DaftHost.com",
-    "note": "Hosting provider which have in offer Dedicated servers, VPS and Shell Account",
-    "payment:bitcoin": "yes",
-    "website": "http://dafthost.com/"
   }
 },
 {
@@ -158599,11 +158557,11 @@
 {
   "type": "node",
   "id": 9996081559,
-  "lat": -34.8157690,
-  "lon": -58.5417299,
-  "timestamp": "2022-09-02T23:49:33Z",
-  "version": 1,
-  "changeset": 125719147,
+  "lat": -34.8158006,
+  "lon": -58.5417736,
+  "timestamp": "2022-09-08T15:52:11Z",
+  "version": 2,
+  "changeset": 125949028,
   "user": "Matias 18",
   "uid": 418336,
   "tags": {
@@ -187181,6 +187139,51 @@
     "tourism": "guest_house",
     "website": "www.city-end.co.nz",
     "wheelchair": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 420023851,
+  "timestamp": "2022-09-08T15:56:42Z",
+  "version": 5,
+  "changeset": 125949225,
+  "user": "CoinCornerMSW",
+  "uid": 16998970,
+  "bounds": {
+    "minlat": 54.1495900,
+    "minlon": -4.4810504,
+    "maxlat": 54.1496506,
+    "maxlon": -4.4808617
+  },
+  "nodes": [
+    4200114407,
+    924661163,
+    924661166,
+    4200114413,
+    4200114407
+  ],
+  "geometry": [
+    { "lat": 54.1495900, "lon": -4.4808807 },
+    { "lat": 54.1496299, "lon": -4.4808617 },
+    { "lat": 54.1496506, "lon": -4.4809966 },
+    { "lat": 54.1496276, "lon": -4.4810504 },
+    { "lat": 54.1495900, "lon": -4.4808807 }
+  ],
+  "tags": {
+    "addr:city": "Douglas",
+    "addr:housename": "Street Kitchen",
+    "addr:housenumber": "3",
+    "addr:postcode": "IM1 1ES",
+    "addr:street": "Prospect Hill",
+    "amenity": "restaurant",
+    "building": "yes",
+    "contact:phone": "+44 1624 254234",
+    "cuisine": "indian",
+    "currency:XBT": "yes",
+    "name": "Street Kitchen",
+    "opening_hours": "Mo 12:00-15:00, Tu-Sa 12:00-17:00,18:00-22:00",
+    "payment:lightning": "yes",
+    "payment:lightningNFC": "yes"
   }
 },
 {

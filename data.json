@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-08T06:39:54Z",
+    "timestamp_osm_base": "2022-09-08T08:24:39Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -139857,6 +139857,28 @@
     "payment:bitcoin:operator": "inbitcoin.it",
     "shop": "coffee",
     "website": "https://thecoffyway.com"
+  }
+},
+{
+  "type": "node",
+  "id": 6932947217,
+  "lat": 52.4106130,
+  "lon": 16.9267022,
+  "timestamp": "2022-09-08T07:57:08Z",
+  "version": 3,
+  "changeset": 125930877,
+  "user": "MINEflow",
+  "uid": 17068121,
+  "tags": {
+    "addr:city": "Poznań",
+    "addr:housenumber": "13/15",
+    "addr:postcode": "61-732",
+    "addr:street": "Feliksa Nowowiejskiego",
+    "amenity": "pub",
+    "brewery": "yes",
+    "name": "Muchos",
+    "payment:bitcoin": "yes",
+    "smoking": "no"
   }
 },
 {

@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-08T20:22:39Z",
+    "timestamp_osm_base": "2022-09-08T21:41:54Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -158166,9 +158166,9 @@
   "id": 9986879708,
   "lat": 53.5927098,
   "lon": -2.2983901,
-  "timestamp": "2022-08-30T19:11:08Z",
-  "version": 2,
-  "changeset": 125583885,
+  "timestamp": "2022-09-08T21:41:33Z",
+  "version": 3,
+  "changeset": 125958946,
   "user": "nathan_day",
   "uid": 16971158,
   "tags": {
@@ -158179,9 +158179,10 @@
     "currency:XBT": "yes",
     "name": "Satoshi's Place",
     "office": "coworking",
-    "payment:bitcoin": "yes",
     "payment:lightning": "yes",
-    "payment:lightningnfc": "yes",
+    "payment:lightning_contactless": "yes",
+    "payment:onchain": "yes",
+    "survey:date": "2022-09-08",
     "website": "https://satoshisplace.co.uk/"
   }
 },

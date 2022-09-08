@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-08T14:19:39Z",
+    "timestamp_osm_base": "2022-09-08T15:21:54Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -1800,11 +1800,11 @@
   "id": 477126718,
   "lat": 28.3332890,
   "lon": -80.6110250,
-  "timestamp": "2020-03-10T21:06:25Z",
-  "version": 8,
-  "changeset": 82023822,
-  "user": "floridaeditor",
-  "uid": 7035337,
+  "timestamp": "2022-09-08T14:58:38Z",
+  "version": 9,
+  "changeset": 125947182,
+  "user": "Igor Bubelov",
+  "uid": 2104834,
   "tags": {
     "addr:city": "Cocoa Beach",
     "addr:housenumber": "1275",
@@ -1812,13 +1812,12 @@
     "addr:street": "North Atlantic Avenue",
     "amenity": "restaurant",
     "contact:phone": "321-783-4545",
-    "contact:website": "http://siamorchidthaisushi.com/",
+    "contact:website": "https://siam-orchid.com",
     "cuisine": "japanese",
+    "currency:XBT": "yes",
     "name": "Siam Orchid Japanese Restaraunt",
     "opening_hours": "Mo-Fr 10:00-23:00",
-    "payment:bitcoin": "yes",
     "smoking": "outside",
-    "source": "http://www.coindesk.com",
     "source:position": "Bing"
   }
 },
@@ -2913,19 +2912,20 @@
   "id": 780587349,
   "lat": 55.8318061,
   "lon": -4.2796174,
-  "timestamp": "2021-02-24T03:14:53Z",
-  "version": 5,
-  "changeset": 99862876,
-  "user": "SomeoneElse_Revert",
-  "uid": 1778799,
+  "timestamp": "2022-09-08T15:11:50Z",
+  "version": 6,
+  "changeset": 125947620,
+  "user": "Igor Bubelov",
+  "uid": 2104834,
   "tags": {
     "addr:city": "Glasgow",
     "addr:housenumber": "21-23",
     "addr:street": "Minard Road",
     "amenity": "cafe",
+    "currency:XBT": "yes",
     "name": "The Brooklyn Café",
-    "payment:bitcoin": "yes",
     "phone": "+44 141 632 3427",
+    "survey:date": "2022-09-08",
     "website": "https://www.facebook.com/Brooklyn1931"
   }
 },
@@ -65640,22 +65640,24 @@
   "id": 2784323222,
   "lat": 40.7466295,
   "lon": -73.9481543,
-  "timestamp": "2021-09-10T20:02:18Z",
-  "version": 3,
-  "changeset": 111040181,
-  "user": "brendan77",
-  "uid": 193835,
+  "timestamp": "2022-09-08T15:21:26Z",
+  "version": 4,
+  "changeset": 125947949,
+  "user": "Igor Bubelov",
+  "uid": 2104834,
   "tags": {
     "addr:housenumber": "45-28",
     "addr:street": "21st Street",
     "amenity": "dentist",
     "contact:email": "liliya@etkinadds.com",
-    "contact:phone": "718-937-7722",
+    "contact:phone": "+1 (718) 937-7722",
     "description": "Restorative Dentistry, Cosmetic Dentistry, Preventative Dentistry, Dentures, Root Canal Treatment, Porcelain Crowns & Bridges, Dental Cleaning, Implants",
     "healthcare": "dentist",
     "name": "Dental Office - Dr. Liliya Etkina",
+    "opening_hours": "Mo-Sa 10:15-18:00",
     "payment:bitcoin": "yes",
-    "website": "etkinadds.com"
+    "survey:date": "2022-09-08",
+    "website": "https://etkinadds.com"
   }
 },
 {
@@ -115181,29 +115183,6 @@
     "payment:bitcoin": "yes",
     "smoking": "outside",
     "website": "https://www.plum.com.ar"
-  }
-},
-{
-  "type": "node",
-  "id": 4879028745,
-  "lat": 51.8529088,
-  "lon": 5.8475115,
-  "timestamp": "2019-06-05T15:02:42Z",
-  "version": 2,
-  "changeset": 70958034,
-  "user": "de vries",
-  "uid": 1707814,
-  "tags": {
-    "addr:city": "Nijmegen",
-    "addr:housenumber": "16",
-    "addr:postcode": "6541AJ",
-    "addr:street": "Waalbandijk",
-    "name": "The Chocolate Bar",
-    "payment:bitcoin": "yes",
-    "shop": "chocolate",
-    "source": "BAG",
-    "source:date": "2017-05-26",
-    "website": "https://www.chocolatebar.nl"
   }
 },
 {

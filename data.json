@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-08T08:24:39Z",
+    "timestamp_osm_base": "2022-09-08T13:48:09Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -2575,32 +2575,6 @@
     "name": "Himalayan People",
     "payment:bitcoin": "yes",
     "website": "https://himalayanpeople.com/"
-  }
-},
-{
-  "type": "node",
-  "id": 673468720,
-  "lat": 50.2433201,
-  "lon": 16.1059363,
-  "timestamp": "2018-01-06T15:32:10Z",
-  "version": 6,
-  "changeset": 55214183,
-  "user": "pschonmann",
-  "uid": 5748,
-  "tags": {
-    "addr:city": "Přepychy",
-    "addr:conscriptionnumber": "197",
-    "addr:country": "CZ",
-    "addr:housenumber": "197",
-    "addr:place": "Přepychy",
-    "addr:postcode": "51732",
-    "name": "Xcovers.cz",
-    "payment:bitcoin": "yes",
-    "payment:litecoin": "yes",
-    "phone": "+420733308038",
-    "ref:ruian:addr": "9794379",
-    "shop": "mobile_phone",
-    "website": "http://xcovers.cz"
   }
 },
 {
@@ -31048,29 +31022,6 @@
     "payment:bitcoin": "yes",
     "phone": "+972 (0)505227583",
     "website": "http://ranishop.co.il/"
-  }
-},
-{
-  "type": "node",
-  "id": 2575338416,
-  "lat": 51.5194703,
-  "lon": -0.1083264,
-  "timestamp": "2020-10-23T18:24:05Z",
-  "version": 3,
-  "changeset": 92965450,
-  "user": "MacLondon",
-  "uid": 322039,
-  "tags": {
-    "addr:city": "London",
-    "addr:housenumber": "88-90",
-    "addr:postcode": "EC1N 8PN",
-    "addr:street": "Hatton Garden",
-    "name": "Russia Local Ltd",
-    "note": "Russian translation. We translate from any major world languages into Russian and from Russian into English. All our translators are qualified and experienced native speakers of the language they translate into.",
-    "office": "yes",
-    "payment:bitcoin": "yes",
-    "phone": "+44 20 7193 3573",
-    "website": "http://www.russialocal.co.uk/"
   }
 },
 {
@@ -72582,32 +72533,6 @@
     "phone": "(702) 678-5780",
     "tourism": "attraction",
     "website": "http://slotzilla.showare.com/"
-  }
-},
-{
-  "type": "node",
-  "id": 2889908575,
-  "lat": 1.2825338,
-  "lon": 103.8533529,
-  "timestamp": "2021-09-26T02:36:43Z",
-  "version": 3,
-  "changeset": 111705522,
-  "user": "JaLooooNz",
-  "uid": 741163,
-  "tags": {
-    "addr:city": "Singapore",
-    "addr:housenumber": "70",
-    "addr:postcode": "049323",
-    "addr:street": "Collyer Quay",
-    "amenity": "restaurant",
-    "capacity": "30",
-    "cuisine": "french",
-    "name": "Oyster Bar",
-    "note": "We use coin of sale to accept Bitcoin",
-    "opening_hours": "Mo-We 11:00-14:00,18:00-24:00; Th 11:00-01:00, Fr 11:00-02:00, Sa 16:00-24:00; Su 14:00-21:00",
-    "payment:bitcoin": "yes",
-    "smoking": "outside",
-    "website": "http://www.oysterbar.com.sg/"
   }
 },
 {

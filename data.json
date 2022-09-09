@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-09T10:23:09Z",
+    "timestamp_osm_base": "2022-09-09T11:17:09Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -115652,14 +115652,14 @@
   "id": 4911044452,
   "lat": 50.4945227,
   "lon": 30.5216073,
-  "timestamp": "2022-05-26T18:01:36Z",
-  "version": 8,
-  "changeset": 121539522,
-  "user": "andygol",
-  "uid": 94578,
+  "timestamp": "2022-09-09T11:10:33Z",
+  "version": 9,
+  "changeset": 125977270,
+  "user": "muchichka_s",
+  "uid": 10857625,
   "tags": {
     "addr:housenumber": "6 к6",
-    "addr:street": "Героїв Сталінграда проспект",
+    "addr:street": "Володимира Івасюка проспект",
     "addr:unit": "45",
     "description": "Law & Consulting. We form companies all over the world (including Ukraine) and help our client to structure their businesses in most efficient and convenient way. payment:bitcoin=yes",
     "email": "email@bramagroup.com.ua",
@@ -139961,11 +139961,11 @@
   "id": 6974080686,
   "lat": 15.5452823,
   "lon": 73.7627373,
-  "timestamp": "2020-06-08T17:32:08Z",
-  "version": 4,
-  "changeset": 86365723,
-  "user": "mueschel",
-  "uid": 616774,
+  "timestamp": "2022-09-09T11:04:48Z",
+  "version": 5,
+  "changeset": 125977091,
+  "user": "Asish Abraham Joseph",
+  "uid": 7456928,
   "tags": {
     "addr:city": "Calangute",
     "addr:housenumber": "Grand Island Goa",
@@ -139986,7 +139986,7 @@
     "payment:unionpay": "yes",
     "payment:visa": "yes",
     "payment:visa_debit": "yes",
-    "phone": "0788 772 5777",
+    "phone": "+91-788 772 5777",
     "shop": "travel_agency",
     "website": "https://grandislandgoa.com"
   }

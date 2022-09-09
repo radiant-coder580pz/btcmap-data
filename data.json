@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-09T06:18:01Z",
+    "timestamp_osm_base": "2022-09-09T07:02:39Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -10523,29 +10523,6 @@
     "payment:bitcoin": "yes",
     "website": "http://www.cafemoka.ch/",
     "wheelchair": "yes"
-  }
-},
-{
-  "type": "node",
-  "id": 2376266861,
-  "lat": 41.9236043,
-  "lon": 12.4415700,
-  "timestamp": "2017-11-09T13:12:54Z",
-  "version": 8,
-  "changeset": 53638922,
-  "user": "Michele Aquilani",
-  "uid": 3860151,
-  "tags": {
-    "addr:city": "Roma",
-    "addr:housenumber": "1",
-    "addr:postcode": "00136",
-    "addr:street": "Via Cesio Basso",
-    "amenity": "cafe",
-    "brewery": "various",
-    "name": "Beer Time",
-    "payment:bitcoin": "yes",
-    "phone": "+39 331 4897537",
-    "yelp": "http://www.yelp.com/biz/beer-time-beershop-roma"
   }
 },
 {

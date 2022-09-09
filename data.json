@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-09T16:29:24Z",
+    "timestamp_osm_base": "2022-09-09T17:53:54Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -126640,9 +126640,9 @@
   "id": 5602730924,
   "lat": 48.8626935,
   "lon": 2.3521245,
-  "timestamp": "2022-09-09T16:07:20Z",
-  "version": 7,
-  "changeset": 125987680,
+  "timestamp": "2022-09-09T17:13:02Z",
+  "version": 8,
+  "changeset": 125990029,
   "user": "nono2357",
   "uid": 95113,
   "tags": {
@@ -126650,7 +126650,7 @@
     "addr:housenumber": "177",
     "addr:postcode": "75003",
     "addr:street": "Rue Saint-Martin",
-    "amenity": "pub",
+    "amenity": "bar",
     "brewery": "yes;various",
     "contact:facebook": "https://www.facebook.com/LeCarlie",
     "contact:google": "https://g.page/LeCarlie?share",
@@ -158984,6 +158984,31 @@
     "phone": "+351‭925444444‬",
     "survey:date": "2022-09-09",
     "website": "anislandapart.com"
+  }
+},
+{
+  "type": "node",
+  "id": 10011872875,
+  "lat": 48.8917409,
+  "lon": 2.3479283,
+  "timestamp": "2022-09-09T17:32:40Z",
+  "version": 1,
+  "changeset": 125990725,
+  "user": "nono2357",
+  "uid": 95113,
+  "tags": {
+    "addr:city": "Paris",
+    "addr:housenumber": "85",
+    "addr:postcode": "75018",
+    "addr:street": "rue Ordener",
+    "amenity": "atm",
+    "currency:EUR": "yes",
+    "currency:XBT": "yes",
+    "level": "0",
+    "payment:XBT": "yes",
+    "payment:cash": "yes",
+    "payment:coins": "yes",
+    "payment:credit_cards": "yes"
   }
 },
 {

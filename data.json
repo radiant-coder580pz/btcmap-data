@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-09T11:17:09Z",
+    "timestamp_osm_base": "2022-09-09T12:41:53Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -43013,11 +43013,11 @@
   "id": 2630584155,
   "lat": 48.8661080,
   "lon": 2.3480098,
-  "timestamp": "2019-09-05T13:37:56Z",
-  "version": 3,
-  "changeset": 74112587,
-  "user": "wheelmap_visitor",
-  "uid": 290680,
+  "timestamp": "2022-09-09T11:55:08Z",
+  "version": 4,
+  "changeset": 125978875,
+  "user": "nono2357",
+  "uid": 95113,
   "tags": {
     "addr:city": "Paris",
     "addr:country": "FR",
@@ -43025,9 +43025,13 @@
     "addr:postcode": "75002",
     "addr:street": "Rue Saint-Sauveur",
     "amenity": "bar",
+    "currency:XBT": "yes",
+    "currency:others": "yes",
     "name": "Sof's Bar",
     "opening_hours": "Mo-Su 15:00-02:00",
     "payment:bitcoin": "yes",
+    "payment:cryptocurrencies": "yes",
+    "payment:lightning": "yes",
     "phone": "+33 7 50 91 73 38",
     "website": "https://www.facebook.com/pages/Sofs-Bar/186530834694794",
     "wheelchair": "no"
@@ -126571,6 +126575,25 @@
     "payment:bitcoin": "yes",
     "phone": "+39 0957690008",
     "website": "http://www.inzerilli.it"
+  }
+},
+{
+  "type": "node",
+  "id": 5602730924,
+  "lat": 48.8626935,
+  "lon": 2.3521245,
+  "timestamp": "2022-09-09T11:52:49Z",
+  "version": 4,
+  "changeset": 125978798,
+  "user": "nono2357",
+  "uid": 95113,
+  "tags": {
+    "amenity": "pub",
+    "currency:XBT": "yes",
+    "currency:others": "yes",
+    "name": "Le Carlie",
+    "payment:lightning": "yes",
+    "wheelchair": "yes"
   }
 },
 {

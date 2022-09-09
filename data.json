@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-09T19:16:41Z",
+    "timestamp_osm_base": "2022-09-09T20:22:33Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -6829,6 +6829,33 @@
     "short_name": "K-Market",
     "website": "https://www.k-market.fi",
     "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 1830008574,
+  "lat": 47.9473128,
+  "lon": 16.8457205,
+  "timestamp": "2022-09-09T20:04:46Z",
+  "version": 5,
+  "changeset": 125994869,
+  "user": "christoph_m",
+  "uid": 3008902,
+  "tags": {
+    "addr:city": "Neusiedl am See",
+    "addr:housenumber": "15",
+    "addr:postcode": "7100",
+    "addr:street": "Untere Hauptstraße",
+    "amenity": "pub",
+    "currency:XBT": "yes",
+    "name": "Joe's Pub",
+    "opening_hours": "Mo-Th 16:00-00:00, Fr 16:00-2:00, Sa 18:00-2:00, Su 16:00-23:00",
+    "outdoor_seating": "yes",
+    "payment:cash": "yes",
+    "payment:lightning": "yes",
+    "phone": "+43 2167 8149",
+    "smoking": "yes",
+    "wheelchair": "limited"
   }
 },
 {
@@ -45531,11 +45558,11 @@
 {
   "type": "node",
   "id": 2643086257,
-  "lat": 52.2662850,
-  "lon": 21.0383581,
-  "timestamp": "2022-03-11T00:42:30Z",
-  "version": 6,
-  "changeset": 118344039,
+  "lat": 52.2660172,
+  "lon": 21.0386277,
+  "timestamp": "2022-09-09T20:17:04Z",
+  "version": 7,
+  "changeset": 125995152,
   "user": "dez",
   "uid": 388123,
   "tags": {
@@ -45544,6 +45571,7 @@
     "addr:street": "Lęborska",
     "description": "Fototapety, Obrazy, Naklejki Sklep",
     "description:en": "Wallpapers, Paintings, Stickers Shop",
+    "fixme": "verify",
     "name": "Living Style",
     "payment:bitcoin": "yes",
     "shop": "stationery",
@@ -71741,28 +71769,6 @@
     "office": "company",
     "payment:bitcoin": "yes",
     "website": "http://bithost.ca/"
-  }
-},
-{
-  "type": "node",
-  "id": 2879982959,
-  "lat": 52.5337659,
-  "lon": 6.0491506,
-  "timestamp": "2014-08-17T11:32:19Z",
-  "version": 3,
-  "changeset": 24805051,
-  "user": "Torculus",
-  "uid": 1852562,
-  "tags": {
-    "addr:city": "Zwolle",
-    "addr:housenumber": "67",
-    "addr:postcode": "8043RK",
-    "addr:street": "Buckhorstlaan",
-    "name": "Radioloog Online",
-    "payment:bitcoin": "yes",
-    "source": "BAG",
-    "source:date": "2014-05-25",
-    "website": "http://radioloogonline.nl"
   }
 },
 {

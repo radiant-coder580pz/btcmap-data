@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-08T21:54:08Z",
+    "timestamp_osm_base": "2022-09-09T05:34:06Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -65547,31 +65547,6 @@
     "payment:litecoin": "yes",
     "phone": "+1-519-500-0410",
     "website": "http://www.kwsmarthome.com"
-  }
-},
-{
-  "type": "node",
-  "id": 2784323222,
-  "lat": 40.7466295,
-  "lon": -73.9481543,
-  "timestamp": "2022-09-08T15:21:26Z",
-  "version": 4,
-  "changeset": 125947949,
-  "user": "Igor Bubelov",
-  "uid": 2104834,
-  "tags": {
-    "addr:housenumber": "45-28",
-    "addr:street": "21st Street",
-    "amenity": "dentist",
-    "contact:email": "liliya@etkinadds.com",
-    "contact:phone": "+1 (718) 937-7722",
-    "description": "Restorative Dentistry, Cosmetic Dentistry, Preventative Dentistry, Dentures, Root Canal Treatment, Porcelain Crowns & Bridges, Dental Cleaning, Implants",
-    "healthcare": "dentist",
-    "name": "Dental Office - Dr. Liliya Etkina",
-    "opening_hours": "Mo-Sa 10:15-18:00",
-    "payment:bitcoin": "yes",
-    "survey:date": "2022-09-08",
-    "website": "https://etkinadds.com"
   }
 },
 {

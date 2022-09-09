@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-09T18:27:39Z",
+    "timestamp_osm_base": "2022-09-09T19:16:41Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -2650,6 +2650,37 @@
 },
 {
   "type": "node",
+  "id": 691721089,
+  "lat": 48.8645153,
+  "lon": 2.3502851,
+  "timestamp": "2022-09-09T19:04:53Z",
+  "version": 8,
+  "changeset": 125993300,
+  "user": "nono2357",
+  "uid": 95113,
+  "tags": {
+    "addr:city": "Paris",
+    "addr:housenumber": "118",
+    "addr:postcode": "75002",
+    "addr:street": "Rue Saint-Denis",
+    "amenity": "fast_food",
+    "contact:facebook": "https://www.facebook.com/laboulemaitrekebabier/",
+    "contact:instagram": "https://www.instagram.com/laboulemaitrekebabier/",
+    "cuisine": "mediterranean;turkish",
+    "currency:XBT": "yes",
+    "description": "« Grâce à une broche maison à la marinade unique, la Boule propose une viande juteuse, qui fait toute la différence. Le pain a aussi son importance dans un bon kebab. C’est pourquoi le restaurant réalise ses propres pains en quelques minutes. Vous pourrez",
+    "image": "https://bitcoin.fr/wp-content/uploads/2021/09/La-boule.jpg",
+    "name": "La Boule Maïtre Kebabier",
+    "opening_hours": "Mo-Su 11:00-23:30",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:lightning": "yes",
+    "payment:onchain": "no",
+    "source": "cadastre-dgi-fr source : Direction Générale des Impôts - Cadastre. Mise à jour : 2010"
+  }
+},
+{
+  "type": "node",
   "id": 697501282,
   "lat": 49.9174351,
   "lon": 17.9193025,
@@ -2671,6 +2702,32 @@
     "ref:ruian:addr": "27550516",
     "shop": "travel_agency",
     "website": "http://www.ca-radost.cz"
+  }
+},
+{
+  "type": "node",
+  "id": 705633239,
+  "lat": 48.3626723,
+  "lon": 10.9028333,
+  "timestamp": "2022-09-09T19:09:23Z",
+  "version": 11,
+  "changeset": 125993418,
+  "user": "f321x",
+  "uid": 17083677,
+  "tags": {
+    "addr:city": "Augsburg",
+    "addr:country": "DE",
+    "addr:housenumber": "23",
+    "addr:postcode": "86150",
+    "addr:street": "Bäckergasse",
+    "amenity": "restaurant",
+    "cuisine": "pizza;regional;pasta",
+    "currency:XBT": "yes",
+    "name": "Annapam",
+    "opening_hours": "Su-Th 17:00-24:00; Fr,Sa 17:00-01:00",
+    "payment:onchain": "yes",
+    "website": "https://annapam.de/",
+    "wheelchair": "no"
   }
 },
 {
@@ -159042,6 +159099,38 @@
   }
 },
 {
+  "type": "node",
+  "id": 10011965405,
+  "lat": 48.3880271,
+  "lon": 9.9874517,
+  "timestamp": "2022-09-09T18:43:26Z",
+  "version": 1,
+  "changeset": 125992655,
+  "user": "f321x",
+  "uid": 17083677,
+  "tags": {
+    "addr:city": "Neu-Ulm",
+    "addr:housenumber": "37",
+    "addr:postcode": "89231",
+    "addr:street": "Wiblinger Straße",
+    "amenity": "cafe",
+    "cuisine": "coffee_shop;bakery;sandwich",
+    "currency:XBT": "yes",
+    "image": "https://ratiopharmulm.com/wp-content/uploads/2022/05/Bild3.jpg",
+    "internet_access": "wlan",
+    "internet_access:fee": "no",
+    "internet_access:ssid": "OrangeCampus-FreeWifi",
+    "name": "FanShop OrangeCampus",
+    "opening_hours": "Mo-Th 09:00-17:00, Fr 09:00-15:00, Sa-Su 09:00-14:00",
+    "outdoor_seating": "no",
+    "payment:lightning": "yes",
+    "phone": "+49 (0) 731 72558777",
+    "survey:date": "2022-09-09",
+    "takeaway": "yes",
+    "website": "https://ratiopharmulm.com/tickets-3/fanshopimorangecampus/"
+  }
+},
+{
   "type": "way",
   "id": 27191843,
   "timestamp": "2022-08-19T05:21:17Z",
@@ -162906,6 +162995,60 @@
 },
 {
   "type": "way",
+  "id": 88272464,
+  "timestamp": "2022-09-09T19:00:36Z",
+  "version": 9,
+  "changeset": 125993177,
+  "user": "f321x",
+  "uid": 17083677,
+  "bounds": {
+    "minlat": 48.4000673,
+    "minlon": 10.8801847,
+    "maxlat": 48.4002201,
+    "maxlon": 10.8805582
+  },
+  "nodes": [
+    1025388669,
+    1025388820,
+    1025388673,
+    1025388791,
+    1025388957,
+    1025388954,
+    1025388669
+  ],
+  "geometry": [
+    { "lat": 48.4002201, "lon": 10.8805258 },
+    { "lat": 48.4001754, "lon": 10.8801847 },
+    { "lat": 48.4001318, "lon": 10.8801979 },
+    { "lat": 48.4000673, "lon": 10.8802179 },
+    { "lat": 48.4001077, "lon": 10.8805152 },
+    { "lat": 48.4001146, "lon": 10.8805582 },
+    { "lat": 48.4002201, "lon": 10.8805258 }
+  ],
+  "tags": {
+    "addr:city": "Augsburg",
+    "addr:country": "DE",
+    "addr:housenumber": "233",
+    "addr:postcode": "86154",
+    "addr:street": "Donauwörther Straße",
+    "building": "hotel",
+    "currency:XBT": "yes",
+    "email": "info@alpenhof-hotel.de",
+    "fax": "+49 821 4204200",
+    "internet_access": "wlan",
+    "internet_access:fee": "no",
+    "name": "Patchworkhotel Alpenhof",
+    "operator": "ALPENHOF Hotel- und Gaststättenbetriebe GmbH",
+    "payment:lightning": "yes",
+    "phone": "+49 821 42040",
+    "survey:date": "2022-09-09",
+    "tourism": "hotel",
+    "website": "https://www.alpenhof-hotel.de/",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "way",
   "id": 89902485,
   "timestamp": "2022-05-18T12:23:34Z",
   "version": 13,
@@ -163045,6 +163188,52 @@
     "name": "Maison Bitcoinrat",
     "payment:bitcoin": "yes",
     "website": "http://www.cryptorats.com"
+  }
+},
+{
+  "type": "way",
+  "id": 94174345,
+  "timestamp": "2022-09-09T18:48:19Z",
+  "version": 2,
+  "changeset": 125992815,
+  "user": "f321x",
+  "uid": 17083677,
+  "bounds": {
+    "minlat": 47.7107682,
+    "minlon": 10.3202728,
+    "maxlat": 47.7108069,
+    "maxlon": 10.3203516
+  },
+  "nodes": [
+    1094610157,
+    1094612003,
+    1094611579,
+    1094611446,
+    1094610157
+  ],
+  "geometry": [
+    { "lat": 47.7108069, "lon": 10.3202728 },
+    { "lat": 47.7108069, "lon": 10.3203516 },
+    { "lat": 47.7107682, "lon": 10.3203516 },
+    { "lat": 47.7107682, "lon": 10.3202728 },
+    { "lat": 47.7108069, "lon": 10.3202728 }
+  ],
+  "tags": {
+    "addr:city": "Kempten (Allgäu)",
+    "addr:housenumber": "4",
+    "addr:postcode": "87435",
+    "addr:street": "Eicher Straße",
+    "amenity": "fast_food",
+    "building": "yes",
+    "cuisine": "regional",
+    "currency:XBT": "yes",
+    "name": "Olaf's Spätzlehaus",
+    "opening_hours": "Mo-Fr 10:00-16:00",
+    "operator": "Olaf Schmidt",
+    "payment:lightning": "yes",
+    "phone": "0831 5122180",
+    "survey:date": "2022-09-09",
+    "website": "http://www.curry-alm.info/"
   }
 },
 {
@@ -186578,6 +186767,51 @@
     "source": "KG Ground Survey 2015",
     "source_1": "Bing",
     "takeaway": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 382546478,
+  "timestamp": "2022-09-09T18:56:06Z",
+  "version": 2,
+  "changeset": 125993042,
+  "user": "f321x",
+  "uid": 17083677,
+  "bounds": {
+    "minlat": 48.4573520,
+    "minlon": 10.8274617,
+    "maxlat": 48.4574594,
+    "maxlon": 10.8276179
+  },
+  "nodes": [
+    3857537976,
+    3857537977,
+    3857537978,
+    3857537973,
+    3857537976
+  ],
+  "geometry": [
+    { "lat": 48.4574594, "lon": 10.8275914 },
+    { "lat": 48.4573698, "lon": 10.8276179 },
+    { "lat": 48.4573520, "lon": 10.8274892 },
+    { "lat": 48.4574438, "lon": 10.8274617 },
+    { "lat": 48.4574594, "lon": 10.8275914 }
+  ],
+  "tags": {
+    "addr:city": "Gablingen",
+    "addr:housenumber": "19",
+    "addr:postcode": "86456",
+    "addr:street": "Hauptstraße",
+    "building": "yes",
+    "currency:XBT": "yes",
+    "name": "Bauernhof Kratzer - Eishop GbR - Hofladen Gablingen",
+    "opening_hours": "Mo-Th 08:00-12:00,14:00-18:00; Fr 08:00-18:00; Sa 08:00-12:00",
+    "operator": "Andreas Kratzer",
+    "organic": "yes",
+    "payment:cryptocurrencies": "yes",
+    "payment:lightning": "yes",
+    "phone": "08230 853 62 62",
+    "shop": "farm"
   }
 },
 {

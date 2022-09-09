@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-09T09:44:10Z",
+    "timestamp_osm_base": "2022-09-09T10:23:09Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -158776,6 +158776,34 @@
   }
 },
 {
+  "type": "node",
+  "id": 10011040781,
+  "lat": 32.6513381,
+  "lon": -16.9115916,
+  "timestamp": "2022-09-09T10:12:05Z",
+  "version": 1,
+  "changeset": 125975185,
+  "user": "FREE Madeira",
+  "uid": 17079311,
+  "tags": {
+    "addr:city": "Funchal",
+    "addr:housenumber": "41",
+    "addr:postcode": "9000-224",
+    "addr:street": "Rua das Mercês",
+    "currency:XBT": "yes",
+    "internet_access": "wlan",
+    "name": "Cowork Funchal",
+    "office": "coworking",
+    "opening_hours": "Mo-Fr 09:00-18:00",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "yes",
+    "payment:onchain": "yes",
+    "phone": "+351291006530",
+    "survey:date": "2022-09-09",
+    "website": "coworkfunchal.com"
+  }
+},
+{
   "type": "way",
   "id": 27191843,
   "timestamp": "2022-08-19T05:21:17Z",
@@ -161308,6 +161336,44 @@
     "payment:lightningnfc": "yes",
     "shop": "car_repair",
     "source": "Isle of Man Government aerial imagery (2001);Bing"
+  }
+},
+{
+  "type": "way",
+  "id": 60048753,
+  "timestamp": "2022-09-09T10:05:53Z",
+  "version": 6,
+  "changeset": 125974962,
+  "user": "CoinCornerMSW",
+  "uid": 16998970,
+  "bounds": {
+    "minlat": 54.0857509,
+    "minlon": -4.7569710,
+    "maxlat": 54.0858080,
+    "maxlon": -4.7567939
+  },
+  "nodes": [
+    1710836801,
+    746331307,
+    746331295,
+    746331303,
+    1710836799,
+    1710836801
+  ],
+  "geometry": [
+    { "lat": 54.0858074, "lon": -4.7569710 },
+    { "lat": 54.0858080, "lon": -4.7567944 },
+    { "lat": 54.0857827, "lon": -4.7567942 },
+    { "lat": 54.0857515, "lon": -4.7567939 },
+    { "lat": 54.0857509, "lon": -4.7569705 },
+    { "lat": 54.0858074, "lon": -4.7569710 }
+  ],
+  "tags": {
+    "building": "yes",
+    "currency:XBT": "yes",
+    "name": "Erin Bike Hut",
+    "payment:lightning": "yes",
+    "payment:lightningnfc": "yes"
   }
 },
 {

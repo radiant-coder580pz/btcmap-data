@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-09T07:36:24Z",
+    "timestamp_osm_base": "2022-09-09T07:52:39Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -162105,6 +162105,87 @@
 },
 {
   "type": "way",
+  "id": 79143114,
+  "timestamp": "2022-09-09T07:42:41Z",
+  "version": 3,
+  "changeset": 125969594,
+  "user": "CoinCornerMSW",
+  "uid": 16998970,
+  "bounds": {
+    "minlat": 54.1484778,
+    "minlon": -4.4811925,
+    "maxlat": 54.1486349,
+    "maxlon": -4.4808975
+  },
+  "nodes": [
+    924675465,
+    924675466,
+    924675467,
+    924675468,
+    924675469,
+    924675470,
+    924675465
+  ],
+  "geometry": [
+    { "lat": 54.1485501, "lon": -4.4811925 },
+    { "lat": 54.1486098, "lon": -4.4810423 },
+    { "lat": 54.1486349, "lon": -4.4809672 },
+    { "lat": 54.1485501, "lon": -4.4808975 },
+    { "lat": 54.1485249, "lon": -4.4809941 },
+    { "lat": 54.1484778, "lon": -4.4811282 },
+    { "lat": 54.1485501, "lon": -4.4811925 }
+  ],
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "currency:XBT": "yes",
+    "name": "Breizh Vannin Crêperie",
+    "payment:lightning": "yes",
+    "payment:lightningnfc": "yes",
+    "phone": "+447624454414",
+    "source": "Isle of Man Government aerial imagery (2001)"
+  }
+},
+{
+  "type": "way",
+  "id": 79143123,
+  "timestamp": "2022-09-09T07:40:44Z",
+  "version": 3,
+  "changeset": 125969523,
+  "user": "CoinCornerMSW",
+  "uid": 16998970,
+  "bounds": {
+    "minlat": 54.1486098,
+    "minlon": -4.4811067,
+    "maxlat": 54.1487166,
+    "maxlon": -4.4809672
+  },
+  "nodes": [
+    924675466,
+    924675467,
+    924675496,
+    924675497,
+    924675466
+  ],
+  "geometry": [
+    { "lat": 54.1486098, "lon": -4.4810423 },
+    { "lat": 54.1486349, "lon": -4.4809672 },
+    { "lat": 54.1487166, "lon": -4.4810209 },
+    { "lat": 54.1486914, "lon": -4.4811067 },
+    { "lat": 54.1486098, "lon": -4.4810423 }
+  ],
+  "tags": {
+    "amenity": "cafe",
+    "building": "yes",
+    "currency:XBT": "yes",
+    "name": "Manx Cat Cafe",
+    "payment:lightning": "yes",
+    "payment:lightningnfc": "yes",
+    "source": "Isle of Man Government aerial imagery (2001)"
+  }
+},
+{
+  "type": "way",
   "id": 79231931,
   "timestamp": "2021-09-28T04:03:47Z",
   "version": 4,
@@ -162254,6 +162335,50 @@
     "source:addr": "FHRS Open Data",
     "website": "https://www.theoldnunshead.co.uk/",
     "wifi": "free"
+  }
+},
+{
+  "type": "way",
+  "id": 82614425,
+  "timestamp": "2022-09-09T07:48:34Z",
+  "version": 6,
+  "changeset": 125969811,
+  "user": "CoinCornerMSW",
+  "uid": 16998970,
+  "bounds": {
+    "minlat": 54.1522652,
+    "minlon": -4.4835731,
+    "maxlat": 54.1523675,
+    "maxlon": -4.4833293
+  },
+  "nodes": [
+    961474931,
+    961474933,
+    961474936,
+    961474937,
+    961474931
+  ],
+  "geometry": [
+    { "lat": 54.1523208, "lon": -4.4833293 },
+    { "lat": 54.1522652, "lon": -4.4835366 },
+    { "lat": 54.1523119, "lon": -4.4835731 },
+    { "lat": 54.1523675, "lon": -4.4833658 },
+    { "lat": 54.1523208, "lon": -4.4833293 }
+  ],
+  "tags": {
+    "addr:country": "IM",
+    "addr:housenumber": "62",
+    "addr:street": "Bucks Road",
+    "amenity": "restaurant",
+    "building": "yes",
+    "cuisine": "chinese",
+    "currency:XBT": "yes",
+    "name": "Froth Coffee Shop",
+    "payment:lightning": "yes",
+    "payment:lightningnfc": "yes",
+    "phone": "+441624612883",
+    "postal_code": "IM1 3AE",
+    "source": "Isle of Man Government aerial imagery (2001)"
   }
 },
 {
@@ -166224,6 +166349,48 @@
     "smoking": "yes",
     "website": "https://www.instagram.com/onur_kt64/",
     "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 146833098,
+  "timestamp": "2022-09-09T07:37:47Z",
+  "version": 2,
+  "changeset": 125969409,
+  "user": "CoinCornerMSW",
+  "uid": 16998970,
+  "bounds": {
+    "minlat": 54.2230935,
+    "minlon": -4.6975058,
+    "maxlat": 54.2232390,
+    "maxlon": -4.6971999
+  },
+  "nodes": [
+    1600644819,
+    1600644821,
+    1600645150,
+    1600645141,
+    1600644622,
+    1600644987,
+    1600644819
+  ],
+  "geometry": [
+    { "lat": 54.2230935, "lon": -4.6972320 },
+    { "lat": 54.2231264, "lon": -4.6975056 },
+    { "lat": 54.2232107, "lon": -4.6975058 },
+    { "lat": 54.2232139, "lon": -4.6974655 },
+    { "lat": 54.2232390, "lon": -4.6972295 },
+    { "lat": 54.2232346, "lon": -4.6971999 },
+    { "lat": 54.2230935, "lon": -4.6972320 }
+  ],
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "cuisine": "pizza",
+    "currency:XBT": "yes",
+    "name": "Black Dog Oven",
+    "payment:lightning": "yes",
+    "payment:lightningnfc": "yes"
   }
 },
 {
@@ -187239,6 +187406,50 @@
     "tourism": "guest_house",
     "website": "www.city-end.co.nz",
     "wheelchair": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 420023844,
+  "timestamp": "2022-09-09T07:50:50Z",
+  "version": 2,
+  "changeset": 125969913,
+  "user": "CoinCornerMSW",
+  "uid": 16998970,
+  "bounds": {
+    "minlat": 54.1495173,
+    "minlon": -4.4807128,
+    "maxlat": 54.1496078,
+    "maxlon": -4.4805913
+  },
+  "nodes": [
+    4200114410,
+    4200114405,
+    4200114404,
+    4200114401,
+    4199369638,
+    4200114410
+  ],
+  "geometry": [
+    { "lat": 54.1496078, "lon": -4.4806895 },
+    { "lat": 54.1495635, "lon": -4.4806083 },
+    { "lat": 54.1495538, "lon": -4.4805913 },
+    { "lat": 54.1495173, "lon": -4.4806595 },
+    { "lat": 54.1495473, "lon": -4.4807128 },
+    { "lat": 54.1496078, "lon": -4.4806895 }
+  ],
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "building:colour": "white",
+    "building:levels": "3",
+    "building:material": "plaster",
+    "cuisine": "italian",
+    "currency:XBT": "yes",
+    "name": "Monapoli pasta bar",
+    "payment:lightning": "yes",
+    "payment:lightningnfc": "yes",
+    "roof:levels": "1"
   }
 },
 {

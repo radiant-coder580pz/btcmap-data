@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-09T07:02:39Z",
+    "timestamp_osm_base": "2022-09-09T07:36:24Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -10523,6 +10523,29 @@
     "payment:bitcoin": "yes",
     "website": "http://www.cafemoka.ch/",
     "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2376266861,
+  "lat": 41.9236043,
+  "lon": 12.4415700,
+  "timestamp": "2022-09-09T07:18:17Z",
+  "version": 10,
+  "changeset": 125968735,
+  "user": "Igor Bubelov",
+  "uid": 2104834,
+  "tags": {
+    "addr:city": "Roma",
+    "addr:housenumber": "1",
+    "addr:postcode": "00136",
+    "addr:street": "Via Cesio Basso",
+    "amenity": "cafe",
+    "brewery": "various",
+    "currency:XBT": "yes",
+    "name": "Beer Time",
+    "phone": "+39 331 4897537",
+    "yelp": "http://www.yelp.com/biz/beer-time-beershop-roma"
   }
 },
 {
@@ -166260,6 +166283,46 @@
 },
 {
   "type": "way",
+  "id": 146835180,
+  "timestamp": "2022-09-09T07:34:24Z",
+  "version": 5,
+  "changeset": 125969290,
+  "user": "CoinCornerMSW",
+  "uid": 16998970,
+  "bounds": {
+    "minlat": 54.2239266,
+    "minlon": -4.6948945,
+    "maxlat": 54.2240414,
+    "maxlon": -4.6946508
+  },
+  "nodes": [
+    496611435,
+    1600666209,
+    1600666179,
+    1600666178,
+    496611435
+  ],
+  "geometry": [
+    { "lat": 54.2240414, "lon": -4.6948601 },
+    { "lat": 54.2239551, "lon": -4.6948945 },
+    { "lat": 54.2239266, "lon": -4.6946851 },
+    { "lat": 54.2240129, "lon": -4.6946508 },
+    { "lat": 54.2240414, "lon": -4.6948601 }
+  ],
+  "tags": {
+    "amenity": "cafe",
+    "building": "yes",
+    "currency:XBT": "yes",
+    "lightning:lightningnfc": "yes",
+    "name": "Davison's Ice Cream Parlour",
+    "payment:lightning": "yes",
+    "phone": "+441624844761",
+    "website": "https://www.davisons.co.im/",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
   "id": 147108477,
   "timestamp": "2019-03-23T05:14:56Z",
   "version": 8,
@@ -166342,6 +166405,52 @@
     "payment:bitcoin": "yes",
     "smoking": "yes",
     "source": "Bing,2007-04"
+  }
+},
+{
+  "type": "way",
+  "id": 147183304,
+  "timestamp": "2022-09-09T07:31:49Z",
+  "version": 2,
+  "changeset": 125969167,
+  "user": "CoinCornerMSW",
+  "uid": 16998970,
+  "bounds": {
+    "minlat": 54.2238351,
+    "minlon": -4.6927077,
+    "maxlat": 54.2239192,
+    "maxlon": -4.6925931
+  },
+  "nodes": [
+    1603963903,
+    1603964557,
+    1603963897,
+    1603964446,
+    1603963932,
+    1603963903
+  ],
+  "geometry": [
+    { "lat": 54.2239177, "lon": -4.6927077 },
+    { "lat": 54.2239192, "lon": -4.6925963 },
+    { "lat": 54.2238365, "lon": -4.6925931 },
+    { "lat": 54.2238351, "lon": -4.6927046 },
+    { "lat": 54.2238525, "lon": -4.6927052 },
+    { "lat": 54.2239177, "lon": -4.6927077 }
+  ],
+  "tags": {
+    "addr:city": "Peel",
+    "addr:housename": "Roots by the Sea",
+    "addr:housenumber": "26",
+    "addr:postcode": "IM5 1NH",
+    "addr:street": "Shore Road",
+    "amenity": "cafe",
+    "building": "yes",
+    "currency:XBT": "yes",
+    "name": "Roots by the Sea",
+    "payment:lightning": "yes",
+    "payment:lightningnfc": "yes",
+    "phone": "+447624234221",
+    "website": "https://www.rootsbythesea.co.uk/"
   }
 },
 {
@@ -168357,6 +168466,46 @@
     "name": "Dr. Felice Fiore - Urologo / Andrologo",
     "payment:bitcoin": "yes",
     "phone": "+39 327 3825509"
+  }
+},
+{
+  "type": "way",
+  "id": 170515383,
+  "timestamp": "2022-09-09T07:28:31Z",
+  "version": 2,
+  "changeset": 125969059,
+  "user": "CoinCornerMSW",
+  "uid": 16998970,
+  "bounds": {
+    "minlat": 54.1736566,
+    "minlon": -4.4574366,
+    "maxlat": 54.1737897,
+    "maxlon": -4.4571971
+  },
+  "nodes": [
+    1816792221,
+    1816792217,
+    1816792216,
+    1816792214,
+    1816792215,
+    1816792221
+  ],
+  "geometry": [
+    { "lat": 54.1737897, "lon": -4.4572767 },
+    { "lat": 54.1737312, "lon": -4.4571971 },
+    { "lat": 54.1737237, "lon": -4.4572132 },
+    { "lat": 54.1736566, "lon": -4.4573571 },
+    { "lat": 54.1737151, "lon": -4.4574366 },
+    { "lat": 54.1737897, "lon": -4.4572767 }
+  ],
+  "tags": {
+    "building": "yes",
+    "currency:XBT": "yes",
+    "name": "Karsons Pharmacy",
+    "payment:lightning": "yes",
+    "payment:lightningnfc": "yes",
+    "phone": "+44 1624 615150",
+    "shop": "chemist"
   }
 },
 {
@@ -186844,6 +186993,50 @@
     "payment:lightning": "yes",
     "payment:lightningnfc": "yes",
     "source": "Bing;photograph;survey"
+  }
+},
+{
+  "type": "way",
+  "id": 416526328,
+  "timestamp": "2022-09-09T07:23:29Z",
+  "version": 3,
+  "changeset": 125968907,
+  "user": "CoinCornerMSW",
+  "uid": 16998970,
+  "bounds": {
+    "minlat": 54.1537672,
+    "minlon": -4.4788594,
+    "maxlat": 54.1538329,
+    "maxlon": -4.4786836
+  },
+  "nodes": [
+    4172726429,
+    4172726430,
+    776487860,
+    4172726426,
+    4172726604,
+    4172726428,
+    4172726429
+  ],
+  "geometry": [
+    { "lat": 54.1538321, "lon": -4.4788338 },
+    { "lat": 54.1538329, "lon": -4.4788459 },
+    { "lat": 54.1537880, "lon": -4.4788594 },
+    { "lat": 54.1537748, "lon": -4.4788338 },
+    { "lat": 54.1537672, "lon": -4.4786986 },
+    { "lat": 54.1538172, "lon": -4.4786836 },
+    { "lat": 54.1538321, "lon": -4.4788338 }
+  ],
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "cuisine": "noodle",
+    "currency:XBT": "yes",
+    "name": "Time Out Noodle Bar",
+    "opening_hours": "Tu-Sa 12:00-14:00,15:00-21:30",
+    "payment:lightning": "yes",
+    "payment:lightningnfc": "yes",
+    "source": "survey"
   }
 },
 {

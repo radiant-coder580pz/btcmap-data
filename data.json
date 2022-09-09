@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-09T07:52:39Z",
+    "timestamp_osm_base": "2022-09-09T09:21:38Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -3436,6 +3436,25 @@
 },
 {
   "type": "node",
+  "id": 943742952,
+  "lat": 54.1578229,
+  "lon": -4.4771125,
+  "timestamp": "2022-09-09T09:18:01Z",
+  "version": 3,
+  "changeset": 125973136,
+  "user": "CoinCornerMSW",
+  "uid": 16998970,
+  "tags": {
+    "amenity": "fast_food",
+    "currency:XBT": "yes",
+    "delivery": "yes",
+    "name": "Marmaris",
+    "payment:lightning": "yes",
+    "payment:lightningnfc": "yes"
+  }
+},
+{
+  "type": "node",
   "id": 944997015,
   "lat": 42.8431935,
   "lon": 74.5905907,
@@ -3512,6 +3531,26 @@
     "shop": "mobile_phone",
     "short_name": "WM",
     "start_date": "2015",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 948933232,
+  "lat": 54.1523186,
+  "lon": -4.4783924,
+  "timestamp": "2022-09-09T09:12:02Z",
+  "version": 4,
+  "changeset": 125972918,
+  "user": "CoinCornerMSW",
+  "uid": 16998970,
+  "tags": {
+    "amenity": "bar",
+    "currency:XBT": "yes",
+    "name": "Kiki Lounge",
+    "payment:lightning": "yes",
+    "payment:lightningnfc": "yes",
+    "website": "https://www.kikis.im/",
     "wheelchair": "no"
   }
 },
@@ -158114,28 +158153,6 @@
 },
 {
   "type": "node",
-  "id": 9989178143,
-  "lat": 40.8762787,
-  "lon": 14.3439803,
-  "timestamp": "2022-08-31T10:14:34Z",
-  "version": 4,
-  "changeset": 125604848,
-  "user": "Blockchain New Project",
-  "uid": 16861069,
-  "tags": {
-    "addr:city": "Volla",
-    "addr:housenumber": "41",
-    "addr:postcode": "80040",
-    "addr:street": "Via Dante Alighieri",
-    "contact:website": "https://blockchain-new-project-4.webnode.it/",
-    "facebook": "https://www.facebook.com/blockchainnewproject/photos/a.115202141278196/121377300660680",
-    "name": "Cartolibreria PAPIRO - Tel. 331 2830937",
-    "payment:bitcoin": "yes",
-    "website": "https://www.facebook.com/blockchainnewproject"
-  }
-},
-{
-  "type": "node",
   "id": 9989436031,
   "lat": 41.6450549,
   "lon": 41.6263772,
@@ -158734,6 +158751,28 @@
     "phone": "+66(0)822088888",
     "tourism": "hotel",
     "website": "https://soneva.com/resorts/soneva-kiri/"
+  }
+},
+{
+  "type": "node",
+  "id": 10010891246,
+  "lat": 51.5257348,
+  "lon": -0.1392571,
+  "timestamp": "2022-09-09T09:06:11Z",
+  "version": 2,
+  "changeset": 125972687,
+  "user": "nathan_day",
+  "uid": 16971158,
+  "tags": {
+    "amenity": "cafe",
+    "cuisine": "coffee_shop",
+    "currency:GBP": "yes",
+    "currency:XBT": "yes",
+    "description": "Coffee shop.",
+    "name": "Beany Green",
+    "payment:lightning": "yes",
+    "start:date": "2022-09-09",
+    "survey:date": "2022-09-09"
   }
 },
 {

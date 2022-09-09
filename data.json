@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-09T17:53:54Z",
+    "timestamp_osm_base": "2022-09-09T18:27:39Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -2480,6 +2480,36 @@
     "addr:street": "Läntinen Brahenkatu",
     "name": "Bitcoin-Corner",
     "payment:bitcoin": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 671825377,
+  "lat": 48.8485516,
+  "lon": 2.3780692,
+  "timestamp": "2022-09-09T18:00:18Z",
+  "version": 12,
+  "changeset": 125991513,
+  "user": "nono2357",
+  "uid": 95113,
+  "tags": {
+    "addr:city": "Paris",
+    "addr:housenumber": "8",
+    "addr:postcode": "75012",
+    "addr:street": "Place d'Aligre",
+    "amenity": "restaurant",
+    "brewery": "zulia",
+    "cuisine": "burger",
+    "currency:XBT": "yes",
+    "currency:others": "yes",
+    "internet_access": "yes",
+    "name": "Chez Camille",
+    "name:en": "Chez Camille",
+    "name:fr": "Chez Camille",
+    "opening_hours": "Mo-We 09:00-13:30,17:00-00:00; Th-Fr 09:00-13:30,17:00-02:00; Sa-Su 09:00-13:30,16:30-02:00",
+    "outdoor_seating": "terrace",
+    "phone": "+33642937713",
+    "website": "https://www.reserverbarparis.fr/bar/chez-camille/"
   }
 },
 {

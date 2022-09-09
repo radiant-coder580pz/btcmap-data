@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-09T12:41:53Z",
+    "timestamp_osm_base": "2022-09-09T14:10:54Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -126582,17 +126582,30 @@
   "id": 5602730924,
   "lat": 48.8626935,
   "lon": 2.3521245,
-  "timestamp": "2022-09-09T11:52:49Z",
-  "version": 4,
-  "changeset": 125978798,
+  "timestamp": "2022-09-09T13:45:07Z",
+  "version": 6,
+  "changeset": 125982715,
   "user": "nono2357",
   "uid": 95113,
   "tags": {
+    "addr:city": "Paris",
+    "addr:housenumber": "177",
+    "addr:postcode": "75003",
+    "addr:street": "Rue Saint-Martin",
     "amenity": "pub",
+    "brewery": "yes;various",
     "currency:XBT": "yes",
     "currency:others": "yes",
     "name": "Le Carlie",
+    "opening_hours": "Mo-Fr 16:00-02:00; Sa 15:00-02:00",
+    "outdoor_seating": "no",
+    "payment:bitcoin": "yes",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:cryptocurrencies": "yes",
     "payment:lightning": "yes",
+    "phone": "+33 621087124",
+    "website": "http://www.lecarlie.fr/",
     "wheelchair": "yes"
   }
 },
@@ -158824,6 +158837,33 @@
     "phone": "+351291006530",
     "survey:date": "2022-09-09",
     "website": "coworkfunchal.com"
+  }
+},
+{
+  "type": "node",
+  "id": 10011456248,
+  "lat": 48.1217566,
+  "lon": 11.5402160,
+  "timestamp": "2022-09-09T14:02:21Z",
+  "version": 2,
+  "changeset": 125983275,
+  "user": "mep1911",
+  "uid": 6296329,
+  "tags": {
+    "addr:city": "München",
+    "addr:housenumber": "6",
+    "addr:postcode": "81369",
+    "addr:street": "Plinganserstraße",
+    "amenity": "community_centre",
+    "currency:XBT": "yes",
+    "description": "Community hang-out space and co-working every Sunday starting at 3pm especially for bitcoin-enthusiasts and future-coiners in cozy atmosphere. Fresh coffee and other drinks for donations preferably via lightning.",
+    "internet_access": "yes",
+    "internet_access:fee": "no",
+    "internet_access:ssid": "Stemmerhof",
+    "name": "Satoshis Coffeeshop in Stemmerhof Studios",
+    "opening_hours": "Su 15:00-23:00",
+    "payment:lightning": "yes",
+    "website": "http://satoshiscoffee.shop"
   }
 },
 {

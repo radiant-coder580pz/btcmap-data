@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-09T14:37:24Z",
+    "timestamp_osm_base": "2022-09-09T14:52:40Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -7540,6 +7540,25 @@
     "phone": "+420 774 446 474",
     "takeaway": "yes",
     "website": "http://www.decada.cz"
+  }
+},
+{
+  "type": "node",
+  "id": 2047196603,
+  "lat": 36.1451819,
+  "lon": -5.3526201,
+  "timestamp": "2022-09-09T14:40:07Z",
+  "version": 4,
+  "changeset": 125984506,
+  "user": "flix1",
+  "uid": 2136761,
+  "tags": {
+    "amenity": "bar",
+    "internet_access": "wlan",
+    "internet_access:fee": "no",
+    "name": "All's Well",
+    "payment:bitcoin": "yes",
+    "payment:lightning": "yes"
   }
 },
 {
@@ -76214,11 +76233,11 @@
   "id": 2942276116,
   "lat": 40.4376633,
   "lon": -3.6868614,
-  "timestamp": "2019-08-12T12:34:30Z",
-  "version": 10,
-  "changeset": 73267204,
-  "user": "sanchi",
-  "uid": 170106,
+  "timestamp": "2022-09-09T14:40:07Z",
+  "version": 11,
+  "changeset": 125984506,
+  "user": "flix1",
+  "uid": 2136761,
   "tags": {
     "addr:city": "Madrid",
     "addr:housenumber": "18",
@@ -76227,6 +76246,7 @@
     "amenity": "cafe",
     "name": "Do Eat!",
     "payment:bitcoin": "yes",
+    "payment:lightning": "yes",
     "phone": "+34 911 866 600",
     "website": "http://doeat.es/",
     "yelp": "http://www.yelp.com/biz/do-eat-madrid-2"
@@ -113235,6 +113255,27 @@
     "payment:bitcoin": "yes",
     "phone": "+39 329 8474892",
     "website": "https://www.madesitiweb.it/"
+  }
+},
+{
+  "type": "node",
+  "id": 4711297389,
+  "lat": 37.3727995,
+  "lon": -5.9847159,
+  "timestamp": "2022-09-09T14:40:07Z",
+  "version": 3,
+  "changeset": 125984506,
+  "user": "flix1",
+  "uid": 2136761,
+  "tags": {
+    "addr:housenumber": "14",
+    "addr:street": "Calle Progreso",
+    "amenity": "restaurant",
+    "cuisine": "steak_house",
+    "name": "Leña al Lomo",
+    "payment:bitcoin": "yes",
+    "payment:lightning": "yes",
+    "wheelchair": "yes"
   }
 },
 {

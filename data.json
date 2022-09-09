@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-09T05:34:06Z",
+    "timestamp_osm_base": "2022-09-09T06:18:01Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -933,31 +933,6 @@
     "payment:bitcoin": "yes",
     "tourism": "apartment",
     "website": "https://bitcoin.travel/listings/villa-in-the-caribbean/"
-  }
-},
-{
-  "type": "node",
-  "id": 305362399,
-  "lat": 50.8687731,
-  "lon": 4.4544669,
-  "timestamp": "2015-12-15T21:42:14Z",
-  "version": 10,
-  "changeset": 35976574,
-  "user": "escada",
-  "uid": 436365,
-  "tags": {
-    "addr:city": "Sint-Stevens-Woluwe",
-    "addr:housenumber": "265",
-    "addr:postcode": "1932",
-    "addr:street": "Leuvensesteenweg",
-    "amenity": "restaurant",
-    "capacity": "30",
-    "cuisine": "sandwich",
-    "email": "alicehomemade@gmail.com",
-    "name": "Alice Homemade",
-    "opening_hours": "11:00-15:00",
-    "payment:bitcoin": "yes",
-    "wheelchair": "no"
   }
 },
 {

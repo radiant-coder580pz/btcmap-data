@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-10T20:42:54Z",
+    "timestamp_osm_base": "2022-09-10T22:19:33Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -153465,45 +153465,6 @@
     "phone": "+50376622691",
     "shop": "computer",
     "website": "www.coraventas.com"
-  }
-},
-{
-  "type": "node",
-  "id": 9382157050,
-  "lat": 50.7761076,
-  "lon": 6.0816913,
-  "timestamp": "2022-02-14T15:36:14Z",
-  "version": 3,
-  "changeset": 117398742,
-  "user": "Strubbl",
-  "uid": 536583,
-  "tags": {
-    "addr:city": "Aachen",
-    "addr:housenumber": "7",
-    "addr:postcode": "52062",
-    "addr:street": "Kockerellstraße",
-    "brand": "Hanf im Glück",
-    "email": "kontakt@hanf-im-glueck.shop",
-    "image": "https://hanf-im-glueck.shop/wp-content/uploads/2020/08/Au%C3%9Fen-Eingang-mit-Mandy-1024x683.jpg",
-    "name": "Hanf im Glück CBD Shop",
-    "opening_hours": "Mo-Sa 10:00-20:00, Tu 12:00-20:00",
-    "opening_hours:covid19": "open",
-    "operator": "Hanf im Glück",
-    "payment:bitcoin": "yes",
-    "payment:coins": "yes",
-    "payment:contactless": "yes",
-    "payment:credit_cards": "yes",
-    "payment:girocard": "yes",
-    "payment:maestro": "yes",
-    "payment:mastercard": "yes",
-    "payment:notes": "yes",
-    "payment:visa": "yes",
-    "payment:visa_debit": "yes",
-    "payment:visa_electron": "yes",
-    "phone": "+49 177 2607398",
-    "shop": "cannabis",
-    "website": "https://hanf-im-glueck.shop/standorte/hanf-im-glueck-cbd-shop-aachen/",
-    "wheelchair": "yes"
   }
 },
 {

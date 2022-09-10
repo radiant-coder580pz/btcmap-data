@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-10T16:26:54Z",
+    "timestamp_osm_base": "2022-09-10T16:59:25Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -590,11 +590,11 @@
   "id": 296731584,
   "lat": 50.1033539,
   "lon": 14.4504882,
-  "timestamp": "2022-01-14T11:45:28Z",
-  "version": 8,
-  "changeset": 116144497,
-  "user": "Martin Allien",
-  "uid": 6104626,
+  "timestamp": "2022-09-10T16:41:58Z",
+  "version": 9,
+  "changeset": 126022547,
+  "user": "Igor Bubelov",
+  "uid": 2104834,
   "tags": {
     "addr:city": "Prague",
     "addr:conscriptionnumber": "475",
@@ -603,11 +603,12 @@
     "addr:street": "Dělnická",
     "addr:streetnumber": "43",
     "amenity": "cafe",
+    "currency:XBT": "yes",
     "email": "kavarna@paralelnipolis.cz",
     "internet_access": "wlan",
     "name": "Bitcoin Coffee",
     "opening_hours": "Mo-Fr 08:00-20:00",
-    "payment:bitcoin": "yes",
+    "payment:lightning": "yes",
     "phone": "+420 773 885 432",
     "source:addr": "uir_adr",
     "uir_adr:ADRESA_KOD": "22299742",
@@ -1184,27 +1185,6 @@
     "payment:bitcoin": "yes",
     "phone": "+1-210-595-9999",
     "website": "http://michaelmclees.com/"
-  }
-},
-{
-  "type": "node",
-  "id": 368384751,
-  "lat": 43.6560303,
-  "lon": -79.3989471,
-  "timestamp": "2018-10-25T21:45:10Z",
-  "version": 6,
-  "changeset": 63882879,
-  "user": "Matthew Darwin",
-  "uid": 5633991,
-  "tags": {
-    "addr:city": "Toronto",
-    "addr:housenumber": "379",
-    "addr:street": "Spadina Avenue",
-    "amenity": "bar",
-    "name": "Grossman's Tavern",
-    "opening_hours": "Mo-Su 11:00-02:00",
-    "payment:bitcoin": "yes",
-    "smoking": "outside"
   }
 },
 {

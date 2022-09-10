@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-10T15:44:08Z",
+    "timestamp_osm_base": "2022-09-10T16:26:54Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -29125,27 +29125,6 @@
 },
 {
   "type": "node",
-  "id": 2569490350,
-  "lat": 50.5022060,
-  "lon": 4.1121627,
-  "timestamp": "2013-12-07T11:12:26Z",
-  "version": 2,
-  "changeset": 19320776,
-  "user": "mykoD",
-  "uid": 1833489,
-  "tags": {
-    "addr:city": "Le Rœulx",
-    "addr:housenumber": "32",
-    "addr:postcode": "7070",
-    "addr:street": "Rue d'Houdeng",
-    "name": "Mon Voisin Geek",
-    "office": "it",
-    "payment:bitcoin": "yes",
-    "website": "http://www.monvoisingeek.be"
-  }
-},
-{
-  "type": "node",
   "id": 2569492700,
   "lat": 40.7520287,
   "lon": -73.9901051,
@@ -29344,24 +29323,6 @@
     "shop": "electronics",
     "twitter": "https://twitter.com/CJ_Portsmouth",
     "website": "www.cj-southsea.uk"
-  }
-},
-{
-  "type": "node",
-  "id": 2569761794,
-  "lat": 59.4373035,
-  "lon": 24.7429192,
-  "timestamp": "2017-04-20T10:55:37Z",
-  "version": 4,
-  "changeset": 47967717,
-  "user": "SaltyOne",
-  "uid": 5589836,
-  "tags": {
-    "name": "Tourist Apartment Duplex in Old Town 3",
-    "payment:bitcoin": "yes",
-    "payment:litecoin": "yes",
-    "tourism": "apartment",
-    "website": "www.adormo.com/en/Apartment-Duplex-In-Old-Town-3/2843"
   }
 },
 {

@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-10T06:03:37Z",
+    "timestamp_osm_base": "2022-09-10T09:18:39Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -53156,6 +53156,37 @@
     "phone": "+64 4 499 1797",
     "ref:linz:address_id": "363720",
     "website": "http://www.matrix-typography.co.nz/"
+  }
+},
+{
+  "type": "node",
+  "id": 2703454280,
+  "lat": 50.6406163,
+  "lon": 6.7038843,
+  "timestamp": "2022-09-10T09:07:06Z",
+  "version": 3,
+  "changeset": 126007129,
+  "user": "f321x",
+  "uid": 17083677,
+  "tags": {
+    "addr:city": "Mechernich",
+    "addr:country": "DE",
+    "addr:housenumber": "16",
+    "addr:postcode": "53894",
+    "addr:street": "Christian-Schlömer-Ring",
+    "addr:suburb": "Obergartzem",
+    "currency:XBT": "yes",
+    "email": "info@mcchip-dkr.com",
+    "fax": "+49 2256 956968",
+    "name": "mcchip-dkr",
+    "opening_hours": "Mo-Fr 09:00-17:00",
+    "operator": "mcchip-dkr GmbH & Co. KG",
+    "payment:bitcoin": "yes",
+    "payment:onchain": "yes",
+    "phone": "+49 2256 6699960",
+    "service": "parts;tuning",
+    "shop": "car_repair",
+    "website": "https://mcchip-dkr.com/"
   }
 },
 {

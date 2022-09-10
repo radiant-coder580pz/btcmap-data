@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-10T02:21:33Z",
+    "timestamp_osm_base": "2022-09-10T05:32:22Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -20383,35 +20383,14 @@
 },
 {
   "type": "node",
-  "id": 2545314935,
-  "lat": -24.7908204,
-  "lon": -65.4097901,
-  "timestamp": "2019-03-03T23:02:57Z",
-  "version": 4,
-  "changeset": 67749364,
-  "user": "b-jazz-bot",
-  "uid": 9451067,
-  "tags": {
-    "addr:city": "Salta",
-    "addr:housenumber": "82",
-    "addr:postcode": "A4402FDB",
-    "addr:street": "Buenos Aires",
-    "name": "Cactus Rent a Car",
-    "payment:bitcoin": "yes",
-    "shop": "car",
-    "website": "https://www.cactus.com.ar/"
-  }
-},
-{
-  "type": "node",
   "id": 2545583455,
   "lat": 38.9045126,
   "lon": -77.0369921,
-  "timestamp": "2015-03-13T22:23:08Z",
-  "version": 3,
-  "changeset": 29460628,
-  "user": "andrewpmk",
-  "uid": 1679,
+  "timestamp": "2022-09-10T04:57:46Z",
+  "version": 4,
+  "changeset": 126001868,
+  "user": "Igor Bubelov",
+  "uid": 2104834,
   "tags": {
     "addr:city": "Washington",
     "addr:country": "US",
@@ -20419,25 +20398,26 @@
     "addr:postcode": "20036",
     "addr:state": "DC",
     "addr:street": "16th Street Northwest",
+    "currency:XBT": "yes",
     "name": "EchoDitto",
     "office": "company",
-    "payment:bitcoin": "yes",
-    "website": "http://www.echoditto.com/"
+    "website": "https://echo.co"
   }
 },
 {
   "type": "node",
   "id": 2545698661,
   "lat": 24.1149342,
-  "lon": -110.4404721,
-  "timestamp": "2017-02-21T16:31:24Z",
-  "version": 4,
-  "changeset": 46279813,
-  "user": "Brad Meteor",
-  "uid": 1529630,
+  "lon": -110.4404720,
+  "timestamp": "2022-09-10T05:09:09Z",
+  "version": 5,
+  "changeset": 126001984,
+  "user": "Igor Bubelov",
+  "uid": 2104834,
   "tags": {
+    "currency:XBT": "yes",
     "name": "Haciendas Palo Verde - Oceanview Masterplanned Community",
-    "payment:bitcoin": "yes",
+    "shop": "estate_agent",
     "website": "http://www.haciendaspaloverde.com"
   }
 },
@@ -20446,38 +20426,17 @@
   "id": 2545770743,
   "lat": 39.4727626,
   "lon": -0.3857237,
-  "timestamp": "2019-03-22T07:23:48Z",
-  "version": 2,
-  "changeset": 68399653,
-  "user": "b-jazz-bot",
-  "uid": 9451067,
+  "timestamp": "2022-09-10T05:16:04Z",
+  "version": 3,
+  "changeset": 126002069,
+  "user": "Igor Bubelov",
+  "uid": 2104834,
   "tags": {
+    "currency:XBT": "yes",
     "name": "VJ Loops",
-    "payment:bitcoin": "yes",
+    "office": "company",
     "phone": "+34963238480",
     "website": "https://www.vjloops.com/"
-  }
-},
-{
-  "type": "node",
-  "id": 2545942169,
-  "lat": 45.2522472,
-  "lon": 19.8364460,
-  "timestamp": "2015-12-10T18:46:57Z",
-  "version": 8,
-  "changeset": 35871343,
-  "user": "Tobutski Soko",
-  "uid": 2129455,
-  "tags": {
-    "addr:city": "Novi Sad",
-    "name": "iDoktor NS - Apple prodaja i servis BTC LTC exchange",
-    "note": "BTC LTC exchange Apple products sales and servicing point",
-    "payment:bitcoin": "yes",
-    "payment:coins": "yes",
-    "payment:litecoin": "yes",
-    "phone": "+381631527527",
-    "shop": "mobile_phone",
-    "website": "http://www.idoktor.biz"
   }
 },
 {

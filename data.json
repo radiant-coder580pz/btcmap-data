@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-10T22:19:33Z",
+    "timestamp_osm_base": "2022-09-10T23:20:21Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -155986,15 +155986,16 @@
   "id": 9848844249,
   "lat": 41.6342438,
   "lon": 41.6087237,
-  "timestamp": "2022-06-26T20:55:25Z",
-  "version": 1,
-  "changeset": 122881438,
+  "timestamp": "2022-09-10T23:06:17Z",
+  "version": 2,
+  "changeset": 126032234,
   "user": "empty_child",
   "uid": 13256444,
   "tags": {
     "addr:city": "ბათუმი",
+    "addr:country": "GE",
     "addr:housenumber": "8ა",
-    "addr:postcode": "6010",
+    "addr:postcode": "6000",
     "addr:street": "კობალაძის ქუჩა",
     "amenity": "bureau_de_change",
     "currency:USDT": "yes",

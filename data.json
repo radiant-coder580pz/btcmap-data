@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-09T20:22:33Z",
+    "timestamp_osm_base": "2022-09-10T02:21:33Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -55234,18 +55234,18 @@
   "id": 2718172593,
   "lat": 44.0417980,
   "lon": 12.5857355,
-  "timestamp": "2017-04-29T16:20:51Z",
-  "version": 5,
-  "changeset": 48259971,
-  "user": "Samuele Battarra",
-  "uid": 51179,
+  "timestamp": "2022-09-10T00:06:28Z",
+  "version": 6,
+  "changeset": 125999349,
+  "user": "Simone Gliori",
+  "uid": 1467637,
   "tags": {
     "addr:city": "Rimini",
     "addr:country": "IT",
     "addr:housenumber": "38 / N",
     "addr:postcode": "47923",
     "addr:street": "Via Macanno",
-    "name": "PENSARE WEB SRL",
+    "name": "Pensare web s.r.l.",
     "office": "it",
     "opening_hours": "09:00-13:00,14:00-18:00",
     "payment:bitcoin": "yes"

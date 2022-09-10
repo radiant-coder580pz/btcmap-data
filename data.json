@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-10T11:38:39Z",
+    "timestamp_osm_base": "2022-09-10T15:44:08Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -29072,29 +29072,6 @@
     "payment:bitcoin": "yes",
     "payment:litecoin": "yes",
     "website": "http://discreetbullion.com/"
-  }
-},
-{
-  "type": "node",
-  "id": 2569345566,
-  "lat": 41.9116454,
-  "lon": -87.6799447,
-  "timestamp": "2022-08-23T04:05:39Z",
-  "version": 5,
-  "changeset": 125250660,
-  "user": "chriswhy",
-  "uid": 5568963,
-  "tags": {
-    "addr:city": "Chicago",
-    "addr:housenumber": "1558",
-    "addr:postcode": "60647",
-    "addr:state": "IL",
-    "addr:street": "North Milwaukee Avenue",
-    "name": "Hestia Tobacco",
-    "payment:bitcoin": "yes",
-    "phone": "+1 312 857 5749",
-    "shop": "tobacco",
-    "website": "http://hestiatobacco.com/"
   }
 },
 {

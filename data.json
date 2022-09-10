@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-10T05:32:22Z",
+    "timestamp_osm_base": "2022-09-10T06:03:37Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -156606,11 +156606,11 @@
   "id": 9903950906,
   "lat": 33.4971739,
   "lon": -111.9249900,
-  "timestamp": "2022-07-27T06:18:24Z",
-  "version": 2,
-  "changeset": 124122514,
-  "user": "finercustomjewelry",
-  "uid": 16613348,
+  "timestamp": "2022-09-10T05:50:13Z",
+  "version": 3,
+  "changeset": 126002704,
+  "user": "Josef73",
+  "uid": 213831,
   "tags": {
     "Category": "Custom Jewelry",
     "addr:city": "Scottsdale",
@@ -156620,7 +156620,7 @@
     "addr:street": "4211 N Winfield Scott Plaza, Suite A",
     "description": "Finer Custom jewelry is a unique custom design jewelry experience centered on the peace of mind and satisfaction of the clients we serve.",
     "name": "Finer Custom Jewelry",
-    "opening_hours": "Mon - Fri: 09:00 AM - 06:00 PM",
+    "opening_hours": "Mo-Fr 09:00-18:00",
     "payment:amex": "yes",
     "payment:bitcoin": "yes",
     "payment:mastercard": "yes",

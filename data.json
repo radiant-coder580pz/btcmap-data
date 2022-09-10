@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-10T17:35:55Z",
+    "timestamp_osm_base": "2022-09-10T17:52:09Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -50902,24 +50902,6 @@
     "phone": "+1 831 477 1798",
     "website": "http://quailandthistle.com",
     "wheelchair": "yes"
-  }
-},
-{
-  "type": "node",
-  "id": 2682772083,
-  "lat": 42.3516638,
-  "lon": -71.0552395,
-  "timestamp": "2019-05-14T19:17:45Z",
-  "version": 5,
-  "changeset": 70250026,
-  "user": "Rassilon",
-  "uid": 9008948,
-  "tags": {
-    "amenity": "atm",
-    "description": "South Station, near Track 6",
-    "name": "Liberty Teller (Bitcoin ATM)",
-    "payment:bitcoin": "yes",
-    "website": "http://libertyteller.com/"
   }
 },
 {
@@ -158567,11 +158549,11 @@
   "id": 9994808051,
   "lat": 36.1432496,
   "lon": -5.3584415,
-  "timestamp": "2022-09-02T11:24:40Z",
-  "version": 1,
-  "changeset": 125694349,
-  "user": "CasaHendrix",
-  "uid": 16995327,
+  "timestamp": "2022-09-10T17:37:16Z",
+  "version": 2,
+  "changeset": 126024525,
+  "user": "Igor Bubelov",
+  "uid": 2104834,
   "tags": {
     "addr:city": "Gibraltar",
     "addr:housename": "Suite 5 Atlantic Suites",
@@ -158586,7 +158568,6 @@
     "name": "Costa",
     "opening_hours": "Mo-Fr 07:45-17:00; sa-su 09:30-14:00",
     "outdoor_seating": "yes",
-    "payment:bitcoin": "yes",
     "payment:lightning": "yes",
     "payment:onchain": "yes",
     "phone": "+35020043461",

@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-10T20:20:36Z",
+    "timestamp_osm_base": "2022-09-10T20:42:54Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -50729,13 +50729,13 @@
   "id": 2681974828,
   "lat": -22.6340225,
   "lon": -54.8235047,
-  "timestamp": "2019-03-16T04:16:37Z",
-  "version": 2,
-  "changeset": 68195271,
-  "user": "b-jazz-bot",
-  "uid": 9451067,
+  "timestamp": "2022-09-10T20:38:50Z",
+  "version": 3,
+  "changeset": 126029425,
+  "user": "mtmail",
+  "uid": 8339,
   "tags": {
-    "addr:postcode": "MS 79940-000",
+    "addr:postcode": "79940-000",
     "addr:street": "Avenida XV de Novembro",
     "name": "CITOCLIN",
     "office": "company",

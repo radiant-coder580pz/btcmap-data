@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-10T17:52:09Z",
+    "timestamp_osm_base": "2022-09-10T20:20:36Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -5864,9 +5864,9 @@
   "id": 1667817482,
   "lat": 50.8346058,
   "lon": 12.9397345,
-  "timestamp": "2022-01-23T16:31:47Z",
-  "version": 8,
-  "changeset": 116506546,
+  "timestamp": "2022-09-10T20:17:41Z",
+  "version": 9,
+  "changeset": 126028971,
   "user": "wielandb",
   "uid": 11695431,
   "tags": {
@@ -5878,8 +5878,10 @@
     "amenity": "cafe",
     "contact:website": "http://kaffeesatz-chemnitz.info",
     "description": "Lese- und Kulturcafé",
+    "indoor_seating": "yes",
     "name": "Kaffee Satz",
     "opening_hours:signed": "no",
+    "outdoor_seating": "no",
     "payment:bitcoin": "yes",
     "wheelchair": "limited"
   }

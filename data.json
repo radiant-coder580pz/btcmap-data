@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-11T16:27:54Z",
+    "timestamp_osm_base": "2022-09-11T19:36:39Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -19070,22 +19070,6 @@
 },
 {
   "type": "node",
-  "id": 2537752397,
-  "lat": 46.0722006,
-  "lon": 14.5102311,
-  "timestamp": "2013-11-18T10:48:21Z",
-  "version": 1,
-  "changeset": 18968958,
-  "user": "Moj Bitcoin",
-  "uid": 1809919,
-  "tags": {
-    "name": "Farma kode d.o.o.",
-    "payment:bitcoin": "yes",
-    "website": "http://www.farmakode.si"
-  }
-},
-{
-  "type": "node",
   "id": 2537757119,
   "lat": 46.0976126,
   "lon": 14.5255762,
@@ -19120,22 +19104,6 @@
     "phone": "+34 653 58 24 24",
     "source": "Survey",
     "yelp": "http://www.yelp.com/biz/ultramarinos-barcelona-2"
-  }
-},
-{
-  "type": "node",
-  "id": 2537812925,
-  "lat": 46.0722688,
-  "lon": 14.5103874,
-  "timestamp": "2013-11-18T11:56:26Z",
-  "version": 1,
-  "changeset": 18970106,
-  "user": "Moj Bitcoin",
-  "uid": 1809919,
-  "tags": {
-    "name": "Flower Servant",
-    "payment:bitcoin": "yes",
-    "website": "http://www.flowerservant.com"
   }
 },
 {
@@ -91545,20 +91513,23 @@
   "id": 3225436961,
   "lat": 46.0721326,
   "lon": 14.5040476,
-  "timestamp": "2019-03-29T04:34:43Z",
-  "version": 2,
-  "changeset": 68651182,
-  "user": "b-jazz-bot",
-  "uid": 9451067,
+  "timestamp": "2022-09-11T19:22:40Z",
+  "version": 3,
+  "changeset": 126062105,
+  "user": "martianfreeloader",
+  "uid": 6508041,
   "tags": {
     "addr:city": "Ljubljana",
     "addr:housenumber": "46",
     "addr:postcode": "1000",
     "addr:street": "Podmilščakova ulica",
+    "description": "Kajtanje | Supanje | Slackline",
+    "email": "info@bananaway.si",
     "name": "Bananaway",
-    "note": "Kajtanje | Supanje | Slackline",
+    "opening_hours": "May-Sep: Mo-Fr 09:00-13:00,14:00-19:00; Sep-Apr: Mo-Fr 14:00-18:00",
     "payment:bitcoin": "yes",
     "phone": "+386 70 285 228",
+    "shop": "outdoor",
     "website": "https://www.bananaway.si/"
   }
 },
@@ -123829,6 +123800,61 @@
 },
 {
   "type": "node",
+  "id": 5382312290,
+  "lat": 13.4947829,
+  "lon": -89.4391219,
+  "timestamp": "2022-09-11T19:21:02Z",
+  "version": 3,
+  "changeset": 126062051,
+  "user": "flix1",
+  "uid": 2136761,
+  "tags": {
+    "amenity": "restaurant",
+    "contact:telegram": "+503 76562723",
+    "cuisine": "regional",
+    "name": "Merendero El Teco",
+    "payment:bitcoin": "yes",
+    "payment:cards": "no",
+    "payment:cash": "yes",
+    "payment:lightning": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5382320305,
+  "lat": 13.4952020,
+  "lon": -89.4393944,
+  "timestamp": "2022-09-11T19:21:02Z",
+  "version": 2,
+  "changeset": 126062051,
+  "user": "flix1",
+  "uid": 2136761,
+  "tags": {
+    "name": "Esencia Nativa",
+    "payment:bitcoin": "yes",
+    "payment:lightning": "yes",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 5382320307,
+  "lat": 13.4950257,
+  "lon": -89.4392613,
+  "timestamp": "2022-09-11T19:21:02Z",
+  "version": 2,
+  "changeset": 126062051,
+  "user": "flix1",
+  "uid": 2136761,
+  "tags": {
+    "name": "El Zonteña",
+    "payment:bitcoin": "yes",
+    "payment:lightning": "yes",
+    "shop": "convenience"
+  }
+},
+{
+  "type": "node",
   "id": 5387304957,
   "lat": 4.3595893,
   "lon": -75.9310204,
@@ -154615,6 +154641,22 @@
     "payment:visa_electron": "yes",
     "phone": "+994507751029",
     "shop": "beverages"
+  }
+},
+{
+  "type": "node",
+  "id": 9533858934,
+  "lat": 13.4949482,
+  "lon": -89.4394822,
+  "timestamp": "2022-09-11T19:21:02Z",
+  "version": 2,
+  "changeset": 126062051,
+  "user": "flix1",
+  "uid": 2136761,
+  "tags": {
+    "payment:bitcoin": "yes",
+    "payment:lightning": "yes",
+    "shop": "convenience"
   }
 },
 {

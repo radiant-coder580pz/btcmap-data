@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-11T09:42:24Z",
+    "timestamp_osm_base": "2022-09-11T09:53:22Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -9409,6 +9409,31 @@
     "toilets:wheelchair": "no",
     "website": "http://www.butteauxthai.com/",
     "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 2288142607,
+  "lat": 46.0061878,
+  "lon": 8.9655999,
+  "timestamp": "2022-09-11T09:46:40Z",
+  "version": 4,
+  "changeset": 126042070,
+  "user": "flix1",
+  "uid": 2136761,
+  "tags": {
+    "addr:housenumber": "21",
+    "addr:postcode": "6900",
+    "addr:street": "Viale Castagnola",
+    "amenity": "restaurant",
+    "contact:phone": "+41 91 9701000",
+    "cuisine": "coffee_shop",
+    "name": "Pane e Zucchero",
+    "opening_hours": "Mo-Th 07:00-00:00, Fr 07:00-01:00, Sa 15:30-01:00, Su Off",
+    "payment:bitcoin": "yes",
+    "payment:lightning": "yes",
+    "takeaway": "yes",
+    "website": "http://www.tamarindo.ch"
   }
 },
 {
@@ -107030,6 +107055,103 @@
 },
 {
   "type": "node",
+  "id": 3758933750,
+  "lat": 46.0062192,
+  "lon": 8.9657502,
+  "timestamp": "2022-09-11T09:46:40Z",
+  "version": 7,
+  "changeset": 126042070,
+  "user": "flix1",
+  "uid": 2136761,
+  "tags": {
+    "addr:city": "Lugano",
+    "addr:country": "CH",
+    "addr:postcode": "6900",
+    "addr:street": "Viale Castagnola",
+    "brand": "Migros",
+    "brand:wikidata": "Q680727",
+    "brand:wikipedia": "en:Migros",
+    "name": "Migros",
+    "opening_hours": "Mo-Sa 08:00-19:00",
+    "operator": "Migros",
+    "payment:bitcoin": "yes",
+    "payment:lightning": "yes",
+    "shop": "supermarket"
+  }
+},
+{
+  "type": "node",
+  "id": 3758957076,
+  "lat": 46.0060800,
+  "lon": 8.9668978,
+  "timestamp": "2022-09-11T09:46:40Z",
+  "version": 4,
+  "changeset": 126042070,
+  "user": "flix1",
+  "uid": 2136761,
+  "tags": {
+    "name": "Fiorista",
+    "payment:bitcoin": "yes",
+    "payment:lightning": "yes",
+    "shop": "florist"
+  }
+},
+{
+  "type": "node",
+  "id": 3758958161,
+  "lat": 46.0063408,
+  "lon": 8.9669032,
+  "timestamp": "2022-09-11T09:46:40Z",
+  "version": 3,
+  "changeset": 126042070,
+  "user": "flix1",
+  "uid": 2136761,
+  "tags": {
+    "name": "Prestige",
+    "payment:bitcoin": "yes",
+    "payment:lightning": "yes",
+    "shop": "boutique"
+  }
+},
+{
+  "type": "node",
+  "id": 3758958741,
+  "lat": 46.0062290,
+  "lon": 8.9669407,
+  "timestamp": "2022-09-11T09:46:40Z",
+  "version": 5,
+  "changeset": 126042070,
+  "user": "flix1",
+  "uid": 2136761,
+  "tags": {
+    "addr:city": "Lugano",
+    "addr:housenumber": "6",
+    "addr:postcode": "6900",
+    "addr:street": "Via delle Scuole",
+    "name": "Magic travel",
+    "payment:bitcoin": "yes",
+    "payment:lightning": "yes",
+    "shop": "travel_agency"
+  }
+},
+{
+  "type": "node",
+  "id": 3758959148,
+  "lat": 46.0059671,
+  "lon": 8.9668864,
+  "timestamp": "2022-09-11T09:46:40Z",
+  "version": 3,
+  "changeset": 126042070,
+  "user": "flix1",
+  "uid": 2136761,
+  "tags": {
+    "amenity": "bureau_de_change",
+    "payment:bitcoin": "yes",
+    "payment:lightning": "yes"
+  }
+},
+{
+  "type": "node",
   "id": 3763677670,
   "lat": 40.2550344,
   "lon": -76.8450743,
@@ -113541,6 +113663,25 @@
     "phone": "+493040741697",
     "shop": "clothes",
     "website": "https://psy7.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 4760805623,
+  "lat": 46.0060520,
+  "lon": 8.9662190,
+  "timestamp": "2022-09-11T09:46:40Z",
+  "version": 4,
+  "changeset": 126042070,
+  "user": "flix1",
+  "uid": 2136761,
+  "tags": {
+    "amenity": "restaurant",
+    "contact:website": "https://pizzeriabreva.ch",
+    "cuisine": "pizza",
+    "name": "Breva",
+    "payment:bitcoin": "yes",
+    "payment:lightning": "yes"
   }
 },
 {

@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-11T14:52:09Z",
+    "timestamp_osm_base": "2022-09-11T15:20:39Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -159173,6 +159173,58 @@
     "payment:onchain": "yes",
     "phone": "08054 630",
     "survey:date": "2022-09-11"
+  }
+},
+{
+  "type": "node",
+  "id": 10016008392,
+  "lat": 32.6463798,
+  "lon": -16.9298181,
+  "timestamp": "2022-09-11T14:58:16Z",
+  "version": 1,
+  "changeset": 126052689,
+  "user": "FREE Madeira",
+  "uid": 17079311,
+  "tags": {
+    "addr:city": "Funchal",
+    "addr:housenumber": "47",
+    "addr:postcode": "9000-645",
+    "addr:street": "Rua das Virtudes",
+    "currency:XBT": "yes",
+    "name": "Monstera Books",
+    "office": "company",
+    "opening_hours": "Mo-Fr 09:00-18:00",
+    "payment:lightning": "yes",
+    "payment:onchain": "yes",
+    "phone": "+351916001177",
+    "survey:date": "2022-09-11",
+    "website": "monsterabooks.com"
+  }
+},
+{
+  "type": "node",
+  "id": 10016016902,
+  "lat": 32.6464969,
+  "lon": -16.9298554,
+  "timestamp": "2022-09-11T14:56:25Z",
+  "version": 1,
+  "changeset": 126052608,
+  "user": "FREE Madeira",
+  "uid": 17079311,
+  "tags": {
+    "addr:city": "Funchal",
+    "addr:housenumber": "47",
+    "addr:postcode": "9000-645",
+    "addr:street": "Rua das Virtudes",
+    "currency:XBT": "yes",
+    "name": "Manta - Agência de Comunicação",
+    "office": "company",
+    "opening_hours": "Mo-Fr 09:00-18:00",
+    "payment:lightning": "yes",
+    "payment:onchain": "yes",
+    "phone": "+351962824040",
+    "survey:date": "2022-09-11",
+    "website": "wearemanta.com"
   }
 },
 {

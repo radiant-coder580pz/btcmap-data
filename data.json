@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-11T10:43:24Z",
+    "timestamp_osm_base": "2022-09-11T12:37:09Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -19977,13 +19977,13 @@
 {
   "type": "node",
   "id": 2543702108,
-  "lat": 45.5640186,
-  "lon": -73.7804732,
-  "timestamp": "2017-12-27T00:31:15Z",
-  "version": 3,
-  "changeset": 54943542,
-  "user": "Mateusz Konieczny",
-  "uid": 1722488,
+  "lat": 45.5638438,
+  "lon": -73.7804587,
+  "timestamp": "2022-09-11T12:30:26Z",
+  "version": 4,
+  "changeset": 126047389,
+  "user": "ChaireMobiliteKaligrafy",
+  "uid": 549389,
   "tags": {
     "amenity": "car_rental",
     "name": "Loue la vie",

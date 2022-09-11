@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-11T09:53:22Z",
+    "timestamp_osm_base": "2022-09-11T10:43:24Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -159146,6 +159146,34 @@
     "survey:date": "2022-09-09",
     "takeaway": "yes",
     "website": "https://ratiopharmulm.com/tickets-3/fanshopimorangecampus/"
+  }
+},
+{
+  "type": "node",
+  "id": 10015414801,
+  "lat": 47.8738807,
+  "lon": 12.4248957,
+  "timestamp": "2022-09-11T10:23:38Z",
+  "version": 1,
+  "changeset": 126043289,
+  "user": "f321x",
+  "uid": 17083677,
+  "tags": {
+    "addr:city": "Fraueninsel im Chiemsee",
+    "addr:housenumber": "43a",
+    "addr:postcode": "83256",
+    "addr:street": "Frauenchiemsee",
+    "amenity": "bar",
+    "currency:XBT": "yes",
+    "email": "info@inselwirt.de",
+    "image": "https://i.imgur.com/APUXH71.jpeg",
+    "name": "Beni's Bar",
+    "operator": "Benjamin Krämmer",
+    "payment:lightning": "yes",
+    "payment:onchain": "yes",
+    "phone": "08054 630",
+    "survey:date": "2022-09-11",
+    "website": "https://www.hotel-inselwirt.de/"
   }
 },
 {

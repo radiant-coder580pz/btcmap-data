@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-11T05:54:34Z",
+    "timestamp_osm_base": "2022-09-11T09:42:24Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -130103,6 +130103,26 @@
     "payment:cryptocurrencies": "yes",
     "phone": "+57 4 2161010",
     "website": "www.esuc.edu.co"
+  }
+},
+{
+  "type": "node",
+  "id": 5836577887,
+  "lat": 37.3881577,
+  "lon": -5.9929494,
+  "timestamp": "2022-09-11T09:35:26Z",
+  "version": 2,
+  "changeset": 126041765,
+  "user": "flix1",
+  "uid": 2136761,
+  "tags": {
+    "addr:city": "Sevilla",
+    "addr:housenumber": "27",
+    "addr:street": "Calle Álvarez Quintero",
+    "club": "social",
+    "name": "Real Club de Andalucía - EL AERO",
+    "payment:bitcoin": "yes",
+    "payment:lightning": "yes"
   }
 },
 {

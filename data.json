@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-11T15:20:39Z",
+    "timestamp_osm_base": "2022-09-11T16:27:54Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -125627,6 +125627,31 @@
     "payment:visa": "yes",
     "payment:visa_electron": "yes",
     "shop": "mobile_phone"
+  }
+},
+{
+  "type": "node",
+  "id": 5477907740,
+  "lat": 47.5769249,
+  "lon": 10.3397577,
+  "timestamp": "2022-09-11T16:05:52Z",
+  "version": 2,
+  "changeset": 126055615,
+  "user": "f321x",
+  "uid": 17083677,
+  "tags": {
+    "capacity": "39",
+    "contact:mobile": "+49 171 420 2526",
+    "currency:XBT": "yes",
+    "ele": "1202",
+    "email": "info@neumayr-huette.de",
+    "name": "Neumayr-Hütte",
+    "operator": "Jana Bäro und  Carina Bayrhof",
+    "payment:lightning": "yes",
+    "phone": "0178 6904959",
+    "survey:date": "2022-07-18",
+    "tourism": "alpine_hut",
+    "website": "https://www.neumayr-huette.de/"
   }
 },
 {

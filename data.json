@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-11T05:23:02Z",
+    "timestamp_osm_base": "2022-09-11T05:54:34Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -158101,17 +158101,18 @@
   "id": 9983431187,
   "lat": 46.3102330,
   "lon": 11.5948090,
-  "timestamp": "2022-08-28T13:55:30Z",
-  "version": 1,
-  "changeset": 125478937,
-  "user": "quibitcoin",
-  "uid": 2201521,
+  "timestamp": "2022-09-11T05:35:43Z",
+  "version": 2,
+  "changeset": 126036175,
+  "user": "Igor Bubelov",
+  "uid": 2104834,
   "tags": {
     "addr:city": "Venezia",
     "addr:housenumber": "2575",
     "addr:postcode": "30121",
     "addr:street": "Cannaregio",
     "amenity": "bar",
+    "currency:XBT": "yes",
     "description": "Spritz, birre, vini, cocktails.",
     "email": "info@massaggi-predazzo.com",
     "name": "Il Remo d'Oro",

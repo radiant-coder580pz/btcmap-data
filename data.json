@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-11T19:36:39Z",
+    "timestamp_osm_base": "2022-09-11T19:50:53Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -148945,6 +148945,23 @@
     "payment:bitcoin": "yes",
     "phone": "+447894438974",
     "website": "https://cryptolocalatm.com"
+  }
+},
+{
+  "type": "node",
+  "id": 8821351069,
+  "lat": 50.4123051,
+  "lon": 30.4420371,
+  "timestamp": "2022-09-11T19:44:38Z",
+  "version": 2,
+  "changeset": 126062905,
+  "user": "flix1",
+  "uid": 2136761,
+  "tags": {
+    "amenity": "cafe",
+    "name": "La bellota",
+    "payment:bitcoin": "yes",
+    "payment:lightning": "yes"
   }
 },
 {

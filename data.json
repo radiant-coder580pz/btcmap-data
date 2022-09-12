@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-12T23:25:24Z",
+    "timestamp_osm_base": "2022-09-12T23:48:39Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -67190,15 +67190,15 @@
   "id": 2807242160,
   "lat": -33.0379271,
   "lon": -68.9304680,
-  "timestamp": "2014-12-27T14:21:04Z",
-  "version": 2,
-  "changeset": 27730947,
-  "user": "gnomeza",
-  "uid": 13327,
+  "timestamp": "2022-09-12T23:29:25Z",
+  "version": 3,
+  "changeset": 126108825,
+  "user": "mtmail",
+  "uid": 8339,
   "tags": {
     "addr:city": "Luján de Cuyo",
     "addr:housenumber": "4900",
-    "addr:postcode": "CP5509",
+    "addr:postcode": "5509",
     "addr:street": "Saenz Peña",
     "name": "Hotel Villa Mansa",
     "payment:bitcoin": "yes",

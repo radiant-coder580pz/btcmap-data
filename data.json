@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-12T09:54:09Z",
+    "timestamp_osm_base": "2022-09-12T10:24:38Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -118205,6 +118205,28 @@
 },
 {
   "type": "node",
+  "id": 5115939932,
+  "lat": 41.0103740,
+  "lon": 28.9698811,
+  "timestamp": "2022-09-12T10:00:53Z",
+  "version": 3,
+  "changeset": 126081772,
+  "user": "flix1",
+  "uid": 2136761,
+  "tags": {
+    "addr:city": "Istanbul",
+    "addr:district": "Fatih",
+    "addr:street": "Nuruosmaniye Caddesi",
+    "craft": "jeweller",
+    "name": "Cetas Kuyumculuk",
+    "name:ar": "جيتاس للمصوغات",
+    "payment:bitcoin": "yes",
+    "phone": "02125124142",
+    "shop": "jewelry"
+  }
+},
+{
+  "type": "node",
   "id": 5122058024,
   "lat": 43.7696020,
   "lon": 12.6089060,
@@ -120235,6 +120257,27 @@
     "payment:bitcoin": "yes",
     "ref:mise": "34821",
     "source": "MISE - Ministero Sviluppo Economico"
+  }
+},
+{
+  "type": "node",
+  "id": 5244807396,
+  "lat": 41.0102361,
+  "lon": 28.9698893,
+  "timestamp": "2022-09-12T10:00:53Z",
+  "version": 3,
+  "changeset": 126081772,
+  "user": "flix1",
+  "uid": 2136761,
+  "tags": {
+    "addr:city": "Istanbul",
+    "addr:district": "Fatih",
+    "addr:street": "Çarşıkapı Nuruosmaniye Caddesi",
+    "amenity": "bureau_de_change",
+    "name": "Yıldız Döviz",
+    "name:ar": "يلدز دوفيز",
+    "payment:bitcoin": "yes",
+    "payment:lightning": "yes"
   }
 },
 {
@@ -146112,6 +146155,63 @@
     "currency:XBT": "yes",
     "name": "Bitcoin-Lyon",
     "website": "https://bitcoin-lyon.fr/"
+  }
+},
+{
+  "type": "node",
+  "id": 8443743562,
+  "lat": 10.5015507,
+  "lon": -66.9141942,
+  "timestamp": "2022-09-12T10:00:53Z",
+  "version": 2,
+  "changeset": 126081772,
+  "user": "flix1",
+  "uid": 2136761,
+  "tags": {
+    "addr:city": "Caracas",
+    "addr:full": "Av. Santa Teresa",
+    "addr:housename": "Edificio Traki",
+    "addr:postcode": "1010",
+    "addr:street": "Av. Este 8",
+    "air_conditioning": "yes",
+    "brand": "Traki",
+    "building": "yes",
+    "capacity": "100",
+    "contact:facebook": "https://www.facebook.com/TRAKIenganchate/posts/ciudad-traki-caracas-maiquet%C3%ADa-calle-san-sebasti%C3%A1n-de-navarrete-antiguo-cine-par/519739901397417/",
+    "contact:instagram": "https://www.instagram.com/trakienganchate/",
+    "contact:twitter": "https://twitter.com/trakienganchate?lang=en",
+    "contact:youtube": "https://www.youtube.com/channel/UCwWvColQIgu8eWlD3zBAzMg",
+    "currency:BsF": "yes",
+    "currency:EUR": "yes",
+    "currency:USD": "yes",
+    "delivery": "yes",
+    "drive_through": "no",
+    "email": "Trakiweb@traki.com",
+    "image": "https://lh5.googleusercontent.com/p/AF1QipP7LeYzYA5uWzbeT6UzgJGRv40E5rxBWTmHF5S-=w610-h240-k-no",
+    "internet_access": "wlan",
+    "internet_access:fee": "no",
+    "name": "Traki",
+    "opening_hours": "Mo-Sa 08:00-17:00",
+    "operator": "Traki Distribuidora, C.A",
+    "payment:american_express": "yes",
+    "payment:bitcoin": "yes",
+    "payment:cash": "yes",
+    "payment:cryptocurrencies": "yes",
+    "payment:diners_club": "yes",
+    "payment:lightning": "yes",
+    "payment:maestro": "yes",
+    "payment:mastercard": "yes",
+    "payment:paypal": "yes",
+    "payment:visa": "yes",
+    "payment:wire_transfer": "yes",
+    "phone": "+58-412-6080349",
+    "shop": "department_store",
+    "smoking": "no",
+    "source": "albertoq2004@hotmail.com",
+    "start_date": "01-01-2000",
+    "takeaway": "yes",
+    "website": "https://home.traki.com/",
+    "wheelchair": "yes"
   }
 },
 {

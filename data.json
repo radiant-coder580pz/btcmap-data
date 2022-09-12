@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-12T14:25:24Z",
+    "timestamp_osm_base": "2022-09-12T16:32:23Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -159626,6 +159626,31 @@
   }
 },
 {
+  "type": "node",
+  "id": 10018738330,
+  "lat": 54.1536509,
+  "lon": -4.4863711,
+  "timestamp": "2022-09-12T15:58:53Z",
+  "version": 1,
+  "changeset": 126096917,
+  "user": "CoinCornerMSW",
+  "uid": 16998970,
+  "tags": {
+    "addr:city": "Douglas",
+    "addr:housename": "Tracey Bell Clinic",
+    "addr:postcode": "IM1 3PE",
+    "addr:street": "Kensington Road",
+    "amenity": "dentist",
+    "currency:XBT": "yes",
+    "healthcare": "dentist",
+    "name": "Tracey Bell Clinic",
+    "payment:lightning": "yes",
+    "payment:lightningnfc": "yes",
+    "phone": "+441624613323",
+    "website": "http://www.traceybell.co.uk/"
+  }
+},
+{
   "type": "way",
   "id": 27191843,
   "timestamp": "2022-08-19T05:21:17Z",
@@ -162125,6 +162150,45 @@
 },
 {
   "type": "way",
+  "id": 59522599,
+  "timestamp": "2022-09-12T16:06:52Z",
+  "version": 3,
+  "changeset": 126097181,
+  "user": "CoinCornerMSW",
+  "uid": 16998970,
+  "bounds": {
+    "minlat": 54.1529561,
+    "minlon": -4.5280726,
+    "maxlat": 54.1533330,
+    "maxlon": -4.5274181
+  },
+  "nodes": [
+    738179429,
+    738179430,
+    738179431,
+    738179432,
+    738179429
+  ],
+  "geometry": [
+    { "lat": 54.1533330, "lon": -4.5277507 },
+    { "lat": 54.1530943, "lon": -4.5274181 },
+    { "lat": 54.1529561, "lon": -4.5277078 },
+    { "lat": 54.1531320, "lon": -4.5280726 },
+    { "lat": 54.1533330, "lon": -4.5277507 }
+  ],
+  "tags": {
+    "addr:postcode": "IM2 2QU",
+    "building": "yes",
+    "currency:XBT": "yes",
+    "name": "MannVend",
+    "payment:lightning": "yes",
+    "payment:lightningnfc": "no",
+    "source": "Isle of Man Government aerial imagery (2001)",
+    "website": "https://mannvend.com/"
+  }
+},
+{
+  "type": "way",
   "id": 59540984,
   "timestamp": "2022-09-09T09:40:08Z",
   "version": 4,
@@ -162196,6 +162260,50 @@
     "name": "Erin Bike Hut",
     "payment:lightning": "yes",
     "payment:lightningnfc": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 61597680,
+  "timestamp": "2022-09-12T16:03:01Z",
+  "version": 5,
+  "changeset": 126097070,
+  "user": "CoinCornerMSW",
+  "uid": 16998970,
+  "bounds": {
+    "minlat": 54.1707285,
+    "minlon": -4.5006569,
+    "maxlat": 54.1711142,
+    "maxlon": -4.4999853
+  },
+  "nodes": [
+    768215997,
+    768215998,
+    768215999,
+    768216000,
+    768215997
+  ],
+  "geometry": [
+    { "lat": 54.1709179, "lon": -4.5006569 },
+    { "lat": 54.1711142, "lon": -4.5002561 },
+    { "lat": 54.1709248, "lon": -4.4999853 },
+    { "lat": 54.1707285, "lon": -4.5003861 },
+    { "lat": 54.1709179, "lon": -4.5006569 }
+  ],
+  "tags": {
+    "addr:city": "Douglas",
+    "addr:postcode": "IM4 4QE",
+    "addr:street": "Ballafletcher Farm Road",
+    "building": "yes",
+    "contact:website": "https://sncc.im/",
+    "currency:XBT": "yes",
+    "name": "SkillanNaylor Car Company",
+    "payment:lightning": "yes",
+    "payment:lightningnfc": "yes",
+    "phone": "01624 626200",
+    "shop": "car",
+    "source": "Isle of Man Government aerial imagery (2001)",
+    "website": "http://www.homestrategic.com/"
   }
 },
 {

@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-12T06:04:29Z",
+    "timestamp_osm_base": "2022-09-12T07:05:25Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -110995,28 +110995,6 @@
 },
 {
   "type": "node",
-  "id": 4327082180,
-  "lat": 46.0586907,
-  "lon": 11.1127664,
-  "timestamp": "2017-05-13T23:20:09Z",
-  "version": 3,
-  "changeset": 48661752,
-  "user": "inbitcoin",
-  "uid": 4533749,
-  "tags": {
-    "amenity": "atm",
-    "currency:EUR": "yes",
-    "currency:XBT": "yes",
-    "description": "Bitcoin ATM inside The Hub",
-    "fee": "10%",
-    "name": "bitcoin ATM",
-    "network": "Bitcoin",
-    "operator": "https://inbitcoin.it",
-    "payment:bitcoin": "yes"
-  }
-},
-{
-  "type": "node",
   "id": 4327987083,
   "lat": 35.9203181,
   "lon": 14.4905899,
@@ -115101,13 +115079,13 @@
 {
   "type": "node",
   "id": 4855618125,
-  "lat": 45.4604241,
-  "lon": 10.5676697,
-  "timestamp": "2022-08-06T13:51:53Z",
-  "version": 2,
-  "changeset": 124563301,
-  "user": "quibitcoin",
-  "uid": 2201521,
+  "lat": 45.4604358,
+  "lon": 10.5677196,
+  "timestamp": "2022-09-12T06:08:23Z",
+  "version": 3,
+  "changeset": 126072766,
+  "user": "morsi",
+  "uid": 139580,
   "tags": {
     "addr:city": "Desenzano del Garda",
     "addr:housenumber": "44",
@@ -159395,6 +159373,31 @@
     "survey:date": "2022-09-12",
     "tourism": "apartment",
     "website": "https://www.stresaapartments.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 10017458753,
+  "lat": 54.1479438,
+  "lon": -4.5031308,
+  "timestamp": "2022-09-12T07:02:39Z",
+  "version": 2,
+  "changeset": 126074766,
+  "user": "CoinCornerMSW",
+  "uid": 16998970,
+  "tags": {
+    "addr:city": "Douglas",
+    "addr:housenumber": "Unit 5",
+    "addr:postcode": "IM2 1AI",
+    "addr:street": "Middle River Industrial Estate",
+    "amenity": "restaurant",
+    "cuisine": "greek;coffee",
+    "currency:XBT": "yes",
+    "name": "Green Island Coffee",
+    "payment:lightning": "yes",
+    "payment:lightningnfc": "yes",
+    "phone": "07624 234223",
+    "website": "https://www.facebook.com/foodtotruck/"
   }
 },
 {

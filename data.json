@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-12T18:26:29Z",
+    "timestamp_osm_base": "2022-09-12T23:25:24Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -136102,17 +136102,18 @@
   "id": 6391857184,
   "lat": -34.4485098,
   "lon": -58.8860903,
-  "timestamp": "2022-07-07T12:18:36Z",
-  "version": 9,
-  "changeset": 123317927,
-  "user": "AndresDuhour",
-  "uid": 2985830,
+  "timestamp": "2022-09-12T23:15:41Z",
+  "version": 10,
+  "changeset": 126108628,
+  "user": "mtmail",
+  "uid": 8339,
   "tags": {
     "addr:city": "Buenos Aires",
     "addr:country": "AR",
     "addr:housenumber": "51.500",
-    "addr:postcode": "B1629 Pilar",
+    "addr:postcode": "B1629",
     "addr:street": "12 de Octubre",
+    "addr:suburb": "Pilar",
     "amenity": "atm",
     "currency:ARS": "yes",
     "currency:BCH": "yes",

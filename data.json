@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-11T19:50:53Z",
+    "timestamp_osm_base": "2022-09-12T06:04:29Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -138213,6 +138213,28 @@
 },
 {
   "type": "node",
+  "id": 6709332526,
+  "lat": 41.6953040,
+  "lon": 44.7959935,
+  "timestamp": "2022-09-12T04:44:17Z",
+  "version": 3,
+  "changeset": 126070875,
+  "user": "Igor Bubelov",
+  "uid": 2104834,
+  "tags": {
+    "amenity": "restaurant",
+    "currency:XBT": "yes",
+    "description": "vegan & vegetarian, local & international food and drinks (fresh juices, kombucha, wine etc)",
+    "diet:vegan": "yes",
+    "diet:vegetarian": "only",
+    "name": "Mama Terra - Veggie Corner",
+    "opening_hours": "Mo-Fr 12:00-20:00",
+    "phone": "+995599276391",
+    "survey:date": "2022-09-12"
+  }
+},
+{
+  "type": "node",
   "id": 6712153144,
   "lat": 44.3782080,
   "lon": 7.5305726,
@@ -159309,6 +159331,70 @@
     "phone": "+351962824040",
     "survey:date": "2022-09-11",
     "website": "wearemanta.com"
+  }
+},
+{
+  "type": "node",
+  "id": 10017331062,
+  "lat": -33.9710485,
+  "lon": 23.8853630,
+  "timestamp": "2022-09-12T04:37:05Z",
+  "version": 1,
+  "changeset": 126070755,
+  "user": "Igor Bubelov",
+  "uid": 2104834,
+  "tags": {
+    "addr:city": "Stormsrivier",
+    "addr:housenumber": "22",
+    "addr:street": "Formosa Street",
+    "currency:XBT": "yes",
+    "name": "The Pear Tree Cottage",
+    "phone": "+27711404895",
+    "survey:date": "2022-09-12",
+    "tourism": "hotel",
+    "website": "https://peartreecottage-stormsriver.com"
+  }
+},
+{
+  "type": "node",
+  "id": 10017337881,
+  "lat": 38.1098233,
+  "lon": 13.3538343,
+  "timestamp": "2022-09-12T05:07:19Z",
+  "version": 1,
+  "changeset": 126071358,
+  "user": "Igor Bubelov",
+  "uid": 2104834,
+  "tags": {
+    "addr:city": "Palermo",
+    "addr:housenumber": "10",
+    "addr:postcode": "90134",
+    "addr:street": "Piazza Enrico D'Orleans",
+    "currency:XBT": "yes",
+    "name": "Suite dei Normanni",
+    "phone": "+393899092307",
+    "survey:date": "2022-09-12",
+    "tourism": "apartment",
+    "website": "https://www.airbnb.it/rooms/23795908"
+  }
+},
+{
+  "type": "node",
+  "id": 10017345543,
+  "lat": 45.8854554,
+  "lon": 8.5128480,
+  "timestamp": "2022-09-12T04:54:19Z",
+  "version": 1,
+  "changeset": 126071061,
+  "user": "Igor Bubelov",
+  "uid": 2104834,
+  "tags": {
+    "currency:XBT": "yes",
+    "name": "Bella Vista Apartments",
+    "phone": "+393472246584",
+    "survey:date": "2022-09-12",
+    "tourism": "apartment",
+    "website": "https://www.stresaapartments.com/"
   }
 },
 {

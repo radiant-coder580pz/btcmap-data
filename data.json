@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-12T16:32:23Z",
+    "timestamp_osm_base": "2022-09-12T17:13:32Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -60837,15 +60837,15 @@
   "id": 2741191663,
   "lat": 37.8796457,
   "lon": -122.2993506,
-  "timestamp": "2020-12-09T04:04:03Z",
-  "version": 9,
-  "changeset": 95521375,
-  "user": "kj6dzb",
-  "uid": 12306781,
+  "timestamp": "2022-09-12T17:06:06Z",
+  "version": 10,
+  "changeset": 126099487,
+  "user": "tbo47",
+  "uid": 1556219,
   "tags": {
     "amenity": "nightclub",
     "contact:website": "https://www.924gilman.org",
-    "name": "924 Gilman Street Project",
+    "name": "The caning shop",
     "note": "Fishshitting Entertainment Record Distro accepts Bitcoin and Dogecoin @ this location. Visit shitgarden.proboards.com to find out the dates.",
     "payment:bitcoin": "yes",
     "payment:dogecoin": "yes",

@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-12T10:24:38Z",
+    "timestamp_osm_base": "2022-09-12T14:25:24Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -108600,6 +108600,33 @@
 },
 {
   "type": "node",
+  "id": 3947240594,
+  "lat": 32.6513420,
+  "lon": -16.9115766,
+  "timestamp": "2022-09-12T14:21:13Z",
+  "version": 6,
+  "changeset": 126093076,
+  "user": "FREE Madeira",
+  "uid": 17079311,
+  "tags": {
+    "addr:city": "Funchal",
+    "addr:housenumber": "41",
+    "addr:postcode": "9000-224",
+    "addr:street": "Rua das Mercês",
+    "currency:XBT": "yes",
+    "name": "Cowork Funchal",
+    "office": "company",
+    "opening_hours": "Mo-Fr 09:00-18:00",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "yes",
+    "payment:onchain": "yes",
+    "phone": "+351291006530",
+    "survey:date": "2022-09-12",
+    "website": "coworkfunchal.com"
+  }
+},
+{
+  "type": "node",
   "id": 3950384593,
   "lat": -23.4929792,
   "lon": -46.7074043,
@@ -159138,34 +159165,6 @@
     "payment:lightning": "yes",
     "start:date": "2022-09-09",
     "survey:date": "2022-09-09"
-  }
-},
-{
-  "type": "node",
-  "id": 10011040781,
-  "lat": 32.6513381,
-  "lon": -16.9115916,
-  "timestamp": "2022-09-09T10:12:05Z",
-  "version": 1,
-  "changeset": 125975185,
-  "user": "FREE Madeira",
-  "uid": 17079311,
-  "tags": {
-    "addr:city": "Funchal",
-    "addr:housenumber": "41",
-    "addr:postcode": "9000-224",
-    "addr:street": "Rua das Mercês",
-    "currency:XBT": "yes",
-    "internet_access": "wlan",
-    "name": "Cowork Funchal",
-    "office": "coworking",
-    "opening_hours": "Mo-Fr 09:00-18:00",
-    "payment:lightning": "yes",
-    "payment:lightning_contactless": "yes",
-    "payment:onchain": "yes",
-    "phone": "+351291006530",
-    "survey:date": "2022-09-09",
-    "website": "coworkfunchal.com"
   }
 },
 {

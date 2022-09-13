@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-13T14:24:52Z",
+    "timestamp_osm_base": "2022-09-13T14:46:08Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -125561,11 +125561,11 @@
   "id": 5477907740,
   "lat": 47.5769249,
   "lon": 10.3397577,
-  "timestamp": "2022-09-11T16:05:52Z",
-  "version": 2,
-  "changeset": 126055615,
-  "user": "f321x",
-  "uid": 17083677,
+  "timestamp": "2022-09-13T14:30:16Z",
+  "version": 3,
+  "changeset": 126137117,
+  "user": "googlenaut",
+  "uid": 519916,
   "tags": {
     "capacity": "39",
     "contact:mobile": "+49 171 420 2526",
@@ -125573,9 +125573,9 @@
     "ele": "1202",
     "email": "info@neumayr-huette.de",
     "name": "Neumayr-Hütte",
-    "operator": "Jana Bäro und  Carina Bayrhof",
+    "operator": "Jana Bäro und Carina Bayrhof",
     "payment:lightning": "yes",
-    "phone": "0178 6904959",
+    "phone": "+49 178 6904959",
     "survey:date": "2022-07-18",
     "tourism": "alpine_hut",
     "website": "https://www.neumayr-huette.de/"
@@ -155606,6 +155606,30 @@
 },
 {
   "type": "node",
+  "id": 9736885872,
+  "lat": 40.4777128,
+  "lon": -3.6894400,
+  "timestamp": "2022-09-13T14:33:28Z",
+  "version": 2,
+  "changeset": 126137251,
+  "user": "flix1",
+  "uid": 2136761,
+  "tags": {
+    "addr:housenumber": "259",
+    "addr:postcode": "28046",
+    "addr:street": "Paseo de la Castellana",
+    "amenity": "university",
+    "email": "university@ie.edu",
+    "name": "IE University",
+    "official_name": "Instituto de Empresa",
+    "payment:bitcoin": "yes",
+    "payment:lightning": "yes",
+    "phone": "+34 91 568 96 00",
+    "website": "https://www.ie.edu/es/universidad/acerca-de/estudiar-en-madrid/ie-tower/"
+  }
+},
+{
+  "type": "node",
   "id": 9737184165,
   "lat": 7.8020760,
   "lon": 98.4108554,
@@ -159210,11 +159234,11 @@
   "id": 10015414801,
   "lat": 47.8738807,
   "lon": 12.4248957,
-  "timestamp": "2022-09-11T14:46:25Z",
-  "version": 2,
-  "changeset": 126052198,
-  "user": "f321x",
-  "uid": 17083677,
+  "timestamp": "2022-09-13T14:30:40Z",
+  "version": 3,
+  "changeset": 126137132,
+  "user": "googlenaut",
+  "uid": 519916,
   "tags": {
     "addr:city": "Fraueninsel im Chiemsee",
     "addr:housenumber": "43a",
@@ -159228,7 +159252,7 @@
     "operator": "Benjamin Krämmer",
     "payment:lightning": "yes",
     "payment:onchain": "yes",
-    "phone": "08054 630",
+    "phone": "+49 80 5463-0",
     "survey:date": "2022-09-11"
   }
 },
@@ -163892,11 +163916,11 @@
 {
   "type": "way",
   "id": 94174345,
-  "timestamp": "2022-09-09T18:48:19Z",
-  "version": 2,
-  "changeset": 125992815,
-  "user": "f321x",
-  "uid": 17083677,
+  "timestamp": "2022-09-13T14:26:07Z",
+  "version": 3,
+  "changeset": 126136934,
+  "user": "googlenaut",
+  "uid": 519916,
   "bounds": {
     "minlat": 47.7107682,
     "minlon": 10.3202728,
@@ -163930,7 +163954,7 @@
     "opening_hours": "Mo-Fr 10:00-16:00",
     "operator": "Olaf Schmidt",
     "payment:lightning": "yes",
-    "phone": "0831 5122180",
+    "phone": "+49 831 5122180",
     "survey:date": "2022-09-09",
     "website": "http://www.curry-alm.info/"
   }
@@ -175749,11 +175773,11 @@
 {
   "type": "way",
   "id": 242719817,
-  "timestamp": "2022-09-12T08:03:22Z",
-  "version": 8,
-  "changeset": 126076995,
-  "user": "EastMidsCrypto",
-  "uid": 17043819,
+  "timestamp": "2022-09-13T14:32:01Z",
+  "version": 9,
+  "changeset": 126137184,
+  "user": "nathan_day",
+  "uid": 16971158,
   "bounds": {
     "minlat": 53.3635899,
     "minlon": -1.4774022,
@@ -175790,7 +175814,6 @@
     "fhrs:id": "948581",
     "name": "Nether Edge Pizza company",
     "operator": "Nether Edge Pizza Co. Ltd",
-    "payment:bitcoin": "yes",
     "payment:lightning": "no",
     "payment:onchain": "yes",
     "phone": "+44 114 250 80 37",
@@ -187516,11 +187539,11 @@
 {
   "type": "way",
   "id": 382546478,
-  "timestamp": "2022-09-09T18:56:06Z",
-  "version": 2,
-  "changeset": 125993042,
-  "user": "f321x",
-  "uid": 17083677,
+  "timestamp": "2022-09-13T14:29:09Z",
+  "version": 3,
+  "changeset": 126137068,
+  "user": "googlenaut",
+  "uid": 519916,
   "bounds": {
     "minlat": 48.4573520,
     "minlon": 10.8274617,
@@ -187554,7 +187577,7 @@
     "organic": "yes",
     "payment:cryptocurrencies": "yes",
     "payment:lightning": "yes",
-    "phone": "08230 853 62 62",
+    "phone": "+49 8230 8536262",
     "shop": "farm"
   }
 },

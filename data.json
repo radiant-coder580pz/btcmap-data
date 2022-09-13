@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-13T14:46:08Z",
+    "timestamp_osm_base": "2022-09-13T15:21:37Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -159768,6 +159768,25 @@
     "payment:onchain": "yes",
     "phone": "+359 87 634 2540",
     "website": "https://banskolab.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 10021453591,
+  "lat": 54.1502923,
+  "lon": -4.4999851,
+  "timestamp": "2022-09-13T15:16:05Z",
+  "version": 1,
+  "changeset": 126139238,
+  "user": "CoinCornerMSW",
+  "uid": 16998970,
+  "tags": {
+    "currency:XBT": "yes",
+    "leisure": "amusement_arcade",
+    "name": "iGolf",
+    "payment:lightning": "yes",
+    "payment:lightningnfc": "yes",
+    "website": "https://www.igolf.im/"
   }
 },
 {

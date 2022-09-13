@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-13T18:31:52Z",
+    "timestamp_osm_base": "2022-09-13T21:53:54Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -137850,13 +137850,13 @@
   "id": 6636265066,
   "lat": 23.0851425,
   "lon": -82.4987066,
-  "timestamp": "2019-07-22T02:53:29Z",
-  "version": 1,
-  "changeset": 72496445,
-  "user": "adolfobarreto",
-  "uid": 10169589,
+  "timestamp": "2022-09-13T21:48:19Z",
+  "version": 2,
+  "changeset": 126154266,
+  "user": "Lol59",
+  "uid": 14738282,
   "tags": {
-    "name": "Pilar ROG ESTAFA",
+    "name": "Pilar SNET ROG",
     "opening_hours": "24/7",
     "operator": "Angelito",
     "payment:bitcoin": "yes",

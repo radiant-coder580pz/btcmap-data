@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-13T09:45:09Z",
+    "timestamp_osm_base": "2022-09-13T10:46:10Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -159697,6 +159697,32 @@
     "payment:lightning": "yes",
     "phone": "+447523772538",
     "shop": "skate_shop"
+  }
+},
+{
+  "type": "node",
+  "id": 10020581938,
+  "lat": 39.5752247,
+  "lon": 2.4220821,
+  "timestamp": "2022-09-13T10:36:40Z",
+  "version": 1,
+  "changeset": 126126552,
+  "user": "nathan_day",
+  "uid": 16971158,
+  "tags": {
+    "addr:city": "Andratx",
+    "addr:housenumber": "4",
+    "addr:postcode": "07150",
+    "addr:street": "Carrer son Esteva",
+    "addr:unit": "2",
+    "currency:EUR": "yes",
+    "currency:XBT": "yes",
+    "email": "helmut@hl-design-andratx.es",
+    "name": "HL Design Andratx",
+    "payment:lightning": "yes",
+    "payment:onchain": "yes",
+    "phone": "+34 971 75 83 33",
+    "shop": "interior_decoration"
   }
 },
 {

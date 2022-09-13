@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-13T02:22:07Z",
+    "timestamp_osm_base": "2022-09-13T04:28:00Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -153447,22 +153447,24 @@
   "id": 9348713077,
   "lat": 44.5279854,
   "lon": 11.3201069,
-  "timestamp": "2021-12-18T14:13:56Z",
-  "version": 1,
-  "changeset": 115097754,
-  "user": "quibitcoin",
-  "uid": 2201521,
+  "timestamp": "2022-09-13T03:53:39Z",
+  "version": 2,
+  "changeset": 126111397,
+  "user": "Igor Bubelov",
+  "uid": 2104834,
   "tags": {
     "addr:city": "Bologna",
     "addr:housenumber": "50",
     "addr:postcode": "40131",
     "addr:street": "Via della Selva Pescarola",
     "amenity": "restaurant",
+    "cuisine": "italian",
+    "currency:XBT": "yes",
     "description": "Ristorante tradizionale bolognese. Si accettano pagamenti Lightning e Liquid.",
     "email": "lorenzo.anda@gmail.com",
     "name": "Il Mulino Bruciato",
-    "payment:bitcoin": "yes",
-    "phone": "+39 0516343072"
+    "phone": "+39 0516343072",
+    "wheelchair": "yes"
   }
 },
 {
@@ -159628,6 +159630,30 @@
     "payment:lightningnfc": "yes",
     "phone": "+441624613323",
     "website": "http://www.traceybell.co.uk/"
+  }
+},
+{
+  "type": "node",
+  "id": 10019827160,
+  "lat": -23.5168813,
+  "lon": -46.6242527,
+  "timestamp": "2022-09-13T03:46:56Z",
+  "version": 1,
+  "changeset": 126111302,
+  "user": "Igor Bubelov",
+  "uid": 2104834,
+  "tags": {
+    "addr:city": "São Paulo",
+    "addr:housenumber": "1800",
+    "addr:postcode": "02130-050",
+    "addr:street": "Avenida Cruzeiro do Sul",
+    "addr:suburb": "Santana",
+    "amenity": "fast_food",
+    "cuisine": "juice",
+    "currency:XBT": "yes",
+    "name": "Frutti Coco",
+    "opening_hours": "Mo-Su 06:00-23:00",
+    "phone": "+551122522569"
   }
 },
 {

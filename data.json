@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-13T10:46:10Z",
+    "timestamp_osm_base": "2022-09-13T11:17:37Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -159054,6 +159054,27 @@
 },
 {
   "type": "node",
+  "id": 10010027837,
+  "lat": 52.1289377,
+  "lon": -0.4131116,
+  "timestamp": "2022-09-13T11:08:59Z",
+  "version": 3,
+  "changeset": 126128296,
+  "user": "mueschel",
+  "uid": 616774,
+  "tags": {
+    "currency:XBT": "yes",
+    "leisure": "pitch",
+    "name": "Real Bedford",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "yes",
+    "payment:oncain": "yes",
+    "sport": "soccer",
+    "survey:date": "2022-09-08"
+  }
+},
+{
+  "type": "node",
   "id": 10010891246,
   "lat": 51.5257348,
   "lon": -0.1392571,
@@ -159723,6 +159744,30 @@
     "payment:onchain": "yes",
     "phone": "+34 971 75 83 33",
     "shop": "interior_decoration"
+  }
+},
+{
+  "type": "node",
+  "id": 10020621534,
+  "lat": 41.8375027,
+  "lon": 23.4879237,
+  "timestamp": "2022-09-13T10:52:30Z",
+  "version": 1,
+  "changeset": 126127307,
+  "user": "nathan_day",
+  "uid": 16971158,
+  "tags": {
+    "addr:housenumber": "1a",
+    "addr:street": "Pirin Street",
+    "amenity": "coworking_space;community_centre",
+    "currency:BGN": "yes",
+    "currency:XBT": "yes",
+    "email": "wasabi@banskolab.com",
+    "name": "Bansko Labs",
+    "payment:lightning": "yes",
+    "payment:onchain": "yes",
+    "phone": "+359 87 634 2540",
+    "website": "https://banskolab.com/"
   }
 },
 {
@@ -167656,11 +167701,11 @@
 {
   "type": "way",
   "id": 146835180,
-  "timestamp": "2022-09-09T07:34:24Z",
-  "version": 5,
-  "changeset": 125969290,
-  "user": "CoinCornerMSW",
-  "uid": 16998970,
+  "timestamp": "2022-09-13T11:07:55Z",
+  "version": 6,
+  "changeset": 126128233,
+  "user": "mueschel",
+  "uid": 616774,
   "bounds": {
     "minlat": 54.2239266,
     "minlon": -4.6948945,
@@ -167687,7 +167732,7 @@
     "currency:XBT": "yes",
     "lightning:lightningnfc": "yes",
     "name": "Davison's Ice Cream Parlour",
-    "payment:lightning": "yes",
+    "payment:lightning_contactless": "yes",
     "phone": "+441624844761",
     "website": "https://www.davisons.co.im/",
     "wheelchair": "yes"
@@ -188757,11 +188802,11 @@
 {
   "type": "way",
   "id": 420023851,
-  "timestamp": "2022-09-08T15:56:42Z",
-  "version": 5,
-  "changeset": 125949225,
-  "user": "CoinCornerMSW",
-  "uid": 16998970,
+  "timestamp": "2022-09-13T11:08:05Z",
+  "version": 6,
+  "changeset": 126128248,
+  "user": "mueschel",
+  "uid": 616774,
   "bounds": {
     "minlat": 54.1495900,
     "minlon": -4.4810504,
@@ -188796,7 +188841,7 @@
     "name": "Street Kitchen",
     "opening_hours": "Mo 12:00-15:00, Tu-Sa 12:00-17:00,18:00-22:00",
     "payment:lightning": "yes",
-    "payment:lightningNFC": "yes"
+    "payment:lightning_contactless": "yes"
   }
 },
 {

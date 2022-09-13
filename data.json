@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-13T15:21:37Z",
+    "timestamp_osm_base": "2022-09-13T18:31:52Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -153459,9 +153459,9 @@
   "id": 9358308117,
   "lat": 51.3673557,
   "lon": -0.7941157,
-  "timestamp": "2022-08-31T15:05:30Z",
-  "version": 3,
-  "changeset": 125616963,
+  "timestamp": "2022-09-13T18:06:38Z",
+  "version": 4,
+  "changeset": 126146276,
   "user": "Bitcoinshire",
   "uid": 16990757,
   "tags": {
@@ -153472,7 +153472,8 @@
     "contact:instagram": "crowthorneturkishbarbers",
     "currency:GBP": "yes",
     "currency:XBT": "yes",
-    "name": "Crowthorne",
+    "description": "Full range of services from hot towel & wet shaves to skin fades, waxing (nose & ear) and threading.",
+    "name": "Crowthorne  Turkish Barbers",
     "name:en": "Crowthorne Turkish Barbers",
     "opening_hours": "Mo-Fr 09:00-18:00; Sa 08:00-18:00; Su 10:00-16:00",
     "payment:bitcoin": "yes",
@@ -189635,6 +189636,54 @@
     "payment:bitcoin": "yes",
     "phone": "818-435-6768",
     "website": "https://www.taxmenps.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 432808200,
+  "timestamp": "2022-09-13T18:28:20Z",
+  "version": 8,
+  "changeset": 126147047,
+  "user": "nathan_day",
+  "uid": 16971158,
+  "bounds": {
+    "minlat": 51.4578584,
+    "minlon": -0.3049975,
+    "maxlat": 51.4579723,
+    "maxlon": -0.3047889
+  },
+  "nodes": [
+    4317591764,
+    4317591760,
+    4317591758,
+    4317591761,
+    4317591766,
+    4317591764
+  ],
+  "geometry": [
+    { "lat": 51.4579309, "lon": -0.3047889 },
+    { "lat": 51.4578767, "lon": -0.3048991 },
+    { "lat": 51.4578584, "lon": -0.3049362 },
+    { "lat": 51.4578937, "lon": -0.3049975 },
+    { "lat": 51.4579723, "lon": -0.3048433 },
+    { "lat": 51.4579309, "lon": -0.3047889 }
+  ],
+  "tags": {
+    "addr:city": "Richmond",
+    "addr:housenumber": "18b",
+    "addr:postcode": "TW10 6UA",
+    "addr:street": "Hill Rise",
+    "amenity": "cafe",
+    "building": "retail",
+    "building:levels": "4",
+    "currency:GBP": "yes",
+    "currency:XBT": "yes",
+    "description": "Friendly, relaxed cafe in the heart of Richmond Upon Thames",
+    "fhrs:id": "999572",
+    "name": "Kapucin",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "yes",
+    "source:addr": "FHRS Open Data"
   }
 },
 {

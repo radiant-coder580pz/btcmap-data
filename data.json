@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-13T11:17:37Z",
+    "timestamp_osm_base": "2022-09-13T12:45:12Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -113364,6 +113364,30 @@
 },
 {
   "type": "node",
+  "id": 4735023795,
+  "lat": 45.0315777,
+  "lon": 7.6511423,
+  "timestamp": "2022-09-13T12:23:47Z",
+  "version": 3,
+  "changeset": 126131707,
+  "user": "gspinoza",
+  "uid": 562239,
+  "tags": {
+    "addr:city": "Torino",
+    "addr:housenumber": "41/D;47/B",
+    "addr:postcode": "10134",
+    "addr:street": "Corso Eusebio Giambone",
+    "description": "Vendita cartucce e toner per stampanti.",
+    "email": "info@cartuccetorino.it",
+    "name": "Cartucce Torino",
+    "payment:bitcoin": "yes",
+    "phone": "+390113032782",
+    "shop": "computer",
+    "website": "https://www.cartuccetorino.it"
+  }
+},
+{
+  "type": "node",
   "id": 4747710522,
   "lat": 40.6976870,
   "lon": 14.4866980,
@@ -143386,30 +143410,6 @@
     "payment:visa": "yes",
     "phone": "+55 11 3222-2506",
     "shop": "music"
-  }
-},
-{
-  "type": "node",
-  "id": 7871697787,
-  "lat": 45.0314955,
-  "lon": 7.6510989,
-  "timestamp": "2020-09-03T08:35:42Z",
-  "version": 1,
-  "changeset": 90348163,
-  "user": "quibitcoin",
-  "uid": 2201521,
-  "tags": {
-    "addr:city": "Torino",
-    "addr:housenumber": "47/B",
-    "addr:postcode": "10134",
-    "addr:street": "Corso Eusebio Giambone",
-    "description": "Vendita cartucce e toner per stampanti.",
-    "email": "info@cartuccetorino.it",
-    "name": "Cartucce Torino",
-    "payment:bitcoin": "yes",
-    "phone": "+390113032782",
-    "shop": "computer",
-    "website": "https://www.cartuccetorino.it"
   }
 },
 {

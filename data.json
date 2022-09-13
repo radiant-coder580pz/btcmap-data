@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-13T08:27:01Z",
+    "timestamp_osm_base": "2022-09-13T09:45:09Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -45715,24 +45715,6 @@
 },
 {
   "type": "node",
-  "id": 2644463578,
-  "lat": 52.9614026,
-  "lon": -1.1345776,
-  "timestamp": "2021-07-16T14:13:28Z",
-  "version": 4,
-  "changeset": 108123156,
-  "user": "nylon_overboard",
-  "uid": 8556624,
-  "tags": {
-    "name": "Driplogic Online Marketing",
-    "note": "Nottingham based Digital Services",
-    "payment:bitcoin": "yes",
-    "payment:litecoin": "yes",
-    "phone": "+44 8446646087"
-  }
-},
-{
-  "type": "node",
   "id": 2644666955,
   "lat": 33.7735597,
   "lon": -117.9678591,
@@ -76247,60 +76229,6 @@
     "payment:bitcoin": "yes",
     "payment:bitcoin:operator": "inbitcoin.it",
     "phone": "+393737617889"
-  }
-},
-{
-  "type": "node",
-  "id": 2942742843,
-  "lat": 52.9577308,
-  "lon": -1.1472894,
-  "timestamp": "2022-03-22T20:00:42Z",
-  "version": 6,
-  "changeset": 118792554,
-  "user": "confusedbuffalo",
-  "uid": 242345,
-  "tags": {
-    "addr:city": "Nottingham",
-    "addr:place": "Victoria Centre",
-    "addr:postcode": "NG1 3QN",
-    "addr:unit": "302a",
-    "amenity": "bureau_de_change",
-    "brand": "Eurochange",
-    "brand:wikidata": "Q86525249",
-    "currency:AMD": "yes",
-    "currency:ARS": "yes",
-    "currency:BGN": "yes",
-    "currency:BOB": "yes",
-    "currency:BRL": "yes",
-    "currency:BYN": "yes",
-    "currency:BsF": "yes",
-    "currency:CAD": "yes",
-    "currency:CHF": "yes",
-    "currency:CZK": "yes",
-    "currency:DZA": "yes",
-    "currency:EUR": "yes",
-    "currency:GBP": "yes",
-    "currency:HUF": "yes",
-    "currency:INR": "yes",
-    "currency:JPY": "yes",
-    "currency:MXN": "yes",
-    "currency:PLN": "yes",
-    "currency:RUB": "yes",
-    "currency:THB": "yes",
-    "currency:UAH": "yes",
-    "currency:USD": "yes",
-    "currency:XBT": "yes",
-    "currency:XLT": "yes",
-    "currency:others": "yes",
-    "level": "1",
-    "name": "Eurochange",
-    "old_fhrs:id": "217859",
-    "old_name": "Sweets From Heaven",
-    "old_shop": "sweets",
-    "opening_hours:covid19": "off",
-    "source": "survey",
-    "source:addr": "Food Hygiene Open Data",
-    "source:addr:unit": "NCC Open Data business rates accounts"
   }
 },
 {
@@ -163958,48 +163886,6 @@
     "phone": "0831 5122180",
     "survey:date": "2022-09-09",
     "website": "http://www.curry-alm.info/"
-  }
-},
-{
-  "type": "way",
-  "id": 94691346,
-  "timestamp": "2021-10-24T12:10:16Z",
-  "version": 4,
-  "changeset": 112903576,
-  "user": "Dave Venables",
-  "uid": 417748,
-  "bounds": {
-    "minlat": 52.8123140,
-    "minlon": -1.6277012,
-    "maxlat": 52.8124702,
-    "maxlon": -1.6274153
-  },
-  "nodes": [
-    1099339605,
-    1099339736,
-    1099339783,
-    2686067514,
-    1099339881,
-    1099339605
-  ],
-  "geometry": [
-    { "lat": 52.8124009, "lon": -1.6274153 },
-    { "lat": 52.8123140, "lon": -1.6276215 },
-    { "lat": 52.8123843, "lon": -1.6277012 },
-    { "lat": 52.8124281, "lon": -1.6275993 },
-    { "lat": 52.8124702, "lon": -1.6274947 },
-    { "lat": 52.8124009, "lon": -1.6274153 }
-  ],
-  "tags": {
-    "addr:city": "Burton-on-Trent",
-    "addr:housename": "Unit 5A",
-    "addr:postcode": "DE14 1LX",
-    "addr:street": "Glensyl Way",
-    "building": "yes",
-    "name": "TIBOR's Garage",
-    "payment:bitcoin": "yes",
-    "phone": "+44 1283542710",
-    "shop": "car_repair"
   }
 },
 {

@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-13T12:45:12Z",
+    "timestamp_osm_base": "2022-09-13T14:24:52Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -113364,30 +113364,6 @@
 },
 {
   "type": "node",
-  "id": 4735023795,
-  "lat": 45.0315777,
-  "lon": 7.6511423,
-  "timestamp": "2022-09-13T12:23:47Z",
-  "version": 3,
-  "changeset": 126131707,
-  "user": "gspinoza",
-  "uid": 562239,
-  "tags": {
-    "addr:city": "Torino",
-    "addr:housenumber": "41/D;47/B",
-    "addr:postcode": "10134",
-    "addr:street": "Corso Eusebio Giambone",
-    "description": "Vendita cartucce e toner per stampanti.",
-    "email": "info@cartuccetorino.it",
-    "name": "Cartucce Torino",
-    "payment:bitcoin": "yes",
-    "phone": "+390113032782",
-    "shop": "computer",
-    "website": "https://www.cartuccetorino.it"
-  }
-},
-{
-  "type": "node",
   "id": 4747710522,
   "lat": 40.6976870,
   "lon": 14.4866980,
@@ -152517,20 +152493,20 @@
   "id": 9261905781,
   "lat": 45.0314173,
   "lon": 7.6516344,
-  "timestamp": "2021-11-17T22:31:45Z",
-  "version": 1,
-  "changeset": 113919445,
-  "user": "Aadrix",
-  "uid": 14043589,
+  "timestamp": "2022-09-13T14:06:14Z",
+  "version": 2,
+  "changeset": 126136018,
+  "user": "Igor Bubelov",
+  "uid": 2104834,
   "tags": {
     "addr:city": "Torino",
     "addr:housenumber": "47",
     "addr:postcode": "10134",
     "addr:street": "Corso Eusebio Giambone",
+    "currency:XBT": "yes",
     "description": "Retail: Cartridge inkjet and Toner laser (vendita cartucce e toner per stampanti)",
     "name": "Cartucce Torino",
     "opening_hours": "Lunedi-Venerdi dalle 9:00 alle 12:45 - Dalle 15:00 alle 19:00",
-    "payment:bitcoin": "yes",
     "phone": "+39 0113032782",
     "shop": "cartridges",
     "website": "https://www.cartuccetorino.it/"
@@ -175390,6 +175366,41 @@
     "rooms": "4",
     "tourism": "guest_house",
     "website": "http://www.castellomichelina.it/"
+  }
+},
+{
+  "type": "way",
+  "id": 236320893,
+  "timestamp": "2022-09-13T14:05:22Z",
+  "version": 2,
+  "changeset": 126135985,
+  "user": "flix1",
+  "uid": 2136761,
+  "bounds": {
+    "minlat": 40.4011053,
+    "minlon": -3.6864556,
+    "maxlat": 40.4015613,
+    "maxlon": -3.6857623
+  },
+  "nodes": [
+    2443586081,
+    2443586138,
+    2443586095,
+    2443586140,
+    2443586081
+  ],
+  "geometry": [
+    { "lat": 40.4013253, "lon": -3.6857623 },
+    { "lat": 40.4015613, "lon": -3.6862591 },
+    { "lat": 40.4014262, "lon": -3.6864556 },
+    { "lat": 40.4011053, "lon": -3.6860950 },
+    { "lat": 40.4013253, "lon": -3.6857623 }
+  ],
+  "tags": {
+    "landuse": "education",
+    "name": "Crypto Plaza",
+    "payment:bitcoin": "yes",
+    "payment:lightning": "yes"
   }
 },
 {

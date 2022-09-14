@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-14T07:33:54Z",
+    "timestamp_osm_base": "2022-09-14T09:53:05Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -99430,13 +99430,13 @@
 {
   "type": "node",
   "id": 3405540116,
-  "lat": 47.5110394,
-  "lon": 19.0533445,
-  "timestamp": "2020-03-10T23:16:11Z",
-  "version": 3,
-  "changeset": 82026712,
-  "user": "gabro00",
-  "uid": 6626963,
+  "lat": 47.5109470,
+  "lon": 19.0533204,
+  "timestamp": "2022-09-14T09:53:05Z",
+  "version": 4,
+  "changeset": 126172348,
+  "user": "City-busz",
+  "uid": 36129,
   "tags": {
     "addr:city": "Budapest",
     "addr:housenumber": "23",

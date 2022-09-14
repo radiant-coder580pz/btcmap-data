@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-14T11:17:14Z",
+    "timestamp_osm_base": "2022-09-14T11:39:39Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -153443,9 +153443,9 @@
   "id": 9358308117,
   "lat": 51.3673557,
   "lon": -0.7941157,
-  "timestamp": "2022-09-13T18:06:38Z",
-  "version": 4,
-  "changeset": 126146276,
+  "timestamp": "2022-09-14T11:34:41Z",
+  "version": 5,
+  "changeset": 126177291,
   "user": "Bitcoinshire",
   "uid": 16990757,
   "tags": {
@@ -153460,9 +153460,8 @@
     "name": "Crowthorne  Turkish Barbers",
     "name:en": "Crowthorne Turkish Barbers",
     "opening_hours": "Mo-Fr 09:00-18:00; Sa 08:00-18:00; Su 10:00-16:00",
-    "payment:bitcoin": "yes",
     "payment:lightning": "yes",
-    "payment:lightningnfc": "yes",
+    "payment:lightning_contactless": "yes",
     "phone": "+44 79039 94735",
     "shop": "hairdresser",
     "website": "https://crowthorneturkishbarbers.nearcut.com/"
@@ -166229,11 +166228,11 @@
 {
   "type": "way",
   "id": 130432131,
-  "timestamp": "2022-08-30T19:11:33Z",
-  "version": 5,
-  "changeset": 125583903,
-  "user": "nathan_day",
-  "uid": 16971158,
+  "timestamp": "2022-09-14T11:37:49Z",
+  "version": 6,
+  "changeset": 126177441,
+  "user": "Bitcoinshire",
+  "uid": 16990757,
   "bounds": {
     "minlat": 51.7740226,
     "minlon": -1.2288329,
@@ -166266,11 +166265,11 @@
     "building": "yes",
     "currency:GBP": "yes",
     "currency:XBT": "yes",
+    "description": "A semi-professional English association football club based in Marston, Oxford.",
     "leisure": "sports_centre",
     "name": "Oxford City Football Club",
-    "payment:bitcoin": "yes",
     "payment:lightning": "yes",
-    "payment:lightningnfc": "yes",
+    "payment:lightning_contactless": "yes",
     "source:geometry": "Bing"
   }
 },

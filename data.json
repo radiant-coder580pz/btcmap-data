@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-14T09:53:05Z",
+    "timestamp_osm_base": "2022-09-14T10:23:24Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -159768,6 +159768,38 @@
     "payment:lightning": "yes",
     "payment:lightningnfc": "yes",
     "website": "https://www.igolf.im/"
+  }
+},
+{
+  "type": "node",
+  "id": 10024052656,
+  "lat": 47.8125071,
+  "lon": 9.3095004,
+  "timestamp": "2022-09-14T10:20:03Z",
+  "version": 1,
+  "changeset": 126173521,
+  "user": "MaWeih",
+  "uid": 1702678,
+  "tags": {
+    "addr:city": "Heiligenberg",
+    "addr:housenumber": "3",
+    "addr:postcode": "88633",
+    "addr:street": "Baustadel",
+    "description": "2 separate apartements. One for 4-6 people and one for 2-4. Fully equipped",
+    "email": "baustadel@pm.me",
+    "internet_access": "wlan",
+    "internet_access:fee": "customers",
+    "name": "Baustadel Ferienwohnungen",
+    "operator": "Baustadel Ferienwohnungen",
+    "payment:bitcoin": "yes",
+    "payment:cash": "yes",
+    "payment:cryptocurrencies": "yes",
+    "payment:sepa": "yes",
+    "payment:wire_transfer": "yes",
+    "phone": "+4917622083420",
+    "rooms": "3",
+    "tourism": "apartment",
+    "website": "https://www.ferienhausmiete.de/86858.htm"
   }
 },
 {

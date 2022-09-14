@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-14T15:22:02Z",
+    "timestamp_osm_base": "2022-09-14T21:16:46Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -145226,13 +145226,13 @@
 {
   "type": "node",
   "id": 8289774997,
-  "lat": 46.0689582,
-  "lon": 14.5185020,
-  "timestamp": "2021-11-18T09:03:56Z",
-  "version": 5,
-  "changeset": 113934516,
-  "user": "rjaksic",
-  "uid": 6774109,
+  "lat": 46.0689219,
+  "lon": 14.5184711,
+  "timestamp": "2022-09-14T21:16:32Z",
+  "version": 6,
+  "changeset": 126198433,
+  "user": "martianfreeloader",
+  "uid": 6508041,
   "tags": {
     "addr:city": "Ljubljana",
     "addr:housenumber": "58",

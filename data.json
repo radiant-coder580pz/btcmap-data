@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-14T12:44:38Z",
+    "timestamp_osm_base": "2022-09-14T13:51:38Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -116431,30 +116431,6 @@
     "shop": "computer",
     "website": "https://ikincielegel.com",
     "website_1": "http://hanbilgisayar.com.tr"
-  }
-},
-{
-  "type": "node",
-  "id": 4979746442,
-  "lat": 51.2228951,
-  "lon": 0.6731754,
-  "timestamp": "2022-09-14T12:01:38Z",
-  "version": 3,
-  "changeset": 126178662,
-  "user": "Bitcoinshire",
-  "uid": 16990757,
-  "tags": {
-    "caravans": "no",
-    "currency:XBT": "yes",
-    "description": "Wild Glamping & Luxury Camping",
-    "fee": "yes",
-    "name": "Welsummer Camping",
-    "openfire": "yes",
-    "payment:lightning": "yes",
-    "phone": "+44 1622 843051",
-    "tents": "yes",
-    "tourism": "camp_site",
-    "website": "https://www.welsummercamping.com/"
   }
 },
 {

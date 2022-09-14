@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-14T11:39:39Z",
+    "timestamp_osm_base": "2022-09-14T11:51:54Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -190589,11 +190589,11 @@
 {
   "type": "way",
   "id": 475059737,
-  "timestamp": "2022-08-29T19:54:37Z",
-  "version": 8,
-  "changeset": 125539302,
-  "user": "nathan_day",
-  "uid": 16971158,
+  "timestamp": "2022-09-14T11:51:13Z",
+  "version": 9,
+  "changeset": 126178114,
+  "user": "Bitcoinshire",
+  "uid": 16990757,
   "bounds": {
     "minlat": 51.4138857,
     "minlon": -2.4776383,
@@ -190859,13 +190859,13 @@
     "addr:postcode": "BS31 1TP",
     "currency:GBP": "yes",
     "currency:XBT": "yes",
+    "description": "Wildlife Park, Camping, Food, Drink and Entertainment",
     "fhrs:id": "914581",
     "leisure": "adventure_park",
     "name": "Avon Valley Adventure And Wildlife Park",
-    "payment:bitcoin": "yes",
     "payment:cash": "yes",
     "payment:lightning": "yes",
-    "payment:lightningnfc": "yes",
+    "payment:lightning_contactless": "yes",
     "website": "https://www.avonvalley.co.uk/"
   }
 },
@@ -209907,6 +209907,46 @@
     "phone": "01236547885",
     "shop": "bakery",
     "wheelchair": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 955132762,
+  "timestamp": "2022-09-14T11:41:14Z",
+  "version": 3,
+  "changeset": 126177610,
+  "user": "Bitcoinshire",
+  "uid": 16990757,
+  "bounds": {
+    "minlat": 51.1861757,
+    "minlon": -0.6159192,
+    "maxlat": 51.1862059,
+    "maxlon": -0.6157513
+  },
+  "nodes": [
+    8840302106,
+    8840302109,
+    8840302110,
+    8840302105,
+    8840302106
+  ],
+  "geometry": [
+    { "lat": 51.1862038, "lon": -0.6159192 },
+    { "lat": 51.1861783, "lon": -0.6159176 },
+    { "lat": 51.1861757, "lon": -0.6157513 },
+    { "lat": 51.1862059, "lon": -0.6157546 },
+    { "lat": 51.1862038, "lon": -0.6159192 }
+  ],
+  "tags": {
+    "addr:housenumber": "21",
+    "addr:street": "Church Street",
+    "building": "yes",
+    "check_date": "2022-09-01",
+    "currency:XBT": "yes",
+    "description": "Leading UK retailer of electronic e-cigarettes, e-liquids and everything vape",
+    "name": "Not Blowing Smoke",
+    "payment:onchain": "yes",
+    "shop": "e-cigarette"
   }
 },
 {

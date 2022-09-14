@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-14T10:23:24Z",
+    "timestamp_osm_base": "2022-09-14T11:17:14Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -367,29 +367,6 @@
 },
 {
   "type": "node",
-  "id": 296447848,
-  "lat": 50.0859427,
-  "lon": 14.4169321,
-  "timestamp": "2014-07-26T04:29:26Z",
-  "version": 4,
-  "changeset": 24361620,
-  "user": "Dimoza",
-  "uid": 2213769,
-  "tags": {
-    "addr:conscriptionnumber": "174",
-    "addr:housenumber": "174/24",
-    "addr:postcode": "11000",
-    "addr:street": "Karlova",
-    "addr:streetnumber": "24",
-    "name": "Electronic Tour Guide Rental Point, Art Elephants souvenir & gift shop",
-    "payment:bitcoin": "yes",
-    "source:addr": "uir_adr",
-    "uir_adr:ADRESA_KOD": "21716277",
-    "website": "https://electronictourguide.com"
-  }
-},
-{
-  "type": "node",
   "id": 296502502,
   "lat": 50.2330492,
   "lon": 12.8808408,
@@ -443,6 +420,32 @@
     "ref:ruian:addr": "21760195",
     "smoking": "no",
     "website": "http://www.locusworkspace.cz"
+  }
+},
+{
+  "type": "node",
+  "id": 296611507,
+  "lat": 50.0877296,
+  "lon": 14.4078486,
+  "timestamp": "2022-09-14T11:02:37Z",
+  "version": 5,
+  "changeset": 126175580,
+  "user": "Igor Bubelov",
+  "uid": 2104834,
+  "tags": {
+    "addr:conscriptionnumber": "68",
+    "addr:housenumber": "68/8",
+    "addr:postcode": "11800",
+    "addr:street": "Míšeňská",
+    "addr:streetnumber": "8",
+    "currency:XBT": "yes",
+    "name": "Electronic Tour Guide Rental Point Mango",
+    "office": "guide",
+    "opening_hours": "09:00-16:00",
+    "phone": "+420 608 432 890",
+    "source:addr": "uir_adr",
+    "uir_adr:ADRESA_KOD": "21694788",
+    "website": "http://electronictourguide.com/"
   }
 },
 {
@@ -159775,9 +159778,9 @@
   "id": 10024052656,
   "lat": 47.8125071,
   "lon": 9.3095004,
-  "timestamp": "2022-09-14T10:20:03Z",
-  "version": 1,
-  "changeset": 126173521,
+  "timestamp": "2022-09-14T10:28:17Z",
+  "version": 2,
+  "changeset": 126173916,
   "user": "MaWeih",
   "uid": 1702678,
   "tags": {
@@ -159799,7 +159802,8 @@
     "phone": "+4917622083420",
     "rooms": "3",
     "tourism": "apartment",
-    "website": "https://www.ferienhausmiete.de/86858.htm"
+    "website": "https://www.ferienhausmiete.de/86858.htm",
+    "wheelchair": "limited"
   }
 },
 {

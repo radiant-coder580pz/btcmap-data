@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-14T23:46:05Z",
+    "timestamp_osm_base": "2022-09-15T02:28:09Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -185406,11 +185406,11 @@
 {
   "type": "way",
   "id": 337503770,
-  "timestamp": "2022-03-29T21:31:07Z",
-  "version": 2,
-  "changeset": 119089256,
-  "user": "pkoby",
-  "uid": 999995,
+  "timestamp": "2022-09-15T01:30:29Z",
+  "version": 3,
+  "changeset": 126202215,
+  "user": "Thedroppedpocket",
+  "uid": 17131725,
   "bounds": {
     "minlat": 39.2848440,
     "minlon": -76.5889377,
@@ -185439,8 +185439,10 @@
     "addr:street": "Fleet Street",
     "amenity": "bar",
     "building": "yes",
+    "cuisine": "american",
     "food": "yes",
     "name": "Bad Decisions",
+    "name:en": "Stuggy’s",
     "payment:bitcoin": "yes"
   }
 },

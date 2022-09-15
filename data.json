@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-15T19:38:58Z",
+    "timestamp_osm_base": "2022-09-15T20:46:58Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -159855,6 +159855,27 @@
     "survey:date": "2022-09-15",
     "tourism": "hotel",
     "website": "https://www.adelasbedandbreakfast.ca/"
+  }
+},
+{
+  "type": "node",
+  "id": 10028307586,
+  "lat": 13.6521725,
+  "lon": -89.2637626,
+  "timestamp": "2022-09-15T20:36:29Z",
+  "version": 1,
+  "changeset": 126239666,
+  "user": "nathan_day",
+  "uid": 16971158,
+  "tags": {
+    "addr:street": "Blvr. Cuscatlan, Nuevo Cuscatlan,",
+    "amenity": "cafe",
+    "contact:twitter": "GoodbeansThe",
+    "cuisine": "coffee",
+    "currency:XBT": "yes",
+    "description": "Specialty coffee shop, accepts Bitcoin Lightning in store, ships El Salvador coffee worldwide accepts Lightning payments.",
+    "name": "The Good Beans",
+    "payment:lightning": "yes"
   }
 },
 {

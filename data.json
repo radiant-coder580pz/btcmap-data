@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-15T06:42:52Z",
+    "timestamp_osm_base": "2022-09-15T07:47:54Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -158779,11 +158779,11 @@
   "id": 9995629771,
   "lat": 50.0487609,
   "lon": 19.9421862,
-  "timestamp": "2022-09-10T17:33:13Z",
-  "version": 3,
-  "changeset": 126024400,
-  "user": "Igor Bubelov",
-  "uid": 2104834,
+  "timestamp": "2022-09-15T07:38:33Z",
+  "version": 4,
+  "changeset": 126210132,
+  "user": "los gorditos",
+  "uid": 17014609,
   "tags": {
     "addr:city": "Kraków",
     "addr:housenumber": "24/LU2",
@@ -158804,6 +158804,7 @@
     "name": "los gorditos",
     "opening_hours": "12:00-21:00; Fr,Sa 12:00-22:00",
     "outdoor_seating": "yes",
+    "payment:bitcoin": "yes",
     "payment:cash": "yes",
     "payment:credit_cards": "yes",
     "payment:debit_cards": "yes",

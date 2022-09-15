@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-15T20:46:58Z",
+    "timestamp_osm_base": "2022-09-15T23:50:00Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -148373,13 +148373,13 @@
 {
   "type": "node",
   "id": 8713315405,
-  "lat": 10.1594127,
-  "lon": -85.4476876,
-  "timestamp": "2021-05-08T22:20:10Z",
-  "version": 1,
-  "changeset": 104380225,
-  "user": "Le Peq",
-  "uid": 2558786,
+  "lat": 10.1591174,
+  "lon": -85.4473082,
+  "timestamp": "2022-09-15T23:42:39Z",
+  "version": 2,
+  "changeset": 126242954,
+  "user": "Stu D",
+  "uid": 12781988,
   "tags": {
     "name": "Nativo ",
     "payment:bitcoin": "yes",

@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-16T10:48:01Z",
+    "timestamp_osm_base": "2022-09-16T11:51:17Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -827,20 +827,20 @@
   "id": 297640911,
   "lat": 60.1623144,
   "lon": 24.9259094,
-  "timestamp": "2021-12-15T13:40:52Z",
-  "version": 9,
-  "changeset": 114965438,
-  "user": "Riku Oja",
-  "uid": 3986113,
+  "timestamp": "2022-09-16T11:20:24Z",
+  "version": 10,
+  "changeset": 126259871,
+  "user": "Igor Bubelov",
+  "uid": 2104834,
   "tags": {
     "addr:city": "Helsinki",
     "addr:country": "FI",
     "addr:housenumber": "4 A",
     "addr:postcode": "00180",
     "addr:street": "Köydenpunojankatu",
+    "currency:XBT": "yes",
     "disused:shop": "bicycle",
     "name": "HUG Bike Shop",
-    "payment:bitcoin": "yes",
     "website": "https://hugbikeshop.fi/"
   }
 },

@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-16T12:40:24Z",
+    "timestamp_osm_base": "2022-09-16T13:31:26Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -849,23 +849,22 @@
   "id": 301620832,
   "lat": 47.7154403,
   "lon": 9.2362658,
-  "timestamp": "2022-09-02T12:24:36Z",
-  "version": 3,
-  "changeset": 125696846,
-  "user": "btc_01",
-  "uid": 17011784,
+  "timestamp": "2022-09-16T12:47:23Z",
+  "version": 4,
+  "changeset": 126263125,
+  "user": "Igor Bubelov",
+  "uid": 2104834,
   "tags": {
     "addr:city": "Uhldingen-Mühlhofen",
     "addr:housenumber": "16",
     "addr:postcode": "88690",
     "addr:street": "Meersburger Straße",
     "amenity": "restaurant",
-    "currency:XBT": "Bitcoin",
+    "currency:XBT": "yes",
     "name": "Schilfhütte",
-    "payment:bitcoin": "yes",
     "payment:cryptocurrencies": "yes",
-    "payment:lightning": "Pay with Lighting",
-    "payment:onchain": "Pay with BTC-Onchain"
+    "payment:lightning": "yes",
+    "payment:onchain": "yes"
   }
 },
 {
@@ -873,44 +872,25 @@
   "id": 303179159,
   "lat": -38.0037393,
   "lon": -57.5619972,
-  "timestamp": "2021-04-08T17:38:58Z",
-  "version": 6,
-  "changeset": 102582083,
-  "user": "mweper",
-  "uid": 1311281,
+  "timestamp": "2022-09-16T12:50:05Z",
+  "version": 7,
+  "changeset": 126263243,
+  "user": "Igor Bubelov",
+  "uid": 2104834,
   "tags": {
     "addr:city": "Mar del Plata",
     "addr:housenumber": "2755",
     "addr:postcode": "7600",
     "addr:street": "Jujuy",
     "amenity": "theatre",
+    "currency:XBT": "yes",
     "internet_access": "wlan",
     "name": "Teatro El Galpón de las Artes",
-    "payment:bitcoin": "yes",
     "payment:cash": "yes",
     "payment:ep_mercadopago": "yes",
     "start_date": "1996",
-    "website": "Https://galponartes.com",
+    "website": "https://galponartes.com",
     "wheelchair": "yes"
-  }
-},
-{
-  "type": "node",
-  "id": 303254555,
-  "lat": 18.0159684,
-  "lon": -63.0337915,
-  "timestamp": "2019-04-15T18:12:54Z",
-  "version": 7,
-  "changeset": 69245433,
-  "user": "b-jazz-bot",
-  "uid": 9451067,
-  "tags": {
-    "addr:street": "Pelican Road",
-    "fixme": "housenumber and exact location?",
-    "name": "Villa In the Caribbean",
-    "payment:bitcoin": "yes",
-    "tourism": "apartment",
-    "website": "https://bitcoin.travel/listings/villa-in-the-caribbean/"
   }
 },
 {
@@ -918,11 +898,11 @@
   "id": 306047550,
   "lat": 41.8724454,
   "lon": 12.4496528,
-  "timestamp": "2022-04-25T14:43:51Z",
-  "version": 16,
-  "changeset": 120169882,
-  "user": "mircozorzo",
-  "uid": 224342,
+  "timestamp": "2022-09-16T12:57:09Z",
+  "version": 17,
+  "changeset": 126263544,
+  "user": "Igor Bubelov",
+  "uid": 2104834,
   "tags": {
     "addr:city": "Roma",
     "addr:postcode": "00152",
@@ -930,11 +910,11 @@
     "amenity": "doctors",
     "contact:email": "info@intera-mente.it",
     "contact:website": "http://www.intera-mente.it",
+    "currency:XBT": "yes",
     "description": "Psicologa esperta nella riduzione dello stress, tecniche di Midfulness e consulenza di coppia.",
     "fixme": "posizione",
     "healthcare": "psychotherapist",
-    "name": "Psicologa Giulia Bianchi",
-    "payment:bitcoin": "yes"
+    "name": "Psicologa Giulia Bianchi"
   }
 },
 {
@@ -6796,9 +6776,9 @@
   "id": 1830008574,
   "lat": 47.9473128,
   "lon": 16.8457205,
-  "timestamp": "2022-09-09T20:04:46Z",
-  "version": 5,
-  "changeset": 125994869,
+  "timestamp": "2022-09-16T12:51:34Z",
+  "version": 6,
+  "changeset": 126263325,
   "user": "christoph_m",
   "uid": 3008902,
   "tags": {
@@ -6814,7 +6794,7 @@
     "payment:cash": "yes",
     "payment:lightning": "yes",
     "phone": "+43 2167 8149",
-    "smoking": "yes",
+    "smoking": "no",
     "wheelchair": "limited"
   }
 },

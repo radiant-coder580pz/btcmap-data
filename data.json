@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-16T11:51:17Z",
+    "timestamp_osm_base": "2022-09-16T12:40:24Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -842,33 +842,6 @@
     "disused:shop": "bicycle",
     "name": "HUG Bike Shop",
     "website": "https://hugbikeshop.fi/"
-  }
-},
-{
-  "type": "node",
-  "id": 299022190,
-  "lat": 50.7156495,
-  "lon": -3.5262990,
-  "timestamp": "2022-02-13T18:16:08Z",
-  "version": 16,
-  "changeset": 117364577,
-  "user": "sec147",
-  "uid": 83127,
-  "tags": {
-    "addr:city": "Exeter",
-    "addr:postcode": "EX2 4DR",
-    "addr:street": "Weirfield Road",
-    "amenity": "pub",
-    "description": "Currently accepting Bitcoin only during CoinScrum Exeter events.",
-    "fhrs:id": "169175",
-    "name": "Port Royal Inn",
-    "payment:bitcoin": "yes",
-    "source:addr": "FHRS Open Data",
-    "toilets": "yes",
-    "toilets:wheelchair": "yes",
-    "website": "https://theportroyal.co.uk/",
-    "wheelchair": "limited",
-    "wikidata": "Q70628371"
   }
 },
 {

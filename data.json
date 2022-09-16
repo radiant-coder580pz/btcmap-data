@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-16T07:28:52Z",
+    "timestamp_osm_base": "2022-09-16T10:48:01Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -159710,16 +159710,16 @@
   "id": 10024052656,
   "lat": 47.8125071,
   "lon": 9.3095004,
-  "timestamp": "2022-09-14T15:15:13Z",
-  "version": 3,
-  "changeset": 126187096,
-  "user": "Igor Bubelov",
-  "uid": 2104834,
+  "timestamp": "2022-09-16T10:29:10Z",
+  "version": 4,
+  "changeset": 126258017,
+  "user": "wurzelast",
+  "uid": 2066394,
   "tags": {
     "addr:city": "Heiligenberg",
     "addr:housenumber": "3",
+    "addr:place": "Baustadel",
     "addr:postcode": "88633",
-    "addr:street": "Baustadel",
     "currency:XBT": "yes",
     "description": "2 separate apartements. One for 4-6 people and one for 2-4. Fully equipped",
     "email": "baustadel@pm.me",

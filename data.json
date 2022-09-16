@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-16T13:31:26Z",
+    "timestamp_osm_base": "2022-09-16T17:53:54Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -20685,11 +20685,11 @@
   "id": 2547460753,
   "lat": 33.5788572,
   "lon": -101.8677330,
-  "timestamp": "2021-03-12T23:41:06Z",
-  "version": 6,
-  "changeset": 100937471,
-  "user": "falcon2",
-  "uid": 1868422,
+  "timestamp": "2022-09-16T17:39:13Z",
+  "version": 7,
+  "changeset": 126273144,
+  "user": "elodienix",
+  "uid": 13007399,
   "tags": {
     "addr:city": "Lubbock",
     "addr:housename": "Peter M Studios",
@@ -20697,7 +20697,6 @@
     "addr:postcode": "79401",
     "addr:street": "18th Street",
     "name": "Peter M Studios & Photobooth",
-    "note": "Best Photobooth in Lubbock!!  Awesome wedding photographer!",
     "payment:bitcoin": "yes",
     "phone": "+1 210-219-4977",
     "shop": "photo",

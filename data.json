@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-16T19:20:38Z",
+    "timestamp_osm_base": "2022-09-17T05:13:06Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -922,44 +922,24 @@
   "id": 310973848,
   "lat": 60.1605345,
   "lon": 24.9390492,
-  "timestamp": "2022-05-04T13:26:23Z",
-  "version": 12,
-  "changeset": 120544193,
-  "user": "pyyhttu",
-  "uid": 8980540,
+  "timestamp": "2022-09-17T04:11:50Z",
+  "version": 13,
+  "changeset": 126284052,
+  "user": "Igor Bubelov",
+  "uid": 2104834,
   "tags": {
     "addr:city": "Helsinki",
     "addr:country": "FI",
     "addr:housenumber": "18",
     "addr:postcode": "00150",
     "addr:street": "Merimiehenkatu",
+    "currency:XBT": "yes",
     "name": "Beauty Lounge",
-    "payment:bitcoin": "yes",
     "payment:credit_cards": "yes",
     "payment:debit_cards": "yes",
     "phone": "+358401488477",
     "shop": "beauty",
     "website": "http://beautylounge.fi/"
-  }
-},
-{
-  "type": "node",
-  "id": 312483922,
-  "lat": 53.8121386,
-  "lon": -1.7493694,
-  "timestamp": "2019-03-23T02:40:18Z",
-  "version": 3,
-  "changeset": 68433144,
-  "user": "b-jazz-bot",
-  "uid": 9451067,
-  "tags": {
-    "addr:housenumber": "111",
-    "addr:street": "Bolton Lane",
-    "description": "BTC payment via Wedeliverlocal.",
-    "name": "Premier Convenience Store",
-    "payment:bitcoin": "yes",
-    "shop": "convenience",
-    "website": "https://www.wedeliverlocal.co.uk/premier-whiteways-store"
   }
 },
 {

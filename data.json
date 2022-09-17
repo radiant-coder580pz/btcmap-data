@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-17T15:20:38Z",
+    "timestamp_osm_base": "2022-09-17T15:44:09Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -159631,6 +159631,45 @@
     "payment:cash": "yes",
     "website": "https://cryptomat.com/",
     "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 10031849195,
+  "lat": -8.6904321,
+  "lon": 115.1724154,
+  "timestamp": "2022-09-17T15:38:16Z",
+  "version": 1,
+  "changeset": 126303775,
+  "user": "visabyflado",
+  "uid": 17157401,
+  "tags": {
+    "addr:city": "Seminyak, Kuta, Kabupaten Badung, Bali, Indonesia",
+    "addr:housenumber": "88",
+    "addr:postcode": "80361",
+    "addr:street": "Sunset Road",
+    "email": "visa@flado.id",
+    "image": "https://flado.id/wp-content/uploads/2021/04/flado-office-work-1.jpg",
+    "name": "Visa Agency by Flado Indonesia",
+    "opening_hours": "Mo-Fr 08:00-17:00",
+    "operator": "PT Flado Indonesia Utama",
+    "payment:bitcoin": "yes",
+    "payment:cards": "yes",
+    "payment:cash": "yes",
+    "payment:contactless": "yes",
+    "payment:credit_cards": "yes",
+    "payment:cryptocurrencies": "yes",
+    "payment:debit_cards": "yes",
+    "payment:electronic_purses": "yes",
+    "payment:maestro": "yes",
+    "payment:mastercard": "yes",
+    "payment:visa": "yes",
+    "payment:visa_debit": "yes",
+    "payment:visa_electron": "yes",
+    "phone": "+6281239134485",
+    "ref:vatin": "412216079905000",
+    "shop": "travel_agency",
+    "website": "https://flado.id"
   }
 },
 {

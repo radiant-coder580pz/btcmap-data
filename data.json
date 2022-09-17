@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-17T15:44:09Z",
+    "timestamp_osm_base": "2022-09-17T19:15:22Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -159670,6 +159670,53 @@
     "ref:vatin": "412216079905000",
     "shop": "travel_agency",
     "website": "https://flado.id"
+  }
+},
+{
+  "type": "node",
+  "id": 10032192343,
+  "lat": 41.6493421,
+  "lon": 41.6348400,
+  "timestamp": "2022-09-17T18:53:08Z",
+  "version": 1,
+  "changeset": 126309712,
+  "user": "empty_child",
+  "uid": 13256444,
+  "tags": {
+    "addr:housenumber": "4",
+    "addr:street": "კოტე მარჯანიშვილის ქუჩა",
+    "amenity": "bureau_de_change",
+    "check_date": "2022-09-17",
+    "currency:XBT": "yes",
+    "level": "0",
+    "name": "ბლოქ სკვეარ",
+    "name:en": "Block square",
+    "name:ka": "ბლოქ სკვეარ",
+    "opening_hours": "11:00-20:00",
+    "phone": "+995 577 37 00 11",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 10032192345,
+  "lat": 41.6500202,
+  "lon": 41.6393910,
+  "timestamp": "2022-09-17T18:53:08Z",
+  "version": 1,
+  "changeset": 126309712,
+  "user": "empty_child",
+  "uid": 13256444,
+  "tags": {
+    "addr:housenumber": "24",
+    "addr:street": "გენერალ მაზნიაშვილის ქუჩა",
+    "amenity": "bureau_de_change",
+    "check_date": "2022-09-17",
+    "currency:XBT": "yes",
+    "level": "0",
+    "name:en": "Ravestag",
+    "opening_hours": "Mo-Sa 12:00-20:00; Su 12:00-18:00",
+    "wheelchair": "no"
   }
 },
 {

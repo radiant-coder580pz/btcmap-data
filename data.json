@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-17T14:40:05Z",
+    "timestamp_osm_base": "2022-09-17T14:52:13Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -1135,59 +1135,14 @@
 },
 {
   "type": "node",
-  "id": 372812635,
-  "lat": 37.8103595,
-  "lon": -122.2457650,
-  "timestamp": "2021-07-01T17:35:40Z",
-  "version": 7,
-  "changeset": 107272622,
-  "user": "JessAk71",
-  "uid": 381909,
-  "tags": {
-    "addr:city": "Oakland",
-    "addr:housenumber": "3215",
-    "addr:postcode": "94610",
-    "addr:state": "CA",
-    "addr:street": "Lakeshore Avenue",
-    "leisure": "fitness_centre",
-    "name": "Monkey Yoga",
-    "opening_hours": "Tuesdays, Noon Power Hour with Avram",
-    "payment:bitcoin": "yes",
-    "payment:coins": "yes",
-    "sport": "yoga",
-    "website": "http://www.monkeyyoga.com/"
-  }
-},
-{
-  "type": "node",
-  "id": 387251061,
-  "lat": 37.7949855,
-  "lon": -122.4234775,
-  "timestamp": "2018-05-31T20:16:04Z",
-  "version": 3,
-  "changeset": 59442401,
-  "user": "Mateusz Konieczny",
-  "uid": 1722488,
-  "tags": {
-    "addr:housenumber": "2103",
-    "addr:street": "Van Ness Avenue",
-    "description": "Laundry Locker operates 24 x 7 kiosks for dropping off and picking up your dry cleaning and wash & fold. Registered customers can access our kiosks anytime.",
-    "name": "Laundry Locker Kiosk",
-    "payment:bitcoin": "yes",
-    "shop": "laundry",
-    "website": "https://laundrylocker.com"
-  }
-},
-{
-  "type": "node",
   "id": 391557771,
   "lat": 53.7310249,
   "lon": 9.8956695,
-  "timestamp": "2021-07-05T01:22:53Z",
-  "version": 7,
-  "changeset": 107410608,
-  "user": "DaN0mic",
-  "uid": 12999434,
+  "timestamp": "2022-09-17T14:45:37Z",
+  "version": 8,
+  "changeset": 126302000,
+  "user": "Igor Bubelov",
+  "uid": 2104834,
   "tags": {
     "addr:city": "Quickborn",
     "addr:country": "DE",
@@ -1196,13 +1151,13 @@
     "addr:street": "Kieler Straße",
     "amenity": "fast_food",
     "cuisine": "pizza",
+    "currency:XBT": "yes",
     "delivery": "yes",
     "email": "j.singh@web.de",
     "name": "New Empire Pizza Service",
     "opening_hours": "Su,Mo 11:30-22:30; Tu-Fr 11:00-14:30,17:00-22:30; Sa 16:00-23:00",
     "operator": "Singh Brothers UG",
     "payment:american_express": "yes",
-    "payment:bitcoin": "yes",
     "payment:cash": "yes",
     "payment:coins": "yes",
     "payment:contactless": "yes",
@@ -1214,29 +1169,6 @@
     "payment:visa_debit": "yes",
     "phone": "+49 4106 797074",
     "website": "https://www.new-empire-food.de/"
-  }
-},
-{
-  "type": "node",
-  "id": 399359264,
-  "lat": 45.4752412,
-  "lon": 9.1394326,
-  "timestamp": "2017-05-01T04:31:29Z",
-  "version": 12,
-  "changeset": 48296862,
-  "user": "matbech",
-  "uid": 124813,
-  "tags": {
-    "addr:city": "Milano",
-    "addr:country": "IT",
-    "addr:housenumber": "6",
-    "addr:postcode": "20148",
-    "addr:street": "Via Mariotto Albertinelli",
-    "leisure": "fitness_centre",
-    "name": "Yogarte",
-    "payment:bitcoin": "yes",
-    "sport": "yoga",
-    "website": "http://www.yogarte.it"
   }
 },
 {

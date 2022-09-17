@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-17T14:52:13Z",
+    "timestamp_osm_base": "2022-09-17T15:20:38Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -1176,25 +1176,25 @@
   "id": 415865002,
   "lat": 60.1645366,
   "lon": 24.9327511,
-  "timestamp": "2020-01-17T20:17:25Z",
-  "version": 12,
-  "changeset": 79714066,
-  "user": "EspooMapper",
-  "uid": 6271206,
+  "timestamp": "2022-09-17T15:04:23Z",
+  "version": 13,
+  "changeset": 126302709,
+  "user": "Igor Bubelov",
+  "uid": 2104834,
   "tags": {
     "addr:city": "Helsinki",
     "addr:country": "FI",
     "addr:housenumber": "36",
     "addr:postcode": "00120",
     "addr:street": "Albertinkatu",
+    "currency:XBT": "yes",
     "description": "HSC is Finland's oldest indoor shooting range. We offer a wide range of rental guns and professional instruction from beginners to pro's.",
     "leisure": "pitch",
     "name": "Osuva Range & Training;Helsinki Shooting Club",
     "opening_hours": "Mo-Th 11:00-21:00; Fr 12:00-23:00; Sa 12:00-23:00; Su 12:00-18:00",
-    "payment:bitcoin": "yes",
     "phone": "+358 9 8569 6980",
     "sport": "shooting",
-    "website": "www.hsc.fi;www.osuva.com",
+    "website": "https://osuva.com",
     "wheelchair": "limited"
   }
 },
@@ -1203,11 +1203,11 @@
   "id": 420776812,
   "lat": 44.4952185,
   "lon": 11.3247363,
-  "timestamp": "2019-03-08T07:58:10Z",
-  "version": 6,
-  "changeset": 67912768,
-  "user": "Humus015",
-  "uid": 3252237,
+  "timestamp": "2022-09-17T15:07:39Z",
+  "version": 7,
+  "changeset": 126302803,
+  "user": "Igor Bubelov",
+  "uid": 2104834,
   "tags": {
     "amenity": "pharmacy",
     "currency:XBT": "yes",
@@ -1215,8 +1215,7 @@
     "email": "farmacialodi@yahoo.it",
     "name": "Lodi",
     "name:it": "Lodi",
-    "payment:bitcoin": "yes",
-    "payment:bitcoin:operator": "inbitcoin.it",
+    "payment:bitcoin:operator": "https://www.farmaciainrete.it/",
     "phone": "+390516143978"
   }
 },

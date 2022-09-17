@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-17T19:15:22Z",
+    "timestamp_osm_base": "2022-09-17T22:42:53Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -189709,11 +189709,11 @@
 {
   "type": "way",
   "id": 434737887,
-  "timestamp": "2019-03-29T04:35:05Z",
-  "version": 3,
-  "changeset": 68651182,
-  "user": "b-jazz-bot",
-  "uid": 9451067,
+  "timestamp": "2022-09-17T22:22:16Z",
+  "version": 4,
+  "changeset": 126314199,
+  "user": "Azimech",
+  "uid": 16811048,
   "bounds": {
     "minlat": 46.0831654,
     "minlon": 14.4547965,
@@ -189745,7 +189745,9 @@
     "name": "VET d.o.o.",
     "office": "plumbing",
     "payment:bitcoin": "yes",
-    "shop": "furnace",
+    "ref:gurs:hs_mid": "24305520",
+    "ref:gurs:sta_sid": "32689041",
+    "shop": "fireplace",
     "website": "https://www.vetdoo.si/"
   }
 },

@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-18T07:25:08Z",
+    "timestamp_osm_base": "2022-09-18T09:18:51Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -108264,11 +108264,11 @@
   "id": 3947240594,
   "lat": 32.6513420,
   "lon": -16.9115766,
-  "timestamp": "2022-09-12T14:21:13Z",
-  "version": 6,
-  "changeset": 126093076,
-  "user": "FREE Madeira",
-  "uid": 17079311,
+  "timestamp": "2022-09-18T09:13:54Z",
+  "version": 7,
+  "changeset": 126323130,
+  "user": "b-jazz-bot",
+  "uid": 9451067,
   "tags": {
     "addr:city": "Funchal",
     "addr:housenumber": "41",
@@ -108283,7 +108283,7 @@
     "payment:onchain": "yes",
     "phone": "+351291006530",
     "survey:date": "2022-09-12",
-    "website": "coworkfunchal.com"
+    "website": "https://coworkfunchal.com/"
   }
 },
 {
@@ -158884,11 +158884,11 @@
   "id": 10011487439,
   "lat": 32.6464300,
   "lon": -16.9298291,
-  "timestamp": "2022-09-09T14:13:16Z",
-  "version": 1,
-  "changeset": 125983646,
-  "user": "FREE Madeira",
-  "uid": 17079311,
+  "timestamp": "2022-09-18T09:13:38Z",
+  "version": 2,
+  "changeset": 126323123,
+  "user": "b-jazz-bot",
+  "uid": 9451067,
   "tags": {
     "addr:city": "Funchal",
     "addr:housenumber": "47",
@@ -158902,7 +158902,7 @@
     "payment:onchain": "yes",
     "phone": "+351‭925444444‬",
     "survey:date": "2022-09-09",
-    "website": "anislandapart.com"
+    "website": "https://anislandapart.com/"
   }
 },
 {
@@ -159018,11 +159018,11 @@
   "id": 10016008392,
   "lat": 32.6463798,
   "lon": -16.9298181,
-  "timestamp": "2022-09-11T14:58:16Z",
-  "version": 1,
-  "changeset": 126052689,
-  "user": "FREE Madeira",
-  "uid": 17079311,
+  "timestamp": "2022-09-18T09:13:58Z",
+  "version": 2,
+  "changeset": 126323132,
+  "user": "b-jazz-bot",
+  "uid": 9451067,
   "tags": {
     "addr:city": "Funchal",
     "addr:housenumber": "47",
@@ -159036,7 +159036,7 @@
     "payment:onchain": "yes",
     "phone": "+351916001177",
     "survey:date": "2022-09-11",
-    "website": "monsterabooks.com"
+    "website": "https://monsterabooks.com/"
   }
 },
 {
@@ -159044,11 +159044,11 @@
   "id": 10016016902,
   "lat": 32.6464969,
   "lon": -16.9298554,
-  "timestamp": "2022-09-11T14:56:25Z",
-  "version": 1,
-  "changeset": 126052608,
-  "user": "FREE Madeira",
-  "uid": 17079311,
+  "timestamp": "2022-09-18T09:13:50Z",
+  "version": 2,
+  "changeset": 126323127,
+  "user": "b-jazz-bot",
+  "uid": 9451067,
   "tags": {
     "addr:city": "Funchal",
     "addr:housenumber": "47",
@@ -159062,7 +159062,7 @@
     "payment:onchain": "yes",
     "phone": "+351962824040",
     "survey:date": "2022-09-11",
-    "website": "wearemanta.com"
+    "website": "https://wearemanta.com/"
   }
 },
 {

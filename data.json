@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-18T15:44:54Z",
+    "timestamp_osm_base": "2022-09-18T16:28:39Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -159245,11 +159245,11 @@
   "id": 10018738330,
   "lat": 54.1536509,
   "lon": -4.4863711,
-  "timestamp": "2022-09-12T15:58:53Z",
-  "version": 1,
-  "changeset": 126096917,
-  "user": "CoinCornerMSW",
-  "uid": 16998970,
+  "timestamp": "2022-09-18T16:25:35Z",
+  "version": 2,
+  "changeset": 126337618,
+  "user": "b-jazz-bot",
+  "uid": 9451067,
   "tags": {
     "addr:city": "Douglas",
     "addr:housename": "Tracey Bell Clinic",
@@ -159262,7 +159262,7 @@
     "payment:lightning": "yes",
     "payment:lightningnfc": "yes",
     "phone": "+441624613323",
-    "website": "http://www.traceybell.co.uk/"
+    "website": "https://www.traceybell.co.uk/"
   }
 },
 {

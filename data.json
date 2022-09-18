@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-18T13:20:39Z",
+    "timestamp_osm_base": "2022-09-18T15:44:54Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -159711,6 +159711,32 @@
     "payment:lightning": "yes",
     "shop": "yes",
     "survey:date": "2022-09-18"
+  }
+},
+{
+  "type": "node",
+  "id": 10033977830,
+  "lat": 41.6491964,
+  "lon": 41.6393758,
+  "timestamp": "2022-09-18T15:39:27Z",
+  "version": 1,
+  "changeset": 126335903,
+  "user": "empty_child",
+  "uid": 13256444,
+  "tags": {
+    "addr:housenumber": "27",
+    "addr:street": "კ. გამსახურდიას ქუჩა",
+    "amenity": "bureau_de_change",
+    "check_date": "2022-09-18",
+    "currency:ETH": "yes",
+    "currency:LTC": "yes",
+    "currency:USDT": "yes",
+    "currency:XBT": "yes",
+    "level": "0",
+    "name": "GlobEx",
+    "opening_hours": "10:00-20:00",
+    "phone": "+995 591 03 69 26",
+    "wheelchair": "no"
   }
 },
 {

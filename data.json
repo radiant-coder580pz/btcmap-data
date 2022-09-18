@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-18T12:38:08Z",
+    "timestamp_osm_base": "2022-09-18T13:20:39Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -177920,41 +177920,43 @@
 {
   "type": "way",
   "id": 256102672,
-  "timestamp": "2015-03-12T00:17:59Z",
-  "version": 6,
-  "changeset": 29417125,
-  "user": "Zibi-importy",
-  "uid": 1879367,
+  "timestamp": "2022-09-18T12:53:01Z",
+  "version": 7,
+  "changeset": 126329835,
+  "user": "Władysław Komorek",
+  "uid": 693154,
   "bounds": {
-    "minlat": 51.4701495,
-    "minlon": 21.5427700,
-    "maxlat": 51.4702691,
-    "maxlon": 21.5429363
+    "minlat": 51.4701716,
+    "minlon": 21.5427548,
+    "maxlat": 51.4702980,
+    "maxlon": 21.5429201
   },
   "nodes": [
-    3186114942,
-    3186117081,
     3186116786,
+    3186117081,
+    3186114942,
     3186116811,
-    3186114942
+    3186116786
   ],
   "geometry": [
-    { "lat": 51.4702691, "lon": 21.5427992 },
-    { "lat": 51.4701643, "lon": 21.5427700 },
-    { "lat": 51.4701495, "lon": 21.5429072 },
-    { "lat": 51.4702543, "lon": 21.5429363 },
-    { "lat": 51.4702691, "lon": 21.5427992 }
+    { "lat": 51.4701716, "lon": 21.5428820 },
+    { "lat": 51.4701891, "lon": 21.5427548 },
+    { "lat": 51.4702980, "lon": 21.5427930 },
+    { "lat": 51.4702807, "lon": 21.5429201 },
+    { "lat": 51.4701716, "lon": 21.5428820 }
   ],
   "tags": {
     "addr:city:simc": "0618579",
     "addr:housenumber": "58",
     "addr:place": "Brzustów",
     "addr:postcode": "26-930",
-    "building": "commercial",
+    "building": "house",
+    "building:levels": "1",
     "name": "Graming.pl",
     "payment:bitcoin": "yes",
     "payment:litecoin": "yes",
     "phone": "+48 505 156 328",
+    "source": "www.geoportal.gov.pl",
     "source:addr": "garbatkaletnisko.e-mapa.net",
     "website": "http://graming.pl/"
   }

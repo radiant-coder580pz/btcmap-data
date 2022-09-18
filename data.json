@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-18T16:28:39Z",
+    "timestamp_osm_base": "2022-09-18T19:16:08Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -155084,25 +155084,6 @@
     "office": "company",
     "payment:bitcoin": "yes",
     "website": "https://tumult.com/"
-  }
-},
-{
-  "type": "node",
-  "id": 9694378842,
-  "lat": 50.5478807,
-  "lon": 3.7442028,
-  "timestamp": "2022-04-26T06:51:49Z",
-  "version": 1,
-  "changeset": 120196068,
-  "user": "Valerian lebgdelastreetzer",
-  "uid": 15703529,
-  "tags": {
-    "amenity": "vending_machine",
-    "currency:HUF": "yes",
-    "operator": "Dieu",
-    "payment:bitcoin": "yes",
-    "ref": "667",
-    "vending": "condoms"
   }
 },
 {

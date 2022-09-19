@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-19T10:51:39Z",
+    "timestamp_osm_base": "2022-09-19T11:40:23Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -159759,6 +159759,36 @@
     "payment:onchain": "yes",
     "phone": "+264 81 423 4243",
     "smoking": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 10036326201,
+  "lat": 3.0237571,
+  "lon": 101.5819919,
+  "timestamp": "2022-09-19T11:33:05Z",
+  "version": 1,
+  "changeset": 126367636,
+  "user": "KF Chan",
+  "uid": 17174778,
+  "tags": {
+    "addr:city": "Subang Jaya",
+    "addr:housenumber": "63",
+    "addr:postcode": "47630",
+    "addr:street": "Jalan USJ 21/11",
+    "amenity": "cafe",
+    "cuisine": "coffee_shop",
+    "currency:XBT": "yes",
+    "internet_access": "wlan",
+    "internet_access:fee": "customers",
+    "internet_access:ssid": "myespressocafe",
+    "name": "MyEspresso Cafe",
+    "opening_hours": "Mo-Su 11:00-19:00",
+    "payment:lightning": "yes",
+    "payment:onchain": "yes",
+    "phone": "+60162239213",
+    "survey:date": "2022-09-19",
+    "website": "www.myespresso.my"
   }
 },
 {

@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-19T10:26:09Z",
+    "timestamp_osm_base": "2022-09-19T10:51:39Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -32282,16 +32282,16 @@
   "id": 2581641937,
   "lat": 52.4028033,
   "lon": 7.0350603,
-  "timestamp": "2020-06-07T19:36:56Z",
-  "version": 5,
-  "changeset": 86317908,
-  "user": "CartoKees",
-  "uid": 927112,
+  "timestamp": "2022-09-19T10:27:34Z",
+  "version": 6,
+  "changeset": 126365040,
+  "user": "Hans Bieshaar",
+  "uid": 3115650,
   "tags": {
     "addr:city": "Denekamp",
     "addr:country": "NL",
     "addr:housenumber": "234A",
-    "addr:postcode": "7531NM",
+    "addr:postcode": "7591NM",
     "addr:street": "Nordhornsestraat",
     "name": "VitaminBest",
     "operator": "VitaminBest",
@@ -111140,11 +111140,11 @@
   "id": 4435192467,
   "lat": 42.3341440,
   "lon": -7.8617829,
-  "timestamp": "2021-12-26T23:34:06Z",
-  "version": 5,
-  "changeset": 115403494,
-  "user": "kapazao_import",
-  "uid": 8770019,
+  "timestamp": "2022-09-19T10:27:42Z",
+  "version": 6,
+  "changeset": 126365051,
+  "user": "jeslop",
+  "uid": 275212,
   "tags": {
     "addr:city": "Ourense",
     "addr:housenumber": "17",
@@ -111156,7 +111156,7 @@
     "payment:bitcoin": "yes",
     "payment:coins": "yes",
     "payment:credit_cards": "yes",
-    "shop": "Grow_Shop",
+    "shop": "cannabis",
     "twitter": "@grow_shop",
     "website": "https://semillas-de-marihuana.com"
   }
@@ -159733,6 +159733,32 @@
     "payment:onchain": "yes",
     "phone": "+264 81 679 7037",
     "website": "https://smokeymare.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 10036195448,
+  "lat": -22.5793138,
+  "lon": 17.0846911,
+  "timestamp": "2022-09-19T10:38:46Z",
+  "version": 1,
+  "changeset": 126365525,
+  "user": "EasySats",
+  "uid": 17173701,
+  "tags": {
+    "addr:city": "Windhoek",
+    "addr:street": "Macadam Street",
+    "amenity": "pub",
+    "brewery": "yes",
+    "cuisine": "pizza;burger;italian;regional;chicken",
+    "currency:XBT": "yes",
+    "description": "The Wolfshack is a Pub & Restaurant with occasional live music and permanent good food.",
+    "name": "The Wolfshack",
+    "opening_hours": "Tu-Fr 12:00-22:00",
+    "payment:lightning": "yes",
+    "payment:onchain": "yes",
+    "phone": "+264 81 423 4243",
+    "smoking": "yes"
   }
 },
 {

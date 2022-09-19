@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-19T19:00:09Z",
+    "timestamp_osm_base": "2022-09-19T20:23:21Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -159873,6 +159873,46 @@
     "payment:lightning": "yes",
     "phone": "+63 928 559 9809",
     "website": "https://moksha-cafe.ola.click/"
+  }
+},
+{
+  "type": "node",
+  "id": 10038002451,
+  "lat": 11.9622127,
+  "lon": 121.9242258,
+  "timestamp": "2022-09-19T20:03:09Z",
+  "version": 1,
+  "changeset": 126395438,
+  "user": "nathan_day",
+  "uid": 16971158,
+  "tags": {
+    "amenity": "cafe",
+    "cuisine": "coffee",
+    "currency:XBT": "yes",
+    "name": "Red Coco Coffee Bar",
+    "payment:lightning": "yes",
+    "website": "https://redcoconut.com.ph/"
+  }
+},
+{
+  "type": "node",
+  "id": 10038020823,
+  "lat": 11.9780660,
+  "lon": 121.9141994,
+  "timestamp": "2022-09-19T20:14:39Z",
+  "version": 1,
+  "changeset": 126395789,
+  "user": "nathan_day",
+  "uid": 16971158,
+  "tags": {
+    "amenity": "cafe",
+    "currency:XBT": "yes",
+    "email": "kapedrip@gmail.com",
+    "name": "Kape Drip Coffee Shop",
+    "opening_hours": "Mo-Su 08:00-22:00",
+    "payment:lightning": "yes",
+    "phone": "+63 949 119 0792",
+    "website": "peddlr.io/store/kape-drip-coffee-shop-178073"
   }
 },
 {

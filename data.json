@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-19T20:23:21Z",
+    "timestamp_osm_base": "2022-09-19T21:20:10Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -102743,27 +102743,6 @@
 },
 {
   "type": "node",
-  "id": 3556481426,
-  "lat": 60.1694624,
-  "lon": 24.9443140,
-  "timestamp": "2015-05-29T14:49:30Z",
-  "version": 1,
-  "changeset": 31564650,
-  "user": "Henu",
-  "uid": 27895,
-  "tags": {
-    "addr:city": "Helsinki",
-    "addr:housenumber": "8",
-    "addr:postcode": "00100",
-    "addr:street": "Mikonkatu",
-    "amenity": "bar",
-    "name": "Time Bar",
-    "payment:bitcoin": "yes",
-    "website": "http://www.bigtimebar.com/"
-  }
-},
-{
-  "type": "node",
   "id": 3557719046,
   "lat": 1.3257047,
   "lon": 103.9320408,
@@ -159877,6 +159856,25 @@
 },
 {
   "type": "node",
+  "id": 10038000776,
+  "lat": -34.3915867,
+  "lon": 20.8258843,
+  "timestamp": "2022-09-19T21:04:41Z",
+  "version": 2,
+  "changeset": 126397150,
+  "user": "mrjonesza",
+  "uid": 1697546,
+  "tags": {
+    "amenity": "restaurant",
+    "currency:XBT": "yes",
+    "name": "Ellie's on Main",
+    "payment:lightning": "yes",
+    "payment:onchain": "yes",
+    "survey:date": "2022-09-19"
+  }
+},
+{
+  "type": "node",
   "id": 10038002451,
   "lat": 11.9622127,
   "lon": 121.9242258,
@@ -159913,6 +159911,45 @@
     "payment:lightning": "yes",
     "phone": "+63 949 119 0792",
     "website": "peddlr.io/store/kape-drip-coffee-shop-178073"
+  }
+},
+{
+  "type": "node",
+  "id": 10038041489,
+  "lat": -34.3949511,
+  "lon": 20.8476935,
+  "timestamp": "2022-09-19T21:06:17Z",
+  "version": 2,
+  "changeset": 126397190,
+  "user": "mrjonesza",
+  "uid": 1697546,
+  "tags": {
+    "currency:XBT": "yes",
+    "name": "Nella se winkel",
+    "payment:lightning": "yes",
+    "payment:onchain": "yes",
+    "shop": "supermarket",
+    "survey:date": "2022-09-19"
+  }
+},
+{
+  "type": "node",
+  "id": 10038072329,
+  "lat": -34.3944486,
+  "lon": 20.8515490,
+  "timestamp": "2022-09-19T21:07:19Z",
+  "version": 2,
+  "changeset": 126397221,
+  "user": "mrjonesza",
+  "uid": 1697546,
+  "tags": {
+    "currency:XBT": "yes",
+    "fee": "yes",
+    "leisure": "miniature_golf",
+    "name": "Put put",
+    "payment:lightning": "yes",
+    "payment:onchain": "yes",
+    "survey:date": "2022-09-19"
   }
 },
 {

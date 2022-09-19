@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-19T14:48:09Z",
+    "timestamp_osm_base": "2022-09-19T16:29:54Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -5137,11 +5137,11 @@
   "id": 1529563174,
   "lat": 45.8886103,
   "lon": 11.0353744,
-  "timestamp": "2017-05-13T23:24:31Z",
-  "version": 6,
-  "changeset": 48661799,
-  "user": "inbitcoin",
-  "uid": 4533749,
+  "timestamp": "2022-09-19T16:07:54Z",
+  "version": 7,
+  "changeset": 126376724,
+  "user": "Yaaaaaaaa",
+  "uid": 14093483,
   "tags": {
     "brand": "Aprilia;Peugeot",
     "clothes": "yes",
@@ -5152,7 +5152,6 @@
     "payment:bitcoin": "yes",
     "payment:bitcoin:operator": "inbitcoin.it",
     "repair": "yes",
-    "sale": "yes",
     "shop": "motorcycle"
   }
 },
@@ -140809,6 +140808,38 @@
     "phone": "+39 081 239 4621",
     "shop": "books",
     "website": "www.giorgiolieto.com"
+  }
+},
+{
+  "type": "node",
+  "id": 7159146385,
+  "lat": 37.7410216,
+  "lon": -25.6685237,
+  "timestamp": "2022-09-19T16:20:04Z",
+  "version": 3,
+  "changeset": 126384813,
+  "user": "f321x",
+  "uid": 17083677,
+  "tags": {
+    "addr:housenumber": "48",
+    "addr:street": "Rua Hintze Ribeiro",
+    "amenity": "cafe",
+    "cuisine": "coffee_shop;pizza;ice_cream",
+    "currency:XBT": "yes",
+    "diet:vegan": "yes",
+    "diet:vegetarian": "yes",
+    "drink:beer": "yes",
+    "drink:espresso": "yes",
+    "drink:wine": "yes",
+    "indoor_seating": "yes",
+    "internet_access": "wlan",
+    "internet_access:fee": "customers",
+    "name": "Intz48",
+    "opening_hours": "Mo,We-Sa 09:00-15:00",
+    "outdoor_seating": "yes",
+    "payment:lightning": "yes",
+    "phone": "+351 296 707 655",
+    "website": "https://intz48.business.site/"
   }
 },
 {

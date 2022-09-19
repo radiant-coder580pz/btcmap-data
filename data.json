@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-19T08:30:25Z",
+    "timestamp_osm_base": "2022-09-19T09:37:38Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -136877,9 +136877,9 @@
   "id": 6503288231,
   "lat": 45.4350370,
   "lon": 12.3409140,
-  "timestamp": "2022-09-19T07:54:14Z",
-  "version": 4,
-  "changeset": 126358605,
+  "timestamp": "2022-09-19T09:34:41Z",
+  "version": 5,
+  "changeset": 126362725,
   "user": "bitcoininvenice",
   "uid": 17038371,
   "tags": {
@@ -136892,6 +136892,7 @@
     "name": "Oreficeria Gioielleria Dogale",
     "payment:bitcoin": "yes",
     "payment:bitcoin_lightning": "yes",
+    "payment:lightningnfc": "yes",
     "phone": "+39 0415287549",
     "shop": "jewelry",
     "website": "http://www.gioiellivenezia.com"
@@ -159686,6 +159687,28 @@
     "name": "Kalven The Cat Scratcher Specialist",
     "shop": "pet",
     "website": "https://www.kalven.co.uk"
+  }
+},
+{
+  "type": "node",
+  "id": 10035938701,
+  "lat": 45.4542033,
+  "lon": 12.3510493,
+  "timestamp": "2022-09-19T08:33:21Z",
+  "version": 1,
+  "changeset": 126360159,
+  "user": "bitcoininvenice",
+  "uid": 17038371,
+  "tags": {
+    "addr:city": "Murano",
+    "addr:housenumber": "6",
+    "addr:postcode": "30141",
+    "addr:street": "Ramo Domenico Gisberti",
+    "name": "Sunset Yogurt",
+    "payment:bitcoin": "yes",
+    "phone": "+39 3703689211",
+    "shop": "jewelry",
+    "website": "https://sunsetyogurt.com/"
   }
 },
 {

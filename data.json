@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-19T14:25:53Z",
+    "timestamp_osm_base": "2022-09-19T14:48:09Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -152069,9 +152069,9 @@
   "id": 9215009717,
   "lat": 52.5131962,
   "lon": 13.4525181,
-  "timestamp": "2022-09-19T14:00:41Z",
-  "version": 7,
-  "changeset": 126375965,
+  "timestamp": "2022-09-19T14:40:08Z",
+  "version": 8,
+  "changeset": 126378491,
   "user": "2FakTor",
   "uid": 17175269,
   "tags": {
@@ -152085,7 +152085,7 @@
     "check_date": "2022-05-21",
     "currency:XBT": "yes",
     "diet:vegetarian": "yes",
-    "name": "Chipi Chipi Bombóm",
+    "name": "Chipi Chipi Bombón",
     "opening_hours": "Su-Th 13:00-23:00 / Fr-Sa 13:00-0:00",
     "payment:lightning": "yes",
     "payment:onchain": "yes",

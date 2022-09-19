@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-18T19:16:08Z",
+    "timestamp_osm_base": "2022-09-19T02:26:46Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -94131,23 +94131,21 @@
   "type": "node",
   "id": 3277693469,
   "lat": 37.7760156,
-  "lon": -122.4233024,
-  "timestamp": "2015-12-02T22:15:20Z",
-  "version": 2,
-  "changeset": 35716397,
-  "user": "wegavision",
-  "uid": 564585,
+  "lon": -122.4233020,
+  "timestamp": "2022-09-19T00:56:07Z",
+  "version": 3,
+  "changeset": 126349268,
+  "user": "pootriarch",
+  "uid": 15537949,
   "tags": {
     "addr:city": "San Francisco",
     "addr:housenumber": "330",
     "addr:postcode": "94102",
     "addr:state": "CA",
     "addr:street": "Fell Street",
-    "name": "Seasons Productions",
     "payment:bitcoin": "yes",
     "payment:litecoin": "yes",
-    "phone": "(415) 992-7153",
-    "website": "http://seasonsproductions.com"
+    "phone": "(415) 992-7153"
   }
 },
 {

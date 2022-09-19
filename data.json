@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-19T21:20:10Z",
+    "timestamp_osm_base": "2022-09-19T21:42:37Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -159835,15 +159835,14 @@
 {
   "type": "node",
   "id": 10037595500,
-  "lat": 11.9673554,
-  "lon": 121.9275761,
-  "timestamp": "2022-09-19T18:05:19Z",
-  "version": 1,
-  "changeset": 126391050,
+  "lat": 11.9675153,
+  "lon": 121.9274626,
+  "timestamp": "2022-09-19T21:33:50Z",
+  "version": 3,
+  "changeset": 126397854,
   "user": "nathan_day",
   "uid": 16971158,
   "tags": {
-    "amenity": "cafe",
     "cuisine": "coffee",
     "currency:XBT": "yes",
     "email": "moksha.infos@gmail.com",
@@ -159895,11 +159894,11 @@
 {
   "type": "node",
   "id": 10038020823,
-  "lat": 11.9780660,
-  "lon": 121.9141994,
-  "timestamp": "2022-09-19T20:14:39Z",
-  "version": 1,
-  "changeset": 126395789,
+  "lat": 11.9781736,
+  "lon": 121.9142267,
+  "timestamp": "2022-09-19T21:32:51Z",
+  "version": 2,
+  "changeset": 126397833,
   "user": "nathan_day",
   "uid": 16971158,
   "tags": {

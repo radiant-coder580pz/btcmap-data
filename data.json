@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-20T14:29:07Z",
+    "timestamp_osm_base": "2022-09-20T16:30:11Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -155796,21 +155796,25 @@
   "id": 9837847946,
   "lat": 41.6433427,
   "lon": 41.6198554,
-  "timestamp": "2022-06-25T21:01:12Z",
-  "version": 2,
-  "changeset": 122850132,
+  "timestamp": "2022-09-20T16:28:14Z",
+  "version": 3,
+  "changeset": 126430211,
   "user": "empty_child",
   "uid": 13256444,
   "tags": {
+    "addr:city": "ბათუმი",
+    "addr:country": "GE",
     "addr:housenumber": "88",
+    "addr:postcode": "6000",
+    "addr:street": "ზურაბ გორგილაძის ქუჩა",
     "amenity": "bureau_de_change",
     "currency:USDT": "yes",
     "currency:XBT": "yes",
     "name": "TETchange",
     "opening_hours": "Mo-Su 11:00-20:00",
-    "payment:cryptocurrencies": "yes",
     "phone": "+995-595-805-805",
-    "website": "https://tetchange.com/"
+    "website": "https://tetchange.com/",
+    "wheelchair": "limited"
   }
 },
 {
@@ -159907,6 +159911,65 @@
     "rooms": "1",
     "survey:date": "2022-09-20",
     "tourism": "guest_house"
+  }
+},
+{
+  "type": "node",
+  "id": 10039895488,
+  "lat": 41.6437020,
+  "lon": 41.6242645,
+  "timestamp": "2022-09-20T16:28:14Z",
+  "version": 1,
+  "changeset": 126430211,
+  "user": "empty_child",
+  "uid": 13256444,
+  "tags": {
+    "addr:city": "ბათუმი",
+    "addr:country": "GE",
+    "addr:housenumber": "162",
+    "addr:postcode": "6000",
+    "addr:street": "ფარნავაზ მეფის ქუჩა",
+    "amenity": "bureau_de_change",
+    "currency:BNB": "yes",
+    "currency:ETH": "yes",
+    "currency:LTC": "yes",
+    "currency:USDT": "yes",
+    "currency:XBT": "yes",
+    "currency:XMR": "yes",
+    "currency:XRP": "yes",
+    "name": "Alien Cash",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 10039895489,
+  "lat": 41.6454678,
+  "lon": 41.6196066,
+  "timestamp": "2022-09-20T16:28:14Z",
+  "version": 1,
+  "changeset": 126430211,
+  "user": "empty_child",
+  "uid": 13256444,
+  "tags": {
+    "addr:city": "ბათუმი",
+    "addr:country": "GE",
+    "addr:housenumber": "59",
+    "addr:postcode": "6000",
+    "addr:street": "რუსთაველის გამზირი",
+    "amenity": "bureau_de_change",
+    "contact:facebook": "https://www.facebook.com/bitswap.georgia",
+    "contact:telegram": "https://t.me/BLACKBITJACK_LOCAL/",
+    "currency:ETH": "yes",
+    "currency:LTC": "yes",
+    "currency:USDT": "yes",
+    "currency:XBT": "yes",
+    "currency:XMR": "yes",
+    "email": "bitokswap@proton.me",
+    "name": "BitSwap",
+    "phone": "+995568252389",
+    "website": "https://bitswap.ge/",
+    "wheelchair": "no"
   }
 },
 {

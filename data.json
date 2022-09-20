@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-20T09:38:29Z",
+    "timestamp_osm_base": "2022-09-20T10:27:24Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -175547,9 +175547,9 @@
 {
   "type": "way",
   "id": 236320893,
-  "timestamp": "2022-09-13T14:05:22Z",
-  "version": 2,
-  "changeset": 126135985,
+  "timestamp": "2022-09-20T09:56:09Z",
+  "version": 3,
+  "changeset": 126414988,
   "user": "flix1",
   "uid": 2136761,
   "bounds": {
@@ -175575,8 +175575,10 @@
   "tags": {
     "landuse": "education",
     "name": "Crypto Plaza",
+    "operator": "Crypto Plaza",
     "payment:bitcoin": "yes",
-    "payment:lightning": "yes"
+    "payment:lightning": "yes",
+    "website": "https://cryptoplaza.es/"
   }
 },
 {

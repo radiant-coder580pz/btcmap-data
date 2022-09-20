@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-20T13:52:38Z",
+    "timestamp_osm_base": "2022-09-20T14:29:07Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -69610,26 +69610,6 @@
     "payment:bitcoin": "yes",
     "payment:coins": "yes",
     "website": "http://anderson-juhasc.github.io/"
-  }
-},
-{
-  "type": "node",
-  "id": 2854619091,
-  "lat": 59.3384035,
-  "lon": 18.0683080,
-  "timestamp": "2015-10-07T09:56:26Z",
-  "version": 6,
-  "changeset": 34486868,
-  "user": "Coindero",
-  "uid": 2465942,
-  "tags": {
-    "amenity": "restaurant",
-    "capacity": "50",
-    "cuisine": "regional",
-    "name": "Babs Kök & Bar",
-    "payment:bitcoin": "yes",
-    "smoking": "outside",
-    "website": "http://babsbar.se"
   }
 },
 {

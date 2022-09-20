@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-20T17:55:24Z",
+    "timestamp_osm_base": "2022-09-20T18:31:55Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -159417,21 +159417,28 @@
 {
   "type": "node",
   "id": 10028307586,
-  "lat": 13.6521725,
-  "lon": -89.2637626,
-  "timestamp": "2022-09-15T20:36:29Z",
-  "version": 1,
-  "changeset": 126239666,
-  "user": "nathan_day",
-  "uid": 16971158,
+  "lat": 13.6520682,
+  "lon": -89.2639155,
+  "timestamp": "2022-09-20T17:55:40Z",
+  "version": 2,
+  "changeset": 126433476,
+  "user": "GoodBeans El Salvador Coffee Shop",
+  "uid": 17188811,
   "tags": {
     "addr:street": "Blvr. Cuscatlan, Nuevo Cuscatlan,",
     "amenity": "cafe",
     "contact:twitter": "GoodbeansThe",
     "cuisine": "coffee",
     "currency:XBT": "yes",
-    "description": "Specialty coffee shop, accepts Bitcoin Lightning in store, ships El Salvador coffee worldwide accepts Lightning payments.",
+    "description": "Specialty coffee shop, home of the 10k sat cup of coffee! \n100% El Salvador Coffee. Worldwide shipping. Lightning Network bitcoin payments.",
+    "internet_access": "wlan",
+    "internet_access:fee": "customers",
+    "internet_access:ssid": "GOODBEANS",
     "name": "The Good Beans",
+    "opening_hours": "Mo-Sa 09:00-19:00",
+    "payment:bitcoin": "yes",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
     "payment:lightning": "yes"
   }
 },

@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-20T12:43:39Z",
+    "timestamp_osm_base": "2022-09-20T13:52:38Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -158031,17 +158031,18 @@
   "id": 9986879708,
   "lat": 53.5927098,
   "lon": -2.2983901,
-  "timestamp": "2022-09-08T21:41:33Z",
-  "version": 3,
-  "changeset": 125958946,
-  "user": "nathan_day",
-  "uid": 16971158,
+  "timestamp": "2022-09-20T13:30:56Z",
+  "version": 4,
+  "changeset": 126423769,
+  "user": "EastMidsCrypto",
+  "uid": 17043819,
   "tags": {
     "addr:city": "Bury",
     "addr:housenumber": "7",
     "addr:postcode": "BL9 0DA",
     "addr:street": "Broad Street",
     "currency:XBT": "yes",
+    "dogs": "leashed",
     "name": "Satoshi's Place",
     "office": "coworking",
     "payment:lightning": "yes",
@@ -164162,11 +164163,11 @@
 {
   "type": "way",
   "id": 95038751,
-  "timestamp": "2022-09-07T14:44:55Z",
-  "version": 12,
-  "changeset": 125905567,
-  "user": "nathan_day",
-  "uid": 16971158,
+  "timestamp": "2022-09-20T13:45:42Z",
+  "version": 13,
+  "changeset": 126424357,
+  "user": "mep1911",
+  "uid": 6296329,
   "bounds": {
     "minlat": 47.9814174,
     "minlon": 11.2824296,
@@ -164215,6 +164216,7 @@
     "microbrewery": "no",
     "name": "Maisinger Seehof",
     "opening_hours": "Apr 1-Oct 15: Mo off, Tu-Su 11:00-21:00; Oct 16-Mar 31: off",
+    "payment:bitcoin": "yes",
     "payment:lightning": "yes",
     "payment:lightning_contactless": "yes",
     "payment:onchain": "yes",
@@ -166759,6 +166761,52 @@
     "payment:bitcoin": "yes",
     "phone": "+44 1223 354779",
     "shop": "butcher"
+  }
+},
+{
+  "type": "way",
+  "id": 135806266,
+  "timestamp": "2022-09-20T13:28:06Z",
+  "version": 8,
+  "changeset": 126423656,
+  "user": "EastMidsCrypto",
+  "uid": 17043819,
+  "bounds": {
+    "minlat": 52.6297838,
+    "minlon": 1.2917090,
+    "maxlat": 52.6298148,
+    "maxlon": 1.2917914
+  },
+  "nodes": [
+    1584066167,
+    1584066168,
+    1490866818,
+    1584066169,
+    1584066167
+  ],
+  "geometry": [
+    { "lat": 52.6297838, "lon": 1.2917129 },
+    { "lat": 52.6297891, "lon": 1.2917914 },
+    { "lat": 52.6298148, "lon": 1.2917877 },
+    { "lat": 52.6298094, "lon": 1.2917090 },
+    { "lat": 52.6297838, "lon": 1.2917129 }
+  ],
+  "tags": {
+    "addr:city": "Norwich",
+    "addr:country": "GB",
+    "addr:housenumber": "19",
+    "addr:postcode": "NR2 1EL",
+    "addr:street": "Lower Goat Lane",
+    "amenity": "cafe",
+    "building": "retail",
+    "contact:mobile": "+44 7900 983909",
+    "currency:GBP": "yes",
+    "currency:XBT": "yes",
+    "fhrs:id": "938984",
+    "name": "Chef Ron's Kitchen & Roman's Juice Bar",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "website": "https://chef-rons-kitchen-and-romans-juice-bar.business.site/"
   }
 },
 {

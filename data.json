@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-20T02:18:46Z",
+    "timestamp_osm_base": "2022-09-20T06:49:52Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -159888,6 +159888,32 @@
 },
 {
   "type": "node",
+  "id": 10038030108,
+  "lat": -34.3959217,
+  "lon": 20.8269369,
+  "timestamp": "2022-09-20T06:18:32Z",
+  "version": 4,
+  "changeset": 126406584,
+  "user": "mrjonesza",
+  "uid": 1697546,
+  "tags": {
+    "currency:XBT": "yes",
+    "currency:others": "no",
+    "email": "mrjonesza@gmail.com",
+    "guest_house": "self_catering",
+    "internet_access": "yes",
+    "internet_access:fee": "no",
+    "operator": "Edwin Jones",
+    "payment:lightning": "yes",
+    "payment:onchain": "yes",
+    "phone": "+2783 654 8035",
+    "rooms": "1",
+    "survey:date": "2022-09-20",
+    "tourism": "guest_house"
+  }
+},
+{
+  "type": "node",
   "id": 10038041489,
   "lat": -34.3949511,
   "lon": 20.8476935,
@@ -159923,6 +159949,37 @@
     "payment:lightning": "yes",
     "payment:onchain": "yes",
     "survey:date": "2022-09-19"
+  }
+},
+{
+  "type": "node",
+  "id": 10038613744,
+  "lat": -34.3918786,
+  "lon": 20.8629885,
+  "timestamp": "2022-09-20T06:18:32Z",
+  "version": 2,
+  "changeset": 126406584,
+  "user": "mrjonesza",
+  "uid": 1697546,
+  "tags": {
+    "addr:city": "Witsand",
+    "addr:housenumber": "62",
+    "addr:postcode": "6666",
+    "addr:street": "Duinepark",
+    "currency:XBT": "yes",
+    "currency:others": "no",
+    "email": "mrjonesza@gmail.com",
+    "guest_house": "self_catering",
+    "internet_access": "wlan",
+    "internet_access:fee": "no",
+    "name": "Grunter's Lodge",
+    "operator": "Edwin Jones",
+    "payment:lightning": "yes",
+    "payment:onchain": "yes",
+    "phone": "+2783 654 8035",
+    "rooms": "1",
+    "survey:date": "2022-09-20",
+    "tourism": "guest_house"
   }
 },
 {

@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-20T18:31:55Z",
+    "timestamp_osm_base": "2022-09-20T19:23:33Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -55043,34 +55043,6 @@
     "payment:bitcoincash": "yes",
     "source": "http://www.coindesk.com/menufy-now-supports-bitcoin-payments-400-us-restaurants/",
     "website": "https://www.jcckitchenwestminster.com/"
-  }
-},
-{
-  "type": "node",
-  "id": 2719578493,
-  "lat": 39.8775790,
-  "lon": -105.0938720,
-  "timestamp": "2022-02-22T21:59:47Z",
-  "version": 3,
-  "changeset": 117745702,
-  "user": "00Sterling",
-  "uid": 12453739,
-  "tags": {
-    "addr:housenumber": "9960",
-    "addr:street": "Wadsworth Parkway",
-    "amenity": "fast_food",
-    "brand": "Rosati's",
-    "brand:wikidata": "Q65052579",
-    "brand:wikipedia": "en:Rosati's Authentic Chicago Pizza",
-    "contact:phone": "(303) 464-7477",
-    "cuisine": "pizza",
-    "description": "BTC payment via Menufy.",
-    "name": "Rosati's",
-    "official_name": "Rosati's Authentic Chicago Pizza",
-    "payment:bitcoin": "yes",
-    "source": "http://www.coindesk.com/menufy-now-supports-bitcoin-payments-400-us-restaurants/",
-    "takeaway": "yes",
-    "website": "http://rosatisonchurch.com/"
   }
 },
 {

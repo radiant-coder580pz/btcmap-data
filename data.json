@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-20T10:27:24Z",
+    "timestamp_osm_base": "2022-09-20T10:48:36Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -159751,9 +159751,9 @@
   "id": 10037595500,
   "lat": 11.9675153,
   "lon": 121.9274626,
-  "timestamp": "2022-09-19T21:33:50Z",
-  "version": 3,
-  "changeset": 126397854,
+  "timestamp": "2022-09-20T10:39:41Z",
+  "version": 4,
+  "changeset": 126416717,
   "user": "nathan_day",
   "uid": 16971158,
   "tags": {
@@ -159763,6 +159763,8 @@
     "name": "Moksha Coffee and Cafe",
     "opening_hours": "Mo-Fr 08:00-21:00",
     "payment:lightning": "yes",
+    "payment:lightning_contacless": "no",
+    "payment:onchain": "yes",
     "phone": "+63 928 559 9809",
     "website": "https://moksha-cafe.ola.click/"
   }
@@ -159791,9 +159793,9 @@
   "id": 10038002451,
   "lat": 11.9622127,
   "lon": 121.9242258,
-  "timestamp": "2022-09-19T20:03:09Z",
-  "version": 1,
-  "changeset": 126395438,
+  "timestamp": "2022-09-20T10:38:00Z",
+  "version": 2,
+  "changeset": 126416657,
   "user": "nathan_day",
   "uid": 16971158,
   "tags": {
@@ -159802,6 +159804,8 @@
     "currency:XBT": "yes",
     "name": "Red Coco Coffee Bar",
     "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
     "website": "https://redcoconut.com.ph/"
   }
 },
@@ -159810,9 +159814,9 @@
   "id": 10038020823,
   "lat": 11.9781736,
   "lon": 121.9142267,
-  "timestamp": "2022-09-19T21:32:51Z",
-  "version": 2,
-  "changeset": 126397833,
+  "timestamp": "2022-09-20T10:40:51Z",
+  "version": 3,
+  "changeset": 126416768,
   "user": "nathan_day",
   "uid": 16971158,
   "tags": {
@@ -159822,6 +159826,8 @@
     "name": "Kape Drip Coffee Shop",
     "opening_hours": "Mo-Su 08:00-22:00",
     "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
     "phone": "+63 949 119 0792",
     "website": "peddlr.io/store/kape-drip-coffee-shop-178073"
   }

@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-21T05:55:54Z",
+    "timestamp_osm_base": "2022-09-21T11:40:08Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -19355,23 +19355,6 @@
 },
 {
   "type": "node",
-  "id": 2541087379,
-  "lat": 47.4999893,
-  "lon": 19.0530707,
-  "timestamp": "2015-01-09T15:48:35Z",
-  "version": 2,
-  "changeset": 28021837,
-  "user": "kla25",
-  "uid": 1092768,
-  "tags": {
-    "amenity": "arts_centre",
-    "name": "Kugler Art Szalon",
-    "payment:bitcoin": "yes",
-    "website": "http://kuglerartszalon.com/"
-  }
-},
-{
-  "type": "node",
   "id": 2541760283,
   "lat": 55.6784146,
   "lon": 12.5720571,
@@ -33241,12 +33224,13 @@
   "id": 2587540738,
   "lat": 44.4332904,
   "lon": 26.0949030,
-  "timestamp": "2022-05-19T11:07:15Z",
-  "version": 8,
-  "changeset": 121189907,
-  "user": "Bolt026",
-  "uid": 13300009,
+  "timestamp": "2022-09-21T11:35:53Z",
+  "version": 9,
+  "changeset": 126461224,
+  "user": "razor74",
+  "uid": 128281,
   "tags": {
+    "addr.source:street": "survey",
     "addr:city": "București",
     "addr:housenumber": "4",
     "addr:postcode": "050071",

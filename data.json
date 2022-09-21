@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-21T19:01:09Z",
+    "timestamp_osm_base": "2022-09-21T19:29:39Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -159211,11 +159211,11 @@
   "id": 10020218783,
   "lat": 52.3983647,
   "lon": -0.7269487,
-  "timestamp": "2022-09-13T08:06:17Z",
-  "version": 1,
-  "changeset": 126119705,
-  "user": "EastMidsCrypto",
-  "uid": 17043819,
+  "timestamp": "2022-09-21T19:16:51Z",
+  "version": 2,
+  "changeset": 126477924,
+  "user": "RAC_UK",
+  "uid": 1418967,
   "tags": {
     "addr:city": "Kettering",
     "addr:housename": "Burger Mania",
@@ -159226,6 +159226,9 @@
     "cuisine": "burger",
     "currency:XBT": "yes",
     "drive_through": "no",
+    "fhrs:authority": "North Northamptonshire",
+    "fhrs:id": "1533185",
+    "fhrs:local_authority_id": "24044",
     "name": "TomToms Burger Mania Ltd",
     "payment:lightning": "yes",
     "phone": "+447859776406",

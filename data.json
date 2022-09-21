@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-21T17:51:58Z",
+    "timestamp_osm_base": "2022-09-21T19:01:09Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -159973,6 +159973,40 @@
     "phone": "+995568252389",
     "website": "https://bitswap.ge/",
     "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 10043293766,
+  "lat": 36.5862581,
+  "lon": -4.5359367,
+  "timestamp": "2022-09-21T18:57:10Z",
+  "version": 1,
+  "changeset": 126477518,
+  "user": "perp-nomad",
+  "uid": 17199501,
+  "tags": {
+    "addr:city": "Benalmádena",
+    "addr:housenumber": "8",
+    "addr:postcode": "29630",
+    "addr:street": "Camino de Doña María",
+    "currency:XBT": "yes",
+    "description": "Bright and cozy apartment with all the necessary equipment to enjoy unforgettable days with your partner or family.\n\nLocated just 5 minutes walk from the nearest beaches and the promenade.\n\n🏊 Swimming pool\n🅿️ Covered Parking\n🆒 Air conditioned",
+    "email": "almar.benalmadena@gmail.com",
+    "image": "https://a0.muscache.com/im/pictures/miso/Hosting-622153975091334237/original/a44f156d-d3da-4d41-a17e-1d258c164cc4.jpeg",
+    "internet_access": "wlan",
+    "internet_access:fee": "customers",
+    "name": "Almar Apartment",
+    "payment:cash": "yes",
+    "payment:contactless": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "payment:lightning": "yes",
+    "payment:onchain": "yes",
+    "rooms": "1",
+    "survey:date": "2022-09-21",
+    "tourism": "apartment",
+    "website": "https://msha.ke/almarapt/"
   }
 },
 {

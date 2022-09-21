@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-20T19:23:33Z",
+    "timestamp_osm_base": "2022-09-21T04:31:39Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -85892,6 +85892,40 @@
 },
 {
   "type": "node",
+  "id": 3117930572,
+  "lat": 18.7986724,
+  "lon": 98.9752405,
+  "timestamp": "2022-09-21T03:50:44Z",
+  "version": 14,
+  "changeset": 126444757,
+  "user": "nolim1t",
+  "uid": 2877241,
+  "tags": {
+    "addr:city": "Chiang Mai",
+    "addr:housenumber": "8/8",
+    "addr:postcode": "50300",
+    "addr:street": "Ratchaphruek Road",
+    "amenity": "restaurant",
+    "bar": "yes",
+    "capacity": "70",
+    "cuisine": "american;mexican",
+    "currency:XBT": "yes",
+    "name": "Corner Bistro & Burrito Squad",
+    "name:th": "คอนเนอร์บิสโทร",
+    "opening_hours": "Su 13:00-23:00; Mo 13:00-21:30; We-Th: 13:00-23:00; Fri-Sat: 13:00-00:00; Tu off",
+    "payment:bank_transfer": "yes",
+    "payment:cash": "yes",
+    "payment:cash_app": "yes",
+    "payment:lightning": "yes",
+    "payment:monero": "yes",
+    "payment:onchain": "no",
+    "phone": "+66964976755",
+    "smoking": "outside",
+    "website": "https://www.cornerbistrochiangmai.com/"
+  }
+},
+{
+  "type": "node",
   "id": 3118190053,
   "lat": 53.0105558,
   "lon": 18.6020756,
@@ -119578,9 +119612,9 @@
   "id": 5237372322,
   "lat": 9.7020025,
   "lon": 100.0161005,
-  "timestamp": "2022-09-06T03:12:06Z",
-  "version": 6,
-  "changeset": 125836370,
+  "timestamp": "2022-09-21T03:50:44Z",
+  "version": 7,
+  "changeset": 126444757,
   "user": "nolim1t",
   "uid": 2877241,
   "tags": {
@@ -119597,10 +119631,10 @@
     "name": "La Casa",
     "opening_hours": "Mo-Su 08:30-23:00",
     "payment:bank_transfer": "yes",
-    "payment:bitcoin": "lightning",
     "payment:cash": "yes",
     "payment:credit_cards": "yes",
     "payment:lightning": "yes",
+    "payment:onchain": "no",
     "phone": "+66615087669"
   }
 },
@@ -191094,6 +191128,61 @@
     "payment:lightning": "yes",
     "payment:lightning_contactless": "yes",
     "website": "https://www.avonvalley.co.uk/"
+  }
+},
+{
+  "type": "way",
+  "id": 475556557,
+  "timestamp": "2022-09-21T03:50:44Z",
+  "version": 8,
+  "changeset": 126444757,
+  "user": "nolim1t",
+  "uid": 2877241,
+  "bounds": {
+    "minlat": 9.7091247,
+    "minlon": 99.9873548,
+    "maxlat": 9.7092396,
+    "maxlon": 99.9874561
+  },
+  "nodes": [
+    4692968978,
+    4692968975,
+    4692968976,
+    4692968977,
+    4692968978
+  ],
+  "geometry": [
+    { "lat": 9.7091336, "lon": 99.9873548 },
+    { "lat": 9.7092396, "lon": 99.9873655 },
+    { "lat": 9.7092307, "lon": 99.9874561 },
+    { "lat": 9.7091247, "lon": 99.9874454 },
+    { "lat": 9.7091336, "lon": 99.9873548 }
+  ],
+  "tags": {
+    "addr:city": "Koh Phangan",
+    "addr:housenumber": "2 Moo 1",
+    "addr:postcode": "84280",
+    "addr:street": "Taladkao Road",
+    "air_conditioning": "yes",
+    "amenity": "restaurant",
+    "bar": "yes",
+    "building": "yes",
+    "cuisine": "steak_house;seafood;burger;pasta",
+    "currency:XBT": "yes",
+    "diet:meat": "yes",
+    "diet:seafood": "yes",
+    "name": "The District Steak & Seafood",
+    "not:name": "Signature sea food & Grill",
+    "opening_hours": "Mo-Sa 09:00-21:30",
+    "outdoor_seating": "no",
+    "payment:bank_transfer": "yes",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:lightning": "yes",
+    "payment:onchain": "no",
+    "phone": "0610788742",
+    "reservation": "yes",
+    "website": "https://www.thedistrict-kpg.com/"
   }
 },
 {

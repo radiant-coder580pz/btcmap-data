@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-22T09:37:59Z",
+    "timestamp_osm_base": "2022-09-22T11:40:23Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -159946,6 +159946,39 @@
     "survey:date": "2022-09-21",
     "tourism": "apartment",
     "website": "https://msha.ke/almarapt/"
+  }
+},
+{
+  "type": "node",
+  "id": 10044603969,
+  "lat": 38.5673476,
+  "lon": -90.4987874,
+  "timestamp": "2022-09-22T11:20:45Z",
+  "version": 1,
+  "changeset": 126500695,
+  "user": "Armourlocksmith",
+  "uid": 17205410,
+  "tags": {
+    "addr:city": "Ballwin",
+    "addr:housenumber": "1300",
+    "addr:postcode": "63021",
+    "addr:state": "MO",
+    "addr:street": "Big Bend road",
+    "description": "Armor Locksmith is a certified locksmith service provider, a 24/7 choice for service in St. Louis, MO for affordable and prompt security solutions! Since we began offering service in St Louis where we have always excelled in surpassing the basic industry",
+    "email": "armourlocksmithstl@gmail.com",
+    "name": "Armour Locksmith",
+    "opening_hours": "24/7",
+    "payment:american_express": "yes",
+    "payment:bitcoin": "yes",
+    "payment:cash": "yes",
+    "payment:diners_club_international": "yes",
+    "payment:discover": "yes",
+    "payment:mastercard": "yes",
+    "payment:paypal": "yes",
+    "payment:visa": "yes",
+    "phone": "3145300568",
+    "shop": "locksmith",
+    "website": "https://www.armourlocksmith.com/"
   }
 },
 {

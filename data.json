@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-21T22:23:09Z",
+    "timestamp_osm_base": "2022-09-22T05:48:54Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -898,21 +898,26 @@
   "id": 305737670,
   "lat": 48.1356141,
   "lon": 11.5839709,
-  "timestamp": "2022-09-20T17:12:25Z",
-  "version": 18,
-  "changeset": 126431748,
-  "user": "mep1911",
-  "uid": 6296329,
+  "timestamp": "2022-09-22T05:23:19Z",
+  "version": 19,
+  "changeset": 126487924,
+  "user": "Igor Bubelov",
+  "uid": 2104834,
   "tags": {
+    "addr:city": "München",
+    "addr:housenumber": "16",
+    "addr:postcode": "80538",
+    "addr:street": "Thomas-Wimmer-Ring",
     "amenity": "restaurant",
+    "currency:XBT": "yes",
     "diet:vegan": "yes",
     "diet:vegetarian": "yes",
     "email": "info@vegelangelo.de",
     "name": "Vegelangelo",
     "opening_hours": "Tu-Th 12:00-14:00, Mo-Sa 18:00+; Su,PH,SH off || \"größere Reservierungen auch außerhalb der Öffnungszeiten möglich!\"",
-    "payment:bitcoin": "yes",
     "payment:lightning": "yes",
     "phone": "+49 89 28806836",
+    "survey:date": "2022-09-22",
     "website": "https://www.vegelangelo.de",
     "wheelchair": "no"
   }
@@ -1266,30 +1271,6 @@
     "name": "The Birds Nest",
     "opening_hours": "Mo 00:00-03:00,10:00-23:00; Tu-Th 10:00-23:00; Fr 11:00-24:00; Sa,Su 00:00-03:00,11:00-24:00",
     "wheelchair": "yes"
-  }
-},
-{
-  "type": "node",
-  "id": 447564211,
-  "lat": 52.3655461,
-  "lon": 4.8917775,
-  "timestamp": "2014-03-18T21:32:05Z",
-  "version": 4,
-  "changeset": 21182528,
-  "user": "florisje_BAG",
-  "uid": 1974371,
-  "tags": {
-    "addr:city": "Amsterdam",
-    "addr:country": "NL",
-    "addr:housenumber": "499",
-    "addr:postcode": "1017BT",
-    "addr:street": "Herengracht",
-    "name": "FreeJobz Amsterdam",
-    "office": "company",
-    "payment:bitcoin": "yes",
-    "source": "BAG",
-    "source:date": "2014-02-11",
-    "website": "http://freejobz.nl/"
   }
 },
 {

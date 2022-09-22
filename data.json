@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-22T15:50:10Z",
+    "timestamp_osm_base": "2022-09-22T17:51:16Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -3296,18 +3296,18 @@
   "id": 943742952,
   "lat": 54.1578229,
   "lon": -4.4771125,
-  "timestamp": "2022-09-09T09:18:01Z",
-  "version": 3,
-  "changeset": 125973136,
-  "user": "CoinCornerMSW",
-  "uid": 16998970,
+  "timestamp": "2022-09-22T17:30:48Z",
+  "version": 4,
+  "changeset": 126515215,
+  "user": "peter_2011",
+  "uid": 553286,
   "tags": {
     "amenity": "fast_food",
     "currency:XBT": "yes",
     "delivery": "yes",
     "name": "Marmaris",
     "payment:lightning": "yes",
-    "payment:lightningnfc": "yes"
+    "payment:lightning_contactless": "yes"
   }
 },
 {
@@ -3396,17 +3396,17 @@
   "id": 948933232,
   "lat": 54.1523186,
   "lon": -4.4783924,
-  "timestamp": "2022-09-09T09:12:02Z",
-  "version": 4,
-  "changeset": 125972918,
-  "user": "CoinCornerMSW",
-  "uid": 16998970,
+  "timestamp": "2022-09-22T17:34:00Z",
+  "version": 5,
+  "changeset": 126515374,
+  "user": "peter_2011",
+  "uid": 553286,
   "tags": {
     "amenity": "bar",
     "currency:XBT": "yes",
     "name": "Kiki Lounge",
     "payment:lightning": "yes",
-    "payment:lightningnfc": "yes",
+    "payment:lightning_contactless": "yes",
     "website": "https://www.kikis.im/",
     "wheelchair": "no"
   }
@@ -158942,11 +158942,11 @@
   "id": 10017458753,
   "lat": 54.1479438,
   "lon": -4.5031308,
-  "timestamp": "2022-09-12T07:02:39Z",
-  "version": 2,
-  "changeset": 126074766,
-  "user": "CoinCornerMSW",
-  "uid": 16998970,
+  "timestamp": "2022-09-22T17:33:21Z",
+  "version": 3,
+  "changeset": 126515333,
+  "user": "peter_2011",
+  "uid": 553286,
   "tags": {
     "addr:city": "Douglas",
     "addr:housenumber": "Unit 5",
@@ -158957,7 +158957,7 @@
     "currency:XBT": "yes",
     "name": "Green Island Coffee",
     "payment:lightning": "yes",
-    "payment:lightningnfc": "yes",
+    "payment:lightning_contactless": "yes",
     "phone": "07624 234223",
     "website": "https://www.facebook.com/foodtotruck/"
   }
@@ -159053,11 +159053,11 @@
   "id": 10018738330,
   "lat": 54.1536509,
   "lon": -4.4863711,
-  "timestamp": "2022-09-18T16:25:35Z",
-  "version": 2,
-  "changeset": 126337618,
-  "user": "b-jazz-bot",
-  "uid": 9451067,
+  "timestamp": "2022-09-22T17:32:01Z",
+  "version": 3,
+  "changeset": 126515276,
+  "user": "peter_2011",
+  "uid": 553286,
   "tags": {
     "addr:city": "Douglas",
     "addr:housename": "Tracey Bell Clinic",
@@ -159068,7 +159068,7 @@
     "healthcare": "dentist",
     "name": "Tracey Bell Clinic",
     "payment:lightning": "yes",
-    "payment:lightningnfc": "yes",
+    "payment:lightning_contactless": "yes",
     "phone": "+441624613323",
     "website": "https://www.traceybell.co.uk/"
   }

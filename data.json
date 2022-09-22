@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-22T06:52:24Z",
+    "timestamp_osm_base": "2022-09-22T09:37:59Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -163616,9 +163616,9 @@
 {
   "type": "way",
   "id": 81446768,
-  "timestamp": "2022-09-06T10:45:50Z",
-  "version": 4,
-  "changeset": 125851859,
+  "timestamp": "2022-09-22T09:25:02Z",
+  "version": 5,
+  "changeset": 126496111,
   "user": "nathan_day",
   "uid": 16971158,
   "bounds": {
@@ -163650,7 +163650,7 @@
     "name": "Ellan Vannin Hotel",
     "payment:bitcoin": "lightning;lightningnfc",
     "payment:lightning": "yes",
-    "payment:lightningnfc": "yes",
+    "payment:lightning_contactless": "yes",
     "source": "Isle of Man Government aerial imagery (2001)",
     "tourism": "hotel"
   }

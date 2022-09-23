@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-23T22:26:12Z",
+    "timestamp_osm_base": "2022-09-23T22:48:39Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -3298,18 +3298,22 @@
   "id": 943742952,
   "lat": 54.1578229,
   "lon": -4.4771125,
-  "timestamp": "2022-09-22T17:30:48Z",
-  "version": 4,
-  "changeset": 126515215,
-  "user": "peter_2011",
-  "uid": 553286,
+  "timestamp": "2022-09-23T22:36:37Z",
+  "version": 5,
+  "changeset": 126565438,
+  "user": "CoinCornerMSW",
+  "uid": 16998970,
   "tags": {
     "amenity": "fast_food",
     "currency:XBT": "yes",
     "delivery": "yes",
     "name": "Marmaris",
     "payment:lightning": "yes",
-    "payment:lightning_contactless": "yes"
+    "payment:lightning_contactless": "yes",
+    "payment:onchain": "yes",
+    "phone": "+441624671995",
+    "survey:date": "2022-09-23",
+    "website": "http://www.marmarisiom.com/"
   }
 },
 {
@@ -160274,6 +160278,73 @@
   }
 },
 {
+  "type": "node",
+  "id": 10048315857,
+  "lat": 54.2231735,
+  "lon": -4.6974814,
+  "timestamp": "2022-09-23T22:41:46Z",
+  "version": 1,
+  "changeset": 126565502,
+  "user": "CoinCornerMSW",
+  "uid": 16998970,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "pizza",
+    "currency:XBT": "yes",
+    "name": "Black Dog Oven",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "yes",
+    "payment:onchain": "yes",
+    "phone": "+447624230209",
+    "survey:date": "2022-09-23",
+    "website": "https://www.facebook.com/Blackdogoven/"
+  }
+},
+{
+  "type": "node",
+  "id": 10048316211,
+  "lat": 54.1737040,
+  "lon": -4.4573538,
+  "timestamp": "2022-09-23T22:29:00Z",
+  "version": 1,
+  "changeset": 126565315,
+  "user": "CoinCornerMSW",
+  "uid": 16998970,
+  "tags": {
+    "currency:XBT": "yes",
+    "name": "Karsons Pharmacy",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "yes",
+    "payment:onchain": "yes",
+    "phone": "+441624615150",
+    "shop": "chemist",
+    "survey:date": "22-09-23",
+    "website": "https://karsonspharmacy.co.uk/"
+  }
+},
+{
+  "type": "node",
+  "id": 10048317040,
+  "lat": 54.1707776,
+  "lon": -4.5003900,
+  "timestamp": "2022-09-23T22:34:02Z",
+  "version": 1,
+  "changeset": 126565383,
+  "user": "CoinCornerMSW",
+  "uid": 16998970,
+  "tags": {
+    "currency:XBT": "yes",
+    "name": "Skillan Naylor HQ",
+    "payment:lightning": "no",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "phone": "+441624626200",
+    "shop": "car",
+    "survey:date": "2022-09-23",
+    "website": "http://www.sncc.im/"
+  }
+},
+{
   "type": "way",
   "id": 27191843,
   "timestamp": "2022-08-19T05:21:17Z",
@@ -162883,50 +162954,6 @@
     "name": "Erin Bike Hut",
     "payment:lightning": "yes",
     "payment:lightningnfc": "yes"
-  }
-},
-{
-  "type": "way",
-  "id": 61597680,
-  "timestamp": "2022-09-12T16:03:01Z",
-  "version": 5,
-  "changeset": 126097070,
-  "user": "CoinCornerMSW",
-  "uid": 16998970,
-  "bounds": {
-    "minlat": 54.1707285,
-    "minlon": -4.5006569,
-    "maxlat": 54.1711142,
-    "maxlon": -4.4999853
-  },
-  "nodes": [
-    768215997,
-    768215998,
-    768215999,
-    768216000,
-    768215997
-  ],
-  "geometry": [
-    { "lat": 54.1709179, "lon": -4.5006569 },
-    { "lat": 54.1711142, "lon": -4.5002561 },
-    { "lat": 54.1709248, "lon": -4.4999853 },
-    { "lat": 54.1707285, "lon": -4.5003861 },
-    { "lat": 54.1709179, "lon": -4.5006569 }
-  ],
-  "tags": {
-    "addr:city": "Douglas",
-    "addr:postcode": "IM4 4QE",
-    "addr:street": "Ballafletcher Farm Road",
-    "building": "yes",
-    "contact:website": "https://sncc.im/",
-    "currency:XBT": "yes",
-    "name": "SkillanNaylor Car Company",
-    "payment:lightning": "yes",
-    "payment:lightningnfc": "yes",
-    "phone": "01624 626200",
-    "shop": "car",
-    "source": "Isle of Man Government aerial imagery (2001)",
-    "website": "http://www.homestrategic.com/"
   }
 },
 {
@@ -168104,48 +168131,6 @@
 },
 {
   "type": "way",
-  "id": 146833098,
-  "timestamp": "2022-09-23T21:57:49Z",
-  "version": 3,
-  "changeset": 126564818,
-  "user": "CoinCornerMSW",
-  "uid": 16998970,
-  "bounds": {
-    "minlat": 54.2230935,
-    "minlon": -4.6975058,
-    "maxlat": 54.2232390,
-    "maxlon": -4.6971999
-  },
-  "nodes": [
-    1600644819,
-    1600644821,
-    1600645150,
-    1600645141,
-    1600644622,
-    1600644987,
-    1600644819
-  ],
-  "geometry": [
-    { "lat": 54.2230935, "lon": -4.6972320 },
-    { "lat": 54.2231264, "lon": -4.6975056 },
-    { "lat": 54.2232107, "lon": -4.6975058 },
-    { "lat": 54.2232139, "lon": -4.6974655 },
-    { "lat": 54.2232390, "lon": -4.6972295 },
-    { "lat": 54.2232346, "lon": -4.6971999 },
-    { "lat": 54.2230935, "lon": -4.6972320 }
-  ],
-  "tags": {
-    "amenity": "restaurant",
-    "building": "yes",
-    "cuisine": "pizza",
-    "currency:XBT": "yes",
-    "name": "Black Dog Oven",
-    "payment:lightning": "yes",
-    "payment:lightning_contactless": "yes"
-  }
-},
-{
-  "type": "way",
   "id": 146835126,
   "timestamp": "2022-06-10T18:07:29Z",
   "version": 6,
@@ -168283,50 +168268,6 @@
     "payment:bitcoin": "yes",
     "smoking": "yes",
     "source": "Bing,2007-04"
-  }
-},
-{
-  "type": "way",
-  "id": 147183304,
-  "timestamp": "2022-09-23T22:08:09Z",
-  "version": 4,
-  "changeset": 126565016,
-  "user": "CoinCornerMSW",
-  "uid": 16998970,
-  "bounds": {
-    "minlat": 54.2238351,
-    "minlon": -4.6927077,
-    "maxlat": 54.2239192,
-    "maxlon": -4.6925931
-  },
-  "nodes": [
-    1603963903,
-    1603964557,
-    1603963897,
-    1603964446,
-    1603963932,
-    1603963903
-  ],
-  "geometry": [
-    { "lat": 54.2239177, "lon": -4.6927077 },
-    { "lat": 54.2239192, "lon": -4.6925963 },
-    { "lat": 54.2238365, "lon": -4.6925931 },
-    { "lat": 54.2238351, "lon": -4.6927046 },
-    { "lat": 54.2238525, "lon": -4.6927052 },
-    { "lat": 54.2239177, "lon": -4.6927077 }
-  ],
-  "tags": {
-    "addr:city": "Peel",
-    "addr:housename": "Roots by the Sea",
-    "addr:housenumber": "26",
-    "addr:postcode": "IM5 1NH",
-    "addr:street": "Shore Road",
-    "amenity": "cafe",
-    "building": "yes",
-    "currency:XBT": "yes",
-    "name": "Roots by the Sea",
-    "phone": "+447624234221",
-    "website": "https://www.rootsbythesea.co.uk/"
   }
 },
 {
@@ -170342,46 +170283,6 @@
     "name": "Dr. Felice Fiore - Urologo / Andrologo",
     "payment:bitcoin": "yes",
     "phone": "+39 327 3825509"
-  }
-},
-{
-  "type": "way",
-  "id": 170515383,
-  "timestamp": "2022-09-09T07:28:31Z",
-  "version": 2,
-  "changeset": 125969059,
-  "user": "CoinCornerMSW",
-  "uid": 16998970,
-  "bounds": {
-    "minlat": 54.1736566,
-    "minlon": -4.4574366,
-    "maxlat": 54.1737897,
-    "maxlon": -4.4571971
-  },
-  "nodes": [
-    1816792221,
-    1816792217,
-    1816792216,
-    1816792214,
-    1816792215,
-    1816792221
-  ],
-  "geometry": [
-    { "lat": 54.1737897, "lon": -4.4572767 },
-    { "lat": 54.1737312, "lon": -4.4571971 },
-    { "lat": 54.1737237, "lon": -4.4572132 },
-    { "lat": 54.1736566, "lon": -4.4573571 },
-    { "lat": 54.1737151, "lon": -4.4574366 },
-    { "lat": 54.1737897, "lon": -4.4572767 }
-  ],
-  "tags": {
-    "building": "yes",
-    "currency:XBT": "yes",
-    "name": "Karsons Pharmacy",
-    "payment:lightning": "yes",
-    "payment:lightningnfc": "yes",
-    "phone": "+44 1624 615150",
-    "shop": "chemist"
   }
 },
 {

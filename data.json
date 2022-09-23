@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-23T05:47:38Z",
+    "timestamp_osm_base": "2022-09-23T06:48:59Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -136755,11 +136755,11 @@
   "id": 6503288231,
   "lat": 45.4350370,
   "lon": 12.3409140,
-  "timestamp": "2022-09-19T09:34:41Z",
-  "version": 5,
-  "changeset": 126362725,
-  "user": "bitcoininvenice",
-  "uid": 17038371,
+  "timestamp": "2022-09-23T05:52:36Z",
+  "version": 6,
+  "changeset": 126529843,
+  "user": "peter_2011",
+  "uid": 553286,
   "tags": {
     "addr:city": "Venezia",
     "addr:housenumber": "4318",
@@ -136770,7 +136770,7 @@
     "name": "Oreficeria Gioielleria Dogale",
     "payment:bitcoin": "yes",
     "payment:bitcoin_lightning": "yes",
-    "payment:lightningnfc": "yes",
+    "payment:lightning_contactless": "yes",
     "phone": "+39 0415287549",
     "shop": "jewelry",
     "website": "http://www.gioiellivenezia.com"
@@ -136935,11 +136935,11 @@
   "id": 6545621349,
   "lat": 60.1743555,
   "lon": 24.7803863,
-  "timestamp": "2022-09-02T09:03:17Z",
-  "version": 6,
-  "changeset": 125687930,
-  "user": "Jussi Tiira",
-  "uid": 8913363,
+  "timestamp": "2022-09-23T05:55:28Z",
+  "version": 7,
+  "changeset": 126529927,
+  "user": "peter_2011",
+  "uid": 553286,
   "tags": {
     "addr:city": "Espoo",
     "addr:housenumber": "2",
@@ -136951,7 +136951,7 @@
     "name": "Tauko Baari",
     "opening_hours": "Mo,Tu,Th,Fr,Sa 15:00-01:00; We,Su 16:00-00:00",
     "payment:lightning": "yes",
-    "payment:lightningnfc": "yes",
+    "payment:lightning_contactless": "yes",
     "short_name": "Sidewalk",
     "was:name": "Sidewalk Urheilupuisto"
   }
@@ -158172,11 +158172,11 @@
   "id": 9993678889,
   "lat": 56.9569525,
   "lon": 24.1203933,
-  "timestamp": "2022-09-01T22:10:34Z",
-  "version": 1,
-  "changeset": 125674061,
-  "user": "nathan_day",
-  "uid": 16971158,
+  "timestamp": "2022-09-23T05:54:40Z",
+  "version": 2,
+  "changeset": 126529900,
+  "user": "peter_2011",
+  "uid": 553286,
   "tags": {
     "addr:city": "Rīga",
     "addr:housenumber": "13 - 20",
@@ -158186,7 +158186,7 @@
     "currency:XBT": "yes",
     "name": "Reggae Bar Riga",
     "payment:lightning": "yes",
-    "payment:lightningnfc": "yes",
+    "payment:lightning_contactless": "yes",
     "payment:onchain": "yes"
   }
 },
@@ -158221,11 +158221,11 @@
   "id": 9994721208,
   "lat": -24.5688759,
   "lon": 25.9745019,
-  "timestamp": "2022-09-22T23:49:33Z",
-  "version": 2,
-  "changeset": 126524794,
-  "user": "b-jazz-bot",
-  "uid": 9451067,
+  "timestamp": "2022-09-23T05:53:49Z",
+  "version": 3,
+  "changeset": 126529870,
+  "user": "peter_2011",
+  "uid": 553286,
   "tags": {
     "addr:city": "Gaborone",
     "addr:housenumber": "Plot 74343",
@@ -158239,7 +158239,7 @@
     "office": "lawyer",
     "opening_hours": "Mo-Fr 08:00-17:00",
     "payment:lightning": "yes",
-    "payment:lightningnfc": "yes",
+    "payment:lightning_contactless": "yes",
     "payment:onchain": "yes",
     "website": "https://www.abel.lawyer/"
   }

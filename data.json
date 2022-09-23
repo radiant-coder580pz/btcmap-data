@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-23T21:42:22Z",
+    "timestamp_osm_base": "2022-09-23T21:54:50Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -107303,6 +107303,30 @@
 },
 {
   "type": "node",
+  "id": 3869043378,
+  "lat": 54.6003336,
+  "lon": -5.8752293,
+  "timestamp": "2022-09-23T21:53:00Z",
+  "version": 4,
+  "changeset": 126564727,
+  "user": "CoinCornerMSW",
+  "uid": 16998970,
+  "tags": {
+    "amenity": "cafe",
+    "cuisine": "breakfast;coffee_shop;irish;local",
+    "currency:XBT": "yes",
+    "email": "info@cafesmart.co.uk",
+    "internet_access": "wlan",
+    "name": "Cafe Smart",
+    "opening_hours": "Mo-Sa 07:45-16:30, Su 09:00-16:30",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "yes",
+    "phone": "+442890471679",
+    "website": "https://cafesmart.co.uk/"
+  }
+},
+{
+  "type": "node",
   "id": 3871681925,
   "lat": 48.3790416,
   "lon": 17.5959534,
@@ -160135,6 +160159,25 @@
     "payment:lightning_contactless": "yes",
     "phone": "+442871271801",
     "website": "https://www.eltapasgra.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 10048269837,
+  "lat": 54.5987178,
+  "lon": -5.8943115,
+  "timestamp": "2022-09-23T21:50:32Z",
+  "version": 1,
+  "changeset": 126564679,
+  "user": "CoinCornerMSW",
+  "uid": 16998970,
+  "tags": {
+    "amenity": "cafe",
+    "currency:XBT": "yes",
+    "name": "Root & Branch Coffee Roastery",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "yes",
+    "website": "http://rootandbranch.coffee/"
   }
 },
 {

@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-23T11:17:01Z",
+    "timestamp_osm_base": "2022-09-23T11:41:24Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -1369,23 +1369,23 @@
   "id": 454929330,
   "lat": 37.5555738,
   "lon": -122.3180960,
-  "timestamp": "2015-01-08T21:37:46Z",
-  "version": 2,
-  "changeset": 28007604,
-  "user": "Jack J Jia",
-  "uid": 2555308,
+  "timestamp": "2022-09-23T11:18:27Z",
+  "version": 3,
+  "changeset": 126542617,
+  "user": "Igor Bubelov",
+  "uid": 2104834,
   "tags": {
     "addr:city": "San Mateo",
     "addr:housenumber": "1212",
     "addr:postcode": "94402",
     "addr:state": "CA",
     "addr:street": "S El Camino Real",
+    "currency:XBT": "yes",
     "name": "Cyclepath",
-    "payment:bitcoin": "yes",
     "payment:litecoin": "yes",
     "phone": "(650) 341-0922",
     "shop": "bicycle",
-    "website": "http://cyclepathsm.com"
+    "website": "https://towne.io/store/cyclepath-of-san-mateo-53"
   }
 },
 {
@@ -1393,11 +1393,11 @@
   "id": 460979230,
   "lat": 51.4513203,
   "lon": 7.4019835,
-  "timestamp": "2018-02-24T09:06:00Z",
-  "version": 10,
-  "changeset": 56631053,
-  "user": "wheelmap_android",
-  "uid": 524500,
+  "timestamp": "2022-09-23T11:40:25Z",
+  "version": 11,
+  "changeset": 126543601,
+  "user": "Igor Bubelov",
+  "uid": 2104834,
   "tags": {
     "addr:city": "Witten",
     "addr:country": "DE",
@@ -1411,6 +1411,7 @@
     "cuisine": "pizza",
     "currency:EUR": "yes",
     "currency:XBR": "yes",
+    "currency:XBT": "yes",
     "currency:others": "no",
     "delivery": "yes",
     "indoor": "yes",
@@ -1420,11 +1421,11 @@
     "opening_hours": "Mo-Th 11:30-22:00; Su 12:00-21:30; Fr-Sa off",
     "operator": "Hasan Korkmaz",
     "operator:type": "private",
-    "payment:bitcoin": "yes",
     "payment:cash": "yes",
     "payment:girocard": "yes",
     "payment:mastercard": "yes",
     "payment:visa": "yes",
+    "website": "https://pino-pizzeria-witten.eatbu.com",
     "wheelchair": "limited"
   }
 },

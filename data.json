@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-22T20:45:11Z",
+    "timestamp_osm_base": "2022-09-23T02:25:53Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -158221,11 +158221,11 @@
   "id": 9994721208,
   "lat": -24.5688759,
   "lon": 25.9745019,
-  "timestamp": "2022-09-02T10:41:15Z",
-  "version": 1,
-  "changeset": 125692658,
-  "user": "88btcrunner",
-  "uid": 17010691,
+  "timestamp": "2022-09-22T23:49:33Z",
+  "version": 2,
+  "changeset": 126524794,
+  "user": "b-jazz-bot",
+  "uid": 9451067,
   "tags": {
     "addr:city": "Gaborone",
     "addr:housenumber": "Plot 74343",
@@ -158241,7 +158241,7 @@
     "payment:lightning": "yes",
     "payment:lightningnfc": "yes",
     "payment:onchain": "yes",
-    "website": "www.abel.lawyer"
+    "website": "https://www.abel.lawyer/"
   }
 },
 {

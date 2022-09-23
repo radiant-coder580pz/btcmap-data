@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-23T20:45:09Z",
+    "timestamp_osm_base": "2022-09-23T21:18:58Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -111994,6 +111994,29 @@
 },
 {
   "type": "node",
+  "id": 4595743993,
+  "lat": 14.7267920,
+  "lon": -91.2629060,
+  "timestamp": "2022-09-23T21:18:34Z",
+  "version": 4,
+  "changeset": 126564068,
+  "user": "jmann6",
+  "uid": 668096,
+  "tags": {
+    "currency:XBT": "yes",
+    "email": "admin@eaglesretreats.com",
+    "internet_access": "wlan",
+    "name": "Eagle's Nest Retiros, Alojamientos & Café",
+    "name:en": "Eagle's Nest Retreat, Lodging & Café",
+    "name:es": "Eagle's nest retreat center",
+    "operator": "Eagle's Retreats",
+    "payment:lightning": "yes",
+    "tourism": "alpine_hut",
+    "website": "https://eaglesretreats.com/"
+  }
+},
+{
+  "type": "node",
   "id": 4598892197,
   "lat": 42.8570980,
   "lon": 25.0491671,
@@ -188431,6 +188454,44 @@
 },
 {
   "type": "way",
+  "id": 403890932,
+  "timestamp": "2022-09-23T21:02:23Z",
+  "version": 2,
+  "changeset": 126563683,
+  "user": "jmann6",
+  "uid": 668096,
+  "bounds": {
+    "minlat": 14.7445093,
+    "minlon": -91.1553333,
+    "maxlat": 14.7446693,
+    "maxlon": -91.1551594
+  },
+  "nodes": [
+    4061920215,
+    4061920216,
+    4061920217,
+    4061920221,
+    4061920218,
+    4061920215
+  ],
+  "geometry": [
+    { "lat": 14.7446693, "lon": -91.1552821 },
+    { "lat": 14.7445664, "lon": -91.1551594 },
+    { "lat": 14.7445093, "lon": -91.1552107 },
+    { "lat": 14.7445704, "lon": -91.1552835 },
+    { "lat": 14.7446122, "lon": -91.1553333 },
+    { "lat": 14.7446693, "lon": -91.1552821 }
+  ],
+  "tags": {
+    "amenity": "bar",
+    "building": "yes",
+    "currency:XBT": "yes",
+    "name": "Circus Bar",
+    "payment:lightning": "yes"
+  }
+},
+{
+  "type": "way",
   "id": 405414415,
   "timestamp": "2019-04-09T07:06:35Z",
   "version": 3,
@@ -211786,6 +211847,40 @@
 },
 {
   "type": "way",
+  "id": 1074301493,
+  "timestamp": "2022-09-23T21:13:36Z",
+  "version": 2,
+  "changeset": 126563957,
+  "user": "jmann6",
+  "uid": 668096,
+  "bounds": {
+    "minlat": 14.7236704,
+    "minlon": -91.2571684,
+    "maxlat": 14.7237867,
+    "maxlon": -91.2570566
+  },
+  "nodes": [
+    9853992905,
+    9853992906,
+    9853992907,
+    9853992908,
+    9853992905
+  ],
+  "geometry": [
+    { "lat": 14.7237867, "lon": -91.2571625 },
+    { "lat": 14.7236760, "lon": -91.2571684 },
+    { "lat": 14.7236704, "lon": -91.2570566 },
+    { "lat": 14.7237834, "lon": -91.2570955 },
+    { "lat": 14.7237867, "lon": -91.2571625 }
+  ],
+  "tags": {
+    "building": "yes",
+    "currency:XBT": "yes",
+    "payment:lightning": "yes"
+  }
+},
+{
+  "type": "way",
   "id": 1080142784,
   "timestamp": "2022-07-20T22:57:58Z",
   "version": 1,
@@ -212785,6 +212880,55 @@
     "tourism": "hotel",
     "type": "multipolygon",
     "website": "http://www.ometepebeachhotel.com/"
+  }
+},
+{
+  "type": "relation",
+  "id": 6054653,
+  "timestamp": "2022-09-23T21:11:10Z",
+  "version": 2,
+  "changeset": 126563909,
+  "user": "jmann6",
+  "uid": 668096,
+  "bounds": {
+    "minlat": 14.7440194,
+    "minlon": -91.1575316,
+    "maxlat": 14.7441981,
+    "maxlon": -91.1570586
+  },
+  "members": [
+    {
+      "type": "way",
+      "ref": 403890925,
+      "role": "outer",
+      "geometry": [
+         { "lat": 14.7441544, "lon": -91.1572887 },
+         { "lat": 14.7441981, "lon": -91.1570777 },
+         { "lat": 14.7441119, "lon": -91.1570586 },
+         { "lat": 14.7440681, "lon": -91.1572696 },
+         { "lat": 14.7441544, "lon": -91.1572887 }
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 403010002,
+      "role": "outer",
+      "geometry": [
+         { "lat": 14.7441044, "lon": -91.1575316 },
+         { "lat": 14.7441399, "lon": -91.1573349 },
+         { "lat": 14.7440549, "lon": -91.1573185 },
+         { "lat": 14.7440194, "lon": -91.1575152 },
+         { "lat": 14.7441044, "lon": -91.1575316 }
+      ]
+    }
+  ],
+  "tags": {
+    "building": "yes",
+    "currency:XBT": "yes",
+    "name": "Gran Hotel Panajachel",
+    "payment:lightning": "yes",
+    "tourism": "hotel",
+    "type": "multipolygon"
   }
 },
 {

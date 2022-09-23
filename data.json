@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-23T07:36:05Z",
+    "timestamp_osm_base": "2022-09-23T08:33:48Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -186237,6 +186237,43 @@
     "name": "E-Metalowiec",
     "payment:bitcoin": "yes",
     "source:geometry": "geoportal.gov.pl, GPS"
+  }
+},
+{
+  "type": "way",
+  "id": 345414602,
+  "timestamp": "2022-09-23T08:13:55Z",
+  "version": 2,
+  "changeset": 126534488,
+  "user": "nathan_day",
+  "uid": 16971158,
+  "bounds": {
+    "minlat": 11.9645664,
+    "minlon": 121.9268460,
+    "maxlat": 11.9646815,
+    "maxlon": 121.9269598
+  },
+  "nodes": [
+    3521008421,
+    3521008422,
+    3521008423,
+    3521008424,
+    3521008421
+  ],
+  "geometry": [
+    { "lat": 11.9646815, "lon": 121.9269126 },
+    { "lat": 11.9646065, "lon": 121.9269598 },
+    { "lat": 11.9645664, "lon": 121.9268932 },
+    { "lat": 11.9646413, "lon": 121.9268460 },
+    { "lat": 11.9646815, "lon": 121.9269126 }
+  ],
+  "tags": {
+    "amenity": "bar",
+    "building": "yes",
+    "currency:XBT": "yes",
+    "name": "2 Brown Boys",
+    "payment:lightning": "yes",
+    "survey:date": "2022-09-23"
   }
 },
 {

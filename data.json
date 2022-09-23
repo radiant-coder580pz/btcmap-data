@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-23T21:54:50Z",
+    "timestamp_osm_base": "2022-09-23T22:26:12Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -1521,6 +1521,29 @@
 },
 {
   "type": "node",
+  "id": 496611432,
+  "lat": 54.2240403,
+  "lon": -4.6915520,
+  "timestamp": "2022-09-23T22:07:04Z",
+  "version": 5,
+  "changeset": 126564999,
+  "user": "CoinCornerMSW",
+  "uid": 16998970,
+  "tags": {
+    "currency:XBT": "yes",
+    "name": "Skillan Naylor Showroom",
+    "payment:lightning": "no",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "phone": "+441624626200",
+    "postal_code": "IM5 1PA",
+    "shop": "car",
+    "survey:date": "2022-09-23",
+    "website": "https://sncc.im/"
+  }
+},
+{
+  "type": "node",
   "id": 500004622,
   "lat": 46.5013603,
   "lon": 11.3574364,
@@ -1572,6 +1595,30 @@
     "name": "Thai Kitchen",
     "payment:bitcoin": "yes",
     "website": "http://thaikitchentx.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 549539702,
+  "lat": 54.2238775,
+  "lon": -4.6926540,
+  "timestamp": "2022-09-23T22:10:17Z",
+  "version": 4,
+  "changeset": 126565043,
+  "user": "CoinCornerMSW",
+  "uid": 16998970,
+  "tags": {
+    "amenity": "cafe",
+    "cuisine": "coffee_shop;sandwich",
+    "currency:XBT": "yes",
+    "name": "Roots by the Sea",
+    "outdoor_seating": "yes",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "yes",
+    "payment:onchain": "yes",
+    "phone": "+447624234221",
+    "survey:date": "2022-09-23",
+    "website": "http://www.rootsbythesea.co.uk/"
   }
 },
 {
@@ -57042,26 +57089,6 @@
     "payment:bitcoin": "yes",
     "phone": "401-354-7544",
     "website": "https://www.snecsllc.com/"
-  }
-},
-{
-  "type": "node",
-  "id": 2725439539,
-  "lat": 54.1887574,
-  "lon": -4.5705148,
-  "timestamp": "2022-07-30T21:37:49Z",
-  "version": 5,
-  "changeset": 124283562,
-  "user": "mentor",
-  "uid": 38588,
-  "tags": {
-    "addr:city": "Douglas",
-    "addr:housename": "Uplands",
-    "addr:postcode": "IM4 2DN",
-    "addr:street": "Ballavitchel Road",
-    "name": "Logs For Sale",
-    "payment:bitcoin": "yes",
-    "shop": "yes"
   }
 },
 {
@@ -160181,6 +160208,72 @@
   }
 },
 {
+  "type": "node",
+  "id": 10048301904,
+  "lat": 54.2240058,
+  "lon": -4.6947674,
+  "timestamp": "2022-09-23T22:13:49Z",
+  "version": 1,
+  "changeset": 126565124,
+  "user": "CoinCornerMSW",
+  "uid": 16998970,
+  "tags": {
+    "amenity": "ice_cream",
+    "currency:XBT": "yes",
+    "name": "Davisons Ice Cream Parlour",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "yes",
+    "payment:onchain": "yes",
+    "phone": "+441624844761",
+    "survey:date": "2022-09-23",
+    "website": "http://www.davisons.co.im/"
+  }
+},
+{
+  "type": "node",
+  "id": 10048307231,
+  "lat": 54.3209125,
+  "lon": -4.3810512,
+  "timestamp": "2022-09-23T22:20:31Z",
+  "version": 1,
+  "changeset": 126565212,
+  "user": "CoinCornerMSW",
+  "uid": 16998970,
+  "tags": {
+    "amenity": "restaurant",
+    "currency:XBT": "yes",
+    "name": "Good Stuff",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "yes",
+    "payment:onchain": "yes",
+    "phone": "+441624610225",
+    "survey:date": "2022-09-23",
+    "website": "http://goodstuffiom.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 10048314648,
+  "lat": 54.3201936,
+  "lon": -4.3815904,
+  "timestamp": "2022-09-23T22:23:37Z",
+  "version": 1,
+  "changeset": 126565252,
+  "user": "CoinCornerMSW",
+  "uid": 16998970,
+  "tags": {
+    "craft": "distillery",
+    "currency:XBT": "yes",
+    "name": "The Fynoderee Distillery",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "yes",
+    "payment:onchain": "yes",
+    "phone": "+441624812756",
+    "survey:date": "2022-09-23",
+    "website": "http://www.fynoderee.com/"
+  }
+},
+{
   "type": "way",
   "id": 27191843,
   "timestamp": "2022-08-19T05:21:17Z",
@@ -164715,54 +164808,6 @@
 },
 {
   "type": "way",
-  "id": 102638510,
-  "timestamp": "2022-09-01T08:03:47Z",
-  "version": 4,
-  "changeset": 125642948,
-  "user": "CoinCornerMSW",
-  "uid": 16998970,
-  "bounds": {
-    "minlat": 54.3208850,
-    "minlon": -4.3811707,
-    "maxlat": 54.3209844,
-    "maxlon": -4.3809685
-  },
-  "nodes": [
-    1185356534,
-    1138938576,
-    1185356615,
-    1185356713,
-    1185356447,
-    1185356791,
-    1185356534
-  ],
-  "geometry": [
-    { "lat": 54.3209844, "lon": -4.3810659 },
-    { "lat": 54.3209483, "lon": -4.3810988 },
-    { "lat": 54.3209604, "lon": -4.3811375 },
-    { "lat": 54.3209175, "lon": -4.3811707 },
-    { "lat": 54.3208850, "lon": -4.3810412 },
-    { "lat": 54.3209541, "lon": -4.3809685 },
-    { "lat": 54.3209844, "lon": -4.3810659 }
-  ],
-  "tags": {
-    "addr:city": "Ramsey",
-    "addr:housenumber": "6",
-    "addr:postcode": "IM8 1JH",
-    "addr:state": "Isle Of Man",
-    "addr:street": "Peel Street",
-    "amenity": "restaurant",
-    "building": "yes",
-    "currency:XBT": "yes",
-    "name": "Good Stuff Restaurant IOM",
-    "payment:lightning": "yes",
-    "payment:lightningnfc": "yes",
-    "source": "survey",
-    "website": "https://www.goodstuffiom.com"
-  }
-},
-{
-  "type": "way",
   "id": 104897529,
   "timestamp": "2021-07-24T18:15:56Z",
   "version": 8,
@@ -168060,9 +168105,9 @@
 {
   "type": "way",
   "id": 146833098,
-  "timestamp": "2022-09-09T07:37:47Z",
-  "version": 2,
-  "changeset": 125969409,
+  "timestamp": "2022-09-23T21:57:49Z",
+  "version": 3,
+  "changeset": 126564818,
   "user": "CoinCornerMSW",
   "uid": 16998970,
   "bounds": {
@@ -168096,7 +168141,7 @@
     "currency:XBT": "yes",
     "name": "Black Dog Oven",
     "payment:lightning": "yes",
-    "payment:lightningnfc": "yes"
+    "payment:lightning_contactless": "yes"
   }
 },
 {
@@ -168152,46 +168197,6 @@
     "source": "HiRes aerial imagery 2009",
     "website": "https://www.11a-restaurant.de/",
     "wheelchair": "limited"
-  }
-},
-{
-  "type": "way",
-  "id": 146835180,
-  "timestamp": "2022-09-13T11:07:55Z",
-  "version": 6,
-  "changeset": 126128233,
-  "user": "mueschel",
-  "uid": 616774,
-  "bounds": {
-    "minlat": 54.2239266,
-    "minlon": -4.6948945,
-    "maxlat": 54.2240414,
-    "maxlon": -4.6946508
-  },
-  "nodes": [
-    496611435,
-    1600666209,
-    1600666179,
-    1600666178,
-    496611435
-  ],
-  "geometry": [
-    { "lat": 54.2240414, "lon": -4.6948601 },
-    { "lat": 54.2239551, "lon": -4.6948945 },
-    { "lat": 54.2239266, "lon": -4.6946851 },
-    { "lat": 54.2240129, "lon": -4.6946508 },
-    { "lat": 54.2240414, "lon": -4.6948601 }
-  ],
-  "tags": {
-    "amenity": "cafe",
-    "building": "yes",
-    "currency:XBT": "yes",
-    "lightning:lightningnfc": "yes",
-    "name": "Davison's Ice Cream Parlour",
-    "payment:lightning_contactless": "yes",
-    "phone": "+441624844761",
-    "website": "https://www.davisons.co.im/",
-    "wheelchair": "yes"
   }
 },
 {
@@ -168283,9 +168288,9 @@
 {
   "type": "way",
   "id": 147183304,
-  "timestamp": "2022-09-09T07:31:49Z",
-  "version": 2,
-  "changeset": 125969167,
+  "timestamp": "2022-09-23T22:08:09Z",
+  "version": 4,
+  "changeset": 126565016,
   "user": "CoinCornerMSW",
   "uid": 16998970,
   "bounds": {
@@ -168320,8 +168325,6 @@
     "building": "yes",
     "currency:XBT": "yes",
     "name": "Roots by the Sea",
-    "payment:lightning": "yes",
-    "payment:lightningnfc": "yes",
     "phone": "+447624234221",
     "website": "https://www.rootsbythesea.co.uk/"
   }

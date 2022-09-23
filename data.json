@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-23T18:56:10Z",
+    "timestamp_osm_base": "2022-09-23T20:45:09Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -203908,39 +203908,6 @@
     "payment:bitcoin": "yes",
     "phone": "+1-830-257-0036",
     "website": "http://www.advancomputer.com"
-  }
-},
-{
-  "type": "way",
-  "id": 652320302,
-  "timestamp": "2020-01-14T22:37:54Z",
-  "version": 2,
-  "changeset": 79584781,
-  "user": "NorthManchesterJoinery",
-  "uid": 10617933,
-  "bounds": {
-    "minlat": 53.5351666,
-    "minlon": -2.2834188,
-    "maxlat": 53.5352957,
-    "maxlon": -2.2832618
-  },
-  "nodes": [
-    6115751298,
-    6115751299,
-    6115751300,
-    6115751301,
-    6115751298
-  ],
-  "geometry": [
-    { "lat": 53.5352837, "lon": -2.2834188 },
-    { "lat": 53.5352957, "lon": -2.2832935 },
-    { "lat": 53.5351786, "lon": -2.2832618 },
-    { "lat": 53.5351666, "lon": -2.2833872 },
-    { "lat": 53.5352837, "lon": -2.2834188 }
-  ],
-  "tags": {
-    "area": "yes",
-    "payment:bitcoin": "yes"
   }
 },
 {

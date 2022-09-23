@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-23T11:41:24Z",
+    "timestamp_osm_base": "2022-09-23T11:52:39Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -1427,52 +1427,6 @@
     "payment:visa": "yes",
     "website": "https://pino-pizzeria-witten.eatbu.com",
     "wheelchair": "limited"
-  }
-},
-{
-  "type": "node",
-  "id": 462204266,
-  "lat": -36.8599089,
-  "lon": 174.7531083,
-  "timestamp": "2021-02-24T03:35:41Z",
-  "version": 14,
-  "changeset": 99862876,
-  "user": "SomeoneElse_Revert",
-  "uid": 1778799,
-  "tags": {
-    "addr:city": "Auckland",
-    "addr:housenumber": "2",
-    "addr:street": "Newton Road",
-    "amenity": "bar",
-    "name": "The Dog's Bollix",
-    "note": "Accepts BTC for Beer/Food, Lamassu ATM",
-    "payment:bitcoin": "yes",
-    "phone": "+64 9 378 1845",
-    "website": "https://www.facebook.com/pages/The-Dogs-Bollix/335625706564286"
-  }
-},
-{
-  "type": "node",
-  "id": 470731239,
-  "lat": 35.2743463,
-  "lon": -80.8215111,
-  "timestamp": "2020-11-21T05:49:39Z",
-  "version": 5,
-  "changeset": 94532261,
-  "user": "Osmosefixer2021",
-  "uid": 10820890,
-  "tags": {
-    "addr:city": "Charlotte",
-    "addr:country": "US",
-    "addr:housenumber": "2200",
-    "addr:postcode": "28206",
-    "addr:state": "NC",
-    "addr:street": "Interstate North Dr",
-    "name": "iTek Graphics",
-    "payment:bitcoin": "yes",
-    "phone": "704-357-6002",
-    "website": "http://www.itekgraphics.com",
-    "wheelchair": "yes"
   }
 },
 {

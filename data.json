@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-23T22:48:39Z",
+    "timestamp_osm_base": "2022-09-23T23:23:08Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -107337,9 +107337,9 @@
   "id": 3869043378,
   "lat": 54.6003336,
   "lon": -5.8752293,
-  "timestamp": "2022-09-23T21:53:00Z",
-  "version": 4,
-  "changeset": 126564727,
+  "timestamp": "2022-09-23T23:06:58Z",
+  "version": 5,
+  "changeset": 126565832,
   "user": "CoinCornerMSW",
   "uid": 16998970,
   "tags": {
@@ -107352,7 +107352,9 @@
     "opening_hours": "Mo-Sa 07:45-16:30, Su 09:00-16:30",
     "payment:lightning": "yes",
     "payment:lightning_contactless": "yes",
+    "payment:onchain": "yes",
     "phone": "+442890471679",
+    "survey:date": "2022-09-24",
     "website": "https://cafesmart.co.uk/"
   }
 },
@@ -160176,9 +160178,9 @@
   "id": 10048235002,
   "lat": 54.9979286,
   "lon": -7.3217418,
-  "timestamp": "2022-09-23T21:40:19Z",
-  "version": 1,
-  "changeset": 126564492,
+  "timestamp": "2022-09-23T23:01:16Z",
+  "version": 2,
+  "changeset": 126565743,
   "user": "CoinCornerMSW",
   "uid": 16998970,
   "tags": {
@@ -160188,7 +160190,9 @@
     "name": "El Tapas Grá",
     "payment:lightning": "yes",
     "payment:lightning_contactless": "yes",
+    "payment:onchain": "yes",
     "phone": "+442871271801",
+    "survey:date": "2022-09-23",
     "website": "https://www.eltapasgra.com/"
   }
 },
@@ -160197,9 +160201,9 @@
   "id": 10048269837,
   "lat": 54.5987178,
   "lon": -5.8943115,
-  "timestamp": "2022-09-23T21:50:32Z",
-  "version": 1,
-  "changeset": 126564679,
+  "timestamp": "2022-09-23T23:05:12Z",
+  "version": 2,
+  "changeset": 126565804,
   "user": "CoinCornerMSW",
   "uid": 16998970,
   "tags": {
@@ -160208,7 +160212,32 @@
     "name": "Root & Branch Coffee Roastery",
     "payment:lightning": "yes",
     "payment:lightning_contactless": "yes",
+    "payment:onchain": "yes",
+    "survey:date": "2022-09-23",
     "website": "http://rootandbranch.coffee/"
+  }
+},
+{
+  "type": "node",
+  "id": 10048301632,
+  "lat": 54.1537968,
+  "lon": -4.4788077,
+  "timestamp": "2022-09-23T22:57:01Z",
+  "version": 1,
+  "changeset": 126565695,
+  "user": "CoinCornerMSW",
+  "uid": 16998970,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "noodle",
+    "currency:XBT": "yes",
+    "name": "Time Out",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "yes",
+    "payment:onchain": "yes",
+    "phone": "+447624225995",
+    "survey:date": "2022-09-23",
+    "website": "https://timeoutnoodlebar-com.stackstaging.com/"
   }
 },
 {
@@ -160253,6 +160282,29 @@
     "phone": "+441624610225",
     "survey:date": "2022-09-23",
     "website": "http://goodstuffiom.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 10048314336,
+  "lat": 54.1538575,
+  "lon": -4.4787984,
+  "timestamp": "2022-09-23T22:59:15Z",
+  "version": 1,
+  "changeset": 126565721,
+  "user": "CoinCornerMSW",
+  "uid": 16998970,
+  "tags": {
+    "amenity": "cafe",
+    "cuisine": "bubble_tea",
+    "currency:XBT": "yes",
+    "name": "Tea Evolution",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "yes",
+    "payment:onchain": "yes",
+    "phone": "+447624225995",
+    "survey:date": "2022-09-23",
+    "website": "https://teaevolution-im.stackstaging.com/"
   }
 },
 {
@@ -160342,6 +160394,92 @@
     "shop": "car",
     "survey:date": "2022-09-23",
     "website": "http://www.sncc.im/"
+  }
+},
+{
+  "type": "node",
+  "id": 10048320976,
+  "lat": 54.0857949,
+  "lon": -4.7565939,
+  "timestamp": "2022-09-23T23:15:31Z",
+  "version": 1,
+  "changeset": 126565977,
+  "user": "CoinCornerMSW",
+  "uid": 16998970,
+  "tags": {
+    "currency:XBT": "yes",
+    "name": "Erin Bike Hut",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "yes",
+    "payment:onchain": "yes",
+    "phone": "+441624835484",
+    "shop": "bicycle",
+    "survey:date": "2022-09-24",
+    "website": "https://www.erinbikehut.im/"
+  }
+},
+{
+  "type": "node",
+  "id": 10048327440,
+  "lat": 54.0854504,
+  "lon": -4.7566223,
+  "timestamp": "2022-09-23T23:17:49Z",
+  "version": 1,
+  "changeset": 126566005,
+  "user": "CoinCornerMSW",
+  "uid": 16998970,
+  "tags": {
+    "currency:XBT": "yes",
+    "name": "Franklins",
+    "payment:lightning": "no",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "phone": "+441624830800",
+    "shop": "car",
+    "survey:date": "2022-09-24",
+    "website": "http://www.franklins.co.im/"
+  }
+},
+{
+  "type": "node",
+  "id": 10048329128,
+  "lat": 54.0733117,
+  "lon": -4.6538537,
+  "timestamp": "2022-09-23T22:51:08Z",
+  "version": 1,
+  "changeset": 126565636,
+  "user": "CoinCornerMSW",
+  "uid": 16998970,
+  "tags": {
+    "currency:XBT": "yes",
+    "name": "Smelliz",
+    "payment:lightning": "yes",
+    "shop": "beauty",
+    "survey:date": "2022-09-23",
+    "website": "www.smelliz.co.uk"
+  }
+},
+{
+  "type": "node",
+  "id": 10048354001,
+  "lat": 54.0867559,
+  "lon": -4.7560988,
+  "timestamp": "2022-09-23T23:11:59Z",
+  "version": 1,
+  "changeset": 126565917,
+  "user": "CoinCornerMSW",
+  "uid": 16998970,
+  "tags": {
+    "amenity": "fast_food",
+    "cuisine": "pizza",
+    "currency:XBT": "yes",
+    "name": "Simple Chargrill and Pizza",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "yes",
+    "payment:onchain": "yes",
+    "phone": "+447624330330",
+    "survey:date": "2022-09-24",
+    "website": "https://simple.touchtakeaway.net/menu"
   }
 },
 {
@@ -189020,50 +189158,6 @@
     "payment:lightning": "yes",
     "payment:lightningnfc": "yes",
     "source": "Bing;photograph;survey"
-  }
-},
-{
-  "type": "way",
-  "id": 416526328,
-  "timestamp": "2022-09-09T07:23:29Z",
-  "version": 3,
-  "changeset": 125968907,
-  "user": "CoinCornerMSW",
-  "uid": 16998970,
-  "bounds": {
-    "minlat": 54.1537672,
-    "minlon": -4.4788594,
-    "maxlat": 54.1538329,
-    "maxlon": -4.4786836
-  },
-  "nodes": [
-    4172726429,
-    4172726430,
-    776487860,
-    4172726426,
-    4172726604,
-    4172726428,
-    4172726429
-  ],
-  "geometry": [
-    { "lat": 54.1538321, "lon": -4.4788338 },
-    { "lat": 54.1538329, "lon": -4.4788459 },
-    { "lat": 54.1537880, "lon": -4.4788594 },
-    { "lat": 54.1537748, "lon": -4.4788338 },
-    { "lat": 54.1537672, "lon": -4.4786986 },
-    { "lat": 54.1538172, "lon": -4.4786836 },
-    { "lat": 54.1538321, "lon": -4.4788338 }
-  ],
-  "tags": {
-    "amenity": "restaurant",
-    "building": "yes",
-    "cuisine": "noodle",
-    "currency:XBT": "yes",
-    "name": "Time Out Noodle Bar",
-    "opening_hours": "Tu-Sa 12:00-14:00,15:00-21:30",
-    "payment:lightning": "yes",
-    "payment:lightningnfc": "yes",
-    "source": "survey"
   }
 },
 {

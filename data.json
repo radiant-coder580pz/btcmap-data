@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-23T06:48:59Z",
+    "timestamp_osm_base": "2022-09-23T07:36:05Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -126324,9 +126324,9 @@
   "id": 5602730924,
   "lat": 48.8626935,
   "lon": 2.3521245,
-  "timestamp": "2022-09-20T17:47:54Z",
-  "version": 12,
-  "changeset": 126433115,
+  "timestamp": "2022-09-23T07:07:16Z",
+  "version": 13,
+  "changeset": 126532193,
   "user": "nono2357",
   "uid": 95113,
   "tags": {
@@ -126351,6 +126351,7 @@
     "payment:lightning_contactless": "no",
     "payment:onchain": "yes",
     "phone": "+33 621087124",
+    "survey:date": "2022-09-22",
     "website": "https://www.lecarlie.fr/",
     "wheelchair": "yes"
   }

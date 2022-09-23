@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-23T21:18:58Z",
+    "timestamp_osm_base": "2022-09-23T21:42:22Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -160117,6 +160117,27 @@
   }
 },
 {
+  "type": "node",
+  "id": 10048235002,
+  "lat": 54.9979286,
+  "lon": -7.3217418,
+  "timestamp": "2022-09-23T21:40:19Z",
+  "version": 1,
+  "changeset": 126564492,
+  "user": "CoinCornerMSW",
+  "uid": 16998970,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "tapas",
+    "currency:XBT": "yes",
+    "name": "El Tapas Grá",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "yes",
+    "phone": "+442871271801",
+    "website": "https://www.eltapasgra.com/"
+  }
+},
+{
   "type": "way",
   "id": 27191843,
   "timestamp": "2022-08-19T05:21:17Z",
@@ -188393,6 +188414,44 @@
     "phone": "+436507084456",
     "source": "Geoimage.at MaxRes",
     "tourism": "chalet"
+  }
+},
+{
+  "type": "way",
+  "id": 402463714,
+  "timestamp": "2022-09-23T21:27:17Z",
+  "version": 3,
+  "changeset": 126564237,
+  "user": "jmann6",
+  "uid": 668096,
+  "bounds": {
+    "minlat": 14.3079723,
+    "minlon": -90.7851983,
+    "maxlat": 14.3081065,
+    "maxlon": -90.7850933
+  },
+  "nodes": [
+    4048747476,
+    4048747477,
+    4048747478,
+    4048747479,
+    4048747476
+  ],
+  "geometry": [
+    { "lat": 14.3079955, "lon": -90.7851983 },
+    { "lat": 14.3081065, "lon": -90.7851504 },
+    { "lat": 14.3080834, "lon": -90.7850933 },
+    { "lat": 14.3079723, "lon": -90.7851411 },
+    { "lat": 14.3079955, "lon": -90.7851983 }
+  ],
+  "tags": {
+    "addr:city": "Escuintla",
+    "addr:street": "3 Calle",
+    "building": "yes",
+    "currency:XBT": "yes",
+    "name": "Motorshop",
+    "shop": "motorcycle",
+    "source": "KG Ground Survey 2016"
   }
 },
 {

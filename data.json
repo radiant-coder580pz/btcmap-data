@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-24T10:24:54Z",
+    "timestamp_osm_base": "2022-09-24T11:51:24Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -158980,11 +158980,11 @@
   "id": 10017458753,
   "lat": 54.1479438,
   "lon": -4.5031308,
-  "timestamp": "2022-09-22T17:33:21Z",
-  "version": 3,
-  "changeset": 126515333,
-  "user": "peter_2011",
-  "uid": 553286,
+  "timestamp": "2022-09-24T11:49:23Z",
+  "version": 4,
+  "changeset": 126578554,
+  "user": "CoinCornerMSW",
+  "uid": 16998970,
   "tags": {
     "addr:city": "Douglas",
     "addr:housenumber": "Unit 5",
@@ -158996,7 +158996,9 @@
     "name": "Green Island Coffee",
     "payment:lightning": "yes",
     "payment:lightning_contactless": "yes",
+    "payment:onchain": "yes",
     "phone": "07624 234223",
+    "survey:date": "2022-09-24",
     "website": "https://www.facebook.com/foodtotruck/"
   }
 },
@@ -159030,9 +159032,9 @@
   "id": 10017525481,
   "lat": 54.1445170,
   "lon": -4.5036389,
-  "timestamp": "2022-09-12T07:10:58Z",
-  "version": 2,
-  "changeset": 126075060,
+  "timestamp": "2022-09-24T11:48:17Z",
+  "version": 3,
+  "changeset": 126578512,
   "user": "CoinCornerMSW",
   "uid": 16998970,
   "tags": {
@@ -159041,8 +159043,12 @@
     "addr:street": "White Hoe Industrial Estate",
     "currency:XBT": "yes",
     "name": "Rex Motor Company",
+    "payment:lightning": "no",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
     "phone": "01624 622111",
     "shop": "car",
+    "survey:date": "2022-09-24",
     "website": "https://www.rexmotorcompany.im/"
   }
 },
@@ -159339,17 +159345,19 @@
   "id": 10021453591,
   "lat": 54.1502923,
   "lon": -4.4999851,
-  "timestamp": "2022-09-23T05:36:41Z",
-  "version": 2,
-  "changeset": 126529452,
-  "user": "peter_2011",
-  "uid": 553286,
+  "timestamp": "2022-09-24T11:50:12Z",
+  "version": 3,
+  "changeset": 126578573,
+  "user": "CoinCornerMSW",
+  "uid": 16998970,
   "tags": {
     "currency:XBT": "yes",
     "leisure": "amusement_arcade",
     "name": "iGolf",
     "payment:lightning": "yes",
     "payment:lightning_contactless": "yes",
+    "payment:onchain": "yes",
+    "survey:date": "2022-09-24",
     "website": "https://www.igolf.im/"
   }
 },

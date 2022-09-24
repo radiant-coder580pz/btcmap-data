@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-24T19:15:38Z",
+    "timestamp_osm_base": "2022-09-24T21:41:45Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -136330,11 +136330,11 @@
   "id": 6470659485,
   "lat": 36.1385541,
   "lon": -5.3535962,
-  "timestamp": "2022-09-01T05:04:39Z",
-  "version": 4,
-  "changeset": 125636525,
-  "user": "aTarom",
-  "uid": 5127355,
+  "timestamp": "2022-09-24T21:31:41Z",
+  "version": 5,
+  "changeset": 126597677,
+  "user": "CoinCornerMSW",
+  "uid": 16998970,
   "tags": {
     "addr:housenumber": "254",
     "addr:street": "Main Street",
@@ -136343,9 +136343,10 @@
     "currency:XBT": "yes",
     "name": "Costa Coffee",
     "opening_hours": "Mo-Fr 07:45-18:00, 09:30-17:00",
-    "payment:lightning": "yes",
+    "payment:lightning_contactless": "yes",
     "payment:onchain": "yes",
-    "phone": "+350 200 43461"
+    "phone": "+350 200 43461",
+    "source": "yes"
   }
 },
 {
@@ -158340,11 +158341,11 @@
   "id": 9994807821,
   "lat": 36.1380860,
   "lon": -5.3534258,
-  "timestamp": "2022-09-11T05:07:48Z",
-  "version": 2,
-  "changeset": 126035826,
-  "user": "Igor Bubelov",
-  "uid": 2104834,
+  "timestamp": "2022-09-24T21:28:20Z",
+  "version": 3,
+  "changeset": 126597623,
+  "user": "CoinCornerMSW",
+  "uid": 16998970,
   "tags": {
     "addr:city": "Gibraltar",
     "addr:housename": "267 Main Street",
@@ -158355,6 +158356,7 @@
     "name": "Card Factory",
     "opening_hours": "Mo-Sa 09:30-18:00",
     "payment:lightning": "yes",
+    "payment:lightning_contactless": "yes",
     "payment:onchain": "yes",
     "phone": "+35020043461",
     "shop": "gift"
@@ -163420,43 +163422,6 @@
     "stars": "3",
     "tourism": "hotel",
     "website": "https://www.hotelrudy.com/"
-  }
-},
-{
-  "type": "way",
-  "id": 59540984,
-  "timestamp": "2022-09-09T09:40:08Z",
-  "version": 4,
-  "changeset": 125973972,
-  "user": "CoinCornerMSW",
-  "uid": 16998970,
-  "bounds": {
-    "minlat": 54.0897785,
-    "minlon": -4.6288772,
-    "maxlat": 54.0907641,
-    "maxlon": -4.6280403
-  },
-  "nodes": [
-    738450900,
-    738450901,
-    738450902,
-    738450903,
-    738450900
-  ],
-  "geometry": [
-    { "lat": 54.0898359, "lon": -4.6288772 },
-    { "lat": 54.0907641, "lon": -4.6283174 },
-    { "lat": 54.0907066, "lon": -4.6280403 },
-    { "lat": 54.0897785, "lon": -4.6286002 },
-    { "lat": 54.0898359, "lon": -4.6288772 }
-  ],
-  "tags": {
-    "building": "yes",
-    "currency:XBT": "yes",
-    "payment:lightning": "yes",
-    "payment:lightningnfc": "yes",
-    "shop": "car_repair",
-    "source": "Isle of Man Government aerial imagery (2001);Bing"
   }
 },
 {

@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-24T16:03:34Z",
+    "timestamp_osm_base": "2022-09-24T18:24:53Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -42677,9 +42677,9 @@
   "id": 2630584155,
   "lat": 48.8661080,
   "lon": 2.3480098,
-  "timestamp": "2022-09-09T11:55:08Z",
-  "version": 4,
-  "changeset": 125978875,
+  "timestamp": "2022-09-24T18:02:43Z",
+  "version": 5,
+  "changeset": 126592849,
   "user": "nono2357",
   "uid": 95113,
   "tags": {
@@ -42696,6 +42696,7 @@
     "payment:bitcoin": "yes",
     "payment:cryptocurrencies": "yes",
     "payment:lightning": "yes",
+    "payment:onchain": "yes",
     "phone": "+33 7 50 91 73 38",
     "website": "https://www.facebook.com/pages/Sofs-Bar/186530834694794",
     "wheelchair": "no"
@@ -128649,6 +128650,29 @@
 },
 {
   "type": "node",
+  "id": 5673025275,
+  "lat": 43.6557603,
+  "lon": 1.3699602,
+  "timestamp": "2022-09-24T18:19:42Z",
+  "version": 8,
+  "changeset": 126593312,
+  "user": "nono2357",
+  "uid": 95113,
+  "tags": {
+    "amenity": "bar",
+    "brewery": "yes",
+    "currency:XBT": "yes",
+    "name": "Le Bon Mélange",
+    "opening_hours": "Mo 17:30-23:00; Tu 17:00-23:00; We-Th 11:30-14:30,17:00-23:00; Fr 11:30-14:30,17:00-24:00; Sa 18:00-24:00",
+    "outdoor_seating": "yes",
+    "payment:lightning": "yes",
+    "payment:onchain": "yes",
+    "survey:date": "2022-09-21",
+    "website": "https://fr-fr.facebook.com/lebonmelange.blagnac/"
+  }
+},
+{
+  "type": "node",
   "id": 5676387147,
   "lat": -29.6408709,
   "lon": -51.0070251,
@@ -158778,9 +158802,9 @@
   "id": 10011872875,
   "lat": 48.8917409,
   "lon": 2.3479283,
-  "timestamp": "2022-09-09T17:32:40Z",
-  "version": 1,
-  "changeset": 125990725,
+  "timestamp": "2022-09-24T18:05:38Z",
+  "version": 2,
+  "changeset": 126592931,
   "user": "nono2357",
   "uid": 95113,
   "tags": {
@@ -158792,6 +158816,8 @@
     "currency:EUR": "yes",
     "currency:XBT": "yes",
     "level": "0",
+    "name:en": "Bitcoin ATM",
+    "name:fr": "Distributeur de bitcoin",
     "payment:XBT": "yes",
     "payment:cash": "yes",
     "payment:coins": "yes",

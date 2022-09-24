@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-24T18:32:54Z",
+    "timestamp_osm_base": "2022-09-24T18:51:09Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -3422,17 +3422,20 @@
   "id": 948933232,
   "lat": 54.1523186,
   "lon": -4.4783924,
-  "timestamp": "2022-09-22T17:34:00Z",
-  "version": 5,
-  "changeset": 126515374,
-  "user": "peter_2011",
-  "uid": 553286,
+  "timestamp": "2022-09-24T18:36:16Z",
+  "version": 6,
+  "changeset": 126593701,
+  "user": "CoinCornerMSW",
+  "uid": 16998970,
   "tags": {
     "amenity": "bar",
     "currency:XBT": "yes",
     "name": "Kiki Lounge",
     "payment:lightning": "yes",
     "payment:lightning_contactless": "yes",
+    "payment:onchain": "yes",
+    "phone": "+447624324774",
+    "survey:date": "2022-09-24",
     "website": "https://www.kikis.im/",
     "wheelchair": "no"
   }
@@ -159149,11 +159152,11 @@
   "id": 10018738330,
   "lat": 54.1536509,
   "lon": -4.4863711,
-  "timestamp": "2022-09-22T17:32:01Z",
-  "version": 3,
-  "changeset": 126515276,
-  "user": "peter_2011",
-  "uid": 553286,
+  "timestamp": "2022-09-24T18:45:32Z",
+  "version": 4,
+  "changeset": 126593904,
+  "user": "CoinCornerMSW",
+  "uid": 16998970,
   "tags": {
     "addr:city": "Douglas",
     "addr:housename": "Tracey Bell Clinic",
@@ -159165,7 +159168,9 @@
     "name": "Tracey Bell Clinic",
     "payment:lightning": "yes",
     "payment:lightning_contactless": "yes",
+    "payment:onchain": "yes",
     "phone": "+441624613323",
+    "survey:date": "2022-09-24",
     "website": "https://www.traceybell.co.uk/"
   }
 },
@@ -160680,6 +160685,94 @@
     "payment:onchain": "no",
     "survey:date": "2022-09-24",
     "website": "https://www.wunderbaden.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 10049609282,
+  "lat": 54.1522874,
+  "lon": -4.4835458,
+  "timestamp": "2022-09-24T18:48:51Z",
+  "version": 1,
+  "changeset": 126593979,
+  "user": "CoinCornerMSW",
+  "uid": 16998970,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "chinese",
+    "currency:XBT": "yes",
+    "name": "Froth Coffee Shop",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "yes",
+    "payment:onchain": "yes",
+    "phone": "+441624612883",
+    "survey:date": "2022-09-24"
+  }
+},
+{
+  "type": "node",
+  "id": 10049617007,
+  "lat": 54.1518843,
+  "lon": -4.4783250,
+  "timestamp": "2022-09-24T18:44:03Z",
+  "version": 1,
+  "changeset": 126593871,
+  "user": "CoinCornerMSW",
+  "uid": 16998970,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "burger",
+    "currency:XBT": "yes",
+    "name": "Yankees",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "yes",
+    "payment:onchain": "yes",
+    "phone": "+441624 674824",
+    "survey:date": "2022-09-24",
+    "website": "https://www.facebook.com/YankeesIOM/"
+  }
+},
+{
+  "type": "node",
+  "id": 10049617008,
+  "lat": 54.1518742,
+  "lon": -4.4785836,
+  "timestamp": "2022-09-24T18:44:03Z",
+  "version": 1,
+  "changeset": 126593871,
+  "user": "CoinCornerMSW",
+  "uid": 16998970,
+  "tags": {
+    "currency:XBT": "yes",
+    "leisure": "amusement_arcade",
+    "name": "Games Central",
+    "payment:lighting_contactless": "yes",
+    "payment:lightning": "yes",
+    "phone": "+441624 674824",
+    "survey:date": "2022-09-24",
+    "website": "https://www.facebook.com/gamescentraliom/"
+  }
+},
+{
+  "type": "node",
+  "id": 10049617258,
+  "lat": 54.1518183,
+  "lon": -4.4783047,
+  "timestamp": "2022-09-24T18:38:43Z",
+  "version": 1,
+  "changeset": 126593756,
+  "user": "CoinCornerMSW",
+  "uid": 16998970,
+  "tags": {
+    "currency:XBT": "yes",
+    "name": "Ellan Vannin",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "yes",
+    "payment:onchain": "yes",
+    "phone": "+441624674824",
+    "survey:date": "2022-09-24",
+    "tourism": "hotel",
+    "website": "http://www.ellanvanninhotel.im/"
   }
 },
 {
@@ -164266,48 +164359,6 @@
 },
 {
   "type": "way",
-  "id": 81446768,
-  "timestamp": "2022-09-22T09:25:02Z",
-  "version": 5,
-  "changeset": 126496111,
-  "user": "nathan_day",
-  "uid": 16971158,
-  "bounds": {
-    "minlat": 54.1517688,
-    "minlon": -4.4786257,
-    "maxlat": 54.1518552,
-    "maxlon": -4.4782851
-  },
-  "nodes": [
-    948933416,
-    948933407,
-    948933409,
-    948933418,
-    948933416
-  ],
-  "geometry": [
-    { "lat": 54.1518552, "lon": -4.4782972 },
-    { "lat": 54.1517948, "lon": -4.4782851 },
-    { "lat": 54.1517688, "lon": -4.4786190 },
-    { "lat": 54.1518285, "lon": -4.4786257 },
-    { "lat": 54.1518552, "lon": -4.4782972 }
-  ],
-  "tags": {
-    "addr:country": "IM",
-    "addr:housenumber": "31",
-    "addr:street": "Loch Promenade",
-    "building": "yes",
-    "currency:XBT": "yes",
-    "name": "Ellan Vannin Hotel",
-    "payment:bitcoin": "lightning;lightningnfc",
-    "payment:lightning": "yes",
-    "payment:lightning_contactless": "yes",
-    "source": "Isle of Man Government aerial imagery (2001)",
-    "tourism": "hotel"
-  }
-},
-{
-  "type": "way",
   "id": 81679283,
   "timestamp": "2021-04-23T02:21:41Z",
   "version": 8,
@@ -164356,50 +164407,6 @@
     "source:addr": "FHRS Open Data",
     "website": "https://www.theoldnunshead.co.uk/",
     "wifi": "free"
-  }
-},
-{
-  "type": "way",
-  "id": 82614425,
-  "timestamp": "2022-09-09T07:48:34Z",
-  "version": 6,
-  "changeset": 125969811,
-  "user": "CoinCornerMSW",
-  "uid": 16998970,
-  "bounds": {
-    "minlat": 54.1522652,
-    "minlon": -4.4835731,
-    "maxlat": 54.1523675,
-    "maxlon": -4.4833293
-  },
-  "nodes": [
-    961474931,
-    961474933,
-    961474936,
-    961474937,
-    961474931
-  ],
-  "geometry": [
-    { "lat": 54.1523208, "lon": -4.4833293 },
-    { "lat": 54.1522652, "lon": -4.4835366 },
-    { "lat": 54.1523119, "lon": -4.4835731 },
-    { "lat": 54.1523675, "lon": -4.4833658 },
-    { "lat": 54.1523208, "lon": -4.4833293 }
-  ],
-  "tags": {
-    "addr:country": "IM",
-    "addr:housenumber": "62",
-    "addr:street": "Bucks Road",
-    "amenity": "restaurant",
-    "building": "yes",
-    "cuisine": "chinese",
-    "currency:XBT": "yes",
-    "name": "Froth Coffee Shop",
-    "payment:lightning": "yes",
-    "payment:lightningnfc": "yes",
-    "phone": "+441624612883",
-    "postal_code": "IM1 3AE",
-    "source": "Isle of Man Government aerial imagery (2001)"
   }
 },
 {

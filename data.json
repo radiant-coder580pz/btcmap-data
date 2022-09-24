@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-24T18:51:09Z",
+    "timestamp_osm_base": "2022-09-24T19:15:38Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -139596,33 +139596,6 @@
 },
 {
   "type": "node",
-  "id": 6934788339,
-  "lat": 54.1499994,
-  "lon": -4.4804703,
-  "timestamp": "2021-04-12T18:28:02Z",
-  "version": 3,
-  "changeset": 102821983,
-  "user": "Simon-v",
-  "uid": 6802608,
-  "tags": {
-    "addr:city": "Douglas",
-    "addr:housenumber": "Level 6, Victory House",
-    "addr:postcode": "IM1 1EQ",
-    "addr:street": "Prospect Hill",
-    "clothes": "socks;Bitcoin-themed;unisexs",
-    "currency:XBT": "yes",
-    "description": "MtSocks is an online shop selling limited edition Bitcoin-themed socks. Shop for individual pairs of fun, eye-catching socks and 1-year Sockscriptions. Pay with Bitcoin only.",
-    "email": "help@mtsocks.com",
-    "name": "MtSocks - Selling Bitcoin Socks",
-    "opening_hours": "24/7",
-    "operator": "CoinCorner",
-    "payment:bitcoin": "yes",
-    "shop": "clothes",
-    "website": "https://www.mtsocks.com/"
-  }
-},
-{
-  "type": "node",
   "id": 6939474534,
   "lat": 9.0035740,
   "lon": -79.5203430,
@@ -160689,6 +160662,50 @@
 },
 {
   "type": "node",
+  "id": 10049547269,
+  "lat": 54.1517432,
+  "lon": -4.4831363,
+  "timestamp": "2022-09-24T18:51:26Z",
+  "version": 1,
+  "changeset": 126594065,
+  "user": "CoinCornerMSW",
+  "uid": 16998970,
+  "tags": {
+    "amenity": "ice_cream",
+    "currency:XBT": "yes",
+    "name": "Isle of Gelato",
+    "payment:lighting": "yes",
+    "payment:lightning_contactless": "yes",
+    "payment:onchain": "yes",
+    "phone": "+447624233758",
+    "survey:date": "2022-09-24",
+    "website": "https://www.facebook.com/profile.php?id=100039796578728"
+  }
+},
+{
+  "type": "node",
+  "id": 10049608805,
+  "lat": 54.1493472,
+  "lon": -4.4777321,
+  "timestamp": "2022-09-24T19:08:57Z",
+  "version": 1,
+  "changeset": 126594509,
+  "user": "CoinCornerMSW",
+  "uid": 16998970,
+  "tags": {
+    "amenity": "fast_food",
+    "currency:XBT": "yes",
+    "name": "Victoria Grill",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "yes",
+    "payment:onchain": "yes",
+    "phone": "+441624629560",
+    "survey:date": "2022-09-24",
+    "website": "http://victoriagrillperiperichickendouglas.com/"
+  }
+},
+{
+  "type": "node",
   "id": 10049609282,
   "lat": 54.1522874,
   "lon": -4.4835458,
@@ -160773,6 +160790,138 @@
     "survey:date": "2022-09-24",
     "tourism": "hotel",
     "website": "http://www.ellanvanninhotel.im/"
+  }
+},
+{
+  "type": "node",
+  "id": 10049625877,
+  "lat": 54.1493819,
+  "lon": -4.4780726,
+  "timestamp": "2022-09-24T19:06:40Z",
+  "version": 1,
+  "changeset": 126594454,
+  "user": "CoinCornerMSW",
+  "uid": 16998970,
+  "tags": {
+    "amenity": "cafe",
+    "currency:XBT": "yes",
+    "name": "Freshly Squeezed",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "yes",
+    "payment:onchain": "yes",
+    "phone": "+441624613585",
+    "survey:date": "2022-09-24",
+    "website": "https://freshlysqueezed.im/"
+  }
+},
+{
+  "type": "node",
+  "id": 10049641174,
+  "lat": 54.1496140,
+  "lon": -4.4809033,
+  "timestamp": "2022-09-24T18:55:31Z",
+  "version": 1,
+  "changeset": 126594159,
+  "user": "CoinCornerMSW",
+  "uid": 16998970,
+  "tags": {
+    "amenity": "restaurant",
+    "currency:XBT": "yes",
+    "name": "Street Kitchen",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "yes",
+    "payment:onchain": "yes",
+    "phone": "+447624304904",
+    "survey:date": "2022-09-24",
+    "website": "https://www.facebook.com/streetkitcheniom"
+  }
+},
+{
+  "type": "node",
+  "id": 10049652718,
+  "lat": 54.1494861,
+  "lon": -4.4805424,
+  "timestamp": "2022-09-24T18:59:59Z",
+  "version": 1,
+  "changeset": 126594278,
+  "user": "CoinCornerMSW",
+  "uid": 16998970,
+  "tags": {
+    "currency:XBT": "yes",
+    "name": "Bottle Monkey",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "yes",
+    "payment:onchain": "yes",
+    "phone": "+441624626495",
+    "shop": "alcohol",
+    "survey:date": "2022-09-24",
+    "website": "https://bottlemonkey.im/"
+  }
+},
+{
+  "type": "node",
+  "id": 10049655232,
+  "lat": 54.1495714,
+  "lon": -4.4806880,
+  "timestamp": "2022-09-24T18:57:51Z",
+  "version": 1,
+  "changeset": 126594226,
+  "user": "CoinCornerMSW",
+  "uid": 16998970,
+  "tags": {
+    "amenity": "restaurant",
+    "currency:XBT": "yes",
+    "name": "Monapoli",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "yes",
+    "payment:onchain": "yes",
+    "phone": "+447624212227",
+    "survey:date": "2022-09-24",
+    "website": "https://www.monapoli.co.uk/"
+  }
+},
+{
+  "type": "node",
+  "id": 10049659862,
+  "lat": 54.1493690,
+  "lon": -4.4805644,
+  "timestamp": "2022-09-24T19:02:07Z",
+  "version": 1,
+  "changeset": 126594337,
+  "user": "CoinCornerMSW",
+  "uid": 16998970,
+  "tags": {
+    "amenity": "pub",
+    "currency:XBT": "yes",
+    "name": "The Thirsty Pigeon",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "yes",
+    "payment:onchain": "yes",
+    "phone": "+441624675584",
+    "survey:date": "2022-09-24",
+    "website": "http://www.thirstypigeon.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 10049659863,
+  "lat": 54.1491141,
+  "lon": -4.4787332,
+  "timestamp": "2022-09-24T19:04:01Z",
+  "version": 1,
+  "changeset": 126594382,
+  "user": "CoinCornerMSW",
+  "uid": 16998970,
+  "tags": {
+    "currency:XBT": "yes",
+    "name": "The Boredroom",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "yes",
+    "payment:onchain": "yes",
+    "phone": "+447624248667",
+    "shop": "clothes",
+    "survey:date": "2022-09-24",
+    "website": "http://www.theboredroom.store/"
   }
 },
 {
@@ -182302,53 +182451,6 @@
 },
 {
   "type": "way",
-  "id": 280860894,
-  "timestamp": "2022-09-01T08:02:10Z",
-  "version": 5,
-  "changeset": 125642905,
-  "user": "CoinCornerMSW",
-  "uid": 16998970,
-  "bounds": {
-    "minlat": 54.1517162,
-    "minlon": -4.4831768,
-    "maxlat": 54.1518383,
-    "maxlon": -4.4828545
-  },
-  "nodes": [
-    685338654,
-    2849033123,
-    2849033124,
-    2849033121,
-    460367154,
-    685338654
-  ],
-  "geometry": [
-    { "lat": 54.1517649, "lon": -4.4831768 },
-    { "lat": 54.1518316, "lon": -4.4829171 },
-    { "lat": 54.1518383, "lon": -4.4828909 },
-    { "lat": 54.1517895, "lon": -4.4828545 },
-    { "lat": 54.1517162, "lon": -4.4831403 },
-    { "lat": 54.1517649, "lon": -4.4831768 }
-  ],
-  "tags": {
-    "addr:city": "Douglas",
-    "addr:country": "IM",
-    "addr:housenumber": "44",
-    "addr:postcode": "IM1 3AH",
-    "addr:street": "Bucks Road",
-    "amenity": "ice_cream",
-    "building": "yes",
-    "currency:XBT": "yes",
-    "name": "Isle of Gelato",
-    "opening_hours": "Tu-Th 11:00-20:00; Fr-Su 11:00-21:00; Mo off",
-    "payment:lightning": "yes",
-    "payment:lightningnfc": "yes",
-    "phone": "+44 7624 233758",
-    "source": "Isle of Man Government aerial imagery (2001);survey"
-  }
-},
-{
-  "type": "way",
   "id": 281459337,
   "timestamp": "2022-06-09T16:22:54Z",
   "version": 5,
@@ -189330,163 +189432,6 @@
 },
 {
   "type": "way",
-  "id": 419775938,
-  "timestamp": "2022-09-23T13:56:19Z",
-  "version": 5,
-  "changeset": 126549804,
-  "user": "CoinCornerMSW",
-  "uid": 16998970,
-  "bounds": {
-    "minlat": 54.1493346,
-    "minlon": -4.4781423,
-    "maxlat": 54.1494785,
-    "maxlon": -4.4779603
-  },
-  "nodes": [
-    936625359,
-    4197755934,
-    4197755926,
-    936625364,
-    4197755928,
-    936625359
-  ],
-  "geometry": [
-    { "lat": 54.1494257, "lon": -4.4781423 },
-    { "lat": 54.1494785, "lon": -4.4779603 },
-    { "lat": 54.1493346, "lon": -4.4779865 },
-    { "lat": 54.1493388, "lon": -4.4780572 },
-    { "lat": 54.1493532, "lon": -4.4780857 },
-    { "lat": 54.1494257, "lon": -4.4781423 }
-  ],
-  "tags": {
-    "addr:city": "Douglas",
-    "addr:country": "IM",
-    "addr:housenumber": "14",
-    "addr:postcode": "IM1 2LD",
-    "addr:street": "Victoria Street",
-    "amenity": "cafe",
-    "building": "retail",
-    "building:colour": "green",
-    "building:levels": "4",
-    "building:material": "plaster",
-    "contact:facebook": "https://facebook.com/FreshlySqueezedIOM/",
-    "contact:phone": "+441624613585",
-    "contact:website": "freshlysqueezed.im",
-    "cuisine": "juice",
-    "currency:XBT": "yes",
-    "name": "Freshly Squeezed",
-    "opening_hours": "Mo-Fr 07:15-17:00",
-    "payment:lightning": "yes",
-    "payment:lightning_contactless": "yes",
-    "source": "survey"
-  }
-},
-{
-  "type": "way",
-  "id": 419775947,
-  "timestamp": "2022-09-01T08:18:56Z",
-  "version": 2,
-  "changeset": 125643492,
-  "user": "CoinCornerMSW",
-  "uid": 16998970,
-  "bounds": {
-    "minlat": 54.1493175,
-    "minlon": -4.4777900,
-    "maxlat": 54.1495261,
-    "maxlon": -4.4776525
-  },
-  "nodes": [
-    936625361,
-    4197755936,
-    4197755925,
-    4197755921,
-    4197755938,
-    936625361
-  ],
-  "geometry": [
-    { "lat": 54.1495261, "lon": -4.4777494 },
-    { "lat": 54.1495186, "lon": -4.4777509 },
-    { "lat": 54.1493229, "lon": -4.4777900 },
-    { "lat": 54.1493175, "lon": -4.4776980 },
-    { "lat": 54.1495205, "lon": -4.4776525 },
-    { "lat": 54.1495261, "lon": -4.4777494 }
-  ],
-  "tags": {
-    "addr:city": "Douglas",
-    "addr:housenumber": "8",
-    "addr:postcode": "IM1 2LH",
-    "addr:street": "Victoria Street",
-    "amenity": "fast_food",
-    "building": "retail",
-    "building:colour": "cream",
-    "building:levels": "4",
-    "building:material": "plaster",
-    "covered": "no",
-    "cuisine": "chicken",
-    "currency:XBT": "yes",
-    "internet_access": "no",
-    "name": "Peri Peri Chicken Victoria Grill",
-    "opening_hours": "Mo-Sa 18:00-23:00; Su 18:00-22:00",
-    "payment:lightning": "yes",
-    "payment:lightningnfc": "yes",
-    "website": "http://www.periperichicken.im"
-  }
-},
-{
-  "type": "way",
-  "id": 419950956,
-  "timestamp": "2022-09-01T07:41:40Z",
-  "version": 2,
-  "changeset": 125642079,
-  "user": "CoinCornerMSW",
-  "uid": 16998970,
-  "bounds": {
-    "minlat": 54.1493100,
-    "minlon": -4.4805913,
-    "maxlat": 54.1494504,
-    "maxlon": -4.4803756
-  },
-  "nodes": [
-    4199369625,
-    4199369627,
-    4199369630,
-    4199369631,
-    4199369635,
-    4198361530,
-    759517724,
-    4199369625
-  ],
-  "geometry": [
-    { "lat": 54.1493100, "lon": -4.4804529 },
-    { "lat": 54.1493532, "lon": -4.4804022 },
-    { "lat": 54.1493728, "lon": -4.4804183 },
-    { "lat": 54.1493928, "lon": -4.4803756 },
-    { "lat": 54.1494504, "lon": -4.4804590 },
-    { "lat": 54.1493811, "lon": -4.4805913 },
-    { "lat": 54.1493602, "lon": -4.4805842 },
-    { "lat": 54.1493100, "lon": -4.4804529 }
-  ],
-  "tags": {
-    "addr:city": "Douglas",
-    "addr:housenumber": "38-40",
-    "addr:postcode": "IM1 2LW",
-    "addr:street": "Victoria Street",
-    "amenity": "pub",
-    "building": "retail",
-    "building:colour": "white",
-    "building:levels": "4",
-    "building:material": "plaster",
-    "currency:XBT": "yes",
-    "name": "The Thirsty Pigeon",
-    "payment:bitcoin": "yes",
-    "payment:lightning": "yes",
-    "payment:lightningnfc": "yes",
-    "phone": "+44 1624 675584",
-    "source": "Bing;photograph"
-  }
-},
-{
-  "type": "way",
   "id": 419992842,
   "timestamp": "2021-06-22T00:41:27Z",
   "version": 3,
@@ -189528,134 +189473,6 @@
     "tourism": "guest_house",
     "website": "www.city-end.co.nz",
     "wheelchair": "no"
-  }
-},
-{
-  "type": "way",
-  "id": 420023844,
-  "timestamp": "2022-09-09T07:50:50Z",
-  "version": 2,
-  "changeset": 125969913,
-  "user": "CoinCornerMSW",
-  "uid": 16998970,
-  "bounds": {
-    "minlat": 54.1495173,
-    "minlon": -4.4807128,
-    "maxlat": 54.1496078,
-    "maxlon": -4.4805913
-  },
-  "nodes": [
-    4200114410,
-    4200114405,
-    4200114404,
-    4200114401,
-    4199369638,
-    4200114410
-  ],
-  "geometry": [
-    { "lat": 54.1496078, "lon": -4.4806895 },
-    { "lat": 54.1495635, "lon": -4.4806083 },
-    { "lat": 54.1495538, "lon": -4.4805913 },
-    { "lat": 54.1495173, "lon": -4.4806595 },
-    { "lat": 54.1495473, "lon": -4.4807128 },
-    { "lat": 54.1496078, "lon": -4.4806895 }
-  ],
-  "tags": {
-    "amenity": "restaurant",
-    "building": "yes",
-    "building:colour": "white",
-    "building:levels": "3",
-    "building:material": "plaster",
-    "cuisine": "italian",
-    "currency:XBT": "yes",
-    "name": "Monapoli pasta bar",
-    "payment:lightning": "yes",
-    "payment:lightningnfc": "yes",
-    "roof:levels": "1"
-  }
-},
-{
-  "type": "way",
-  "id": 420023851,
-  "timestamp": "2022-09-13T11:08:05Z",
-  "version": 6,
-  "changeset": 126128248,
-  "user": "mueschel",
-  "uid": 616774,
-  "bounds": {
-    "minlat": 54.1495900,
-    "minlon": -4.4810504,
-    "maxlat": 54.1496506,
-    "maxlon": -4.4808617
-  },
-  "nodes": [
-    4200114407,
-    924661163,
-    924661166,
-    4200114413,
-    4200114407
-  ],
-  "geometry": [
-    { "lat": 54.1495900, "lon": -4.4808807 },
-    { "lat": 54.1496299, "lon": -4.4808617 },
-    { "lat": 54.1496506, "lon": -4.4809966 },
-    { "lat": 54.1496276, "lon": -4.4810504 },
-    { "lat": 54.1495900, "lon": -4.4808807 }
-  ],
-  "tags": {
-    "addr:city": "Douglas",
-    "addr:housename": "Street Kitchen",
-    "addr:housenumber": "3",
-    "addr:postcode": "IM1 1ES",
-    "addr:street": "Prospect Hill",
-    "amenity": "restaurant",
-    "building": "yes",
-    "contact:phone": "+44 1624 254234",
-    "cuisine": "indian",
-    "currency:XBT": "yes",
-    "name": "Street Kitchen",
-    "opening_hours": "Mo 12:00-15:00, Tu-Sa 12:00-17:00,18:00-22:00",
-    "payment:lightning": "yes",
-    "payment:lightning_contactless": "yes"
-  }
-},
-{
-  "type": "way",
-  "id": 420028938,
-  "timestamp": "2022-09-01T08:14:10Z",
-  "version": 3,
-  "changeset": 125643316,
-  "user": "CoinCornerMSW",
-  "uid": 16998970,
-  "bounds": {
-    "minlat": 54.1490839,
-    "minlon": -4.4789372,
-    "maxlat": 54.1491676,
-    "maxlon": -4.4786992
-  },
-  "nodes": [
-    4200152118,
-    4200152120,
-    4197755897,
-    4197755907,
-    4197755900,
-    4200152118
-  ],
-  "geometry": [
-    { "lat": 54.1490839, "lon": -4.4787235 },
-    { "lat": 54.1491183, "lon": -4.4789372 },
-    { "lat": 54.1491284, "lon": -4.4789316 },
-    { "lat": 54.1491676, "lon": -4.4789095 },
-    { "lat": 54.1491342, "lon": -4.4786992 },
-    { "lat": 54.1490839, "lon": -4.4787235 }
-  ],
-  "tags": {
-    "currency:XBT": "yes",
-    "name": "The Boredroom",
-    "payment:lightning": "yes",
-    "payment:lightningnfc": "yes",
-    "shop": "clothes",
-    "source": "survey"
   }
 },
 {
@@ -210785,55 +210602,6 @@
     "building:levels": "3",
     "name": "Multichannel Studios",
     "payment:bitcoin": "yes"
-  }
-},
-{
-  "type": "way",
-  "id": 972954836,
-  "timestamp": "2022-09-01T07:58:31Z",
-  "version": 2,
-  "changeset": 125642757,
-  "user": "CoinCornerMSW",
-  "uid": 16998970,
-  "bounds": {
-    "minlat": 54.1494604,
-    "minlon": -4.4806595,
-    "maxlat": 54.1495538,
-    "maxlon": -4.4804932
-  },
-  "nodes": [
-    4200114404,
-    4200114398,
-    4199369636,
-    4200114399,
-    4200114401,
-    4200114404
-  ],
-  "geometry": [
-    { "lat": 54.1495538, "lon": -4.4805913 },
-    { "lat": 54.1494973, "lon": -4.4804932 },
-    { "lat": 54.1494604, "lon": -4.4805665 },
-    { "lat": 54.1495028, "lon": -4.4806337 },
-    { "lat": 54.1495173, "lon": -4.4806595 },
-    { "lat": 54.1495538, "lon": -4.4805913 }
-  ],
-  "tags": {
-    "addr:city": "Douglas",
-    "addr:country": "IM",
-    "addr:housenumber": "22",
-    "addr:street": "Nelson Street",
-    "building": "retail",
-    "building:levels": "3",
-    "contact:email": "email@bottlemonkey.im",
-    "contact:facebook": "https://facebook.com/Bottlemonkey",
-    "contact:phone": "+44 7624 420569",
-    "contact:website": "http://bottlemonkey.im/",
-    "currency:XBT": "yes",
-    "name": "Bottle Monkey, Beer To Go",
-    "opening_hours": "Th,Fr 12:00-14:30,17:30-21:00; Sa 11:00-21:00; Su 11:00-16:00",
-    "payment:lightning": "yes",
-    "payment:lightningnfc": "yes",
-    "shop": "alcohol"
   }
 },
 {

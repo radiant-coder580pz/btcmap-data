@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-24T11:51:24Z",
+    "timestamp_osm_base": "2022-09-24T12:39:09Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -110214,13 +110214,13 @@
   "id": 4291481689,
   "lat": 45.3765452,
   "lon": 10.9197289,
-  "timestamp": "2016-07-09T05:08:12Z",
-  "version": 2,
-  "changeset": 40605456,
-  "user": "Stemby",
-  "uid": 28559,
+  "timestamp": "2022-09-24T12:12:00Z",
+  "version": 3,
+  "changeset": 126579388,
+  "user": "vrmap",
+  "uid": 852319,
   "tags": {
-    "addr:city": "Villafranca di Verona",
+    "addr:city": "Alpo",
     "addr:postcode": "37062",
     "addr:street": "Via Luigi Bassani",
     "amenity": "pub",
@@ -160562,6 +160562,50 @@
   }
 },
 {
+  "type": "node",
+  "id": 10048935139,
+  "lat": 54.1531500,
+  "lon": -4.5277966,
+  "timestamp": "2022-09-24T11:57:00Z",
+  "version": 1,
+  "changeset": 126578835,
+  "user": "CoinCornerMSW",
+  "uid": 16998970,
+  "tags": {
+    "currency:XBT": "yes",
+    "name": "MannVend",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "phone": "+441624613137",
+    "shop": "yes",
+    "survey:date": "2022-09-24",
+    "website": "http://www.mannvend.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 10048936044,
+  "lat": 54.1536261,
+  "lon": -4.5349277,
+  "timestamp": "2022-09-24T11:59:09Z",
+  "version": 1,
+  "changeset": 126578938,
+  "user": "CoinCornerMSW",
+  "uid": 16998970,
+  "tags": {
+    "currency:XBT": "yes",
+    "name": "Cycle 360",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "yes",
+    "payment:onchain": "yes",
+    "phone": "+441624649360",
+    "shop": "bicycle",
+    "survey:date": "2022-09-24",
+    "website": "http://www.cycle360.com/"
+  }
+},
+{
   "type": "way",
   "id": 27191843,
   "timestamp": "2022-08-19T05:21:17Z",
@@ -163057,45 +163101,6 @@
     "stars": "3",
     "tourism": "hotel",
     "website": "https://www.hotelrudy.com/"
-  }
-},
-{
-  "type": "way",
-  "id": 59522599,
-  "timestamp": "2022-09-12T16:06:52Z",
-  "version": 3,
-  "changeset": 126097181,
-  "user": "CoinCornerMSW",
-  "uid": 16998970,
-  "bounds": {
-    "minlat": 54.1529561,
-    "minlon": -4.5280726,
-    "maxlat": 54.1533330,
-    "maxlon": -4.5274181
-  },
-  "nodes": [
-    738179429,
-    738179430,
-    738179431,
-    738179432,
-    738179429
-  ],
-  "geometry": [
-    { "lat": 54.1533330, "lon": -4.5277507 },
-    { "lat": 54.1530943, "lon": -4.5274181 },
-    { "lat": 54.1529561, "lon": -4.5277078 },
-    { "lat": 54.1531320, "lon": -4.5280726 },
-    { "lat": 54.1533330, "lon": -4.5277507 }
-  ],
-  "tags": {
-    "addr:postcode": "IM2 2QU",
-    "building": "yes",
-    "currency:XBT": "yes",
-    "name": "MannVend",
-    "payment:lightning": "yes",
-    "payment:lightningnfc": "no",
-    "source": "Isle of Man Government aerial imagery (2001)",
-    "website": "https://mannvend.com/"
   }
 },
 {

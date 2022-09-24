@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-24T09:55:24Z",
+    "timestamp_osm_base": "2022-09-24T10:24:54Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -160150,9 +160150,9 @@
   "id": 10047721384,
   "lat": 49.0761045,
   "lon": -117.7895440,
-  "timestamp": "2022-09-24T02:53:39Z",
-  "version": 3,
-  "changeset": 126567888,
+  "timestamp": "2022-09-24T09:58:14Z",
+  "version": 4,
+  "changeset": 126575504,
   "user": "peter_2011",
   "uid": 553286,
   "tags": {
@@ -160169,7 +160169,7 @@
     "payment:lightning": "yes",
     "payment:lightning_contactless": "yes",
     "payment:onchain": "yes",
-    "urvey:date": "2022-09-23",
+    "survey:date": "2022-09-23",
     "website": "http://www.pizzabass.ca/"
   }
 },

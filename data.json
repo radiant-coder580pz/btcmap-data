@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-24T13:19:49Z",
+    "timestamp_osm_base": "2022-09-24T14:17:50Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -95880,11 +95880,11 @@
   "id": 3323685961,
   "lat": 51.0682256,
   "lon": 13.7534462,
-  "timestamp": "2019-05-02T08:15:58Z",
-  "version": 6,
-  "changeset": 69793485,
-  "user": "Ajarn2515",
-  "uid": 9575446,
+  "timestamp": "2022-09-24T14:08:40Z",
+  "version": 7,
+  "changeset": 126583216,
+  "user": "philipp-rupert",
+  "uid": 6818744,
   "tags": {
     "addr:city": "Dresden",
     "addr:country": "DE",
@@ -95902,7 +95902,8 @@
     "payment:debit_cards": "yes",
     "payment:mastercard": "yes",
     "payment:visa": "yes",
-    "shop": "art"
+    "shop": "art",
+    "wheelchair": "no"
   }
 },
 {

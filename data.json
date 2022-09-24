@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-24T08:25:52Z",
+    "timestamp_osm_base": "2022-09-24T09:20:54Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -160524,6 +160524,32 @@
     "phone": "+441624610031",
     "survey:date": "2022-09-24",
     "website": "http://www.theforge.im/"
+  }
+},
+{
+  "type": "node",
+  "id": 10048722799,
+  "lat": 13.7468547,
+  "lon": 100.5575652,
+  "timestamp": "2022-09-24T09:00:49Z",
+  "version": 1,
+  "changeset": 126573733,
+  "user": "nathan_day",
+  "uid": 16971158,
+  "tags": {
+    "addr:city": "Bangkok",
+    "addr:housenumber": "65",
+    "addr:postcode": "10110",
+    "addr:street": "Sukhumvit 13 Soi 1-1",
+    "contact:twitter": "@BOBSpace_BKK",
+    "currency:XBT": "yes",
+    "description": "#Bitcoin only hatchery, incubator and co-working space in the heart of Bangkok, Thailand. Supporting Bitcoin education and adoption. Freedom tech advocate.",
+    "name": "B.O.B Space",
+    "office": "coworking",
+    "payment:lightning": "yes",
+    "payment:onchian": "yes",
+    "phone": "+66968920601",
+    "website": "https://bob-space-events.business.site/"
   }
 },
 {

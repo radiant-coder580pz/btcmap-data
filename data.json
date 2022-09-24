@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-24T22:43:37Z",
+    "timestamp_osm_base": "2022-09-24T23:22:18Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -59649,13 +59649,13 @@
 {
   "type": "node",
   "id": 2732401769,
-  "lat": 38.9243697,
-  "lon": -94.6874655,
-  "timestamp": "2014-03-21T20:41:56Z",
-  "version": 1,
-  "changeset": 21233966,
-  "user": "Blobo123",
-  "uid": 1836471,
+  "lat": 38.9251501,
+  "lon": -94.6874226,
+  "timestamp": "2022-09-24T23:16:46Z",
+  "version": 2,
+  "changeset": 126599372,
+  "user": "AKLAB",
+  "uid": 2518150,
   "tags": {
     "addr:housenumber": "11176",
     "addr:street": "Antioch Road",
@@ -158791,9 +158791,9 @@
   "id": 10011872875,
   "lat": 48.8917409,
   "lon": 2.3479283,
-  "timestamp": "2022-09-24T18:05:38Z",
-  "version": 2,
-  "changeset": 126592931,
+  "timestamp": "2022-09-24T23:09:23Z",
+  "version": 3,
+  "changeset": 126599286,
   "user": "nono2357",
   "uid": 95113,
   "tags": {
@@ -158805,12 +158805,16 @@
     "currency:EUR": "yes",
     "currency:XBT": "yes",
     "level": "0",
+    "name": "SAS Ordener multiservices",
     "name:en": "Bitcoin ATM",
     "name:fr": "Distributeur de bitcoin",
+    "opening_hours": "Mo-Su 10:00-22:00",
+    "operator": "SAS Ordener multiservices",
     "payment:XBT": "yes",
     "payment:cash": "yes",
     "payment:coins": "yes",
-    "payment:credit_cards": "yes"
+    "payment:credit_cards": "yes",
+    "payment:onchain": "yes"
   }
 },
 {
@@ -160954,6 +160958,83 @@
     "phone": "+441772433222",
     "shop": "car_parts",
     "website": "https://www.selectautomotive.co.uk/"
+  }
+},
+{
+  "type": "node",
+  "id": 10049974746,
+  "lat": 44.8495195,
+  "lon": -0.5724520,
+  "timestamp": "2022-09-24T23:03:09Z",
+  "version": 1,
+  "changeset": 126599227,
+  "user": "nono2357",
+  "uid": 95113,
+  "tags": {
+    "addr:city": "Bordeaux",
+    "addr:housenumber": "6",
+    "addr:postcode": "33000",
+    "addr:street": "Rue Notre-Dame",
+    "contact:email": "contact@cryptovin.fr",
+    "contact:facebook": "https://www.facebook.com/lacrypteduvin",
+    "contact:instagram": "https://www.instagram.com/lacrypteduvin/",
+    "contact:phone": "+33 9 72 10 31 65",
+    "currency:XBT": "yes",
+    "currency:others": "yes",
+    "name": "La Crypte du vin",
+    "opening_hours": "Tu-Sa 10:30-19:30",
+    "payment:onchain": "yes",
+    "phone": "+33 9 72 10 31 65",
+    "shop": "wine",
+    "survey:date": "2022-09-18",
+    "website": "https://btc-wine.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 10049984030,
+  "lat": 48.8797824,
+  "lon": 2.2958683,
+  "timestamp": "2022-09-24T23:16:38Z",
+  "version": 1,
+  "changeset": 126599370,
+  "user": "nono2357",
+  "uid": 95113,
+  "tags": {
+    "addr:city": "Paris",
+    "addr:housenumber": "15",
+    "addr:postcode": "75017",
+    "addr:street": "rue Saussier-Leroy",
+    "currency:XBT": "yes",
+    "name": "BNZ Avocats",
+    "office": "lawyer",
+    "payment:onchain": "yes",
+    "phone": "+33 1 82 28 43 40",
+    "website": "https://www.bnz-avocat.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 10050032640,
+  "lat": 48.8765771,
+  "lon": 2.2889990,
+  "timestamp": "2022-09-24T23:21:45Z",
+  "version": 1,
+  "changeset": 126599422,
+  "user": "nono2357",
+  "uid": 95113,
+  "tags": {
+    "addr:city": "Paris",
+    "addr:housenumber": "4",
+    "addr:postcode": "75017",
+    "addr:street": "rue Brunel",
+    "contact:email": "info@lmdavocats.fr",
+    "currency:XBT": "yes",
+    "name": "LMD Avocats - avocat fiscaliste",
+    "office": "lawyer",
+    "payment:onchain": "yes",
+    "phone": "+33 1 84 25 39 45",
+    "website": "https://www.avocatsfiscalistes.fr/"
   }
 },
 {

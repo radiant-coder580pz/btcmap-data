@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-25T20:43:36Z",
+    "timestamp_osm_base": "2022-09-25T23:46:38Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -159853,11 +159853,11 @@
   "id": 10037595500,
   "lat": 11.9675153,
   "lon": 121.9274626,
-  "timestamp": "2022-09-20T12:16:49Z",
-  "version": 5,
-  "changeset": 126420667,
-  "user": "nathan_day",
-  "uid": 16971158,
+  "timestamp": "2022-09-25T23:39:52Z",
+  "version": 6,
+  "changeset": 126631943,
+  "user": "Bill on Bitcoin Island",
+  "uid": 17221642,
   "tags": {
     "cuisine": "coffee",
     "currency:XBT": "yes",
@@ -159868,6 +159868,7 @@
     "payment:lightning_contactless": "no",
     "payment:onchain": "yes",
     "phone": "+63 928 559 9809",
+    "survey:date": "9/26/2022",
     "website": "https://moksha-cafe.ola.click/"
   }
 },
@@ -159916,13 +159917,14 @@
   "id": 10038020823,
   "lat": 11.9781736,
   "lon": 121.9142267,
-  "timestamp": "2022-09-20T10:40:51Z",
-  "version": 3,
-  "changeset": 126416768,
-  "user": "nathan_day",
-  "uid": 16971158,
+  "timestamp": "2022-09-25T23:44:28Z",
+  "version": 4,
+  "changeset": 126631977,
+  "user": "Bill on Bitcoin Island",
+  "uid": 17221642,
   "tags": {
     "amenity": "cafe",
+    "cuisine": "coffee",
     "currency:XBT": "yes",
     "email": "kapedrip@gmail.com",
     "name": "Kape Drip Coffee Shop",
@@ -159931,6 +159933,7 @@
     "payment:lightning_contactless": "no",
     "payment:onchain": "yes",
     "phone": "+63 949 119 0792",
+    "survey:date": "9/26/2022",
     "website": "peddlr.io/store/kape-drip-coffee-shop-178073"
   }
 },

@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-25T14:37:38Z",
+    "timestamp_osm_base": "2022-09-25T17:36:36Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -178677,11 +178677,11 @@
 {
   "type": "way",
   "id": 254576880,
-  "timestamp": "2022-06-14T07:21:22Z",
-  "version": 5,
-  "changeset": 122357182,
-  "user": "flowolf",
-  "uid": 75363,
+  "timestamp": "2022-09-25T17:28:07Z",
+  "version": 6,
+  "changeset": 126624143,
+  "user": "numbertheory2357",
+  "uid": 14298078,
   "bounds": {
     "minlat": 48.7115473,
     "minlon": 9.4138087,
@@ -178767,10 +178767,14 @@
     "addr:postcode": "73207",
     "addr:street": "Widdumstraße",
     "building": "yes",
+    "currency:XBT": "yes",
     "name": "Hotel Princess",
     "operator": "Stephanie Guilliard e.K.",
-    "payment:bitcoin": "yes",
+    "payment:contactless_lightning": "yes",
+    "payment:lightning": "yes",
+    "payment:onchain": "yes",
     "phone": "+4971536050",
+    "survey:date": "2022-09-25",
     "tourism": "hotel",
     "website": "https://www.hotel-princess.de/",
     "wheelchair": "no",

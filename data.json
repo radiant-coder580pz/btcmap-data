@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-25T02:22:00Z",
+    "timestamp_osm_base": "2022-09-25T04:14:53Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -151814,20 +151814,20 @@
 {
   "type": "node",
   "id": 9158342617,
-  "lat": 32.3522814,
-  "lon": -111.0463983,
-  "timestamp": "2021-10-10T02:54:45Z",
-  "version": 2,
-  "changeset": 112319678,
-  "user": "HubMiner",
-  "uid": 238419,
+  "lat": 32.3523216,
+  "lon": -111.0463611,
+  "timestamp": "2022-09-25T04:14:22Z",
+  "version": 3,
+  "changeset": 126602056,
+  "user": "BubbaJuice",
+  "uid": 9941767,
   "tags": {
     "addr:city": "Tucson",
     "addr:housenumber": "3780",
     "addr:postcode": "85741",
     "addr:state": "AZ",
     "addr:street": "West Magee Road",
-    "amenity": "bureau_de_change",
+    "amenity": "atm",
     "currency:BTC": "yes",
     "currency:ETH": "yes",
     "currency:LTC": "yes",

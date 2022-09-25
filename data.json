@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-24T23:22:18Z",
+    "timestamp_osm_base": "2022-09-25T02:22:00Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -42756,13 +42756,13 @@
 {
   "type": "node",
   "id": 2630710760,
-  "lat": 53.5124788,
-  "lon": -113.3293362,
-  "timestamp": "2018-02-09T15:44:47Z",
-  "version": 2,
-  "changeset": 56219852,
-  "user": "Matthew Darwin",
-  "uid": 5633991,
+  "lat": 53.5125173,
+  "lon": -113.3293237,
+  "timestamp": "2022-09-25T01:06:20Z",
+  "version": 3,
+  "changeset": 126600372,
+  "user": "Airfall",
+  "uid": 16755483,
   "tags": {
     "addr:city": "Sherwood Park",
     "addr:housename": "Aaron Buys Gold",
@@ -42772,6 +42772,7 @@
     "name": "Aaron Buys Gold Ltd Bitcoin Exchange & Precious Metals",
     "payment:bitcoin": "yes",
     "phone": "+1-780-628-6895",
+    "shop": "pawnbroker",
     "website": "http://www.aaronbuysgold.com"
   }
 },

@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-25T04:14:53Z",
+    "timestamp_osm_base": "2022-09-25T05:22:04Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -1622,11 +1622,11 @@
   "id": 549539702,
   "lat": 54.2238775,
   "lon": -4.6926540,
-  "timestamp": "2022-09-23T22:10:17Z",
-  "version": 4,
-  "changeset": 126565043,
-  "user": "CoinCornerMSW",
-  "uid": 16998970,
+  "timestamp": "2022-09-25T05:15:31Z",
+  "version": 5,
+  "changeset": 126602632,
+  "user": "b-jazz-bot",
+  "uid": 9451067,
   "tags": {
     "amenity": "cafe",
     "cuisine": "coffee_shop;sandwich",
@@ -1638,7 +1638,7 @@
     "payment:onchain": "yes",
     "phone": "+447624234221",
     "survey:date": "2022-09-23",
-    "website": "http://www.rootsbythesea.co.uk/"
+    "website": "https://www.rootsbythesea.co.uk/"
   }
 },
 {
@@ -3318,11 +3318,11 @@
   "id": 943742952,
   "lat": 54.1578229,
   "lon": -4.4771125,
-  "timestamp": "2022-09-23T22:36:37Z",
-  "version": 5,
-  "changeset": 126565438,
-  "user": "CoinCornerMSW",
-  "uid": 16998970,
+  "timestamp": "2022-09-25T05:15:42Z",
+  "version": 6,
+  "changeset": 126602636,
+  "user": "b-jazz-bot",
+  "uid": 9451067,
   "tags": {
     "amenity": "fast_food",
     "currency:XBT": "yes",
@@ -3333,7 +3333,7 @@
     "payment:onchain": "yes",
     "phone": "+441624671995",
     "survey:date": "2022-09-23",
-    "website": "http://www.marmarisiom.com/"
+    "website": "https://www.marmarisiom.com/"
   }
 },
 {
@@ -160299,11 +160299,11 @@
   "id": 10048301904,
   "lat": 54.2240058,
   "lon": -4.6947674,
-  "timestamp": "2022-09-23T22:13:49Z",
-  "version": 1,
-  "changeset": 126565124,
-  "user": "CoinCornerMSW",
-  "uid": 16998970,
+  "timestamp": "2022-09-25T05:15:46Z",
+  "version": 2,
+  "changeset": 126602637,
+  "user": "b-jazz-bot",
+  "uid": 9451067,
   "tags": {
     "amenity": "ice_cream",
     "currency:XBT": "yes",
@@ -160313,7 +160313,7 @@
     "payment:onchain": "yes",
     "phone": "+441624844761",
     "survey:date": "2022-09-23",
-    "website": "http://www.davisons.co.im/"
+    "website": "https://www.davisons.co.im/"
   }
 },
 {
@@ -160366,11 +160366,11 @@
   "id": 10048314648,
   "lat": 54.3201936,
   "lon": -4.3815904,
-  "timestamp": "2022-09-23T22:23:37Z",
-  "version": 1,
-  "changeset": 126565252,
-  "user": "CoinCornerMSW",
-  "uid": 16998970,
+  "timestamp": "2022-09-25T05:16:04Z",
+  "version": 2,
+  "changeset": 126602645,
+  "user": "b-jazz-bot",
+  "uid": 9451067,
   "tags": {
     "craft": "distillery",
     "currency:XBT": "yes",
@@ -160380,7 +160380,7 @@
     "payment:onchain": "yes",
     "phone": "+441624812756",
     "survey:date": "2022-09-23",
-    "website": "http://www.fynoderee.com/"
+    "website": "https://fynoderee.com/"
   }
 },
 {
@@ -160433,11 +160433,11 @@
   "id": 10048317040,
   "lat": 54.1707776,
   "lon": -4.5003900,
-  "timestamp": "2022-09-23T22:34:02Z",
-  "version": 1,
-  "changeset": 126565383,
-  "user": "CoinCornerMSW",
-  "uid": 16998970,
+  "timestamp": "2022-09-25T05:15:57Z",
+  "version": 2,
+  "changeset": 126602642,
+  "user": "b-jazz-bot",
+  "uid": 9451067,
   "tags": {
     "currency:XBT": "yes",
     "name": "Skillan Naylor HQ",
@@ -160447,7 +160447,7 @@
     "phone": "+441624626200",
     "shop": "car",
     "survey:date": "2022-09-23",
-    "website": "http://www.sncc.im/"
+    "website": "https://www.sncc.im/"
   }
 },
 {
@@ -160499,18 +160499,18 @@
   "id": 10048329128,
   "lat": 54.0733117,
   "lon": -4.6538537,
-  "timestamp": "2022-09-23T22:51:08Z",
-  "version": 1,
-  "changeset": 126565636,
-  "user": "CoinCornerMSW",
-  "uid": 16998970,
+  "timestamp": "2022-09-25T05:15:35Z",
+  "version": 2,
+  "changeset": 126602634,
+  "user": "b-jazz-bot",
+  "uid": 9451067,
   "tags": {
     "currency:XBT": "yes",
     "name": "Smelliz",
     "payment:lightning": "yes",
     "shop": "beauty",
     "survey:date": "2022-09-23",
-    "website": "www.smelliz.co.uk"
+    "website": "https://www.smelliz.co.uk/"
   }
 },
 {
@@ -160563,11 +160563,11 @@
   "id": 10048694530,
   "lat": 54.1366780,
   "lon": -4.5582898,
-  "timestamp": "2022-09-24T08:18:19Z",
-  "version": 1,
-  "changeset": 126572698,
-  "user": "CoinCornerMSW",
-  "uid": 16998970,
+  "timestamp": "2022-09-25T05:15:38Z",
+  "version": 2,
+  "changeset": 126602635,
+  "user": "b-jazz-bot",
+  "uid": 9451067,
   "tags": {
     "amenity": "restaurant",
     "currency:XBT": "yes",
@@ -160577,7 +160577,7 @@
     "payment:onchain": "yes",
     "phone": "+441624610031",
     "survey:date": "2022-09-24",
-    "website": "http://www.theforge.im/"
+    "website": "https://www.theforge.im/"
   }
 },
 {
@@ -160612,11 +160612,11 @@
   "id": 10048935139,
   "lat": 54.1531500,
   "lon": -4.5277966,
-  "timestamp": "2022-09-24T11:57:00Z",
-  "version": 1,
-  "changeset": 126578835,
-  "user": "CoinCornerMSW",
-  "uid": 16998970,
+  "timestamp": "2022-09-25T05:16:00Z",
+  "version": 2,
+  "changeset": 126602643,
+  "user": "b-jazz-bot",
+  "uid": 9451067,
   "tags": {
     "currency:XBT": "yes",
     "name": "MannVend",
@@ -160626,7 +160626,7 @@
     "phone": "+441624613137",
     "shop": "yes",
     "survey:date": "2022-09-24",
-    "website": "http://www.mannvend.com/"
+    "website": "https://mannvend.com/"
   }
 },
 {
@@ -160634,11 +160634,11 @@
   "id": 10048936044,
   "lat": 54.1536261,
   "lon": -4.5349277,
-  "timestamp": "2022-09-24T11:59:09Z",
-  "version": 1,
-  "changeset": 126578938,
-  "user": "CoinCornerMSW",
-  "uid": 16998970,
+  "timestamp": "2022-09-25T05:15:49Z",
+  "version": 2,
+  "changeset": 126602639,
+  "user": "b-jazz-bot",
+  "uid": 9451067,
   "tags": {
     "currency:XBT": "yes",
     "name": "Cycle 360",
@@ -160648,7 +160648,7 @@
     "phone": "+441624649360",
     "shop": "bicycle",
     "survey:date": "2022-09-24",
-    "website": "http://www.cycle360.com/"
+    "website": "https://cycle360.com/"
   }
 },
 {
@@ -160923,11 +160923,11 @@
   "id": 10049659863,
   "lat": 54.1491141,
   "lon": -4.4787332,
-  "timestamp": "2022-09-24T19:04:01Z",
-  "version": 1,
-  "changeset": 126594382,
-  "user": "CoinCornerMSW",
-  "uid": 16998970,
+  "timestamp": "2022-09-25T05:15:53Z",
+  "version": 2,
+  "changeset": 126602641,
+  "user": "b-jazz-bot",
+  "uid": 9451067,
   "tags": {
     "currency:XBT": "yes",
     "name": "The Boredroom",
@@ -160937,7 +160937,7 @@
     "phone": "+447624248667",
     "shop": "clothes",
     "survey:date": "2022-09-24",
-    "website": "http://www.theboredroom.store/"
+    "website": "https://theboredroom.store/"
   }
 },
 {

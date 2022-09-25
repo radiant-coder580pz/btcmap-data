@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-25T17:36:36Z",
+    "timestamp_osm_base": "2022-09-25T20:43:36Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -133526,6 +133526,35 @@
 },
 {
   "type": "node",
+  "id": 6205163357,
+  "lat": 48.1133875,
+  "lon": -1.6854770,
+  "timestamp": "2022-09-25T20:42:52Z",
+  "version": 3,
+  "changeset": 126629314,
+  "user": "nono2357",
+  "uid": 95113,
+  "tags": {
+    "addr:city": "Rennes",
+    "addr:housenumber": "1",
+    "addr:postcode": "35000",
+    "addr:street": "Rue de Dinan",
+    "amenity": "bar",
+    "contact:email": "lehangarbbc@gmail.com",
+    "contact:facebook": "https://www.facebook.com/lehangarrennes/",
+    "contact:phone": "+33 2 99 31 11 11",
+    "currency:XBT": "yes",
+    "food": "yes",
+    "name": "Le Hangar",
+    "opening_hours": "Mo-Sa 11:00-01:00; Su 16:00-01:00",
+    "outdoor_seating": "yes",
+    "payment:lightning": "yes",
+    "payment:onchain": "yes",
+    "ref:FR:SIRET": "40188446500014"
+  }
+},
+{
+  "type": "node",
   "id": 6208479077,
   "lat": 42.2793319,
   "lon": -83.7447852,
@@ -161041,6 +161070,32 @@
     "payment:onchain": "yes",
     "phone": "+33 1 84 25 39 45",
     "website": "https://www.avocatsfiscalistes.fr/"
+  }
+},
+{
+  "type": "node",
+  "id": 10052230876,
+  "lat": 41.6419238,
+  "lon": 41.6202918,
+  "timestamp": "2022-09-25T20:29:36Z",
+  "version": 1,
+  "changeset": 126629030,
+  "user": "empty_child",
+  "uid": 13256444,
+  "tags": {
+    "amenity": "atm",
+    "brand": "BitXChange",
+    "check_date": "2022-09-24",
+    "contact:facebook": "https://www.facebook.com/bxc.ge",
+    "contact:telegram": "https://t.me/bitxchan_ge",
+    "currency:BCH": "yes",
+    "currency:DASH": "yes",
+    "currency:LTC": "yes",
+    "currency:XBT": "yes",
+    "opening_hours": "24/7",
+    "payment:cash": "yes",
+    "phone": "+995322114118",
+    "website": "https://bxc.ge"
   }
 },
 {

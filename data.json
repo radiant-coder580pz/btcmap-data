@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-25T13:19:23Z",
+    "timestamp_osm_base": "2022-09-25T13:50:54Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -1721,23 +1721,25 @@
 {
   "type": "node",
   "id": 564747669,
-  "lat": 45.8489973,
-  "lon": 23.0132835,
-  "timestamp": "2014-07-03T22:11:42Z",
-  "version": 7,
-  "changeset": 23909590,
-  "user": "Manu1400",
-  "uid": 181135,
+  "lat": 45.8490630,
+  "lon": 23.0133347,
+  "timestamp": "2022-09-25T13:20:49Z",
+  "version": 8,
+  "changeset": 126615292,
+  "user": "Igor Bubelov",
+  "uid": 2104834,
   "tags": {
     "addr:city": "Simeria",
     "addr:housenumber": "6",
     "addr:postcode": "335900",
     "addr:street": "Piața Unirii",
     "amenity": "pharmacy",
+    "currency:XBT": "yes",
+    "healthcare": "pharmacy",
     "name": "Viofarm",
     "opening_hours": "07:00 - 23:00",
     "operator": "Viofarm s.r.l.",
-    "payment:bitcoin": "yes"
+    "website": "https://viofarm-pharmacy.business.site"
   }
 },
 {
@@ -1745,16 +1747,17 @@
   "id": 566637465,
   "lat": 49.8696994,
   "lon": 8.6500972,
-  "timestamp": "2014-02-07T14:51:32Z",
-  "version": 6,
-  "changeset": 20432039,
-  "user": "Stemby",
-  "uid": 28559,
+  "timestamp": "2022-09-25T13:23:23Z",
+  "version": 7,
+  "changeset": 126615391,
+  "user": "Igor Bubelov",
+  "uid": 2104834,
   "tags": {
+    "currency:XBT": "yes",
     "name": "Grow",
-    "payment:bitcoin": "yes",
+    "phone": "+496151953122",
     "shop": "convenience",
-    "website": "http://growshopda.de/"
+    "website": "https://www.growshopda.de"
   }
 },
 {

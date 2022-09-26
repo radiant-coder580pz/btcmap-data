@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-26T15:30:24Z",
+    "timestamp_osm_base": "2022-09-26T17:52:54Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -129928,9 +129928,9 @@
   "id": 5842194434,
   "lat": 51.4814099,
   "lon": -0.0573876,
-  "timestamp": "2022-09-26T15:10:51Z",
-  "version": 2,
-  "changeset": 126660958,
+  "timestamp": "2022-09-26T15:58:48Z",
+  "version": 3,
+  "changeset": 126662574,
   "user": "Bitcoinshire",
   "uid": 16990757,
   "tags": {
@@ -129940,7 +129940,6 @@
     "description": "We go the extra mile to make your promotional campaign run smoothly.",
     "name": "Bounce Creative Designs",
     "office": "advertising_agency",
-    "payment:bitcoin": "yes",
     "payment:onchain": "yes",
     "survey:date": "2022-09-26"
   }
@@ -160830,19 +160829,22 @@
   "id": 10049617008,
   "lat": 54.1518742,
   "lon": -4.4785836,
-  "timestamp": "2022-09-24T18:44:03Z",
-  "version": 1,
-  "changeset": 126593871,
-  "user": "CoinCornerMSW",
-  "uid": 16998970,
+  "timestamp": "2022-09-26T15:40:50Z",
+  "version": 2,
+  "changeset": 126661928,
+  "user": "Bitcoinshire",
+  "uid": 16990757,
   "tags": {
+    "currency:GBP": "yes",
     "currency:XBT": "yes",
+    "description": "Adults and kids gaming parties, or just pop in for a play. Latest Xbox X & PS4 games",
     "leisure": "amusement_arcade",
     "name": "Games Central",
-    "payment:lighting_contactless": "yes",
+    "payment:bitcoin": "yes",
     "payment:lightning": "yes",
+    "payment:lightningnfc": "yes",
     "phone": "+441624 674824",
-    "survey:date": "2022-09-24",
+    "survey:date": "2022-09-26",
     "website": "https://www.facebook.com/gamescentraliom/"
   }
 },
@@ -161210,6 +161212,28 @@
     "payment:onchain": "yes",
     "survey:date": "9/26/2022",
     "website": "https://www.facebook.com/profile.php?id=100057245867872"
+  }
+},
+{
+  "type": "node",
+  "id": 10054037094,
+  "lat": -2.7951123,
+  "lon": -40.5166424,
+  "timestamp": "2022-09-26T16:09:27Z",
+  "version": 1,
+  "changeset": 126662952,
+  "user": "numbertheory2357",
+  "uid": 14298078,
+  "tags": {
+    "addr:city": "Jijoca de Jericoacoara",
+    "addr:postcode": "62598-000",
+    "addr:street": "Beco do Forró",
+    "currency:XBT": "yes",
+    "name": "Doce Divino",
+    "payment:lightning": "yes",
+    "payment:onchain": "yes",
+    "phone": "+5588999125690",
+    "shop": "confectionery"
   }
 },
 {
@@ -208019,53 +208043,6 @@
 },
 {
   "type": "way",
-  "id": 733578213,
-  "timestamp": "2022-06-19T16:42:07Z",
-  "version": 2,
-  "changeset": 122586269,
-  "user": "CjMalone",
-  "uid": 6816132,
-  "bounds": {
-    "minlat": 53.5773140,
-    "minlon": -2.4292585,
-    "maxlat": 53.5774275,
-    "maxlon": -2.4289204
-  },
-  "nodes": [
-    6870168735,
-    6870168739,
-    6870168740,
-    6870168741,
-    6870168742,
-    6870168736,
-    6870168735
-  ],
-  "geometry": [
-    { "lat": 53.5773905, "lon": -2.4292585 },
-    { "lat": 53.5773140, "lon": -2.4292261 },
-    { "lat": 53.5773585, "lon": -2.4289204 },
-    { "lat": 53.5774233, "lon": -2.4289473 },
-    { "lat": 53.5774155, "lon": -2.4290008 },
-    { "lat": 53.5774275, "lon": -2.4290058 },
-    { "lat": 53.5773905, "lon": -2.4292585 }
-  ],
-  "tags": {
-    "addr:city": "Bolton",
-    "addr:housenumber": "23-25",
-    "addr:postcode": "BL1 1NE",
-    "addr:street": "Newport Street",
-    "brand": "CeX",
-    "brand:wikidata": "Q5055676",
-    "brand:wikipedia": "en:CeX (company)",
-    "building": "yes",
-    "contact:website": "https://uk.webuy.com/site/storeDetail/?branchId=89",
-    "name": "CeX",
-    "payment:bitcoin": "yes",
-    "shop": "electronics"
-  }
-},
-{
-  "type": "way",
   "id": 741770422,
   "timestamp": "2021-08-07T10:58:31Z",
   "version": 4,
@@ -208527,9 +208504,9 @@
 {
   "type": "way",
   "id": 763246404,
-  "timestamp": "2022-09-26T15:04:32Z",
-  "version": 5,
-  "changeset": 126660725,
+  "timestamp": "2022-09-26T15:57:53Z",
+  "version": 6,
+  "changeset": 126662548,
   "user": "Bitcoinshire",
   "uid": 16990757,
   "bounds": {
@@ -208568,10 +208545,10 @@
     "name": "North Manchester Joinery",
     "opening_hours": "24/7",
     "operator": "Kitchens, Summer houses, door and windows",
-    "payment:bitcoin": "yes",
     "payment:cash": "yes",
     "payment:electronic_purses": "yes",
     "payment:ethereum": "yes",
+    "payment:lightning": "no",
     "payment:onchain": "yes",
     "shop": "supermarket",
     "survey:date": "2022-09-26",

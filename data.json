@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-26T17:52:54Z",
+    "timestamp_osm_base": "2022-09-26T18:28:23Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -136904,21 +136904,21 @@
   "id": 6503288231,
   "lat": 45.4350370,
   "lon": 12.3409140,
-  "timestamp": "2022-09-23T05:52:36Z",
-  "version": 6,
-  "changeset": 126529843,
-  "user": "peter_2011",
-  "uid": 553286,
+  "timestamp": "2022-09-26T18:20:45Z",
+  "version": 7,
+  "changeset": 126667331,
+  "user": "mueschel",
+  "uid": 616774,
   "tags": {
     "addr:city": "Venezia",
     "addr:housenumber": "4318",
     "addr:place": "Castello",
     "addr:postcode": "30122",
+    "currency:XBT": "yes",
     "description": "Negozio laboratorio di produzione gioielli in oro e pietre preziose: moretti ed altri gioielli esclusivi personalizzati realizzati a mano, teschi vanitas, corniole incise, gioielli con opali e molto altro.",
     "email": "info@webjewels.it",
     "name": "Oreficeria Gioielleria Dogale",
-    "payment:bitcoin": "yes",
-    "payment:bitcoin_lightning": "yes",
+    "payment:lightning": "yes",
     "payment:lightning_contactless": "yes",
     "phone": "+39 0415287549",
     "shop": "jewelry",
@@ -163737,11 +163737,11 @@
 {
   "type": "way",
   "id": 60048753,
-  "timestamp": "2022-09-09T10:05:53Z",
-  "version": 6,
-  "changeset": 125974962,
-  "user": "CoinCornerMSW",
-  "uid": 16998970,
+  "timestamp": "2022-09-26T18:21:51Z",
+  "version": 7,
+  "changeset": 126667364,
+  "user": "mueschel",
+  "uid": 616774,
   "bounds": {
     "minlat": 54.0857509,
     "minlon": -4.7569710,
@@ -163769,7 +163769,7 @@
     "currency:XBT": "yes",
     "name": "Erin Bike Hut",
     "payment:lightning": "yes",
-    "payment:lightningnfc": "yes"
+    "payment:lightning_contactless": "yes"
   }
 },
 {
@@ -164644,11 +164644,11 @@
 {
   "type": "way",
   "id": 79143114,
-  "timestamp": "2022-09-09T07:42:41Z",
-  "version": 3,
-  "changeset": 125969594,
-  "user": "CoinCornerMSW",
-  "uid": 16998970,
+  "timestamp": "2022-09-26T18:21:51Z",
+  "version": 4,
+  "changeset": 126667364,
+  "user": "mueschel",
+  "uid": 616774,
   "bounds": {
     "minlat": 54.1484778,
     "minlon": -4.4811925,
@@ -164679,7 +164679,7 @@
     "currency:XBT": "yes",
     "name": "Breizh Vannin Crêperie",
     "payment:lightning": "yes",
-    "payment:lightningnfc": "yes",
+    "payment:lightning_contactless": "yes",
     "phone": "+447624454414",
     "source": "Isle of Man Government aerial imagery (2001)"
   }
@@ -164687,11 +164687,11 @@
 {
   "type": "way",
   "id": 79143123,
-  "timestamp": "2022-09-09T07:40:44Z",
-  "version": 3,
-  "changeset": 125969523,
-  "user": "CoinCornerMSW",
-  "uid": 16998970,
+  "timestamp": "2022-09-26T18:21:51Z",
+  "version": 4,
+  "changeset": 126667364,
+  "user": "mueschel",
+  "uid": 616774,
   "bounds": {
     "minlat": 54.1486098,
     "minlon": -4.4811067,
@@ -164718,7 +164718,7 @@
     "currency:XBT": "yes",
     "name": "Manx Cat Cafe",
     "payment:lightning": "yes",
-    "payment:lightningnfc": "yes",
+    "payment:lightning_contactless": "yes",
     "source": "Isle of Man Government aerial imagery (2001)"
   }
 },
@@ -178870,11 +178870,11 @@
 {
   "type": "way",
   "id": 254576880,
-  "timestamp": "2022-09-25T17:28:07Z",
-  "version": 6,
-  "changeset": 126624143,
-  "user": "numbertheory2357",
-  "uid": 14298078,
+  "timestamp": "2022-09-26T18:21:30Z",
+  "version": 7,
+  "changeset": 126667354,
+  "user": "mueschel",
+  "uid": 616774,
   "bounds": {
     "minlat": 48.7115473,
     "minlon": 9.4138087,
@@ -178963,8 +178963,8 @@
     "currency:XBT": "yes",
     "name": "Hotel Princess",
     "operator": "Stephanie Guilliard e.K.",
-    "payment:contactless_lightning": "yes",
     "payment:lightning": "yes",
+    "payment:lightning_contactless": "yes",
     "payment:onchain": "yes",
     "phone": "+4971536050",
     "survey:date": "2022-09-25",
@@ -189669,11 +189669,11 @@
 {
   "type": "way",
   "id": 416526311,
-  "timestamp": "2022-09-01T07:55:28Z",
-  "version": 5,
-  "changeset": 125642637,
-  "user": "CoinCornerMSW",
-  "uid": 16998970,
+  "timestamp": "2022-09-26T18:21:51Z",
+  "version": 6,
+  "changeset": 126667364,
+  "user": "mueschel",
+  "uid": 616774,
   "bounds": {
     "minlat": 54.1528857,
     "minlon": -4.4790498,
@@ -189706,7 +189706,7 @@
     "drink:milkshake": "yes",
     "name": "Gourmet Shakes 'n' Snacks",
     "payment:lightning": "yes",
-    "payment:lightningnfc": "yes",
+    "payment:lightning_contactless": "yes",
     "source": "Bing;photograph;survey"
   }
 },

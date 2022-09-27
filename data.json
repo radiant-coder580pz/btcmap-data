@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-27T18:50:01Z",
+    "timestamp_osm_base": "2022-09-27T21:44:39Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -95278,12 +95278,12 @@
   "type": "node",
   "id": 3303649642,
   "lat": 47.9293240,
-  "lon": -122.2116844,
-  "timestamp": "2019-02-18T01:23:35Z",
-  "version": 4,
-  "changeset": 67297373,
-  "user": "b-jazz-bot",
-  "uid": 9451067,
+  "lon": -122.2116840,
+  "timestamp": "2022-09-27T21:29:30Z",
+  "version": 5,
+  "changeset": 126714743,
+  "user": "cartCOBgrapher",
+  "uid": 14831803,
   "tags": {
     "addr:city": "Everett",
     "addr:housenumber": "7529",
@@ -95292,7 +95292,7 @@
     "addr:street": "Beverly Boulevard",
     "name": "Shop Mothership",
     "payment:bitcoin": "yes",
-    "phone": "425-903-4440",
+    "phone": "+1-425-903-4440",
     "shop": "scooter",
     "website": "https://www.shopmothership.com/"
   }

@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-27T02:13:52Z",
+    "timestamp_osm_base": "2022-09-27T04:17:52Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -161455,6 +161455,203 @@
     "survey:date": "9/27/2022",
     "tourism": "hotel",
     "website": "https://www.suluplazaboracay.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 10055024094,
+  "lat": 11.9642990,
+  "lon": 121.9256213,
+  "timestamp": "2022-09-27T03:07:52Z",
+  "version": 1,
+  "changeset": 126677183,
+  "user": "Bill on Bitcoin Island",
+  "uid": 17221642,
+  "tags": {
+    "amenity": "fast_food",
+    "cuisine": "korean",
+    "currency:XBT": "yes",
+    "name": "Bun Bun",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "survey:date": "9/27/2022",
+    "website": "https://www.facebook.com/bunbunboracay"
+  }
+},
+{
+  "type": "node",
+  "id": 10055044573,
+  "lat": 11.9545860,
+  "lon": 121.9290464,
+  "timestamp": "2022-09-27T03:34:32Z",
+  "version": 2,
+  "changeset": 126677594,
+  "user": "Bill on Bitcoin Island",
+  "uid": 17221642,
+  "tags": {
+    "amenity": "fast_food",
+    "cuisine": "barbecue",
+    "currency:XBT": "yes",
+    "name": "BBQ Zone",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "payment:website:bitcoin": "http://app.pouch.ph/BBQZone",
+    "survey:date": "9/27/2022",
+    "website": "https://www.facebook.com/VHub2FoodFestivalAndSeaFoodMarket"
+  }
+},
+{
+  "type": "node",
+  "id": 10055047013,
+  "lat": 11.9592574,
+  "lon": 121.9288443,
+  "timestamp": "2022-09-27T02:53:25Z",
+  "version": 1,
+  "changeset": 126677003,
+  "user": "Bill on Bitcoin Island",
+  "uid": 17221642,
+  "tags": {
+    "amenity": "fast_food",
+    "cuisine": "dessert",
+    "currency:XBT": "yes",
+    "name": "Buko Express",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "survey:date": "9/27/2022",
+    "website": "https://www.facebook.com/bukoexpress"
+  }
+},
+{
+  "type": "node",
+  "id": 10055047014,
+  "lat": 11.9592574,
+  "lon": 121.9288242,
+  "timestamp": "2022-09-27T02:53:25Z",
+  "version": 1,
+  "changeset": 126677003,
+  "user": "Bill on Bitcoin Island",
+  "uid": 17221642,
+  "tags": {
+    "amenity": "fast_food",
+    "cuisine": "filipino;seafood",
+    "currency:XBT": "yes",
+    "name": "Bang Bang Bangus",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "survey:date": "9/27/2022",
+    "website": "https://www.facebook.com/watch/Bang-Bang-Bangus-Passi-Iloilo-111963958272200/"
+  }
+},
+{
+  "type": "node",
+  "id": 10055049666,
+  "lat": 11.9714912,
+  "lon": 121.9167071,
+  "timestamp": "2022-09-27T02:49:53Z",
+  "version": 1,
+  "changeset": 126676961,
+  "user": "Bill on Bitcoin Island",
+  "uid": 17221642,
+  "tags": {
+    "amenity": "bar",
+    "cuisine": "moroccan",
+    "currency:XBT": "yes",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "survey:date": "9/27/2022",
+    "website": "https://www.facebook.com/kasbar.boracay"
+  }
+},
+{
+  "type": "node",
+  "id": 10055050433,
+  "lat": 11.9628969,
+  "lon": 121.9266350,
+  "timestamp": "2022-09-27T03:09:38Z",
+  "version": 1,
+  "changeset": 126677199,
+  "user": "Bill on Bitcoin Island",
+  "uid": 17221642,
+  "tags": {
+    "amenity": "fast_food",
+    "currency:XBT": "yes",
+    "name": "Bernardo's Roasted Sweet Corn",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "survey:date": "9/27/2022"
+  }
+},
+{
+  "type": "node",
+  "id": 10055050647,
+  "lat": 11.9513449,
+  "lon": 121.9356870,
+  "timestamp": "2022-09-27T03:14:47Z",
+  "version": 1,
+  "changeset": 126677273,
+  "user": "Bill on Bitcoin Island",
+  "uid": 17221642,
+  "tags": {
+    "amenity": "fast_food",
+    "cuisine": "seafood;filipino",
+    "currency:XBT": "yes",
+    "name": "Lago's Paluto",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "survey:date": "9/27/2022"
+  }
+},
+{
+  "type": "node",
+  "id": 10055063609,
+  "lat": 11.9546292,
+  "lon": 121.9290289,
+  "timestamp": "2022-09-27T04:12:17Z",
+  "version": 2,
+  "changeset": 126678289,
+  "user": "Bill on Bitcoin Island",
+  "uid": 17221642,
+  "tags": {
+    "amenity": "fast_food",
+    "cuisine": "filipino",
+    "currency:XBT": "yes",
+    "name": "Mar and Sol",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "payment:website:bitcoin": "http://app.pouch.ph/MarAndSol1",
+    "survey:date": "2022-09-27",
+    "website": "https://www.facebook.com/VHub2FoodFestivalAndSeaFoodMarket"
+  }
+},
+{
+  "type": "node",
+  "id": 10055085780,
+  "lat": 11.9546122,
+  "lon": 121.9291550,
+  "timestamp": "2022-09-27T03:46:12Z",
+  "version": 2,
+  "changeset": 126677795,
+  "user": "Bill on Bitcoin Island",
+  "uid": 17221642,
+  "tags": {
+    "amenity": "fast_food",
+    "cuisine": "filipino",
+    "currency:XBT": "yes",
+    "name": "Platitoto de Boracay",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "payment:website:bitcoin": "http://app.pouch.ph/GeneValencia",
+    "survey:date": "2022-09-27",
+    "website": "https://www.facebook.com/VHub2FoodFestivalAndSeaFoodMarket"
   }
 },
 {

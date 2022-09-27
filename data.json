@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-27T04:17:52Z",
+    "timestamp_osm_base": "2022-09-27T05:46:21Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -161633,6 +161633,28 @@
 },
 {
   "type": "node",
+  "id": 10055064512,
+  "lat": 11.9799257,
+  "lon": 121.9204976,
+  "timestamp": "2022-09-27T04:31:57Z",
+  "version": 1,
+  "changeset": 126678665,
+  "user": "Bill on Bitcoin Island",
+  "uid": 17221642,
+  "tags": {
+    "amenity": "fast_food",
+    "cuisine": "filipino",
+    "currency:XBT": "yes",
+    "name": "KDP Food Corner",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "payment:website:bitcoin": "http://app.pouch.ph/GreenCube",
+    "survey:date": "2022-09-27"
+  }
+},
+{
+  "type": "node",
   "id": 10055085780,
   "lat": 11.9546122,
   "lon": 121.9291550,
@@ -161652,6 +161674,272 @@
     "payment:website:bitcoin": "http://app.pouch.ph/GeneValencia",
     "survey:date": "2022-09-27",
     "website": "https://www.facebook.com/VHub2FoodFestivalAndSeaFoodMarket"
+  }
+},
+{
+  "type": "node",
+  "id": 10055097706,
+  "lat": 11.9837372,
+  "lon": 121.9245753,
+  "timestamp": "2022-09-27T04:24:47Z",
+  "version": 1,
+  "changeset": 126678516,
+  "user": "Bill on Bitcoin Island",
+  "uid": 17221642,
+  "tags": {
+    "amenity": "fast_food",
+    "cuisine": "seafood",
+    "currency:XBT": "yes",
+    "name": "Sugba De Boracay Food Stall",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "payment:website:bitcoin": "http://app.pouch.ph/sugba",
+    "survey:date": "2022-09-27",
+    "website": "https://www.facebook.com/Sugba-de-Boracay-Restobar-109689757190055"
+  }
+},
+{
+  "type": "node",
+  "id": 10055101109,
+  "lat": 11.9799989,
+  "lon": 121.9205793,
+  "timestamp": "2022-09-27T04:41:35Z",
+  "version": 1,
+  "changeset": 126678870,
+  "user": "Bill on Bitcoin Island",
+  "uid": 17221642,
+  "tags": {
+    "amenity": "fast_food",
+    "cuisine": "filipino",
+    "currency:XBT": "yes",
+    "name": "Putok Batok",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "payment:website:bitcoin": "http://app.pouch.ph/SariBird",
+    "survey:date": "2022-09-27"
+  }
+},
+{
+  "type": "node",
+  "id": 10055120052,
+  "lat": 11.9546791,
+  "lon": 121.9291256,
+  "timestamp": "2022-09-27T04:21:40Z",
+  "version": 1,
+  "changeset": 126678462,
+  "user": "Bill on Bitcoin Island",
+  "uid": 17221642,
+  "tags": {
+    "amenity": "fast_food",
+    "cuisine": "filipino",
+    "currency:XBT": "yes",
+    "name": "Mahaw Ta Boracay",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "payment:website:bitcoin": "http://app.pouch.ph/MahawTa",
+    "survey:date": "2022-09-27",
+    "website": "https://www.facebook.com/VHub2FoodFestivalAndSeaFoodMarket"
+  }
+},
+{
+  "type": "node",
+  "id": 10055122352,
+  "lat": 11.9959993,
+  "lon": 121.9160108,
+  "timestamp": "2022-09-27T04:26:19Z",
+  "version": 1,
+  "changeset": 126678542,
+  "user": "Bill on Bitcoin Island",
+  "uid": 17221642,
+  "tags": {
+    "amenity": "fast_food",
+    "cuisine": "ice_cream",
+    "currency:XBT": "yes",
+    "name": "Tops Fried Ice Cream",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "payment:website:bitcoin": "http://app.pouch.ph/Top09",
+    "survey:date": "2022-09-27"
+  }
+},
+{
+  "type": "node",
+  "id": 10055169478,
+  "lat": 11.9536454,
+  "lon": 121.9378672,
+  "timestamp": "2022-09-27T05:09:54Z",
+  "version": 1,
+  "changeset": 126679489,
+  "user": "Bill on Bitcoin Island",
+  "uid": 17221642,
+  "tags": {
+    "amenity": "fast_food",
+    "cuisine": "barbecue;filipino",
+    "currency:XBT": "yes",
+    "name": "BBQ Stand Nightly",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "payment:website:bitcoin": "http://app.pouch.ph/UpgradePalm",
+    "survey:date": "2022-09-27"
+  }
+},
+{
+  "type": "node",
+  "id": 10055169535,
+  "lat": 11.9504054,
+  "lon": 121.9340865,
+  "timestamp": "2022-09-27T05:20:07Z",
+  "version": 1,
+  "changeset": 126679721,
+  "user": "Bill on Bitcoin Island",
+  "uid": 17221642,
+  "tags": {
+    "amenity": "fast_food",
+    "cuisine": "filipino",
+    "currency:XBT": "yes",
+    "name": "Mindas canteen",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "payment:website:bitcoin": "http://app.pouch.ph/MindasCanteen",
+    "survey:date": "2022-09-27"
+  }
+},
+{
+  "type": "node",
+  "id": 10055171968,
+  "lat": 11.9565226,
+  "lon": 121.9319822,
+  "timestamp": "2022-09-27T05:35:03Z",
+  "version": 1,
+  "changeset": 126680049,
+  "user": "Bill on Bitcoin Island",
+  "uid": 17221642,
+  "tags": {
+    "amenity": "fast_food",
+    "cuisine": "filipino",
+    "currency:XBT": "yes",
+    "name": "Carenderia PJDS",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "payment:website:bitcoin": "http://app.pouch.ph/SnapFaith",
+    "survey:date": "2022-09-27"
+  }
+},
+{
+  "type": "node",
+  "id": 10055173059,
+  "lat": 11.9409857,
+  "lon": 121.9396052,
+  "timestamp": "2022-09-27T05:27:35Z",
+  "version": 1,
+  "changeset": 126679891,
+  "user": "Bill on Bitcoin Island",
+  "uid": 17221642,
+  "tags": {
+    "amenity": "fast_food",
+    "cuisine": "filipino",
+    "currency:XBT": "yes",
+    "name": "RJ Eatery",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "payment:website:bitcoin": "http://app.pouch.ph/colesio",
+    "survey:date": "2022-09-27"
+  }
+},
+{
+  "type": "node",
+  "id": 10055182285,
+  "lat": 11.9771780,
+  "lon": 121.9127494,
+  "timestamp": "2022-09-27T05:13:43Z",
+  "version": 1,
+  "changeset": 126679562,
+  "user": "Bill on Bitcoin Island",
+  "uid": 17221642,
+  "tags": {
+    "amenity": "fast_food",
+    "cuisine": "filipino",
+    "currency:XBT": "yes",
+    "name": "Carenderia Devine Refreshment",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "payment:website:bitcoin": "http://app.pouch.ph/SariAnytime",
+    "survey:date": "2022-09-27"
+  }
+},
+{
+  "type": "node",
+  "id": 10055215633,
+  "lat": 11.9574955,
+  "lon": 121.9291425,
+  "timestamp": "2022-09-27T05:24:44Z",
+  "version": 1,
+  "changeset": 126679827,
+  "user": "Bill on Bitcoin Island",
+  "uid": 17221642,
+  "tags": {
+    "amenity": "fast_food",
+    "cuisine": "filipino",
+    "currency:XBT": "yes",
+    "name": "Dagsaan Carenderia",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "payment:website:bitcoin": "http://app.pouch.ph/SariReef",
+    "survey:date": "2022-09-27"
+  }
+},
+{
+  "type": "node",
+  "id": 10055215663,
+  "lat": 11.9632898,
+  "lon": 121.9278901,
+  "timestamp": "2022-09-27T05:39:14Z",
+  "version": 1,
+  "changeset": 126680148,
+  "user": "Bill on Bitcoin Island",
+  "uid": 17221642,
+  "tags": {
+    "amenity": "fast_food",
+    "cuisine": "filipino",
+    "currency:XBT": "yes",
+    "name": "Carenderia Food Kite",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "payment:website:bitcoin": "http://app.pouch.ph/FoodKite",
+    "survey:date": "2022-09-27"
+  }
+},
+{
+  "type": "node",
+  "id": 10055216578,
+  "lat": 11.9629225,
+  "lon": 121.9271602,
+  "timestamp": "2022-09-27T05:37:26Z",
+  "version": 1,
+  "changeset": 126680101,
+  "user": "Bill on Bitcoin Island",
+  "uid": 17221642,
+  "tags": {
+    "amenity": "fast_food",
+    "cuisine": "dessert",
+    "currency:XBT": "yes",
+    "name": "Mobile Desert Vendors",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "payment:website:bitcoin": "http://app.pouch.ph/FoodCastle",
+    "survey:date": "2022-09-27"
   }
 },
 {

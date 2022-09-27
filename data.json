@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-26T21:46:31Z",
+    "timestamp_osm_base": "2022-09-27T02:13:52Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -111021,6 +111021,29 @@
 },
 {
   "type": "node",
+  "id": 4430656989,
+  "lat": 11.9619009,
+  "lon": 121.9251618,
+  "timestamp": "2022-09-27T00:56:45Z",
+  "version": 4,
+  "changeset": 126675837,
+  "user": "Bill on Bitcoin Island",
+  "uid": 17221642,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "filipino;sandwiches;wings",
+    "currency:XBT": "yes",
+    "name": "Steam Punk Cafe",
+    "name:en": "Bite Club",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "survey:date": "9/27/2022",
+    "website": "https://www.facebook.com/steampunkboracay"
+  }
+},
+{
+  "type": "node",
   "id": 4431590693,
   "lat": 42.6669080,
   "lon": 21.1838400,
@@ -126037,6 +126060,29 @@
     "phone": "+39 3290678517",
     "tourism": "apartment",
     "website": "https://www.romestyleapartments.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 5549483722,
+  "lat": 11.9619817,
+  "lon": 121.9252918,
+  "timestamp": "2022-09-27T00:52:19Z",
+  "version": 4,
+  "changeset": 126675793,
+  "user": "Bill on Bitcoin Island",
+  "uid": 17221642,
+  "tags": {
+    "addr:street": "D'mall",
+    "amenity": "restaurant",
+    "cuisine": "steak;seafood;pasta;dessert",
+    "currency:XBT": "yes",
+    "name": "Bistro Valhalla",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "survey:date": "9/27/2022",
+    "website": "https://www.facebook.com/valhallaboracay"
   }
 },
 {
@@ -159894,11 +159940,11 @@
 {
   "type": "node",
   "id": 10038002451,
-  "lat": 11.9622127,
-  "lon": 121.9242258,
-  "timestamp": "2022-09-25T23:55:55Z",
-  "version": 3,
-  "changeset": 126632097,
+  "lat": 11.9621799,
+  "lon": 121.9242499,
+  "timestamp": "2022-09-27T00:48:11Z",
+  "version": 4,
+  "changeset": 126675749,
   "user": "Bill on Bitcoin Island",
   "uid": 17221642,
   "tags": {
@@ -161216,6 +161262,202 @@
   }
 },
 {
+  "type": "node",
+  "id": 10054904407,
+  "lat": 11.9627286,
+  "lon": 121.9289564,
+  "timestamp": "2022-09-27T00:30:39Z",
+  "version": 1,
+  "changeset": 126675575,
+  "user": "Bill on Bitcoin Island",
+  "uid": 17221642,
+  "tags": {
+    "amenity": "bar",
+    "cuisine": "filipino",
+    "currency:XBT": "yes",
+    "name": "La Pearl",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "survey:date": "9/27/2022"
+  }
+},
+{
+  "type": "node",
+  "id": 10054905184,
+  "lat": 11.9519909,
+  "lon": 121.9301845,
+  "timestamp": "2022-09-27T01:27:00Z",
+  "version": 1,
+  "changeset": 126676110,
+  "user": "Bill on Bitcoin Island",
+  "uid": 17221642,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "thai",
+    "currency:XBT": "yes",
+    "name": "Sulu Plaza Thai Food",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "survey:date": "9/27/2022",
+    "website": "https://www.suluplazaboracay.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 10054913562,
+  "lat": 11.9525429,
+  "lon": 121.9327107,
+  "timestamp": "2022-09-27T00:40:08Z",
+  "version": 1,
+  "changeset": 126675676,
+  "user": "Bill on Bitcoin Island",
+  "uid": 17221642,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "filipino",
+    "currency:XBT": "yes",
+    "name": "J20 Cafe",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "survey:date": "9/27/2022",
+    "website": "https://www.facebook.com/J20cafeteriaboracay"
+  }
+},
+{
+  "type": "node",
+  "id": 10054924361,
+  "lat": 11.9644339,
+  "lon": 121.9266513,
+  "timestamp": "2022-09-27T01:20:33Z",
+  "version": 1,
+  "changeset": 126676054,
+  "user": "Bill on Bitcoin Island",
+  "uid": 17221642,
+  "tags": {
+    "amenity": "cafe",
+    "cuisine": "korean;breakfast;pasta;coffee",
+    "currency:XBT": "yes",
+    "name": "Eggbomb Caffee",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "survey:date": "9/27/2022",
+    "website": "https://www.facebook.com/EGG-BOMB-CAFE-107374225375595"
+  }
+},
+{
+  "type": "node",
+  "id": 10054925659,
+  "lat": 11.9572550,
+  "lon": 121.9281338,
+  "timestamp": "2022-09-27T00:34:16Z",
+  "version": 1,
+  "changeset": 126675616,
+  "user": "Bill on Bitcoin Island",
+  "uid": 17221642,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "seafood",
+    "currency:XBT": "yes",
+    "name": "Sugba De Boracay Restobar",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "survey:date": "9/27/2022",
+    "website": "https://www.facebook.com/Sugba-de-Boracay-Restobar-109689757190055"
+  }
+},
+{
+  "type": "node",
+  "id": 10054930415,
+  "lat": 11.9540297,
+  "lon": 121.9290182,
+  "timestamp": "2022-09-27T01:00:47Z",
+  "version": 1,
+  "changeset": 126675891,
+  "user": "Bill on Bitcoin Island",
+  "uid": 17221642,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "seafood;filipino",
+    "currency:XBT": "yes",
+    "name": "Triple J Seafood",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "survey:date": "9/27/2022",
+    "website": "https://www.facebook.com/groups/1120987965392108/"
+  }
+},
+{
+  "type": "node",
+  "id": 10054937356,
+  "lat": 11.9622330,
+  "lon": 121.9242103,
+  "timestamp": "2022-09-27T00:48:11Z",
+  "version": 1,
+  "changeset": 126675749,
+  "user": "Bill on Bitcoin Island",
+  "uid": 17221642,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "filipino;pizza;seafood;breakfast;asian",
+    "currency:XBT": "yes",
+    "name": "Red Coconut Resturaunt",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "survey:date": "9/27/2022",
+    "website": "https://redcoconut.com.ph/red-coconut-restaurant/"
+  }
+},
+{
+  "type": "node",
+  "id": 10054940082,
+  "lat": 11.9635135,
+  "lon": 121.9271327,
+  "timestamp": "2022-09-27T00:58:59Z",
+  "version": 1,
+  "changeset": 126675866,
+  "user": "Bill on Bitcoin Island",
+  "uid": 17221642,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "korean;buffet",
+    "currency:XBT": "yes",
+    "name": "All-in BBQ",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "survey:date": "9/27/2022",
+    "website": "https://www.facebook.com/profile.php?id=100083182158541"
+  }
+},
+{
+  "type": "node",
+  "id": 10054974313,
+  "lat": 11.9520093,
+  "lon": 121.9302502,
+  "timestamp": "2022-09-27T01:25:20Z",
+  "version": 1,
+  "changeset": 126676094,
+  "user": "Bill on Bitcoin Island",
+  "uid": 17221642,
+  "tags": {
+    "currency:XBT": "yes",
+    "name": "Sulu Plaza",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "survey:date": "9/27/2022",
+    "tourism": "hotel",
+    "website": "https://www.suluplazaboracay.com/"
+  }
+},
+{
   "type": "way",
   "id": 27191843,
   "timestamp": "2022-08-19T05:21:17Z",
@@ -161581,6 +161823,47 @@
     "roof:levels": "2",
     "source": "Bing",
     "website": "http://seminararbeit-dresden.de"
+  }
+},
+{
+  "type": "way",
+  "id": 31929699,
+  "timestamp": "2022-09-27T00:44:30Z",
+  "version": 3,
+  "changeset": 126675714,
+  "user": "Bill on Bitcoin Island",
+  "uid": 17221642,
+  "bounds": {
+    "minlat": 11.9637068,
+    "minlon": 121.9259127,
+    "maxlat": 11.9638447,
+    "maxlon": 121.9260548
+  },
+  "nodes": [
+    357751686,
+    357751678,
+    588291342,
+    357751731,
+    357751686
+  ],
+  "geometry": [
+    { "lat": 11.9637068, "lon": 121.9259742 },
+    { "lat": 11.9637735, "lon": 121.9260548 },
+    { "lat": 11.9638447, "lon": 121.9259933 },
+    { "lat": 11.9637779, "lon": 121.9259127 },
+    { "lat": 11.9637068, "lon": 121.9259742 }
+  ],
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "cuisine": "gyros;kebab",
+    "currency:XBT": "yes",
+    "name": "Meze Wrap",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "survey:date": "9/27/2022",
+    "website": "https://www.facebook.com/mezewrap"
   }
 },
 {
@@ -186914,11 +187197,11 @@
 {
   "type": "way",
   "id": 345414602,
-  "timestamp": "2022-09-23T08:13:55Z",
-  "version": 2,
-  "changeset": 126534488,
-  "user": "nathan_day",
-  "uid": 16971158,
+  "timestamp": "2022-09-27T01:30:31Z",
+  "version": 3,
+  "changeset": 126676150,
+  "user": "Bill on Bitcoin Island",
+  "uid": 17221642,
   "bounds": {
     "minlat": 11.9645664,
     "minlon": 121.9268460,
@@ -186942,10 +187225,13 @@
   "tags": {
     "amenity": "bar",
     "building": "yes",
+    "cuisine": "burger",
     "currency:XBT": "yes",
     "name": "2 Brown Boys",
     "payment:lightning": "yes",
-    "survey:date": "2022-09-23"
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "survey:date": "9/27/2022"
   }
 },
 {

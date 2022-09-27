@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-27T10:33:08Z",
+    "timestamp_osm_base": "2022-09-27T11:23:53Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -175966,11 +175966,11 @@
 {
   "type": "way",
   "id": 229314034,
-  "timestamp": "2019-10-17T10:13:09Z",
-  "version": 3,
-  "changeset": 75826139,
-  "user": "Low Level M",
-  "uid": 9313144,
+  "timestamp": "2022-09-27T11:04:44Z",
+  "version": 4,
+  "changeset": 126693220,
+  "user": "skquinn",
+  "uid": 243003,
   "bounds": {
     "minlat": 33.8566307,
     "minlon": -118.0002060,
@@ -176010,6 +176010,10 @@
     { "lat": 33.8572697, "lon": -117.9995771 }
   ],
   "tags": {
+    "addr:city": "Buena Park",
+    "addr:housenumber": "7121",
+    "addr:state": "CA",
+    "addr:street": "Beach Boulevard",
     "brand": "Red Roof Inn",
     "brand:wikidata": "Q7304949",
     "brand:wikipedia": "en:Red Roof Inn",

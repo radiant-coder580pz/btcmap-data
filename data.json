@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-27T09:34:07Z",
+    "timestamp_osm_base": "2022-09-27T10:33:08Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -161944,6 +161944,30 @@
   }
 },
 {
+  "type": "node",
+  "id": 10055735978,
+  "lat": 51.9501480,
+  "lon": -2.3746810,
+  "timestamp": "2022-09-27T10:05:02Z",
+  "version": 2,
+  "changeset": 126690791,
+  "user": "Bitcoinshire",
+  "uid": 16990757,
+  "tags": {
+    "addr:city": "Gloucester",
+    "addr:housenumber": "The Crest",
+    "addr:postcode": "GL15 3JE",
+    "addr:street": "Brand Green",
+    "currency:GBP": "yes",
+    "currency:XBT": "yes",
+    "description": "Roofers covering Gloucestershire and Herefordshire. We carry out many services, including re-roofing and roofing repairs, with a speciality in flat roofing.",
+    "name": "Sacklyn Roofing",
+    "payment:onchain": "yes",
+    "survey:date": "2022-09-27",
+    "website": "https://www.sacklynroofing.co.uk/"
+  }
+},
+{
   "type": "way",
   "id": 27191843,
   "timestamp": "2022-08-19T05:21:17Z",
@@ -191705,11 +191729,11 @@
 {
   "type": "way",
   "id": 464068285,
-  "timestamp": "2022-09-05T19:46:08Z",
-  "version": 10,
-  "changeset": 125829044,
-  "user": "EastMidsCrypto",
-  "uid": 17043819,
+  "timestamp": "2022-09-27T10:09:57Z",
+  "version": 11,
+  "changeset": 126691003,
+  "user": "Bitcoinshire",
+  "uid": 16990757,
   "bounds": {
     "minlat": 54.9793403,
     "minlon": -1.6230529,
@@ -191747,6 +191771,7 @@
     "currency:GBP": "yes",
     "currency:XBT": "yes",
     "currency:others": "no",
+    "description": "Family run pizzeria/art cafe serving coffee, tea, snacks, ice cream, paninis and fresh stone-baked pizzas",
     "diet:vegan": "yes",
     "diet:vegetarian": "yes",
     "fhrs:id": "1138672",
@@ -191756,7 +191781,8 @@
     "name": "Tower Cafe",
     "opening_hours": "Mo-Su 09:00-19:00",
     "outdoor_seating": "yes",
-    "payment:bitcoin": "yes"
+    "payment:onchain": "yes",
+    "survey:date": "2022-09-27"
   }
 },
 {

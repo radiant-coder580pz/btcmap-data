@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-27T14:34:54Z",
+    "timestamp_osm_base": "2022-09-27T16:48:07Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -142177,6 +142177,37 @@
 },
 {
   "type": "node",
+  "id": 7613183877,
+  "lat": 52.5546379,
+  "lon": 13.3459202,
+  "timestamp": "2022-09-27T16:33:39Z",
+  "version": 3,
+  "changeset": 126705616,
+  "user": "mikeriss",
+  "uid": 10389672,
+  "tags": {
+    "addr:city": "Berlin",
+    "addr:country": "DE",
+    "addr:housenumber": "4",
+    "addr:postcode": "13349",
+    "addr:street": "Barfusstraße",
+    "addr:suburb": "Wedding",
+    "contact:mobile": "+49 15214603603",
+    "level": "0",
+    "name": "Maasai Market (Spätkauf)",
+    "opening_hours": "Mo-Sa 11:00-22:30",
+    "payment:bitcoin": "yes",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "phone": "+49 30 95594155",
+    "post_office:brand": "Hermes",
+    "shop": "kiosk",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
   "id": 7623303792,
   "lat": 9.9839019,
   "lon": -84.7190272,
@@ -162050,6 +162081,31 @@
     "payment:onchain": "yes",
     "survey:date": "2022-09-27",
     "website": "https://www.sacklynroofing.co.uk/"
+  }
+},
+{
+  "type": "node",
+  "id": 10056613332,
+  "lat": 60.2107446,
+  "lon": 25.0536046,
+  "timestamp": "2022-09-27T16:34:52Z",
+  "version": 1,
+  "changeset": 126705668,
+  "user": "Jussi Tiira",
+  "uid": 8913363,
+  "tags": {
+    "addr:city": "Helsinki",
+    "addr:housenumber": "1",
+    "addr:postcode": "00880",
+    "addr:street": "Pulttitie",
+    "currency:EUR": "yes",
+    "currency:XBT": "yes",
+    "name": "Helsingin Puutarhatarvike",
+    "opening_hours": "Mo-Fr 08:00-18:00; Sa 12:00-15:00",
+    "operator": "TK TEK OY",
+    "payment:lightning": "yes",
+    "phone": "+358 44 505 6565",
+    "shop": "garden_centre"
   }
 },
 {

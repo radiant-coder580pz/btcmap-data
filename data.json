@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-27T12:49:08Z",
+    "timestamp_osm_base": "2022-09-27T14:34:54Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -102618,6 +102618,33 @@
 },
 {
   "type": "node",
+  "id": 3556481426,
+  "lat": 60.1694624,
+  "lon": 24.9443140,
+  "timestamp": "2022-09-27T14:15:53Z",
+  "version": 3,
+  "changeset": 126700996,
+  "user": "Jussi Tiira",
+  "uid": 8913363,
+  "tags": {
+    "addr:city": "Helsinki",
+    "addr:housenumber": "8",
+    "addr:postcode": "00100",
+    "addr:street": "Mikonkatu",
+    "amenity": "bar",
+    "currency:EUR": "yes",
+    "currency:XBT": "yes",
+    "email": "time@timebar.fi",
+    "name": "Time Bar",
+    "payment:lightning": "yes",
+    "payment:lightningnfc": "yes",
+    "payment:onchain": "no",
+    "phone": "+358 10 2292490",
+    "website": "http://www.timebar.fi/"
+  }
+},
+{
+  "type": "node",
   "id": 3557719046,
   "lat": 1.3257047,
   "lon": 103.9320408,
@@ -154581,6 +154608,37 @@
     "payment:bitcoin": "yes",
     "phone": "+39 3755157921",
     "website": "https://mypartyevents.it"
+  }
+},
+{
+  "type": "node",
+  "id": 9553068946,
+  "lat": 40.8038486,
+  "lon": -73.9535718,
+  "timestamp": "2022-09-27T14:25:27Z",
+  "version": 3,
+  "changeset": 126701354,
+  "user": "nathan_day",
+  "uid": 16971158,
+  "tags": {
+    "addr:housenumber": "219",
+    "addr:postcode": "10026",
+    "addr:street": "West 116th Street",
+    "amenity": "restaurant",
+    "contact:email": "safarinewyork2015@gmail.com",
+    "contact:facebook": "Safari-NYC-473631086125538",
+    "contact:instagram": "safariharlem",
+    "contact:phone": "+1 646-964-4252",
+    "contact:website": "https://safariharlem.com",
+    "cuisine": "african;somali",
+    "currency:XBT": "yes",
+    "delivery": "yes",
+    "level": "0",
+    "name": "Safari",
+    "opening_hours": "We-Su 09:00-22:00",
+    "payment:lightning": "yes",
+    "survey:date": "2022-09-27",
+    "takeaway": "yes"
   }
 },
 {

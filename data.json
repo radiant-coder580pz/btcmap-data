@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-27T21:44:39Z",
+    "timestamp_osm_base": "2022-09-27T22:28:38Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -111207,11 +111207,11 @@
   "id": 4457052192,
   "lat": 52.3565136,
   "lon": 4.8996958,
-  "timestamp": "2022-09-27T18:24:44Z",
-  "version": 8,
-  "changeset": 126709395,
-  "user": "Igor Bubelov",
-  "uid": 2104834,
+  "timestamp": "2022-09-27T22:18:08Z",
+  "version": 9,
+  "changeset": 126715768,
+  "user": "nathan_day",
+  "uid": 16971158,
   "tags": {
     "addr:city": "Amsterdam",
     "addr:housenumber": "34-36",
@@ -111223,7 +111223,8 @@
     "microbrewery": "yes",
     "name": "The Lion's Head",
     "payment:cash": "no",
-    "payment:lithtning": "yes",
+    "payment:lightning": "yes",
+    "payment:onchain": "yes",
     "survey:date": "2022-09-28",
     "website": "https://lionsheadbrewing.com/"
   }
@@ -162146,15 +162147,17 @@
   "id": 10056728025,
   "lat": 22.3096235,
   "lon": 114.2272899,
-  "timestamp": "2022-09-27T17:50:43Z",
-  "version": 1,
-  "changeset": 126708251,
-  "user": "Igor Bubelov",
-  "uid": 2104834,
+  "timestamp": "2022-09-27T22:12:04Z",
+  "version": 3,
+  "changeset": 126715658,
+  "user": "nathan_day",
+  "uid": 16971158,
   "tags": {
     "currency:XBT": "yes",
     "email": "help@gelidsolutions.com",
     "name": "Gelid Solutions",
+    "payment:lightning": "yes",
+    "payment:onchain": "yes",
     "phone": "+852 81205375",
     "shop": "computer"
   }
@@ -162184,17 +162187,18 @@
   "id": 10056763117,
   "lat": 44.8199427,
   "lon": 20.4724420,
-  "timestamp": "2022-09-27T17:57:40Z",
-  "version": 1,
-  "changeset": 126708471,
-  "user": "Igor Bubelov",
-  "uid": 2104834,
+  "timestamp": "2022-09-27T22:14:13Z",
+  "version": 2,
+  "changeset": 126715697,
+  "user": "nathan_day",
+  "uid": 16971158,
   "tags": {
     "addr:housenumber": "29a",
     "addr:street": "Венизелосова",
     "currency:XBT": "yes",
     "name": "Elementi Dorćol",
     "payment:lightning": "yes",
+    "payment:onchain": "yes",
     "phone": "+381677271238",
     "tourism": "apartment"
   }

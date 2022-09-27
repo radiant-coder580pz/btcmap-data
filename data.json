@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-27T05:46:21Z",
+    "timestamp_osm_base": "2022-09-27T09:34:07Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -9240,11 +9240,11 @@
   "id": 2288142607,
   "lat": 46.0061878,
   "lon": 8.9655999,
-  "timestamp": "2022-09-11T09:46:40Z",
-  "version": 4,
-  "changeset": 126042070,
-  "user": "flix1",
-  "uid": 2136761,
+  "timestamp": "2022-09-27T09:19:47Z",
+  "version": 5,
+  "changeset": 126688877,
+  "user": "Stefano Bottani",
+  "uid": 7729955,
   "tags": {
     "addr:housenumber": "21",
     "addr:postcode": "6900",
@@ -9257,7 +9257,7 @@
     "payment:bitcoin": "yes",
     "payment:lightning": "yes",
     "takeaway": "yes",
-    "website": "http://www.tamarindo.ch"
+    "website": "https://spaghettigastrogroup.com/home/pane-e-zucchero"
   }
 },
 {
@@ -113154,18 +113154,19 @@
   "id": 4760805623,
   "lat": 46.0060520,
   "lon": 8.9662190,
-  "timestamp": "2022-09-11T09:46:40Z",
-  "version": 4,
-  "changeset": 126042070,
-  "user": "flix1",
-  "uid": 2136761,
+  "timestamp": "2022-09-27T09:10:30Z",
+  "version": 5,
+  "changeset": 126688506,
+  "user": "Stefano Bottani",
+  "uid": 7729955,
   "tags": {
     "amenity": "restaurant",
     "contact:website": "https://pizzeriabreva.ch",
     "cuisine": "pizza",
     "name": "Breva",
     "payment:bitcoin": "yes",
-    "payment:lightning": "yes"
+    "payment:lightning": "yes",
+    "website": "https://pizzeriabreva.ch/"
   }
 },
 {

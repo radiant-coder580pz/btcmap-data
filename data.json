@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-27T16:48:07Z",
+    "timestamp_osm_base": "2022-09-27T18:50:01Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -13994,26 +13994,6 @@
     "payment:bitcoin": "yes",
     "shop": "copyshop",
     "website": "http://www.roccograficas.com/index.html"
-  }
-},
-{
-  "type": "node",
-  "id": 2469680830,
-  "lat": 41.6630854,
-  "lon": -91.5317792,
-  "timestamp": "2014-04-12T18:58:14Z",
-  "version": 4,
-  "changeset": 21651786,
-  "user": "dsmitthh",
-  "uid": 2029494,
-  "tags": {
-    "addr:city": "Iowa City",
-    "addr:housenumber": "117",
-    "addr:postcode": "52245",
-    "addr:street": "North Linn Street",
-    "amenity": "restaurant",
-    "name": "Devotay",
-    "payment:bitcoin": "yes"
   }
 },
 {
@@ -33173,6 +33153,26 @@
 },
 {
   "type": "node",
+  "id": 2587282793,
+  "lat": -2.9009756,
+  "lon": -79.0044661,
+  "timestamp": "2022-09-27T18:08:22Z",
+  "version": 5,
+  "changeset": 126708861,
+  "user": "Igor Bubelov",
+  "uid": 2104834,
+  "tags": {
+    "addr:housenumber": "7-80",
+    "addr:street": "Honorato Vázquez",
+    "currency:XBT": "yes",
+    "name": "La Cigale",
+    "payment:lightning": "yes",
+    "survey:date": "2022-09-28",
+    "tourism": "hostel"
+  }
+},
+{
+  "type": "node",
   "id": 2587308159,
   "lat": 25.7759269,
   "lon": -80.1901623,
@@ -49830,23 +49830,6 @@
 },
 {
   "type": "node",
-  "id": 2678798345,
-  "lat": 53.3461459,
-  "lon": -6.4414681,
-  "timestamp": "2015-05-01T11:26:25Z",
-  "version": 2,
-  "changeset": 30688636,
-  "user": "brianh",
-  "uid": 19612,
-  "tags": {
-    "name": "APB Environmental Ltd.",
-    "payment:bitcoin": "yes",
-    "phone": "+353 86 177 0640",
-    "website": "http://apbenviro.iconosites.com/"
-  }
-},
-{
-  "type": "node",
   "id": 2679074518,
   "lat": 51.5205622,
   "lon": -0.1328494,
@@ -62639,6 +62622,30 @@
     "contact:phone": "0280 154382989",
     "opening_hours": "Mo-Fr 08:30-14:30",
     "payment:bitcoin": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2757031887,
+  "lat": 51.7616649,
+  "lon": 4.1676822,
+  "timestamp": "2022-09-27T18:14:51Z",
+  "version": 5,
+  "changeset": 126709083,
+  "user": "Igor Bubelov",
+  "uid": 2104834,
+  "tags": {
+    "addr:city": "Middelharnis",
+    "addr:housenumber": "69",
+    "addr:postcode": "3241EC",
+    "addr:street": "Vissersdijk",
+    "amenity": "restaurant",
+    "cuisine": "italian",
+    "currency:XBT": "yes",
+    "name": "Trattoria Le Pinocchio - Pizzeria",
+    "payment:lightning": "yes",
+    "survey:date": "2022-09-28",
+    "website": "http://lepinocchio.nl"
   }
 },
 {
@@ -111193,6 +111200,32 @@
     "payment:bitcoin": "yes",
     "phone": "+383 45 57 73 16",
     "shop": "car_repair"
+  }
+},
+{
+  "type": "node",
+  "id": 4457052192,
+  "lat": 52.3565136,
+  "lon": 4.8996958,
+  "timestamp": "2022-09-27T18:24:44Z",
+  "version": 8,
+  "changeset": 126709395,
+  "user": "Igor Bubelov",
+  "uid": 2104834,
+  "tags": {
+    "addr:city": "Amsterdam",
+    "addr:housenumber": "34-36",
+    "addr:postcode": "1073LM",
+    "addr:street": "Van Woustraat",
+    "amenity": "pub",
+    "cuisine": "south african;german",
+    "currency:XBT": "yes",
+    "microbrewery": "yes",
+    "name": "The Lion's Head",
+    "payment:cash": "no",
+    "payment:lithtning": "yes",
+    "survey:date": "2022-09-28",
+    "website": "https://lionsheadbrewing.com/"
   }
 },
 {
@@ -160295,23 +160328,23 @@
   "id": 10044603969,
   "lat": 38.5673476,
   "lon": -90.4987874,
-  "timestamp": "2022-09-22T11:20:45Z",
-  "version": 1,
-  "changeset": 126500695,
-  "user": "Armourlocksmith",
-  "uid": 17205410,
+  "timestamp": "2022-09-27T17:40:46Z",
+  "version": 2,
+  "changeset": 126707885,
+  "user": "Igor Bubelov",
+  "uid": 2104834,
   "tags": {
     "addr:city": "Ballwin",
     "addr:housenumber": "1300",
     "addr:postcode": "63021",
     "addr:state": "MO",
     "addr:street": "Big Bend road",
+    "currency:XBT": "yes",
     "description": "Armor Locksmith is a certified locksmith service provider, a 24/7 choice for service in St. Louis, MO for affordable and prompt security solutions! Since we began offering service in St Louis where we have always excelled in surpassing the basic industry",
     "email": "armourlocksmithstl@gmail.com",
     "name": "Armour Locksmith",
     "opening_hours": "24/7",
     "payment:american_express": "yes",
-    "payment:bitcoin": "yes",
     "payment:cash": "yes",
     "payment:diners_club_international": "yes",
     "payment:discover": "yes",
@@ -160352,19 +160385,19 @@
   "id": 10045848935,
   "lat": 42.6416022,
   "lon": 21.1030346,
-  "timestamp": "2022-09-22T20:44:48Z",
-  "version": 2,
-  "changeset": 126521265,
-  "user": "marcknj",
-  "uid": 3377021,
+  "timestamp": "2022-09-27T17:41:31Z",
+  "version": 3,
+  "changeset": 126707914,
+  "user": "Igor Bubelov",
+  "uid": 2104834,
   "tags": {
     "addr:city": "Fushë Kosovë",
     "addr:housenumber": "137/14",
     "addr:street": "Dardania",
+    "currency:XBT": "yes",
     "name": "MobilShop N13",
     "opening_hours": "Mo-Sa 10:00-20:00",
     "operator": "Besfort Hajdari",
-    "payment:bitcoin": "yes",
     "payment:cash": "yes",
     "phone": "+38349111998",
     "shop": "mobile_phone",
@@ -162106,6 +162139,129 @@
     "payment:lightning": "yes",
     "phone": "+358 44 505 6565",
     "shop": "garden_centre"
+  }
+},
+{
+  "type": "node",
+  "id": 10056728025,
+  "lat": 22.3096235,
+  "lon": 114.2272899,
+  "timestamp": "2022-09-27T17:50:43Z",
+  "version": 1,
+  "changeset": 126708251,
+  "user": "Igor Bubelov",
+  "uid": 2104834,
+  "tags": {
+    "currency:XBT": "yes",
+    "email": "help@gelidsolutions.com",
+    "name": "Gelid Solutions",
+    "phone": "+852 81205375",
+    "shop": "computer"
+  }
+},
+{
+  "type": "node",
+  "id": 10056751057,
+  "lat": 42.4598529,
+  "lon": 18.5146714,
+  "timestamp": "2022-09-27T18:05:04Z",
+  "version": 1,
+  "changeset": 126708755,
+  "user": "Igor Bubelov",
+  "uid": 2104834,
+  "tags": {
+    "addr:housenumber": "34",
+    "addr:street": "Sava Ilića",
+    "currency:XBT": "yes",
+    "name": "Elementi Herceg Novi",
+    "payment:lightning": "yes",
+    "phone": "+38267105622",
+    "tourism": "apartment"
+  }
+},
+{
+  "type": "node",
+  "id": 10056763117,
+  "lat": 44.8199427,
+  "lon": 20.4724420,
+  "timestamp": "2022-09-27T17:57:40Z",
+  "version": 1,
+  "changeset": 126708471,
+  "user": "Igor Bubelov",
+  "uid": 2104834,
+  "tags": {
+    "addr:housenumber": "29a",
+    "addr:street": "Венизелосова",
+    "currency:XBT": "yes",
+    "name": "Elementi Dorćol",
+    "payment:lightning": "yes",
+    "phone": "+381677271238",
+    "tourism": "apartment"
+  }
+},
+{
+  "type": "node",
+  "id": 10056802721,
+  "lat": 52.4710594,
+  "lon": 13.4316893,
+  "timestamp": "2022-09-27T18:19:04Z",
+  "version": 1,
+  "changeset": 126709215,
+  "user": "Igor Bubelov",
+  "uid": 2104834,
+  "tags": {
+    "addr:city": "Berlin",
+    "addr:housenumber": "12a",
+    "addr:postcode": "12053",
+    "addr:street": "Altenbraker Straße",
+    "currency:XBT": "yes",
+    "name": "Satoshi Graphics",
+    "shop": "art",
+    "survey:date": "2022-09-28",
+    "website": "https://satoshigraphics.com"
+  }
+},
+{
+  "type": "node",
+  "id": 10056810598,
+  "lat": 52.3500096,
+  "lon": 4.9035756,
+  "timestamp": "2022-09-27T18:30:39Z",
+  "version": 1,
+  "changeset": 126709595,
+  "user": "Igor Bubelov",
+  "uid": 2104834,
+  "tags": {
+    "addr:city": "Amsterdam",
+    "addr:housenumber": "224H",
+    "addr:postcode": "1073NB",
+    "addr:street": "Van Woustraat",
+    "amenity": "restaurant",
+    "cuisine": "french",
+    "currency:XBT": "yes",
+    "name": "Monsieur Croque",
+    "payment:lightning": "yes",
+    "survey:date": "2022-09-28"
+  }
+},
+{
+  "type": "node",
+  "id": 10056846692,
+  "lat": -34.9249616,
+  "lon": -56.1590606,
+  "timestamp": "2022-09-27T18:36:05Z",
+  "version": 1,
+  "changeset": 126709791,
+  "user": "Igor Bubelov",
+  "uid": 2104834,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "japanese",
+    "currency:XBT": "yes",
+    "name": "Moshi Moshi",
+    "phone": "+59827125132",
+    "survey:date": "2022-09-28",
+    "website": "http://www.moshimoshi.uy"
   }
 },
 {

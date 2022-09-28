@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-28T16:36:08Z",
+    "timestamp_osm_base": "2022-09-28T17:22:47Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -162475,21 +162475,22 @@
   "id": 10055735978,
   "lat": 51.9501480,
   "lon": -2.3746810,
-  "timestamp": "2022-09-27T10:05:02Z",
-  "version": 2,
-  "changeset": 126690791,
-  "user": "Bitcoinshire",
-  "uid": 16990757,
+  "timestamp": "2022-09-28T17:08:27Z",
+  "version": 3,
+  "changeset": 126749307,
+  "user": "eastender",
+  "uid": 2969887,
   "tags": {
     "addr:city": "Gloucester",
-    "addr:housenumber": "The Crest",
-    "addr:postcode": "GL15 3JE",
+    "addr:housename": "The Crest",
+    "addr:postcode": "GL19 3JE",
     "addr:street": "Brand Green",
     "currency:GBP": "yes",
     "currency:XBT": "yes",
     "description": "Roofers covering Gloucestershire and Herefordshire. We carry out many services, including re-roofing and roofing repairs, with a speciality in flat roofing.",
     "name": "Sacklyn Roofing",
     "payment:onchain": "yes",
+    "source:addr:postcode": "code-point_open",
     "survey:date": "2022-09-27",
     "website": "https://www.sacklynroofing.co.uk/"
   }

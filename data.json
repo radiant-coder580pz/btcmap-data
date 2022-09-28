@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-28T10:33:23Z",
+    "timestamp_osm_base": "2022-09-28T10:57:44Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -64924,30 +64924,6 @@
 },
 {
   "type": "node",
-  "id": 2781513612,
-  "lat": 53.3329433,
-  "lon": -6.2435879,
-  "timestamp": "2019-03-27T05:11:55Z",
-  "version": 13,
-  "changeset": 68572806,
-  "user": "b-jazz-bot",
-  "uid": 9451067,
-  "tags": {
-    "addr:city": "Dublin",
-    "addr:housename": "Waterloo Exchange",
-    "addr:postal_district": "Dublin 4",
-    "addr:street": "Waterloo Road",
-    "name": "Sentinel Vaults - Safe Deposit Boxes & Document Safekeeping",
-    "office": "company",
-    "opening_hours": "Mo-Fr 09:30-17:30; Sa,Su 11:00-14:00",
-    "payment:bitcoin": "yes",
-    "phone": "+353 1 6678370",
-    "website": "https://www.sentinelvaults.ie/",
-    "wheelchair": "yes"
-  }
-},
-{
-  "type": "node",
   "id": 2781868289,
   "lat": 51.5314044,
   "lon": 0.7310469,
@@ -106308,6 +106284,38 @@
     "payment:bitcoin": "yes",
     "phone": "+886 2 2847 2832",
     "website": "www.iqueenlove.com"
+  }
+},
+{
+  "type": "node",
+  "id": 3734954314,
+  "lat": 52.5281875,
+  "lon": 13.3914357,
+  "timestamp": "2022-09-28T10:52:34Z",
+  "version": 9,
+  "changeset": 126734866,
+  "user": "numbertheory2357",
+  "uid": 14298078,
+  "tags": {
+    "addr:city": "Berlin",
+    "addr:country": "DE",
+    "addr:housenumber": "199",
+    "addr:postcode": "10115",
+    "addr:street": "Torstraße",
+    "addr:suburb": "Mitte",
+    "amenity": "restaurant",
+    "contact:facebook": "https://www.facebook.com/friedelrichterrestaurant",
+    "currency:XBT": "yes",
+    "name": "Friedel Richter",
+    "opening_hours": "Mo-Sa 18:00-23:00",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "yes",
+    "payment:onchain": "yes",
+    "phone": "+49 30 37478035",
+    "survey:date": "2022-09-21",
+    "toilets:wheelchair": "yes",
+    "website": "http://friedelrichter.de/",
+    "wheelchair": "yes"
   }
 },
 {
@@ -162672,6 +162680,55 @@
     "shop": "pet",
     "survey:date": "2022-09-28",
     "website": "https://makeandbakeforpets.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 10058271209,
+  "lat": 52.4941624,
+  "lon": 13.4357280,
+  "timestamp": "2022-09-28T10:57:34Z",
+  "version": 1,
+  "changeset": 126735096,
+  "user": "numbertheory2357",
+  "uid": 14298078,
+  "tags": {
+    "addr:city": "Berlin",
+    "addr:housenumber": "109",
+    "addr:postcode": "10999",
+    "addr:street": "Reichenberger Str.",
+    "amenity": "bar",
+    "currency:XBT": "yes",
+    "name": "GLASWEISE Weinbar",
+    "payment:lightning": "yes",
+    "payment:onchain": "yes",
+    "survey:date": "2022-09-21",
+    "website": "https://glasweise-bar.business.site/"
+  }
+},
+{
+  "type": "node",
+  "id": 10058302713,
+  "lat": 47.4512512,
+  "lon": 9.7603686,
+  "timestamp": "2022-09-28T10:48:41Z",
+  "version": 1,
+  "changeset": 126734710,
+  "user": "numbertheory2357",
+  "uid": 14298078,
+  "tags": {
+    "addr:city": "Austria",
+    "addr:housenumber": "12",
+    "addr:postcode": "6858",
+    "addr:street": "Hofsteigstraße",
+    "currency:XBT": "yes",
+    "email": "nina@teilefrau.at",
+    "name": "Teilefrau e.U.",
+    "payment:onchain": "yes",
+    "phone": "+436803171880",
+    "shop": "car_parts",
+    "survey:date": "2022-09-27",
+    "website": "https://www.teilefrau.at/"
   }
 },
 {

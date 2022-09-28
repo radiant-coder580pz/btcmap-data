@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-28T17:22:47Z",
+    "timestamp_osm_base": "2022-09-28T17:59:20Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -18250,13 +18250,13 @@
 {
   "type": "node",
   "id": 2531908405,
-  "lat": 40.6672631,
-  "lon": 16.6042136,
-  "timestamp": "2022-04-03T18:56:41Z",
-  "version": 6,
-  "changeset": 119275553,
-  "user": "tomFlowee",
-  "uid": 15423548,
+  "lat": 40.6672449,
+  "lon": 16.6041933,
+  "timestamp": "2022-09-28T17:53:52Z",
+  "version": 7,
+  "changeset": 126750765,
+  "user": "PasqualeD",
+  "uid": 1781693,
   "tags": {
     "addr:city": "Matera",
     "addr:housenumber": "50",

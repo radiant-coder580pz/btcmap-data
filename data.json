@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-28T15:44:24Z",
+    "timestamp_osm_base": "2022-09-28T16:36:08Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -17972,11 +17972,11 @@
   "id": 2529284228,
   "lat": 52.5478615,
   "lon": 13.3493543,
-  "timestamp": "2022-03-12T07:25:01Z",
-  "version": 19,
-  "changeset": 118388406,
-  "user": "huozhe",
-  "uid": 14451181,
+  "timestamp": "2022-09-28T15:46:06Z",
+  "version": 20,
+  "changeset": 126746517,
+  "user": "numbertheory2357",
+  "uid": 14298078,
   "tags": {
     "addr:city": "Berlin",
     "addr:country": "DE",
@@ -17985,11 +17985,13 @@
     "addr:street": "Antwerpener Straße",
     "addr:suburb": "Wedding",
     "amenity": "pub",
+    "currency:XBT": "yes",
     "microbrewery": "yes",
     "name": "Vagabund Brauerei Taproom",
     "opening_hours": "Su-Th 17:00-24:00; Fr-Sa 17:00-02:00",
-    "payment:bitcoin": "yes",
+    "payment:onchain": "yes",
     "smoking": "no",
+    "survey:date": "2022-09-21",
     "toilets:wheelchair": "no",
     "website": "https://www.vagabundbrauerei.com/",
     "wheelchair": "limited",
@@ -163196,6 +163198,46 @@
   }
 },
 {
+  "type": "node",
+  "id": 10058990268,
+  "lat": 47.1920173,
+  "lon": 8.5122331,
+  "timestamp": "2022-09-28T15:57:15Z",
+  "version": 1,
+  "changeset": 126746890,
+  "user": "Igor Bubelov",
+  "uid": 2104834,
+  "tags": {
+    "currency:XBT": "yes",
+    "name": "a&o kreston ag",
+    "office": "lawyer",
+    "payment:lightning": "yes",
+    "phone": "+41581010202",
+    "survey:date": "2022-09-28",
+    "website": "https://www.kreston.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 10059021176,
+  "lat": 50.6658865,
+  "lon": 17.9187878,
+  "timestamp": "2022-09-28T16:10:58Z",
+  "version": 1,
+  "changeset": 126747301,
+  "user": "Igor Bubelov",
+  "uid": 2104834,
+  "tags": {
+    "currency:XBT": "yes",
+    "name": "Fidkowscy",
+    "office": "estate_agent",
+    "payment:lightning": "yes",
+    "phone": "+48660800999",
+    "survey:date": "2022-09-28",
+    "website": "http://www.nieruchomosci.fidkowscy.pl"
+  }
+},
+{
   "type": "way",
   "id": 27191843,
   "timestamp": "2022-08-19T05:21:17Z",
@@ -176892,6 +176934,53 @@
     "office": "company",
     "payment:bitcoin": "yes",
     "phone": "+49 941 64664-0"
+  }
+},
+{
+  "type": "way",
+  "id": 226362379,
+  "timestamp": "2022-09-28T15:44:37Z",
+  "version": 6,
+  "changeset": 126746467,
+  "user": "numbertheory2357",
+  "uid": 14298078,
+  "bounds": {
+    "minlat": 51.6309749,
+    "minlon": 8.3664002,
+    "maxlat": 51.6311073,
+    "maxlon": 8.3665746
+  },
+  "nodes": [
+    2352019895,
+    2352019874,
+    2352019873,
+    2352019870,
+    2352019887,
+    2352019894,
+    2352019895
+  ],
+  "geometry": [
+    { "lat": 51.6311073, "lon": 8.3664250 },
+    { "lat": 51.6309853, "lon": 8.3664002 },
+    { "lat": 51.6309848, "lon": 8.3664079 },
+    { "lat": 51.6309749, "lon": 8.3665515 },
+    { "lat": 51.6310479, "lon": 8.3665653 },
+    { "lat": 51.6310974, "lon": 8.3665746 },
+    { "lat": 51.6311073, "lon": 8.3664250 }
+  ],
+  "tags": {
+    "addr:city": "Erwitte",
+    "addr:country": "DE",
+    "addr:housenumber": "13",
+    "addr:postcode": "59597",
+    "addr:street": "Südwall",
+    "amenity": "cafe",
+    "building": "yes",
+    "currency:XBT": "yes",
+    "name": "Kurhotel \"Wall-Café",
+    "payment:lightning": "yes",
+    "payment:onchain": "yes",
+    "survey:date": "2022-09-28"
   }
 },
 {

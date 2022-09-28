@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-28T10:57:44Z",
+    "timestamp_osm_base": "2022-09-28T11:25:09Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -140963,6 +140963,36 @@
     "phone": "+39 081 239 4621",
     "shop": "books",
     "website": "www.giorgiolieto.com"
+  }
+},
+{
+  "type": "node",
+  "id": 7157455956,
+  "lat": 53.1548237,
+  "lon": 8.2198805,
+  "timestamp": "2022-09-28T11:04:30Z",
+  "version": 5,
+  "changeset": 126735384,
+  "user": "numbertheory2357",
+  "uid": 14298078,
+  "tags": {
+    "addr:city": "Oldenburg",
+    "addr:housenumber": "118",
+    "addr:postcode": "26123",
+    "addr:street": "Nadorster Straße",
+    "currency:EUR": "yes",
+    "currency:XBT": "yes",
+    "email": "info@chrissis-barbierstube.de",
+    "name": "Chrissi's Barbierstube",
+    "opening_hours": "Mo off; Tu-Fr 09:00-19:00; Th 19:00-21:00; Sa 09:00-14:00",
+    "operator": "Christiane Wünsch",
+    "payment:cash": "yes",
+    "payment:lightning": "yes",
+    "payment:onchain": "no",
+    "phone": "+49 441 59433242",
+    "shop": "hairdresser",
+    "survey:date": "2022-09-28",
+    "website": "https://www.chrissisbarbierstube.de/"
   }
 },
 {

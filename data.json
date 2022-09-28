@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-28T04:27:29Z",
+    "timestamp_osm_base": "2022-09-28T05:54:54Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -40,11 +40,11 @@
   "id": 26859597,
   "lat": 46.0077780,
   "lon": 11.2847220,
-  "timestamp": "2019-03-21T07:12:38Z",
-  "version": 3,
-  "changeset": 68363050,
-  "user": "b-jazz-bot",
-  "uid": 9451067,
+  "timestamp": "2022-09-28T05:10:58Z",
+  "version": 4,
+  "changeset": 126721733,
+  "user": "Igor Bubelov",
+  "uid": 2104834,
   "tags": {
     "addr:city": "Levico Terme",
     "addr:postcode": "38056",
@@ -52,8 +52,6 @@
     "currency:XBT": "yes",
     "email": "info@campinglevico.com",
     "name": "Lago Levico Camping Village",
-    "payment:bitcoin": "yes",
-    "payment:bitcoin:operator": "inbitcoin.it",
     "tourism": "camp_site",
     "website": "https://www.campinglevico.com/"
   }
@@ -85891,9 +85889,9 @@
   "id": 3117930572,
   "lat": 18.7986724,
   "lon": 98.9752405,
-  "timestamp": "2022-09-21T03:50:44Z",
-  "version": 14,
-  "changeset": 126444757,
+  "timestamp": "2022-09-28T05:48:49Z",
+  "version": 15,
+  "changeset": 126722710,
   "user": "nolim1t",
   "uid": 2877241,
   "tags": {
@@ -85917,6 +85915,7 @@
     "payment:onchain": "no",
     "phone": "+66964976755",
     "smoking": "outside",
+    "survey:date": "28/09/2022",
     "website": "https://www.cornerbistrochiangmai.com/"
   }
 },
@@ -162572,6 +162571,28 @@
     "shop": "travel_agency",
     "survey:date": "2022-09-28",
     "website:": "https://www.facebook.com/kamritravelandtours"
+  }
+},
+{
+  "type": "node",
+  "id": 10057616142,
+  "lat": 38.8966274,
+  "lon": 22.4366039,
+  "timestamp": "2022-09-28T05:18:57Z",
+  "version": 1,
+  "changeset": 126721928,
+  "user": "Igor Bubelov",
+  "uid": 2104834,
+  "tags": {
+    "addr:housenumber": "35",
+    "addr:street": "Σατωβριάνδου",
+    "currency:XBT": "yes",
+    "name": "PCbay",
+    "payment:lightning": "yes",
+    "phone": "+302231021770",
+    "shop": "computer",
+    "survey:date": "2022-09-28",
+    "website": "https://pcbay.gr"
   }
 },
 {

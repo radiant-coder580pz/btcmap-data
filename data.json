@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-28T02:18:23Z",
+    "timestamp_osm_base": "2022-09-28T04:27:29Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -12,11 +12,11 @@
   "id": 25954111,
   "lat": -32.7187665,
   "lon": 152.1500970,
-  "timestamp": "2014-10-03T17:13:18Z",
-  "version": 5,
-  "changeset": 25836357,
-  "user": "adjuva",
-  "uid": 92274,
+  "timestamp": "2022-09-28T03:28:35Z",
+  "version": 6,
+  "changeset": 126719852,
+  "user": "Igor Bubelov",
+  "uid": 2104834,
   "tags": {
     "addr:city": "Nelson Bay",
     "addr:country": "AU",
@@ -25,13 +25,14 @@
     "addr:state": "NSW",
     "addr:street": "Magnus Street",
     "contact:email": "psml@bigpond.com",
+    "currency:XBT": "yes",
     "internet_access": "wlan",
-    "name": "Port Stephens Motor Lodge",
-    "payment:bitcoin": "yes",
+    "name": "Port Stephens Motel",
     "phone": "+61 2 49813366",
     "source": "survey",
+    "survey:date": "2022-09-28",
     "tourism": "motel",
-    "website": "http://www.portstephensmotorlodge.com.au/"
+    "website": "https://www.psmotel.com"
   }
 },
 {
@@ -107358,6 +107359,34 @@
 },
 {
   "type": "node",
+  "id": 3864257757,
+  "lat": 11.9521934,
+  "lon": 121.9302480,
+  "timestamp": "2022-09-28T02:29:38Z",
+  "version": 3,
+  "changeset": 126719078,
+  "user": "Bill on Bitcoin Island",
+  "uid": 17221642,
+  "tags": {
+    "addr:city": "Boracay, Aklan",
+    "addr:postcode": "5608",
+    "addr:street": "Boat Station 3 Road",
+    "currency:XBT": "yes",
+    "level": "1",
+    "name": "Go-Diving Scuba Studio",
+    "opening_hours": "08:00-21:00",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "payment:website:bitcoin": "http://app.pouch.ph/RodelioBalovia",
+    "phone": "+63(0)362889037",
+    "shop": "scuba_diving",
+    "survey:date": "2022-09-28",
+    "website:": "https://go-diving-studio-boracay.business.site/"
+  }
+},
+{
+  "type": "node",
   "id": 3864668558,
   "lat": 41.8812041,
   "lon": 12.4870878,
@@ -162420,6 +162449,27 @@
 },
 {
   "type": "node",
+  "id": 10057398304,
+  "lat": 11.9637770,
+  "lon": 121.9269138,
+  "timestamp": "2022-09-28T02:23:12Z",
+  "version": 1,
+  "changeset": 126719017,
+  "user": "Bill on Bitcoin Island",
+  "uid": 17221642,
+  "tags": {
+    "amenity": "money_transfer",
+    "currency:XBT": "yes",
+    "name": "Pouch.ph",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "payment:website:bitcoin": "http://app.pouch.ph/Island",
+    "survey:date": "2022-09-28"
+  }
+},
+{
+  "type": "node",
   "id": 10057409868,
   "lat": 11.9533066,
   "lon": 121.9321912,
@@ -162479,6 +162529,49 @@
     "payment:website:bitcoin": "http://app.pouch.ph/Boracay",
     "shop": "gift",
     "survey:date": "2022-09-28"
+  }
+},
+{
+  "type": "node",
+  "id": 10057449370,
+  "lat": 11.9618192,
+  "lon": 121.9253553,
+  "timestamp": "2022-09-28T02:19:01Z",
+  "version": 1,
+  "changeset": 126718955,
+  "user": "Bill on Bitcoin Island",
+  "uid": 17221642,
+  "tags": {
+    "currency:XBT": "yes",
+    "name": "Mares Scuba",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "payment:website:bitcoin": "http://app.pouch.ph/MaresBoracay",
+    "shop": "scuba_diving",
+    "survey:date": "2022-09-28"
+  }
+},
+{
+  "type": "node",
+  "id": 10057457558,
+  "lat": 11.9542831,
+  "lon": 121.9289617,
+  "timestamp": "2022-09-28T02:26:14Z",
+  "version": 1,
+  "changeset": 126719048,
+  "user": "Bill on Bitcoin Island",
+  "uid": 17221642,
+  "tags": {
+    "currency:XBT": "yes",
+    "name": "Kamri Tours",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "payment:website:bitcoin": "http://app.pouch.ph/TesTesorero",
+    "shop": "travel_agency",
+    "survey:date": "2022-09-28",
+    "website:": "https://www.facebook.com/kamritravelandtours"
   }
 },
 {

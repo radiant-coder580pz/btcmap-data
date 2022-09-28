@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-28T17:59:20Z",
+    "timestamp_osm_base": "2022-09-28T19:40:54Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -176810,9 +176810,9 @@
 {
   "type": "way",
   "id": 225229817,
-  "timestamp": "2022-07-19T18:44:44Z",
-  "version": 5,
-  "changeset": 123820699,
+  "timestamp": "2022-09-28T19:16:19Z",
+  "version": 6,
+  "changeset": 126753030,
   "user": "Botaler",
   "uid": 492756,
   "bounds": {
@@ -176843,8 +176843,8 @@
     "addr:city": "Borgomaro",
     "addr:housename": "Gadis Italia",
     "addr:housenumber": "1",
+    "addr:place": "Località Bra",
     "addr:postcode": "18021",
-    "addr:street": "Località Bra 1",
     "building": "commercial",
     "building:levels": "1",
     "name": "Gadis Tourist Service Italia srl",

@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-28T19:40:54Z",
+    "timestamp_osm_base": "2022-09-28T21:17:24Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -159302,13 +159302,13 @@
 {
   "type": "node",
   "id": 10010027837,
-  "lat": 52.1289377,
-  "lon": -0.4131116,
-  "timestamp": "2022-09-23T05:19:31Z",
-  "version": 4,
-  "changeset": 126529070,
-  "user": "peter_2011",
-  "uid": 553286,
+  "lat": 52.1281012,
+  "lon": -0.4137625,
+  "timestamp": "2022-09-28T21:13:19Z",
+  "version": 5,
+  "changeset": 126756079,
+  "user": "Tomp2020",
+  "uid": 17266888,
   "tags": {
     "currency:XBT": "yes",
     "leisure": "pitch",
@@ -168259,31 +168259,31 @@
 },
 {
   "type": "way",
-  "id": 114569871,
-  "timestamp": "2022-09-08T21:46:49Z",
-  "version": 6,
-  "changeset": 125959044,
-  "user": "nathan_day",
-  "uid": 16971158,
+  "id": 114569876,
+  "timestamp": "2022-09-28T21:13:19Z",
+  "version": 2,
+  "changeset": 126756079,
+  "user": "Tomp2020",
+  "uid": 17266888,
   "bounds": {
-    "minlat": 52.1282233,
-    "minlon": -0.4146235,
-    "maxlat": 52.1293507,
-    "maxlon": -0.4131282
+    "minlat": 52.1272347,
+    "minlon": -0.4158585,
+    "maxlat": 52.1283639,
+    "maxlon": -0.4143118
   },
   "nodes": [
-    1297458435,
-    1297458428,
-    1297458437,
-    1297458447,
-    1297458435
+    1297458448,
+    1297458433,
+    1297458414,
+    1297458412,
+    1297458448
   ],
   "geometry": [
-    { "lat": 52.1291479, "lon": -0.4146235 },
-    { "lat": 52.1293507, "lon": -0.4136283 },
-    { "lat": 52.1284261, "lon": -0.4131282 },
-    { "lat": 52.1282233, "lon": -0.4141234 },
-    { "lat": 52.1291479, "lon": -0.4146235 }
+    { "lat": 52.1274725, "lon": -0.4158585 },
+    { "lat": 52.1272347, "lon": -0.4148961 },
+    { "lat": 52.1281261, "lon": -0.4143118 },
+    { "lat": 52.1283639, "lon": -0.4152741 },
+    { "lat": 52.1274725, "lon": -0.4158585 }
   ],
   "tags": {
     "currency:XBT": "yes",

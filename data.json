@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-28T09:57:44Z",
+    "timestamp_osm_base": "2022-09-28T10:33:23Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -4217,6 +4217,36 @@
     "name": "Alex Hair Design",
     "payment:bitcoin": "yes",
     "shop": "hairdresser",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 1263799847,
+  "lat": 52.5109844,
+  "lon": 13.4671354,
+  "timestamp": "2022-09-28T10:23:42Z",
+  "version": 11,
+  "changeset": 126733725,
+  "user": "numbertheory2357",
+  "uid": 14298078,
+  "tags": {
+    "addr:city": "Berlin",
+    "addr:country": "DE",
+    "addr:housenumber": "25",
+    "addr:postcode": "10247",
+    "addr:street": "Finowstraße",
+    "addr:suburb": "Friedrichshain",
+    "contact:facebook": "https://www.facebook.com/disconnectberlin/",
+    "contact:phone": "+49 175 8703908",
+    "contact:website": "https://disconnectberlin.wordpress.com/",
+    "currency:XBT": "yes",
+    "music": "recorded",
+    "name": "Disconnect",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "yes",
+    "payment:onchain": "yes",
+    "shop": "music",
     "wheelchair": "limited"
   }
 },
@@ -142240,13 +142270,13 @@
 {
   "type": "node",
   "id": 7613183877,
-  "lat": 52.5546379,
-  "lon": 13.3459202,
-  "timestamp": "2022-09-27T16:33:39Z",
-  "version": 3,
-  "changeset": 126705616,
-  "user": "mikeriss",
-  "uid": 10389672,
+  "lat": 52.5546446,
+  "lon": 13.3459195,
+  "timestamp": "2022-09-28T10:06:46Z",
+  "version": 4,
+  "changeset": 126733006,
+  "user": "numbertheory2357",
+  "uid": 14298078,
   "tags": {
     "addr:city": "Berlin",
     "addr:country": "DE",
@@ -142255,16 +142285,20 @@
     "addr:street": "Barfusstraße",
     "addr:suburb": "Wedding",
     "contact:mobile": "+49 15214603603",
+    "currency:XBT": "yes",
     "level": "0",
     "name": "Maasai Market (Spätkauf)",
     "opening_hours": "Mo-Sa 11:00-22:30",
-    "payment:bitcoin": "yes",
     "payment:cash": "yes",
     "payment:credit_cards": "yes",
     "payment:debit_cards": "yes",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
     "phone": "+49 30 95594155",
     "post_office:brand": "Hermes",
     "shop": "kiosk",
+    "survey:date": "2022-09-27",
     "wheelchair": "yes"
   }
 },

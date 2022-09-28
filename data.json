@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-28T07:36:24Z",
+    "timestamp_osm_base": "2022-09-28T09:57:44Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -162614,6 +162614,30 @@
     "payment:lightning": "yes",
     "payment:onchain": "yes",
     "shop": "travel_agency"
+  }
+},
+{
+  "type": "node",
+  "id": 10058177519,
+  "lat": 14.6684601,
+  "lon": 121.0553960,
+  "timestamp": "2022-09-28T09:50:15Z",
+  "version": 1,
+  "changeset": 126732273,
+  "user": "numbertheory2357",
+  "uid": 14298078,
+  "tags": {
+    "addr:city": "Quezon City",
+    "addr:street": "101B Jorjo Building 433 Tandang Sora Ave",
+    "currency:XBT": "yes",
+    "name": "Make and Bake for Pets",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "yes",
+    "payment:onchain": "yes",
+    "phone": "+639171666382",
+    "shop": "pet",
+    "survey:date": "2022-09-28",
+    "website": "https://makeandbakeforpets.com/"
   }
 },
 {

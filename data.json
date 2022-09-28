@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-28T14:59:38Z",
+    "timestamp_osm_base": "2022-09-28T15:44:24Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -77,6 +77,41 @@
     "payment:coins": "yes",
     "shop": "computer",
     "website": "https://tietokonekauppa.fi/"
+  }
+},
+{
+  "type": "node",
+  "id": 84646591,
+  "lat": 52.5308636,
+  "lon": 13.3830284,
+  "timestamp": "2022-09-28T15:03:59Z",
+  "version": 13,
+  "changeset": 126744905,
+  "user": "numbertheory2357",
+  "uid": 14298078,
+  "tags": {
+    "addr:city": "Berlin",
+    "addr:country": "DE",
+    "addr:housenumber": "22",
+    "addr:postcode": "10115",
+    "addr:street": "Chausseestraße",
+    "addr:suburb": "Mitte",
+    "amenity": "fast_food",
+    "brand": "Subway",
+    "brand:wikidata": "Q244457",
+    "brand:wikipedia": "en:Subway (restaurant)",
+    "cuisine": "sandwich",
+    "currency:XBT": "yes",
+    "diet:vegan": "yes",
+    "diet:vegetarian": "yes",
+    "name": "Subway",
+    "opening_hours": "Mo-Fr 09:00-23:00; Sa,Su 11:00-23:00",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "yes",
+    "payment:onchain": "yes",
+    "survey:date": "2022-09-28",
+    "takeaway": "yes",
+    "wheelchair": "limited"
   }
 },
 {
@@ -1593,6 +1628,30 @@
     "website": "https://www.batzen.it/",
     "wheelchair": "limited",
     "wikidata": "Q14540724"
+  }
+},
+{
+  "type": "node",
+  "id": 519147567,
+  "lat": 52.3798641,
+  "lon": 4.6318660,
+  "timestamp": "2022-09-28T15:21:05Z",
+  "version": 9,
+  "changeset": 126745558,
+  "user": "Igor Bubelov",
+  "uid": 2104834,
+  "tags": {
+    "addr:city": "Haarlem",
+    "addr:housenumber": "17",
+    "addr:postcode": "2011XL",
+    "addr:street": "Botermarkt",
+    "amenity": "pub",
+    "currency:XBT": "yes",
+    "name": "Café De Roemer",
+    "payment:lightning": "yes",
+    "survey:date": "2022-09-28",
+    "website": "https://www.cafederoemer.nl",
+    "wheelchair": "no"
   }
 },
 {
@@ -5475,6 +5534,33 @@
 },
 {
   "type": "node",
+  "id": 1598827664,
+  "lat": 47.4764557,
+  "lon": 8.3053232,
+  "timestamp": "2022-09-28T15:34:39Z",
+  "version": 6,
+  "changeset": 126746122,
+  "user": "Igor Bubelov",
+  "uid": 2104834,
+  "tags": {
+    "addr:city": "Baden",
+    "addr:country": "CH",
+    "addr:housenumber": "20",
+    "addr:postcode": "5400",
+    "addr:street": "Stadtturmstrasse",
+    "amenity": "restaurant",
+    "building:levels": "4",
+    "cuisine": "indian",
+    "currency:XBT": "yes",
+    "name": "Casanova",
+    "payment:lightning": "yes",
+    "phone": "+41562100084",
+    "survey:date": "2022-09-28",
+    "website": "https://www.casanovabaden.ch"
+  }
+},
+{
+  "type": "node",
   "id": 1600335827,
   "lat": 48.1916220,
   "lon": 16.3951162,
@@ -6450,11 +6536,11 @@
   "id": 1765786432,
   "lat": 52.5847198,
   "lon": 13.2860195,
-  "timestamp": "2022-09-28T14:53:26Z",
-  "version": 4,
-  "changeset": 126744497,
-  "user": "Igor Bubelov",
-  "uid": 2104834,
+  "timestamp": "2022-09-28T15:41:09Z",
+  "version": 5,
+  "changeset": 126746339,
+  "user": "numbertheory2357",
+  "uid": 14298078,
   "tags": {
     "amenity": "fast_food",
     "brand": "Subway",
@@ -6465,6 +6551,7 @@
     "name": "Subway",
     "payment:lightning": "yes",
     "payment:lightning_contactless": "yes",
+    "payment:onchain": "yes",
     "phone": "+493052665616",
     "survey:date": "2022-09-28",
     "takeaway": "yes",
@@ -6523,6 +6610,38 @@
     "phone": "315 410 0090",
     "shop": "coffee_roasting",
     "website": "https://recesscoffee.com/",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 1778529471,
+  "lat": 52.5418972,
+  "lon": 13.3935618,
+  "timestamp": "2022-09-28T15:38:50Z",
+  "version": 16,
+  "changeset": 126746267,
+  "user": "numbertheory2357",
+  "uid": 14298078,
+  "tags": {
+    "addr:city": "Berlin",
+    "addr:country": "DE",
+    "addr:housenumber": "73",
+    "addr:postcode": "13355",
+    "addr:street": "Brunnenstraße",
+    "addr:suburb": "Gesundbrunnen",
+    "amenity": "restaurant",
+    "contact:email": "hirschundhase@gmail.com",
+    "contact:phone": "+49 176 77556422",
+    "contact:website": "https://hirschundhase.de/",
+    "cuisine": "pub",
+    "currency:XBT": "yes",
+    "diet:vegetarian": "yes",
+    "name": "Hirsch & Hase",
+    "opening_hours": "Tu 12:00-15:00, We,Th 12:00-24:00, Fr,Sa 12:00-02:00, Su 13:00-23:00",
+    "payment:onchain": "yes",
+    "survey:date": "2022-09-21",
+    "toilets:wheelchair": "no",
     "wheelchair": "yes"
   }
 },
@@ -72087,6 +72206,30 @@
 },
 {
   "type": "node",
+  "id": 2893589562,
+  "lat": 52.4399340,
+  "lon": 4.8230142,
+  "timestamp": "2022-09-28T15:13:26Z",
+  "version": 4,
+  "changeset": 126745291,
+  "user": "Igor Bubelov",
+  "uid": 2104834,
+  "tags": {
+    "addr:city": "Zaandam",
+    "addr:housenumber": "4",
+    "addr:postcode": "1506CE",
+    "addr:street": "Gedempte Gracht",
+    "currency:XBT": "yes",
+    "name": "Juwelier Zijp",
+    "payment:lightning": "yes",
+    "shop": "jewelry",
+    "source": "BAG",
+    "survey:date": "2022-09-28",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
   "id": 2893904480,
   "lat": 40.7474060,
   "lon": -73.9850967,
@@ -84169,6 +84312,27 @@
     "payment:bitcoin": "yes",
     "payment:litecoin": "yes",
     "website": "http://www.recupdisque.info"
+  }
+},
+{
+  "type": "node",
+  "id": 3078909897,
+  "lat": 37.0950028,
+  "lon": -8.0672800,
+  "timestamp": "2022-09-28T15:23:25Z",
+  "version": 6,
+  "changeset": 126745651,
+  "user": "Igor Bubelov",
+  "uid": 2104834,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "barbecue;steak_house",
+    "currency:XBT": "yes",
+    "name": "Alxama",
+    "opening_hours": "Mo-Su 12:30-15:30, 18:30-23:30",
+    "phone": "+351 289 041 389",
+    "survey:date": "2022-09-28",
+    "website": "https://www.alxama.com/"
   }
 },
 {
@@ -109892,6 +110056,37 @@
 },
 {
   "type": "node",
+  "id": 4211986089,
+  "lat": 52.6372706,
+  "lon": 13.2051209,
+  "timestamp": "2022-09-28T15:42:28Z",
+  "version": 8,
+  "changeset": 126746379,
+  "user": "numbertheory2357",
+  "uid": 14298078,
+  "tags": {
+    "addr:housenumber": "4c",
+    "addr:street": "Postplatz",
+    "amenity": "fast_food",
+    "brand": "Subway",
+    "brand:wikidata": "Q244457",
+    "brand:wikipedia": "en:Subway (restaurant)",
+    "cuisine": "sandwich",
+    "currency:XBT": "yes",
+    "name": "Subway",
+    "opening_hours": "Mo-Sa 10:00-20:00",
+    "operator": "Benjamin Goepel",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "yes",
+    "payment:onchain": "yes",
+    "phone": "+49 3302 7914671",
+    "survey:date": "2022-09-28",
+    "takeaway": "yes",
+    "website": "https://restaurants.subway.com/de/deutschland/bb/hennigsdorf/postplatz-4-4c"
+  }
+},
+{
+  "type": "node",
   "id": 4224311690,
   "lat": 45.5395806,
   "lon": 11.5160574,
@@ -125425,22 +125620,23 @@
   "id": 5477907740,
   "lat": 47.5769249,
   "lon": 10.3397577,
-  "timestamp": "2022-09-13T14:30:16Z",
-  "version": 3,
-  "changeset": 126137117,
-  "user": "googlenaut",
-  "uid": 519916,
+  "timestamp": "2022-09-28T15:01:49Z",
+  "version": 4,
+  "changeset": 126744815,
+  "user": "numbertheory2357",
+  "uid": 14298078,
   "tags": {
     "capacity": "39",
-    "contact:mobile": "+49 171 420 2526",
+    "contact:mobile": "+491714202526",
     "currency:XBT": "yes",
     "ele": "1202",
     "email": "info@neumayr-huette.de",
     "name": "Neumayr-Hütte",
     "operator": "Jana Bäro und Carina Bayrhof",
     "payment:lightning": "yes",
+    "payment:onchain": "yes",
     "phone": "+49 178 6904959",
-    "survey:date": "2022-07-18",
+    "survey:date": "2022-09-28",
     "tourism": "alpine_hut",
     "website": "https://www.neumayr-huette.de/"
   }
@@ -162977,6 +163173,26 @@
     "studio": "audio",
     "survey:date": "2022-09-28",
     "website": "https://www.stoersender-studio.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 10058876436,
+  "lat": -23.2059787,
+  "lon": -46.8810076,
+  "timestamp": "2022-09-28T15:27:23Z",
+  "version": 1,
+  "changeset": 126745818,
+  "user": "Igor Bubelov",
+  "uid": 2104834,
+  "tags": {
+    "currency:XBT": "yes",
+    "name": "Bolita's Bolos",
+    "payment:lightning": "yes",
+    "phone": "+5511944882144",
+    "shop": "confectionery",
+    "survey:date": "2022-09-28",
+    "website": "http://instagram.com/bolitasbolos"
   }
 },
 {
@@ -214321,6 +214537,59 @@
     "payment:bitcoin": "yes",
     "source": "microsoft/BuildingFootprints",
     "website": "https://www.bitduka.co.ke"
+  }
+},
+{
+  "type": "way",
+  "id": 1098454510,
+  "timestamp": "2022-09-28T15:29:29Z",
+  "version": 3,
+  "changeset": 126745926,
+  "user": "Igor Bubelov",
+  "uid": 2104834,
+  "bounds": {
+    "minlat": 18.7380627,
+    "minlon": 98.9343029,
+    "maxlat": 18.7382280,
+    "maxlon": 98.9344607
+  },
+  "nodes": [
+    10057742220,
+    10057742221,
+    10057742222,
+    10057742223,
+    10057742224,
+    10057742220
+  ],
+  "geometry": [
+    { "lat": 18.7382076, "lon": 98.9343029 },
+    { "lat": 18.7382280, "lon": 98.9343364 },
+    { "lat": 18.7380763, "lon": 98.9344607 },
+    { "lat": 18.7380627, "lon": 98.9344320 },
+    { "lat": 18.7381601, "lon": 98.9343460 },
+    { "lat": 18.7382076, "lon": 98.9343029 }
+  ],
+  "tags": {
+    "addr:city": "Chiang Mai",
+    "addr:housenumber": "209",
+    "addr:postcode": "50230",
+    "addr:street": "rajapruek road",
+    "air_conditioning": "yes",
+    "alt_name:en": "Highspeed 420",
+    "building": "yes",
+    "building:levels": "1",
+    "contact:email": "420query@thaicannabis.org",
+    "contact:facebook": "https://www.facebook.com/HighSpeed420CNX",
+    "currency:XBT": "yes",
+    "height": "3",
+    "name": "High Speed 420 Weed Shop & Medical Cannabis Dispensary",
+    "payment:bank_transfer": "yes",
+    "payment:lightning": "yes",
+    "payment:onchain": "no",
+    "phone": "+66 89 758 7766",
+    "shop": "medical_supply",
+    "smoking": "yes",
+    "survey:date": "2022-09-28"
   }
 },
 {

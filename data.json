@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-27T22:28:38Z",
+    "timestamp_osm_base": "2022-09-28T02:18:23Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -145905,6 +145905,28 @@
 },
 {
   "type": "node",
+  "id": 8442767972,
+  "lat": 11.9638351,
+  "lon": 121.9269277,
+  "timestamp": "2022-09-28T00:11:17Z",
+  "version": 2,
+  "changeset": 126717484,
+  "user": "Bill on Bitcoin Island",
+  "uid": 17221642,
+  "tags": {
+    "amenity": "fast_food",
+    "cuisine": "korean;bbq;buffet",
+    "currency:XBT": "yes",
+    "name": "Lake Town Korean BBQ",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "payment:website:bitcoin": "http://app.pouch.ph/laketown",
+    "website": "https://www.facebook.com/profile.php?id=100078441774289survey:date=2022-09-27"
+  }
+},
+{
+  "type": "node",
   "id": 8443743562,
   "lat": 10.5015507,
   "lon": -66.9141942,
@@ -162269,6 +162291,197 @@
   }
 },
 {
+  "type": "node",
+  "id": 10057328664,
+  "lat": 11.9629129,
+  "lon": 121.9260275,
+  "timestamp": "2022-09-28T00:38:22Z",
+  "version": 1,
+  "changeset": 126717784,
+  "user": "Bill on Bitcoin Island",
+  "uid": 17221642,
+  "tags": {
+    "currency:XBT": "yes",
+    "name": "Bells and Blooms",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "payment:website:bitcoin": "http://app.pouch.ph/WinkzCreations",
+    "shop": "gift",
+    "survey:date": "2022-09-28",
+    "website:": "https://www.facebook.com/boracayweddingsbellsandblooms"
+  }
+},
+{
+  "type": "node",
+  "id": 10057333244,
+  "lat": 11.9628394,
+  "lon": 121.9260005,
+  "timestamp": "2022-09-28T00:20:11Z",
+  "version": 1,
+  "changeset": 126717584,
+  "user": "Bill on Bitcoin Island",
+  "uid": 17221642,
+  "tags": {
+    "currency:XBT": "yes",
+    "name": "Stables Boutique Boracay",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "payment:website:bitcoin": "https://www.facebook.com/pages/D'mall%20Stables%20Boracay%20Boutique/589206924514270/",
+    "shop": "gift",
+    "survey:date": "2022-09-28"
+  }
+},
+{
+  "type": "node",
+  "id": 10057341067,
+  "lat": 11.9618200,
+  "lon": 121.9255486,
+  "timestamp": "2022-09-28T00:34:12Z",
+  "version": 1,
+  "changeset": 126717727,
+  "user": "Bill on Bitcoin Island",
+  "uid": 17221642,
+  "tags": {
+    "currency:XBT": "yes",
+    "name": "Bamboo Shades",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "payment:website:bitcoin": "http://app.pouch.ph/JJrehvin",
+    "shop": "yes",
+    "survey:date": "2022-09-28",
+    "website:": "https://www.facebook.com/Boracay-Bamboo-Shades-622426591200854"
+  }
+},
+{
+  "type": "node",
+  "id": 10057348220,
+  "lat": 11.9568673,
+  "lon": 121.9297217,
+  "timestamp": "2022-09-28T00:54:58Z",
+  "version": 1,
+  "changeset": 126718014,
+  "user": "Bill on Bitcoin Island",
+  "uid": 17221642,
+  "tags": {
+    "currency:XBT": "yes",
+    "name": "Souvinier Shop",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "payment:website:bitcoin": "http://app.pouch.ph/prettyDetail",
+    "shop": "gift",
+    "survey:date": "2022-09-28"
+  }
+},
+{
+  "type": "node",
+  "id": 10057358069,
+  "lat": 11.9514680,
+  "lon": 121.9359222,
+  "timestamp": "2022-09-28T00:58:22Z",
+  "version": 1,
+  "changeset": 126718058,
+  "user": "Bill on Bitcoin Island",
+  "uid": 17221642,
+  "tags": {
+    "currency:XBT": "yes",
+    "name": "SRP Plasticware",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "payment:website:bitcoin": "http://app.pouch.ph/kissWish",
+    "shop": "variety_store",
+    "survey:date": "2022-09-28"
+  }
+},
+{
+  "type": "node",
+  "id": 10057376529,
+  "lat": 11.9516778,
+  "lon": 121.9358477,
+  "timestamp": "2022-09-28T01:03:45Z",
+  "version": 1,
+  "changeset": 126718128,
+  "user": "Bill on Bitcoin Island",
+  "uid": 17221642,
+  "tags": {
+    "currency:XBT": "yes",
+    "name": "Jumong Ukay Store",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "payment:website:bitcoin": "http://app.pouch.ph/Jumongukay",
+    "shop": "clothes",
+    "survey:date": "2022-09-28"
+  }
+},
+{
+  "type": "node",
+  "id": 10057409868,
+  "lat": 11.9533066,
+  "lon": 121.9321912,
+  "timestamp": "2022-09-28T02:16:12Z",
+  "version": 1,
+  "changeset": 126718916,
+  "user": "Bill on Bitcoin Island",
+  "uid": 17221642,
+  "tags": {
+    "currency:XBT": "yes",
+    "name": "Souvenir Shop Pretty Detail",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "payment:website:bitcoin": "http://app.pouch.ph/prettyDetail",
+    "shop": "gift",
+    "survey:date": "2022-09-28"
+  }
+},
+{
+  "type": "node",
+  "id": 10057411842,
+  "lat": 11.9831686,
+  "lon": 121.9125550,
+  "timestamp": "2022-09-28T02:13:01Z",
+  "version": 1,
+  "changeset": 126718882,
+  "user": "Bill on Bitcoin Island",
+  "uid": 17221642,
+  "tags": {
+    "currency:XBT": "yes",
+    "name": "Angel Clothing store",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "payment:website:bitcoin": "http://app.pouch.ph/Arlene",
+    "shop": "clothes",
+    "survey:date": "2022-09-28"
+  }
+},
+{
+  "type": "node",
+  "id": 10057432163,
+  "lat": 11.9519619,
+  "lon": 121.9332781,
+  "timestamp": "2022-09-28T02:10:14Z",
+  "version": 1,
+  "changeset": 126718858,
+  "user": "Bill on Bitcoin Island",
+  "uid": 17221642,
+  "tags": {
+    "currency:XBT": "yes",
+    "name": "Princess Mini Gift",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "payment:website:bitcoin": "http://app.pouch.ph/Boracay",
+    "shop": "gift",
+    "survey:date": "2022-09-28"
+  }
+},
+{
   "type": "way",
   "id": 27191843,
   "timestamp": "2022-08-19T05:21:17Z",
@@ -162634,6 +162847,48 @@
     "roof:levels": "2",
     "source": "Bing",
     "website": "http://seminararbeit-dresden.de"
+  }
+},
+{
+  "type": "way",
+  "id": 31781042,
+  "timestamp": "2022-09-28T00:17:11Z",
+  "version": 2,
+  "changeset": 126717534,
+  "user": "Bill on Bitcoin Island",
+  "uid": 17221642,
+  "bounds": {
+    "minlat": 11.9548723,
+    "minlon": 121.9283842,
+    "maxlat": 11.9549928,
+    "maxlon": 121.9284923
+  },
+  "nodes": [
+    355806137,
+    355806139,
+    355806144,
+    355806141,
+    355806137
+  ],
+  "geometry": [
+    { "lat": 11.9549681, "lon": 121.9283842 },
+    { "lat": 11.9548723, "lon": 121.9284432 },
+    { "lat": 11.9548952, "lon": 121.9284923 },
+    { "lat": 11.9549928, "lon": 121.9284331 },
+    { "lat": 11.9549681, "lon": 121.9283842 }
+  ],
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "cuisine": "filipino",
+    "currency:XBT": "yes",
+    "name": "Tyangs",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "payment:website:bitcoin": "http://app.pouch.ph/Tyangsrestobar",
+    "survey:date": "2022-09-28",
+    "website": "https://www.facebook.com/Tyangs-Restobar-104003395709913"
   }
 },
 {
@@ -193570,6 +193825,49 @@
     "phone": "+55 13 4042-1888",
     "smoking": "no",
     "website": "https://www.casulocultural.com.br/"
+  }
+},
+{
+  "type": "way",
+  "id": 502869637,
+  "timestamp": "2022-09-28T02:03:32Z",
+  "version": 2,
+  "changeset": 126718778,
+  "user": "Bill on Bitcoin Island",
+  "uid": 17221642,
+  "bounds": {
+    "minlat": 11.9791971,
+    "minlon": 121.9194563,
+    "maxlat": 11.9794374,
+    "maxlon": 121.9196499
+  },
+  "nodes": [
+    4932274933,
+    4932275056,
+    4932274650,
+    10057332595,
+    4932275006,
+    4932274933
+  ],
+  "geometry": [
+    { "lat": 11.9793913, "lon": 121.9194563 },
+    { "lat": 11.9794374, "lon": 121.9195564 },
+    { "lat": 11.9792432, "lon": 121.9196499 },
+    { "lat": 11.9792209, "lon": 121.9196014 },
+    { "lat": 11.9791971, "lon": 121.9195498 },
+    { "lat": 11.9793913, "lon": 121.9194563 }
+  ],
+  "tags": {
+    "building": "yes",
+    "currency:XBT": "yes",
+    "name": "Juz Juz Dry Goods",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "payment:website:bitcoin": "http://app.pouch.ph/SariSong",
+    "shop": "variety_store",
+    "source": "DigitalGlobe-Standard",
+    "survey:date": "2022-09-28"
   }
 },
 {

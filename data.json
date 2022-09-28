@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-28T05:54:54Z",
+    "timestamp_osm_base": "2022-09-28T07:36:24Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -162593,6 +162593,27 @@
     "shop": "computer",
     "survey:date": "2022-09-28",
     "website": "https://pcbay.gr"
+  }
+},
+{
+  "type": "node",
+  "id": 10057844990,
+  "lat": 7.0936486,
+  "lon": 79.9071593,
+  "timestamp": "2022-09-28T07:04:25Z",
+  "version": 1,
+  "changeset": 126725355,
+  "user": "nathan_day",
+  "uid": 16971158,
+  "tags": {
+    "addr:city": "Ja-ela",
+    "addr:housenumber": "31/40A",
+    "addr:street": "PiriswatteRD",
+    "currency:XBT": "yes",
+    "name": "Sri Lanka Hotels and Villas",
+    "payment:lightning": "yes",
+    "payment:onchain": "yes",
+    "shop": "travel_agency"
   }
 },
 {

@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-28T14:35:09Z",
+    "timestamp_osm_base": "2022-09-28T14:59:38Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -6443,6 +6443,33 @@
     "payment:visa": "yes",
     "ref:caclr": "128950",
     "shop": "hifi"
+  }
+},
+{
+  "type": "node",
+  "id": 1765786432,
+  "lat": 52.5847198,
+  "lon": 13.2860195,
+  "timestamp": "2022-09-28T14:53:26Z",
+  "version": 4,
+  "changeset": 126744497,
+  "user": "Igor Bubelov",
+  "uid": 2104834,
+  "tags": {
+    "amenity": "fast_food",
+    "brand": "Subway",
+    "brand:wikidata": "Q244457",
+    "brand:wikipedia": "en:Subway (restaurant)",
+    "cuisine": "sandwich",
+    "currency:XBT": "yes",
+    "name": "Subway",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "yes",
+    "phone": "+493052665616",
+    "survey:date": "2022-09-28",
+    "takeaway": "yes",
+    "website": "https://restaurants.subway.com/de/deutschland/be/berlin/am-borsigturm-2",
+    "wheelchair": "yes"
   }
 },
 {
@@ -106288,6 +106315,36 @@
 },
 {
   "type": "node",
+  "id": 3725586536,
+  "lat": 52.5038517,
+  "lon": 13.4188298,
+  "timestamp": "2022-09-28T14:44:21Z",
+  "version": 10,
+  "changeset": 126744177,
+  "user": "Igor Bubelov",
+  "uid": 2104834,
+  "tags": {
+    "addr:city": "Berlin",
+    "addr:country": "DE",
+    "addr:housenumber": "29",
+    "addr:postcode": "10999",
+    "addr:street": "Waldemarstraße",
+    "addr:suburb": "Kreuzberg",
+    "capacity": "30",
+    "contact:website": "http://www.clanndestino.de",
+    "cuisine": "tapas",
+    "currency:XBT": "yes",
+    "name": "clánndestino",
+    "note": "Weinhandlung",
+    "opening_hours": "Tu-Su 18:00-23:00",
+    "shop": "wine",
+    "survey:date": "2022-09-28",
+    "takeaway": "no",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
   "id": 3734954314,
   "lat": 52.5281875,
   "lon": 13.3914357,
@@ -162876,6 +162933,50 @@
     "phone": "+94777456212",
     "shop": "gift",
     "survey:date": "2022-09-28"
+  }
+},
+{
+  "type": "node",
+  "id": 10058775989,
+  "lat": 47.2645614,
+  "lon": 11.4295717,
+  "timestamp": "2022-09-28T14:38:11Z",
+  "version": 1,
+  "changeset": 126743994,
+  "user": "Igor Bubelov",
+  "uid": 2104834,
+  "tags": {
+    "amenity": "atm",
+    "currency:XBT": "yes",
+    "name": "Bitcoin ATM",
+    "survey:date": "2022-09-28",
+    "website": "https://at.kurant.net"
+  }
+},
+{
+  "type": "node",
+  "id": 10058829176,
+  "lat": 47.4637230,
+  "lon": 8.9910608,
+  "timestamp": "2022-09-28T14:58:27Z",
+  "version": 1,
+  "changeset": 126744677,
+  "user": "numbertheory2357",
+  "uid": 14298078,
+  "tags": {
+    "addr:city": "Sirnach",
+    "addr:housenumber": "8",
+    "addr:postcode": "8370",
+    "addr:street": "Fabrikstrasse",
+    "amenity": "studio",
+    "currency:XBT": "yes",
+    "email": "info@stoersender.ch",
+    "name": "Studio Störsender",
+    "payment:lightning": "yes",
+    "payment:onchain": "yes",
+    "studio": "audio",
+    "survey:date": "2022-09-28",
+    "website": "https://www.stoersender-studio.ch/"
   }
 },
 {

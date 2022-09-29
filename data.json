@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-29T06:56:48Z",
+    "timestamp_osm_base": "2022-09-29T07:41:24Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -163475,6 +163475,92 @@
   }
 },
 {
+  "type": "node",
+  "id": 10060209589,
+  "lat": 11.9516409,
+  "lon": 121.9358089,
+  "timestamp": "2022-09-29T07:17:10Z",
+  "version": 1,
+  "changeset": 126765129,
+  "user": "Bill on Bitcoin Island",
+  "uid": 17221642,
+  "tags": {
+    "currency:XBT": "yes",
+    "name": "Fruit And Vegetable TW",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "payment:website:bitcoin": "http://app.pouch.ph/summerStrike",
+    "shop": "farm",
+    "survey:date": "2022-09-29"
+  }
+},
+{
+  "type": "node",
+  "id": 10060213417,
+  "lat": 11.9641604,
+  "lon": 121.9257048,
+  "timestamp": "2022-09-29T07:05:05Z",
+  "version": 1,
+  "changeset": 126764632,
+  "user": "Bill on Bitcoin Island",
+  "uid": 17221642,
+  "tags": {
+    "building": "yes",
+    "currency:XBT": "yes",
+    "name": "Boracay Sky Korean Grocery",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "payment:website:bitcoin": "http://app.pouch.ph/BoracaySky",
+    "shop": "convenience",
+    "survey:date": "2022-09-29",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 10060216193,
+  "lat": 11.9639268,
+  "lon": 121.9230745,
+  "timestamp": "2022-09-29T07:10:00Z",
+  "version": 1,
+  "changeset": 126764836,
+  "user": "Bill on Bitcoin Island",
+  "uid": 17221642,
+  "tags": {
+    "currency:XBT": "yes",
+    "name": "Kezhia Convenience Store",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "payment:website:bitcoin": "http://app.pouch.ph/Erika",
+    "shop": "convenience",
+    "survey:date": "2022-09-29"
+  }
+},
+{
+  "type": "node",
+  "id": 10060224407,
+  "lat": 11.9622354,
+  "lon": 121.9263076,
+  "timestamp": "2022-09-29T07:15:00Z",
+  "version": 1,
+  "changeset": 126765039,
+  "user": "Bill on Bitcoin Island",
+  "uid": 17221642,
+  "tags": {
+    "currency:XBT": "yes",
+    "name": "Nikko Fruit Store",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "payment:website:bitcoin": "http://app.pouch.ph/NikkoStore",
+    "shop": "farm",
+    "survey:date": "2022-09-29"
+  }
+},
+{
   "type": "way",
   "id": 27191843,
   "timestamp": "2022-08-19T05:21:17Z",
@@ -163882,6 +163968,47 @@
     "payment:website:bitcoin": "http://app.pouch.ph/Tyangsrestobar",
     "survey:date": "2022-09-28",
     "website": "https://www.facebook.com/Tyangs-Restobar-104003395709913"
+  }
+},
+{
+  "type": "way",
+  "id": 31929691,
+  "timestamp": "2022-09-29T07:05:05Z",
+  "version": 2,
+  "changeset": 126764632,
+  "user": "Bill on Bitcoin Island",
+  "uid": 17221642,
+  "bounds": {
+    "minlat": 11.9640156,
+    "minlon": 121.9255577,
+    "maxlat": 11.9642302,
+    "maxlon": 121.9257747
+  },
+  "nodes": [
+    357751239,
+    357751232,
+    357751256,
+    357751248,
+    357751239
+  ],
+  "geometry": [
+    { "lat": 11.9640156, "lon": 121.9256494 },
+    { "lat": 11.9641185, "lon": 121.9257747 },
+    { "lat": 11.9642302, "lon": 121.9256830 },
+    { "lat": 11.9641272, "lon": 121.9255577 },
+    { "lat": 11.9640156, "lon": 121.9256494 }
+  ],
+  "tags": {
+    "building": "yes",
+    "currency:XBT": "yes",
+    "name": "Boracay Sky Hotel",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "payment:website:bitcoin": "http://app.pouch.ph/BoracaySky",
+    "survey:date": "2022-09-29",
+    "tourism": "hotel",
+    "website:": "https://www.facebook.com/BoraSkyHotel01/"
   }
 },
 {

@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-29T16:34:09Z",
+    "timestamp_osm_base": "2022-09-29T17:21:54Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -163606,6 +163606,27 @@
   }
 },
 {
+  "type": "node",
+  "id": 10061681911,
+  "lat": 14.7414728,
+  "lon": -91.1555158,
+  "timestamp": "2022-09-29T17:04:43Z",
+  "version": 1,
+  "changeset": 126790222,
+  "user": "jmann6",
+  "uid": 668096,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "burger;sandwich;curry;salad",
+    "currency:XBT": "yes",
+    "name": "Amaranto Panajachel",
+    "payment:lightning": "yes",
+    "phone": "+50231993102",
+    "survey:date": "2022-09-29",
+    "website": "https://amarantopana.com/"
+  }
+},
+{
   "type": "way",
   "id": 27191843,
   "timestamp": "2022-08-19T05:21:17Z",
@@ -191699,9 +191720,9 @@
 {
   "type": "way",
   "id": 403890932,
-  "timestamp": "2022-09-23T21:02:23Z",
-  "version": 2,
-  "changeset": 126563683,
+  "timestamp": "2022-09-29T17:13:33Z",
+  "version": 3,
+  "changeset": 126790561,
   "user": "jmann6",
   "uid": 668096,
   "bounds": {
@@ -191731,7 +191752,106 @@
     "building": "yes",
     "currency:XBT": "yes",
     "name": "Circus Bar",
-    "payment:lightning": "yes"
+    "payment:lightning": "yes",
+    "survey:date": "2022-09-2022"
+  }
+},
+{
+  "type": "way",
+  "id": 403921860,
+  "timestamp": "2022-09-29T17:10:36Z",
+  "version": 2,
+  "changeset": 126790456,
+  "user": "jmann6",
+  "uid": 668096,
+  "bounds": {
+    "minlat": 14.7371611,
+    "minlon": -91.1598694,
+    "maxlat": 14.7374463,
+    "maxlon": -91.1595714
+  },
+  "nodes": [
+    4062209895,
+    4062209896,
+    4062209897,
+    4062209898,
+    4062209899,
+    4062209900,
+    4062209901,
+    4062209902,
+    4062209903,
+    4062209904,
+    4062209905,
+    4062209906,
+    4062209907,
+    4062209908,
+    4062209909,
+    4062209910,
+    4062209911,
+    4062209912,
+    4062209913,
+    4062209914,
+    4062209915,
+    4062209916,
+    4062209917,
+    4062209918,
+    4062209919,
+    4062209920,
+    4062209921,
+    4062209922,
+    4062209923,
+    4062209924,
+    4062209925,
+    4062209926,
+    4062209927,
+    4062209928,
+    4062209929,
+    4062209895
+  ],
+  "geometry": [
+    { "lat": 14.7374463, "lon": -91.1597399 },
+    { "lat": 14.7374115, "lon": -91.1597261 },
+    { "lat": 14.7373982, "lon": -91.1597491 },
+    { "lat": 14.7373745, "lon": -91.1597361 },
+    { "lat": 14.7373915, "lon": -91.1596993 },
+    { "lat": 14.7373633, "lon": -91.1596794 },
+    { "lat": 14.7373463, "lon": -91.1597001 },
+    { "lat": 14.7373233, "lon": -91.1596863 },
+    { "lat": 14.7373219, "lon": -91.1596740 },
+    { "lat": 14.7373433, "lon": -91.1596587 },
+    { "lat": 14.7373256, "lon": -91.1596235 },
+    { "lat": 14.7372959, "lon": -91.1596357 },
+    { "lat": 14.7372870, "lon": -91.1596112 },
+    { "lat": 14.7373019, "lon": -91.1596058 },
+    { "lat": 14.7373115, "lon": -91.1595921 },
+    { "lat": 14.7373085, "lon": -91.1595790 },
+    { "lat": 14.7373004, "lon": -91.1595714 },
+    { "lat": 14.7371752, "lon": -91.1595744 },
+    { "lat": 14.7371678, "lon": -91.1595775 },
+    { "lat": 14.7371641, "lon": -91.1595875 },
+    { "lat": 14.7371611, "lon": -91.1596181 },
+    { "lat": 14.7371700, "lon": -91.1596334 },
+    { "lat": 14.7371863, "lon": -91.1596418 },
+    { "lat": 14.7372330, "lon": -91.1596296 },
+    { "lat": 14.7372418, "lon": -91.1596664 },
+    { "lat": 14.7372715, "lon": -91.1597054 },
+    { "lat": 14.7372493, "lon": -91.1597322 },
+    { "lat": 14.7372878, "lon": -91.1597698 },
+    { "lat": 14.7373315, "lon": -91.1597997 },
+    { "lat": 14.7373404, "lon": -91.1597859 },
+    { "lat": 14.7373552, "lon": -91.1597874 },
+    { "lat": 14.7373648, "lon": -91.1598004 },
+    { "lat": 14.7373470, "lon": -91.1598395 },
+    { "lat": 14.7373804, "lon": -91.1598609 },
+    { "lat": 14.7374204, "lon": -91.1598694 },
+    { "lat": 14.7374463, "lon": -91.1597399 }
+  ],
+  "tags": {
+    "currency:XBT": "yes",
+    "leisure": "swimming_pool",
+    "name": "Porta Hotel del Lago",
+    "payment:lightning": "yes",
+    "survey:date": "2022-09-29"
   }
 },
 {
@@ -215921,9 +216041,9 @@
 {
   "type": "relation",
   "id": 6054653,
-  "timestamp": "2022-09-23T21:11:10Z",
-  "version": 2,
-  "changeset": 126563909,
+  "timestamp": "2022-09-29T17:17:33Z",
+  "version": 3,
+  "changeset": 126790747,
   "user": "jmann6",
   "uid": 668096,
   "bounds": {
@@ -215961,8 +216081,11 @@
   "tags": {
     "building": "yes",
     "currency:XBT": "yes",
-    "name": "Gran Hotel Panajachel",
+    "internet_access": "yes",
+    "internet_access:fee": "no",
+    "name": "Grand Hotel Panajachel",
     "payment:lightning": "yes",
+    "survey:date": "2022-09-29",
     "tourism": "hotel",
     "type": "multipolygon"
   }

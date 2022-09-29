@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-29T17:21:54Z",
+    "timestamp_osm_base": "2022-09-29T17:57:24Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -133667,6 +133667,25 @@
 },
 {
   "type": "node",
+  "id": 6173005032,
+  "lat": 14.7218052,
+  "lon": -91.1361196,
+  "timestamp": "2022-09-29T17:25:32Z",
+  "version": 2,
+  "changeset": 126791148,
+  "user": "jmann6",
+  "uid": 668096,
+  "tags": {
+    "amenity": "restaurant",
+    "currency:XBT": "yes",
+    "name": "Restaurante Laguna Azul",
+    "payment:lightning": "yes",
+    "survey:date": "2022-09-29",
+    "website": "ln.bitcoinbeach.com/restlagunaazul"
+  }
+},
+{
+  "type": "node",
   "id": 6175091666,
   "lat": 45.5586796,
   "lon": 9.2650455,
@@ -163624,6 +163643,25 @@
     "phone": "+50231993102",
     "survey:date": "2022-09-29",
     "website": "https://amarantopana.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 10061758046,
+  "lat": 14.7332919,
+  "lon": -91.1542855,
+  "timestamp": "2022-09-29T17:29:18Z",
+  "version": 1,
+  "changeset": 126791350,
+  "user": "jmann6",
+  "uid": 668096,
+  "tags": {
+    "currency:XBT": "yes",
+    "name": "VILLAS JUCANYA",
+    "payment:lightning": "yes",
+    "survey:date": "2022-09-29",
+    "tourism": "hotel",
+    "website": "ln.bitcoinbeach.com/villasjucanya_pana"
   }
 },
 {

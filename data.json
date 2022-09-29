@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-29T05:53:39Z",
+    "timestamp_osm_base": "2022-09-29T06:56:48Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -116618,6 +116618,28 @@
 },
 {
   "type": "node",
+  "id": 4996981625,
+  "lat": 11.9642435,
+  "lon": 121.9256685,
+  "timestamp": "2022-09-29T06:01:38Z",
+  "version": 2,
+  "changeset": 126762572,
+  "user": "Bill on Bitcoin Island",
+  "uid": 17221642,
+  "tags": {
+    "addr:postcode": "5608",
+    "addr:street": "Boracay Main Road",
+    "currency:XBT": "yes",
+    "name": "J and B Salon",
+    "name:en": "J and B salon",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "survey:date": "2022-09-29"
+  }
+},
+{
+  "type": "node",
   "id": 5000300521,
   "lat": 43.1064876,
   "lon": 12.3620946,
@@ -159301,27 +159323,6 @@
 },
 {
   "type": "node",
-  "id": 10010027837,
-  "lat": 52.1281012,
-  "lon": -0.4137625,
-  "timestamp": "2022-09-28T21:13:19Z",
-  "version": 5,
-  "changeset": 126756079,
-  "user": "Tomp2020",
-  "uid": 17266888,
-  "tags": {
-    "currency:XBT": "yes",
-    "leisure": "pitch",
-    "name": "Real Bedford",
-    "payment:lightning": "yes",
-    "payment:lightning_contactless": "yes",
-    "payment:onchain": "yes",
-    "sport": "soccer",
-    "survey:date": "2022-09-08"
-  }
-},
-{
-  "type": "node",
   "id": 10010891246,
   "lat": 51.5257348,
   "lon": -0.1392571,
@@ -163370,6 +163371,69 @@
 },
 {
   "type": "node",
+  "id": 10060080259,
+  "lat": 11.9513995,
+  "lon": 121.9356459,
+  "timestamp": "2022-09-29T05:56:10Z",
+  "version": 1,
+  "changeset": 126762447,
+  "user": "Bill on Bitcoin Island",
+  "uid": 17221642,
+  "tags": {
+    "currency:XBT": "yes",
+    "name": "Estela Tailoring",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "payment:website:bitcoin": "http://app.pouch.ph/EstelaTailoring",
+    "shop": "tailor",
+    "survey:date": "2022-09-29"
+  }
+},
+{
+  "type": "node",
+  "id": 10060094289,
+  "lat": 11.9676009,
+  "lon": 121.9274648,
+  "timestamp": "2022-09-29T06:12:53Z",
+  "version": 1,
+  "changeset": 126762903,
+  "user": "Bill on Bitcoin Island",
+  "uid": 17221642,
+  "tags": {
+    "currency:XBT": "yes",
+    "name": "Moksha Stop",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "payment:website:bitcoin": "http://app.pouch.ph/MokshStop",
+    "shop": "convenience",
+    "survey:date": "2022-09-29"
+  }
+},
+{
+  "type": "node",
+  "id": 10060094743,
+  "lat": 11.9514327,
+  "lon": 121.9356546,
+  "timestamp": "2022-09-29T05:54:23Z",
+  "version": 1,
+  "changeset": 126762404,
+  "user": "Bill on Bitcoin Island",
+  "uid": 17221642,
+  "tags": {
+    "currency:XBT": "yes",
+    "name": "Love Tailoring",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "payment:website:bitcoin": "http://app.pouch.ph/LoveTailoring",
+    "shop": "tailor",
+    "survey:date": "2022-09-29"
+  }
+},
+{
+  "type": "node",
   "id": 10060095126,
   "lat": 11.9532137,
   "lon": 121.9322651,
@@ -163387,6 +163451,27 @@
     "payment:website:bitcoin": "http://app.pouch.ph/oldGhost",
     "shop": "mobile_phone",
     "survey:date": "2022-09-29"
+  }
+},
+{
+  "type": "node",
+  "id": 10060110179,
+  "lat": 11.9560882,
+  "lon": 121.9285457,
+  "timestamp": "2022-09-29T05:59:48Z",
+  "version": 1,
+  "changeset": 126762527,
+  "user": "Bill on Bitcoin Island",
+  "uid": 17221642,
+  "tags": {
+    "currency:XBT": "yes",
+    "name": "Street Hair Braid",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "shop": "tailor",
+    "survey:date": "2022-09-29",
+    "website:": "http://app.pouch.ph/BoracayHairBraid"
   }
 },
 {
@@ -209642,6 +209727,47 @@
 },
 {
   "type": "way",
+  "id": 682207219,
+  "timestamp": "2022-09-29T06:30:37Z",
+  "version": 3,
+  "changeset": 126763493,
+  "user": "Bill on Bitcoin Island",
+  "uid": 17221642,
+  "bounds": {
+    "minlat": 11.9607130,
+    "minlon": 121.9296259,
+    "maxlat": 11.9608200,
+    "maxlon": 121.9297354
+  },
+  "nodes": [
+    6388686303,
+    6388686300,
+    6388686301,
+    6388686302,
+    6388686303
+  ],
+  "geometry": [
+    { "lat": 11.9607130, "lon": 121.9297007 },
+    { "lat": 11.9607859, "lon": 121.9296259 },
+    { "lat": 11.9608200, "lon": 121.9296605 },
+    { "lat": 11.9607471, "lon": 121.9297354 },
+    { "lat": 11.9607130, "lon": 121.9297007 }
+  ],
+  "tags": {
+    "building": "yes",
+    "currency:XBT": "yes",
+    "name": "Mom's Import Foods",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "payment:website:bitcoin": "http://app.pouch.ph/RussTheMuss",
+    "shop": "convenience",
+    "survey:date": "2022-09-29",
+    "website:": "https://www.facebook.com/MOMsBoracay"
+  }
+},
+{
+  "type": "way",
   "id": 683678388,
   "timestamp": "2019-04-14T10:52:18Z",
   "version": 1,
@@ -214914,6 +215040,47 @@
     "shop": "medical_supply",
     "smoking": "yes",
     "survey:date": "2022-09-28"
+  }
+},
+{
+  "type": "way",
+  "id": 1098727729,
+  "timestamp": "2022-09-29T06:28:16Z",
+  "version": 1,
+  "changeset": 126763402,
+  "user": "BCNorwich",
+  "uid": 322785,
+  "bounds": {
+    "minlat": 52.1280332,
+    "minlon": -0.4140337,
+    "maxlat": 52.1282113,
+    "maxlon": -0.4135886
+  },
+  "nodes": [
+    10060152615,
+    10060152613,
+    10010027837,
+    10060152614,
+    10060152615
+  ],
+  "geometry": [
+    { "lat": 52.1280332, "lon": -0.4139802 },
+    { "lat": 52.1281273, "lon": -0.4140337 },
+    { "lat": 52.1282113, "lon": -0.4136421 },
+    { "lat": 52.1281171, "lon": -0.4135886 },
+    { "lat": 52.1280332, "lon": -0.4139802 }
+  ],
+  "tags": {
+    "building": "yes",
+    "club": "football",
+    "currency:XBT": "yes",
+    "leisure": "pitch",
+    "name": "Real Bedford FC",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "yes",
+    "payment:onchain": "yes",
+    "sport": "soccer",
+    "survey:date": "2022-09-08"
   }
 },
 {

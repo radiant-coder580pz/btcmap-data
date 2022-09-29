@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-29T04:28:52Z",
+    "timestamp_osm_base": "2022-09-29T05:53:39Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -163369,6 +163369,27 @@
   }
 },
 {
+  "type": "node",
+  "id": 10060095126,
+  "lat": 11.9532137,
+  "lon": 121.9322651,
+  "timestamp": "2022-09-29T05:46:36Z",
+  "version": 1,
+  "changeset": 126762204,
+  "user": "Bill on Bitcoin Island",
+  "uid": 17221642,
+  "tags": {
+    "currency:XBT": "yes",
+    "name": "Bogart Cellphone repair and accessories",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "payment:website:bitcoin": "http://app.pouch.ph/oldGhost",
+    "shop": "mobile_phone",
+    "survey:date": "2022-09-29"
+  }
+},
+{
   "type": "way",
   "id": 27191843,
   "timestamp": "2022-08-19T05:21:17Z",
@@ -194719,6 +194740,48 @@
 },
 {
   "type": "way",
+  "id": 501625292,
+  "timestamp": "2022-09-29T05:39:54Z",
+  "version": 2,
+  "changeset": 126762057,
+  "user": "Bill on Bitcoin Island",
+  "uid": 17221642,
+  "bounds": {
+    "minlat": 11.9494980,
+    "minlon": 121.9385500,
+    "maxlat": 11.9496792,
+    "maxlon": 121.9387510
+  },
+  "nodes": [
+    4923804809,
+    4923804947,
+    4923804954,
+    4923804966,
+    4923804809
+  ],
+  "geometry": [
+    { "lat": 11.9496792, "lon": 121.9385949 },
+    { "lat": 11.9496273, "lon": 121.9387510 },
+    { "lat": 11.9494980, "lon": 121.9387061 },
+    { "lat": 11.9495499, "lon": 121.9385500 },
+    { "lat": 11.9496792, "lon": 121.9385949 }
+  ],
+  "tags": {
+    "building": "yes",
+    "currency:XBT": "yes",
+    "name": "Spa Helios",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "payment:website:bitcoin": "http://app.pouch.ph/HeliosSpa",
+    "shop": "massage",
+    "source": "DigitalGlobe-Standard",
+    "survey:date": "2022-09-29",
+    "website:": "https://www.facebook.com/spahelios"
+  }
+},
+{
+  "type": "way",
   "id": 502157574,
   "timestamp": "2019-03-16T04:22:35Z",
   "version": 5,
@@ -209534,6 +209597,47 @@
     "payment:bitcoin": "yes",
     "phone": "+1-859-341-1920",
     "website": "http://ForeignAutoSalvage.com"
+  }
+},
+{
+  "type": "way",
+  "id": 682182019,
+  "timestamp": "2022-09-29T05:42:51Z",
+  "version": 2,
+  "changeset": 126762124,
+  "user": "Bill on Bitcoin Island",
+  "uid": 17221642,
+  "bounds": {
+    "minlat": 11.9543243,
+    "minlon": 121.9316038,
+    "maxlat": 11.9544056,
+    "maxlon": 121.9317454
+  },
+  "nodes": [
+    6388425782,
+    6388425779,
+    6388425780,
+    6388425781,
+    6388425782
+  ],
+  "geometry": [
+    { "lat": 11.9544056, "lon": 121.9317345 },
+    { "lat": 11.9543479, "lon": 121.9317454 },
+    { "lat": 11.9543243, "lon": 121.9316147 },
+    { "lat": 11.9543820, "lon": 121.9316038 },
+    { "lat": 11.9544056, "lon": 121.9317345 }
+  ],
+  "tags": {
+    "building": "yes",
+    "craft": "signmaker",
+    "currency:XBT": "yes",
+    "name": "Able Sign",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "payment:website:bitcoin": "http://app.pouch.ph/Able",
+    "survey:date": "2022-09-29",
+    "website:": "https://www.facebook.com/abledesignprints"
   }
 },
 {

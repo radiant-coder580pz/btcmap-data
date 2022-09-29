@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-28T21:17:24Z",
+    "timestamp_osm_base": "2022-09-29T04:28:52Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -162407,11 +162407,11 @@
 {
   "type": "node",
   "id": 10055215633,
-  "lat": 11.9574955,
-  "lon": 121.9291425,
-  "timestamp": "2022-09-27T05:24:44Z",
-  "version": 1,
-  "changeset": 126679827,
+  "lat": 11.9572672,
+  "lon": 121.9290982,
+  "timestamp": "2022-09-29T03:26:00Z",
+  "version": 2,
+  "changeset": 126760107,
   "user": "Bill on Bitcoin Island",
   "uid": 17221642,
   "tags": {
@@ -163236,6 +163236,136 @@
     "phone": "+48660800999",
     "survey:date": "2022-09-28",
     "website": "http://www.nieruchomosci.fidkowscy.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 10059925392,
+  "lat": 11.9572690,
+  "lon": 121.9291310,
+  "timestamp": "2022-09-29T03:26:00Z",
+  "version": 1,
+  "changeset": 126760107,
+  "user": "Bill on Bitcoin Island",
+  "uid": 17221642,
+  "tags": {
+    "currency:XBT": "yes",
+    "name": "Boracay Hairbraid",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "payment:website:bitcoin": "http://app.pouch.ph/SariHorse",
+    "shop": "hairdresser",
+    "survey:date": "2022-09-29"
+  }
+},
+{
+  "type": "node",
+  "id": 10059934810,
+  "lat": 11.9616454,
+  "lon": 121.9251393,
+  "timestamp": "2022-09-29T03:01:01Z",
+  "version": 1,
+  "changeset": 126759948,
+  "user": "Bill on Bitcoin Island",
+  "uid": 17221642,
+  "tags": {
+    "currency:XBT": "yes",
+    "name": "Almon Ink",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "payment:website:bitcoin": "http://app.pouch.ph/AlmonInk",
+    "shop": "tattoo",
+    "survey:date": "2022-09-29",
+    "website:": "https://www.facebook.com/almoninktattoostudio"
+  }
+},
+{
+  "type": "node",
+  "id": 10059976735,
+  "lat": 11.9648377,
+  "lon": 121.9268847,
+  "timestamp": "2022-09-29T03:17:10Z",
+  "version": 1,
+  "changeset": 126760035,
+  "user": "Bill on Bitcoin Island",
+  "uid": 17221642,
+  "tags": {
+    "amenity": "motorcycle_rental",
+    "currency:XBT": "yes",
+    "name": "Ryde Scooter Rental",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "payment:website:bitcoin": "http://app.pouch.ph/GabrielOrleans",
+    "survey:date": "2022-09-29",
+    "website:": "https://www.facebook.com/RYDE-The-Dualtron-Experience-104289912134644"
+  }
+},
+{
+  "type": "node",
+  "id": 10059976820,
+  "lat": 11.9677072,
+  "lon": 121.9276069,
+  "timestamp": "2022-09-29T03:14:37Z",
+  "version": 1,
+  "changeset": 126760014,
+  "user": "Bill on Bitcoin Island",
+  "uid": 17221642,
+  "tags": {
+    "currency:XBT": "yes",
+    "leisure": "water_park",
+    "name": "Milky's Watersports",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "payment:website:bitcoin": "http://app.pouch.ph/Milkys",
+    "survey:date": "2022-09-29",
+    "website:": "https://www.facebook.com/MILKYs-Dive-Center-Helmet-Diving-WaterSports-171934359521106"
+  }
+},
+{
+  "type": "node",
+  "id": 10059996699,
+  "lat": 11.9625228,
+  "lon": 121.9267952,
+  "timestamp": "2022-09-29T03:07:22Z",
+  "version": 1,
+  "changeset": 126759982,
+  "user": "Bill on Bitcoin Island",
+  "uid": 17221642,
+  "tags": {
+    "currency:XBT": "yes",
+    "name": "Eljo Cellphone Repair",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "payment:website:bitcoin": "http://app.pouch.ph/EljoRepair",
+    "shop": "mobile_phone",
+    "survey:date": "2022-09-29"
+  }
+},
+{
+  "type": "node",
+  "id": 10060015989,
+  "lat": 11.9667708,
+  "lon": 121.9209635,
+  "timestamp": "2022-09-29T03:47:36Z",
+  "version": 1,
+  "changeset": 126760337,
+  "user": "Bill on Bitcoin Island",
+  "uid": 17221642,
+  "tags": {
+    "currency:XBT": "yes",
+    "name": "Inked Souls Tattoo",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "payment:website:bitcoin": "http://app.pouch.ph/InkedSoulsTattoo",
+    "shop": "tattoo",
+    "survey:date": "2022-09-29",
+    "website:": "https://www.facebook.com/InkedSoulsTattoo"
   }
 },
 {

@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-29T17:57:24Z",
+    "timestamp_osm_base": "2022-09-29T18:37:09Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -163662,6 +163662,26 @@
     "survey:date": "2022-09-29",
     "tourism": "hotel",
     "website": "ln.bitcoinbeach.com/villasjucanya_pana"
+  }
+},
+{
+  "type": "node",
+  "id": 10061804944,
+  "lat": 13.6940901,
+  "lon": -89.2388799,
+  "timestamp": "2022-09-29T17:58:17Z",
+  "version": 1,
+  "changeset": 126792623,
+  "user": "jmann6",
+  "uid": 668096,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "sushi",
+    "currency:XBT": "yes",
+    "name": "NacionSush",
+    "payment:lightning": "yes",
+    "survey:date": "2022-09-29",
+    "website": "https://nacionsushi.com/"
   }
 },
 {

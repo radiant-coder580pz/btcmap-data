@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-30T10:31:39Z",
+    "timestamp_osm_base": "2022-09-30T12:48:35Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -19676,24 +19676,6 @@
     "payment:bitcoin": "yes",
     "phone": "+39 04221626725",
     "website": "http://www.handmadeadv.com"
-  }
-},
-{
-  "type": "node",
-  "id": 2543055419,
-  "lat": 41.5474358,
-  "lon": 2.4499140,
-  "timestamp": "2013-11-22T15:21:51Z",
-  "version": 2,
-  "changeset": 19056300,
-  "user": "Stemby",
-  "uid": 28559,
-  "tags": {
-    "description": "Asesoramiento de nuevas tecnologías y soporte a distancia.",
-    "name": "José Andrés Noguera",
-    "office": "it",
-    "payment:bitcoin": "yes",
-    "website": "http://joseandres.tel/"
   }
 },
 {

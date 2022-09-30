@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-30T15:00:09Z",
+    "timestamp_osm_base": "2022-09-30T15:42:09Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -191930,9 +191930,9 @@
 {
   "type": "way",
   "id": 403890932,
-  "timestamp": "2022-09-29T17:13:33Z",
-  "version": 3,
-  "changeset": 126790561,
+  "timestamp": "2022-09-30T15:08:28Z",
+  "version": 4,
+  "changeset": 126827438,
   "user": "jmann6",
   "uid": 668096,
   "bounds": {
@@ -191960,10 +191960,11 @@
   "tags": {
     "amenity": "bar",
     "building": "yes",
+    "cuisine": "pizza",
     "currency:XBT": "yes",
     "name": "Circus Bar",
     "payment:lightning": "yes",
-    "survey:date": "2022-09-2022"
+    "survey:date": "2022-09-30"
   }
 },
 {

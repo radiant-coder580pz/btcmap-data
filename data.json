@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-30T12:48:35Z",
+    "timestamp_osm_base": "2022-09-30T13:39:45Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -71329,28 +71329,6 @@
 },
 {
   "type": "node",
-  "id": 2880028235,
-  "lat": 41.6866123,
-  "lon": 2.1639134,
-  "timestamp": "2022-04-20T09:21:25Z",
-  "version": 4,
-  "changeset": 119943531,
-  "user": "pauibars",
-  "uid": 1489747,
-  "tags": {
-    "addr:city": "Barcelona",
-    "addr:housenumber": "39",
-    "addr:postcode": "08182",
-    "addr:street": "Carrer de Sant Joan",
-    "description": "Nicstudios es una empresa especializada en Seguridad Informatica, Wireless y tecnologias abiertas.",
-    "name": "Nicstudios - Seguridad informática",
-    "office": "it",
-    "payment:bitcoin": "yes",
-    "phone": "+34687060695"
-  }
-},
-{
-  "type": "node",
   "id": 2880305130,
   "lat": -34.6436774,
   "lon": -58.5915997,
@@ -97354,26 +97332,6 @@
     "operator": "Autcoinage Bitcoin ATM",
     "payment:bitcoin": "yes",
     "shop": "convenience"
-  }
-},
-{
-  "type": "node",
-  "id": 3357972238,
-  "lat": 41.7823563,
-  "lon": 2.6957838,
-  "timestamp": "2015-05-24T22:21:54Z",
-  "version": 3,
-  "changeset": 31431419,
-  "user": "xcbtrader",
-  "uid": 2680942,
-  "tags": {
-    "addr:city": "maçanet de la selva",
-    "addr:housenumber": "35",
-    "addr:postcode": "17412",
-    "addr:street": "Carrer de la Tuca",
-    "name": "CryptoBit, S.L.",
-    "payment:bitcoin": "yes",
-    "website": "http://www.cryptoservicios.com"
   }
 },
 {

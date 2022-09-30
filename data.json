@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-29T22:22:34Z",
+    "timestamp_osm_base": "2022-09-30T03:29:54Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -161872,11 +161872,11 @@
 {
   "type": "node",
   "id": 10054925659,
-  "lat": 11.9572550,
-  "lon": 121.9281338,
-  "timestamp": "2022-09-27T00:34:16Z",
-  "version": 1,
-  "changeset": 126675616,
+  "lat": 11.9572075,
+  "lon": 121.9281623,
+  "timestamp": "2022-09-30T01:59:41Z",
+  "version": 2,
+  "changeset": 126802368,
   "user": "Bill on Bitcoin Island",
   "uid": 17221642,
   "tags": {
@@ -163672,6 +163672,425 @@
     "name": "Restaurante coffe art",
     "payment:lightning": "yes",
     "survey:date": "2022-09-29"
+  }
+},
+{
+  "type": "node",
+  "id": 10062685399,
+  "lat": 11.9559772,
+  "lon": 121.9313035,
+  "timestamp": "2022-09-30T00:42:37Z",
+  "version": 1,
+  "changeset": 126801793,
+  "user": "Bill on Bitcoin Island",
+  "uid": 17221642,
+  "tags": {
+    "currency:XBT": "yes",
+    "name": "Jomer Fruit Stand",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "payment:website:bitcoin": "http://app.pouch.ph/janiceFrancisco",
+    "shop": "farm",
+    "survey:date": "2022-09-30"
+  }
+},
+{
+  "type": "node",
+  "id": 10062685628,
+  "lat": 11.9562912,
+  "lon": 121.9319349,
+  "timestamp": "2022-09-30T00:40:58Z",
+  "version": 1,
+  "changeset": 126801774,
+  "user": "Bill on Bitcoin Island",
+  "uid": 17221642,
+  "tags": {
+    "currency:XBT": "yes",
+    "name": "Mavicamz Produce",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "payment:website:bitcoin": "http://app.pouch.ph/ghel",
+    "shop": "farm",
+    "survey:date": "2022-09-30"
+  }
+},
+{
+  "type": "node",
+  "id": 10062685720,
+  "lat": 11.9561984,
+  "lon": 121.9316313,
+  "timestamp": "2022-09-30T00:36:32Z",
+  "version": 1,
+  "changeset": 126801724,
+  "user": "Bill on Bitcoin Island",
+  "uid": 17221642,
+  "tags": {
+    "currency:XBT": "yes",
+    "name": "Gem sweet store",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "payment:website:bitcoin": "http://app.pouch.ph/GemSweetStore",
+    "shop": "farm",
+    "survey:date": "2022-09-30"
+  }
+},
+{
+  "type": "node",
+  "id": 10062691628,
+  "lat": 11.9662521,
+  "lon": 121.9258473,
+  "timestamp": "2022-09-30T01:32:55Z",
+  "version": 1,
+  "changeset": 126802171,
+  "user": "Bill on Bitcoin Island",
+  "uid": 17221642,
+  "tags": {
+    "currency:XBT": "yes",
+    "name": "Sari Sari and Butcher",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "payment:website:bitcoin": "http://app.pouch.ph/SteakApple",
+    "shop": "butcher",
+    "survey:date": "2022-09-30"
+  }
+},
+{
+  "type": "node",
+  "id": 10062691629,
+  "lat": 11.9794627,
+  "lon": 121.9205907,
+  "timestamp": "2022-09-30T02:20:50Z",
+  "version": 1,
+  "changeset": 126802535,
+  "user": "Bill on Bitcoin Island",
+  "uid": 17221642,
+  "tags": {
+    "currency:XBT": "yes",
+    "name": "Sari Sari WhereTonight",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "payment:website:bitcoin": "http://app.pouch.ph/WhereTonight",
+    "shop": "sari-sari",
+    "survey:date": "2022-09-30"
+  }
+},
+{
+  "type": "node",
+  "id": 10062691630,
+  "lat": 11.9794469,
+  "lon": 121.9206309,
+  "timestamp": "2022-09-30T02:20:50Z",
+  "version": 1,
+  "changeset": 126802535,
+  "user": "Bill on Bitcoin Island",
+  "uid": 17221642,
+  "tags": {
+    "currency:XBT": "yes",
+    "name": "Sari Sari Jamilah's Variety",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "payment:website:bitcoin": "http://app.pouch.ph/sariWaves",
+    "shop": "sari-sari",
+    "survey:date": "2022-09-30"
+  }
+},
+{
+  "type": "node",
+  "id": 10062709448,
+  "lat": 11.9571600,
+  "lon": 121.9290263,
+  "timestamp": "2022-09-30T01:30:56Z",
+  "version": 1,
+  "changeset": 126802154,
+  "user": "Bill on Bitcoin Island",
+  "uid": 17221642,
+  "tags": {
+    "currency:XBT": "yes",
+    "name": "Meat store",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "payment:website:bitcoin": "http://app.pouch.ph/SariSand",
+    "shop": "butcher",
+    "survey:date": "2022-09-30"
+  }
+},
+{
+  "type": "node",
+  "id": 10062720677,
+  "lat": 11.9627273,
+  "lon": 121.9289132,
+  "timestamp": "2022-09-30T02:18:24Z",
+  "version": 1,
+  "changeset": 126802514,
+  "user": "Bill on Bitcoin Island",
+  "uid": 17221642,
+  "tags": {
+    "currency:XBT": "yes",
+    "name": "Sari Sari SandCastle",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "payment:website:bitcoin": "http://app.pouch.ph/SandCastle",
+    "shop": "sari-sari",
+    "survey:date": "2022-09-30"
+  }
+},
+{
+  "type": "node",
+  "id": 10062730396,
+  "lat": 11.9571948,
+  "lon": 121.9281249,
+  "timestamp": "2022-09-30T01:59:41Z",
+  "version": 1,
+  "changeset": 126802368,
+  "user": "Bill on Bitcoin Island",
+  "uid": 17221642,
+  "tags": {
+    "currency:XBT": "yes",
+    "name": "San-San Seafood",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "payment:website:bitcoin": "http://app.pouch.ph/SariShore",
+    "shop": "seafood",
+    "survey:date": "2022-09-30"
+  }
+},
+{
+  "type": "node",
+  "id": 10062730397,
+  "lat": 11.9572347,
+  "lon": 121.9281195,
+  "timestamp": "2022-09-30T01:59:41Z",
+  "version": 1,
+  "changeset": 126802368,
+  "user": "Bill on Bitcoin Island",
+  "uid": 17221642,
+  "tags": {
+    "currency:XBT": "yes",
+    "name": "MSB Seafood Grocery",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "payment:website:bitcoin": "http://app.pouch.ph/Twinx",
+    "shop": "seafood",
+    "survey:date": "2022-09-30"
+  }
+},
+{
+  "type": "node",
+  "id": 10062730398,
+  "lat": 11.9572490,
+  "lon": 121.9281442,
+  "timestamp": "2022-09-30T01:59:41Z",
+  "version": 1,
+  "changeset": 126802368,
+  "user": "Bill on Bitcoin Island",
+  "uid": 17221642,
+  "tags": {
+    "currency:XBT": "yes",
+    "name": "Rejel Bocay Seafoods",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "payment:website:bitcoin": "http://app.pouch.ph/SariApple",
+    "shop": "seafood",
+    "survey:date": "2022-09-30"
+  }
+},
+{
+  "type": "node",
+  "id": 10062730399,
+  "lat": 11.9572407,
+  "lon": 121.9281850,
+  "timestamp": "2022-09-30T01:59:41Z",
+  "version": 1,
+  "changeset": 126802368,
+  "user": "Bill on Bitcoin Island",
+  "uid": 17221642,
+  "tags": {
+    "currency:XBT": "yes",
+    "name": "Jepoy Seafood",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "payment:website:bitcoin": "http://app.pouch.ph/NobleShoe",
+    "shop": "seafood",
+    "survey:date": "2022-09-30"
+  }
+},
+{
+  "type": "node",
+  "id": 10062730400,
+  "lat": 11.9572671,
+  "lon": 121.9281727,
+  "timestamp": "2022-09-30T01:59:41Z",
+  "version": 1,
+  "changeset": 126802368,
+  "user": "Bill on Bitcoin Island",
+  "uid": 17221642,
+  "tags": {
+    "currency:XBT": "yes",
+    "name": "Seafood Section",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "payment:website:bitcoin": "http://app.pouch.ph/oldJoke",
+    "shop": "seafood",
+    "survey:date": "2022-09-30"
+  }
+},
+{
+  "type": "node",
+  "id": 10062730401,
+  "lat": 11.9572618,
+  "lon": 121.9282035,
+  "timestamp": "2022-09-30T01:59:41Z",
+  "version": 1,
+  "changeset": 126802368,
+  "user": "Bill on Bitcoin Island",
+  "uid": 17221642,
+  "tags": {
+    "currency:XBT": "yes",
+    "name": "JR Seafood",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "payment:website:bitcoin": "http://app.pouch.ph/happyLiquid",
+    "shop": "seafood",
+    "survey:date": "2022-09-30"
+  }
+},
+{
+  "type": "node",
+  "id": 10062730402,
+  "lat": 11.9572867,
+  "lon": 121.9281927,
+  "timestamp": "2022-09-30T01:59:41Z",
+  "version": 1,
+  "changeset": 126802368,
+  "user": "Bill on Bitcoin Island",
+  "uid": 17221642,
+  "tags": {
+    "currency:XBT": "yes",
+    "name": "Toto Jorge Seafood",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "payment:website:bitcoin": "http://app.pouch.ph/tinyWing",
+    "shop": "seafood",
+    "survey:date": "2022-09-30"
+  }
+},
+{
+  "type": "node",
+  "id": 10062745421,
+  "lat": 11.9564894,
+  "lon": 121.9319883,
+  "timestamp": "2022-09-30T02:04:45Z",
+  "version": 1,
+  "changeset": 126802414,
+  "user": "Bill on Bitcoin Island",
+  "uid": 17221642,
+  "tags": {
+    "currency:XBT": "yes",
+    "name": "Rich B Seafoods",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "payment:website:bitcoin": "http://app.pouch.ph/RichBSeafoods",
+    "shop": "seafood",
+    "survey:date": "2022-09-30"
+  }
+},
+{
+  "type": "node",
+  "id": 10062745490,
+  "lat": 11.9649046,
+  "lon": 121.9268511,
+  "timestamp": "2022-09-30T02:15:06Z",
+  "version": 1,
+  "changeset": 126802492,
+  "user": "Bill on Bitcoin Island",
+  "uid": 17221642,
+  "tags": {
+    "currency:XBT": "yes",
+    "name": "Sari Sari Bong Bong",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "payment:website:bitcoin": "http://app.pouch.ph/sariBeach",
+    "shop": "sari-sari",
+    "survey:date": "2022-09-30"
+  }
+},
+{
+  "type": "node",
+  "id": 10062749897,
+  "lat": 11.9564443,
+  "lon": 121.9319232,
+  "timestamp": "2022-09-30T02:07:41Z",
+  "version": 1,
+  "changeset": 126802440,
+  "user": "Bill on Bitcoin Island",
+  "uid": 17221642,
+  "tags": {
+    "currency:XBT": "yes",
+    "name": "Ramilyn Store",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "payment:website:bitcoin": "http://app.pouch.ph/ramilynstoe",
+    "shop": "farm",
+    "survey:date": "2022-09-30"
+  }
+},
+{
+  "type": "node",
+  "id": 10062755026,
+  "lat": 11.9662779,
+  "lon": 121.9260014,
+  "timestamp": "2022-09-30T02:16:53Z",
+  "version": 1,
+  "changeset": 126802500,
+  "user": "Bill on Bitcoin Island",
+  "uid": 17221642,
+  "tags": {
+    "currency:XBT": "yes",
+    "name": "Sari Sari Bong Bong",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "shop": "sari-sari",
+    "survey:date": "2022-09-30"
+  }
+},
+{
+  "type": "node",
+  "id": 10062755227,
+  "lat": 11.9564946,
+  "lon": 121.9319504,
+  "timestamp": "2022-09-30T02:23:35Z",
+  "version": 2,
+  "changeset": 126802563,
+  "user": "Bill on Bitcoin Island",
+  "uid": 17221642,
+  "tags": {
+    "currency:XBT": "yes",
+    "name": "Sari Sari PJDS",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "payment:website:bitcoin": "http://app.pouch.ph/snapFaith",
+    "shop": "sari-sari",
+    "survey:date": "2022-09-30"
   }
 },
 {

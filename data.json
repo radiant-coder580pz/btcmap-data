@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-30T09:30:22Z",
+    "timestamp_osm_base": "2022-09-30T09:57:54Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -143924,11 +143924,11 @@
   "id": 7927149446,
   "lat": 10.7788161,
   "lon": 106.6981899,
-  "timestamp": "2022-05-09T13:08:09Z",
-  "version": 8,
-  "changeset": 120748421,
-  "user": "GrabVN_Kien",
-  "uid": 13899044,
+  "timestamp": "2022-09-30T09:38:53Z",
+  "version": 9,
+  "changeset": 126814887,
+  "user": "Don Flanders",
+  "uid": 17271552,
   "tags": {
     "addr:city": "Thành phố Hồ Chí Minh",
     "addr:country": "VN",
@@ -143948,10 +143948,10 @@
     "currency:VND": "yes",
     "currency:XBT": "yes",
     "currency:XMR": "yes",
-    "description": "Bitcoin ATM located inside Italiani's Pizza Han Thuen. No KYC for any transaction size. You can buy and sell Bitcoin and 20+ other cryptocurrencies for cash.",
+    "description": "Bitcoin ATM located inside Italiani's Pizza Han Thuen on the second floor. No KYC for any transaction size. You can buy and sell Bitcoin and 20+ other cryptocurrencies for cash.",
     "name": "ATM Bitcoin",
     "network": "Bitcoin",
-    "opening_hours": "24/7",
+    "opening_hours": "Mon-Sun 11:00-21:45",
     "operator": "BitcoinVN"
   }
 },

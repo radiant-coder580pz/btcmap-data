@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-30T16:08:24Z",
+    "timestamp_osm_base": "2022-09-30T16:58:24Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -138558,13 +138558,13 @@
 {
   "type": "node",
   "id": 6789642485,
-  "lat": 33.4076319,
-  "lon": -112.0009827,
-  "timestamp": "2022-03-29T17:56:01Z",
-  "version": 5,
-  "changeset": 119082276,
-  "user": "VLD187",
-  "uid": 14583145,
+  "lat": 33.4075768,
+  "lon": -112.0011064,
+  "timestamp": "2022-09-30T16:25:53Z",
+  "version": 6,
+  "changeset": 126830710,
+  "user": "DAutoBoy",
+  "uid": 17285543,
   "tags": {
     "addr:city": "Phoenix",
     "addr:housenumber": "4350",
@@ -138572,12 +138572,12 @@
     "addr:state": "AZ",
     "addr:street": "S. 38th Street",
     "addr:unit": "170",
-    "email": "sales@8AMotors.com",
+    "brand": "D'Auto Boys",
+    "email": "dboys@dautoboys.com",
     "internet_access": "yes",
-    "name": "8A Motors",
-    "name:en": "8A MOTORS",
-    "opening_hours": "Mo-Sa 09:00-19:00; Su 10:00-18:00",
-    "operator": "8A Corporation",
+    "name": "D'Auto Boys",
+    "opening_hours": "Mo-Sa 07:00-18:00",
+    "operator": "D'Auto Boys",
     "payment:account_cards": "yes",
     "payment:american_express": "yes",
     "payment:bitcoin": "yes",
@@ -138588,8 +138588,7 @@
     "payment:mastercard": "yes",
     "payment:visa": "yes",
     "payment:visa_debit": "yes",
-    "phone": "+1-480-676-4646",
-    "second_hand": "yes",
+    "phone": "+1-480-5903521",
     "service:vehicle:Car_sales": "yes",
     "service:vehicle:air_conditioning": "yes",
     "service:vehicle:alignment": "yes",
@@ -138602,19 +138601,15 @@
     "service:vehicle:electrical": "yes",
     "service:vehicle:glass": "yes",
     "service:vehicle:inspection": "yes",
-    "service:vehicle:insurance": "yes",
     "service:vehicle:muffler": "yes",
     "service:vehicle:oil_change": "yes",
-    "service:vehicle:painting": "yes",
     "service:vehicle:repairs": "yes",
-    "service:vehicle:sale": "yes",
     "service:vehicle:tires": "yes",
     "service:vehicle:truck_repair": "yes",
     "service:vehicle:tyres": "yes",
-    "service:vehicle:used_car_sales": "yes",
     "service:vehicle:wheels": "yes",
-    "shop": "car",
-    "website": "https://www.8amotors.com/"
+    "shop": "car_repair",
+    "website": "www.dautoboys.com"
   }
 },
 {
@@ -140803,6 +140798,42 @@
     "phone": "2310709433",
     "sport": "fitness",
     "website": "https://facebook.com/WOD/Street.47"
+  }
+},
+{
+  "type": "node",
+  "id": 7074095437,
+  "lat": 41.1814653,
+  "lon": 29.5233160,
+  "timestamp": "2022-09-30T16:12:01Z",
+  "version": 2,
+  "changeset": 126830133,
+  "user": "Stackmore",
+  "uid": 17285258,
+  "tags": {
+    "access": "yes",
+    "addr:city": "Istanbul",
+    "addr:district": "Şile",
+    "addr:housenumber": "155",
+    "addr:neighbourhood": "sofular mahallesi, , 34983 Şile/İstanbul",
+    "addr:postcode": "34983",
+    "addr:street": "baskaya caddesi",
+    "capacity:caravans": "20",
+    "capacity:persons": "250",
+    "charge": "7 Usd",
+    "currency:XBT": "yes",
+    "description": "Camping zone, bungalovs available, restuarant, surfing and yoga instructions",
+    "fee": "yes",
+    "name": "Rastgele surf co.",
+    "operator": "twitter.com/bitcoinblacksea",
+    "payment:bitcoin": "yes",
+    "payment:cash": "yes",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "yes",
+    "payment:onchain": "yes",
+    "source": "bing;gps",
+    "survey:date": "2022-09-30",
+    "tourism": "camp_site"
   }
 },
 {
@@ -160477,11 +160508,11 @@
   "id": 10045199092,
   "lat": 9.0874354,
   "lon": -83.6687345,
-  "timestamp": "2022-09-22T15:17:51Z",
-  "version": 1,
-  "changeset": 126509932,
-  "user": "Lee Salminen",
-  "uid": 2253651,
+  "timestamp": "2022-09-30T16:31:13Z",
+  "version": 2,
+  "changeset": 126830892,
+  "user": "b-jazz-bot",
+  "uid": 9451067,
   "tags": {
     "currency:XBT": "yes",
     "internet_access": "yes",
@@ -160493,7 +160524,7 @@
     "payment:onchain": "yes",
     "phone": "+506 8612 4036",
     "survey:date": "2022-09-22",
-    "website": "nomadcoworkers.com"
+    "website": "https://nomadcoworkers.com/"
   }
 },
 {

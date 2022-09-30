@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-30T15:42:09Z",
+    "timestamp_osm_base": "2022-09-30T16:08:24Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -158628,14 +158628,15 @@
   "id": 9993678889,
   "lat": 56.9569525,
   "lon": 24.1203933,
-  "timestamp": "2022-09-23T05:54:40Z",
-  "version": 2,
-  "changeset": 126529900,
-  "user": "peter_2011",
-  "uid": 553286,
+  "timestamp": "2022-09-30T16:01:37Z",
+  "version": 3,
+  "changeset": 126829667,
+  "user": "latvia-bot",
+  "uid": 15008076,
   "tags": {
     "addr:city": "Rīga",
-    "addr:housenumber": "13 - 20",
+    "addr:country": "LV",
+    "addr:housenumber": "11",
     "addr:postcode": "LV-1010",
     "addr:street": "Lāčplēša iela",
     "amenity": "bar",
@@ -158643,7 +158644,8 @@
     "name": "Reggae Bar Riga",
     "payment:lightning": "yes",
     "payment:lightning_contactless": "yes",
-    "payment:onchain": "yes"
+    "payment:onchain": "yes",
+    "ref:LV:addr": "101133906"
   }
 },
 {

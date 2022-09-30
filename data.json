@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-30T08:54:39Z",
+    "timestamp_osm_base": "2022-09-30T09:30:22Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -83871,27 +83871,6 @@
 },
 {
   "type": "node",
-  "id": 3070899311,
-  "lat": 14.6303480,
-  "lon": 121.0030053,
-  "timestamp": "2022-06-16T20:21:40Z",
-  "version": 5,
-  "changeset": 122480378,
-  "user": "TagaSanPedroAko",
-  "uid": 2541613,
-  "tags": {
-    "addr:housenumber": "876 D",
-    "addr:street": "Banawe Street",
-    "name": "Snapsacks",
-    "payment:bitcoin": "yes",
-    "phone": "+63 917 874 3288",
-    "shop": "clothes",
-    "website": "http://bit.ly/snapsacksFAQs",
-    "website_1": "http://instagram.com/snapsacks"
-  }
-},
-{
-  "type": "node",
   "id": 3070913612,
   "lat": 14.7117440,
   "lon": 121.0728409,
@@ -144015,20 +143994,20 @@
 {
   "type": "node",
   "id": 7927485092,
-  "lat": 10.8082445,
-  "lon": 106.7301583,
-  "timestamp": "2022-05-09T13:08:09Z",
-  "version": 4,
-  "changeset": 120748421,
-  "user": "GrabVN_Kien",
-  "uid": 13899044,
+  "lat": 10.8017721,
+  "lon": 106.7287053,
+  "timestamp": "2022-09-30T09:17:12Z",
+  "version": 6,
+  "changeset": 126814023,
+  "user": "Don Flanders",
+  "uid": 17271552,
   "tags": {
     "addr:city": "Thành phố Hồ Chí Minh",
     "addr:country": "VN",
     "addr:district": "Quận 2",
-    "addr:housenumber": "36",
+    "addr:housenumber": "13A",
     "addr:postcode": "700000",
-    "addr:street": "Đường số 46",
+    "addr:street": "Đường số 49B",
     "addr:subdistrict": "Thảo Điền",
     "amenity": "atm",
     "brand": "BitcoinVN",
@@ -144041,10 +144020,10 @@
     "currency:VND": "yes",
     "currency:XBT": "yes",
     "currency:XMR": "yes",
-    "description": "Bitcoin ATM located inside PizzAmore. No KYC for any transaction size. You can buy and sell Bitcoin and 20+ other cryptocurrencies for cash.",
+    "description": "Bitcoin ATM located inside on the second floor of Capone’s Chicago Deep Dish Pizza & Street Food. \n\nNo KYC for any transaction size. You can buy Bitcoin and 20+ other cryptocurrencies for cash.",
     "name": "ATM Bitcoin",
     "network": "Bitcoin",
-    "opening_hours": "PizzAmore opening hours",
+    "opening_hours": "Mo-Su 11:00-23:00",
     "operator": "BitcoinVN"
   }
 },
@@ -193560,11 +193539,11 @@
 {
   "type": "way",
   "id": 432808200,
-  "timestamp": "2022-09-24T22:11:01Z",
-  "version": 9,
-  "changeset": 126598470,
-  "user": "CoinCornerMSW",
-  "uid": 16998970,
+  "timestamp": "2022-09-30T09:21:18Z",
+  "version": 10,
+  "changeset": 126814199,
+  "user": "nathan_day",
+  "uid": 16971158,
   "bounds": {
     "minlat": 51.4578584,
     "minlon": -0.3049975,
@@ -193603,7 +193582,8 @@
     "payment:lightning": "yes",
     "payment:lightning_contactless": "yes",
     "payment:onchain": "yes",
-    "source:addr": "FHRS Open Data"
+    "source:addr": "FHRS Open Data",
+    "survey:date": "2022-09-30"
   }
 },
 {

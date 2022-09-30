@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-30T14:36:52Z",
+    "timestamp_osm_base": "2022-09-30T15:00:09Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -54525,17 +54525,19 @@
   "id": 2715591693,
   "lat": 55.5952449,
   "lon": 13.0028883,
-  "timestamp": "2022-03-27T19:59:29Z",
-  "version": 11,
-  "changeset": 118994586,
-  "user": "tomFlowee",
-  "uid": 15423548,
+  "timestamp": "2022-09-30T14:45:12Z",
+  "version": 12,
+  "changeset": 126826597,
+  "user": "_zod",
+  "uid": 2012746,
   "tags": {
     "addr:city": "Malmö",
     "addr:country": "SE",
     "addr:housenumber": "41",
     "addr:postcode": "211 43",
     "addr:street": "Södra Förstadsgatan",
+    "brand:wikidata": "Q10719485",
+    "brand:wikipedia": "sv:Webhallen Sverige",
     "currency:BCH": "yes",
     "currency:XBT": "yes",
     "name": "Webhallen",
@@ -54543,7 +54545,9 @@
     "operator": "Webhallen",
     "shop": "computer",
     "website": "https://www.webhallen.com/se-sv/info/vara_butiker",
-    "wheelchair": "yes"
+    "wheelchair": "yes",
+    "wikidata": "Q10719485",
+    "wikipedia": "sv:Webhallen Sverige"
   }
 },
 {

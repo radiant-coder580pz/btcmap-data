@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-30T13:39:45Z",
+    "timestamp_osm_base": "2022-09-30T13:55:08Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -261,33 +261,6 @@
     "service:bicycle:second_hand": "yes",
     "shop": "bicycle",
     "website": "https://www.alebikericcione.it/"
-  }
-},
-{
-  "type": "node",
-  "id": 287008347,
-  "lat": 41.7135690,
-  "lon": 2.8308640,
-  "timestamp": "2022-01-07T09:31:50Z",
-  "version": 9,
-  "changeset": 115868860,
-  "user": "kapazao_import",
-  "uid": 8770019,
-  "tags": {
-    "addr:housenumber": "89",
-    "addr:postcode": "17310",
-    "addr:street": "Avinguda Alegries",
-    "amenity": "fuel",
-    "fuel:biodiesel": "yes",
-    "fuel:diesel": "yes",
-    "fuel:octane_95": "yes",
-    "fuel:octane_98": "yes",
-    "name": "E. S. LES ALEGRIES",
-    "opening_hours": "Mo-Su 06:00-23:00",
-    "payment:bitcoin": "yes",
-    "source": "Ministerio de Industria, Turismo y Comercio",
-    "source:date": "2010-07-29",
-    "website": "http://www.cantaulina.com/"
   }
 },
 {
@@ -1523,6 +1496,30 @@
     "name": "Pi-nuts",
     "opening_hours": "Mo-Th 16:00-24:00+",
     "wifi": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 475393967,
+  "lat": 54.2343647,
+  "lon": -4.5895379,
+  "timestamp": "2022-09-30T13:53:54Z",
+  "version": 4,
+  "changeset": 126824706,
+  "user": "CoinCornerMSW",
+  "uid": 16998970,
+  "tags": {
+    "currency:XBT": "yes",
+    "email": "hello@rhenassretreat.org.uk",
+    "name": "Rhenass Christian Retreat",
+    "payment:lightning": "no",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "phone": "+441624878474",
+    "source": "Isle of Man Government 1:25000 map (2007)",
+    "survey:date": "2022-09-30",
+    "tourism": "hotel",
+    "website": "https://www.rhenassretreat.org.uk/"
   }
 },
 {
@@ -102477,30 +102474,6 @@
 },
 {
   "type": "node",
-  "id": 3534309612,
-  "lat": 41.6990321,
-  "lon": 2.8473901,
-  "timestamp": "2015-05-21T22:04:56Z",
-  "version": 1,
-  "changeset": 31356958,
-  "user": "makalu61",
-  "uid": 2867311,
-  "tags": {
-    "addr:city": "Lloret de Mar",
-    "addr:housenumber": "8",
-    "addr:postcode": "17310",
-    "addr:street": "Carrer de Santa Eulàlia",
-    "amenity": "bank",
-    "atm": "yes",
-    "name": "Caixer bitcoin APP Informàtica",
-    "operator": "ATMs BITCOIN EXCHANGE",
-    "payment:bitcoin": "yes",
-    "phone": "+34 972 22 31 94",
-    "website": "http://www.caixerbtc.cat"
-  }
-},
-{
-  "type": "node",
   "id": 3538710894,
   "lat": 47.6377593,
   "lon": 12.2187839,
@@ -102542,22 +102515,6 @@
     "opening_hours": "\"nach Vereinbarung\"",
     "payment:bitcoin": "yes",
     "shop": "antiques"
-  }
-},
-{
-  "type": "node",
-  "id": 3542618635,
-  "lat": 41.6980962,
-  "lon": 2.8187849,
-  "timestamp": "2015-05-24T22:30:17Z",
-  "version": 1,
-  "changeset": 31431535,
-  "user": "xcbtrader",
-  "uid": 2680942,
-  "tags": {
-    "amenity": "restaurant",
-    "name": "Restaurant Papalus",
-    "payment:bitcoin": "yes"
   }
 },
 {

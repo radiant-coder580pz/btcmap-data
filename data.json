@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-10-01T20:45:55Z",
+    "timestamp_osm_base": "2022-10-01T21:18:24Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -133194,18 +133194,18 @@
   "id": 6172370474,
   "lat": 39.8536353,
   "lon": -86.2395868,
-  "timestamp": "2021-09-07T10:01:43Z",
-  "version": 5,
-  "changeset": 110849059,
-  "user": "mueschel",
-  "uid": 616774,
+  "timestamp": "2022-10-01T20:58:59Z",
+  "version": 6,
+  "changeset": 126873769,
+  "user": "Timothy Smith",
+  "uid": 115918,
   "tags": {
     "addr:city": "Indianapolis",
     "addr:housenumber": "4720",
     "addr:postcode": "46254",
     "addr:state": "IN",
     "addr:street": "West 56th Street",
-    "amenity": "bank",
+    "amenity": "bureau_de_change",
     "atm": "yes",
     "currency:LTC": "yes",
     "currency:XBT": "yes",

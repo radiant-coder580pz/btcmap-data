@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-10-01T17:10:24Z",
+    "timestamp_osm_base": "2022-10-01T19:39:53Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -5235,6 +5235,26 @@
     "payment:bitcoin": "yes",
     "website": "http://www.vijfvoortwaalf.be/",
     "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 1546620055,
+  "lat": 13.4949004,
+  "lon": -89.4413551,
+  "timestamp": "2022-10-01T19:34:30Z",
+  "version": 4,
+  "changeset": 126871888,
+  "user": "jmann6",
+  "uid": 668096,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "pizza;sandwich",
+    "currency:XBT": "yes",
+    "name": "Olas Permanentes",
+    "payment:lightning": "yes",
+    "survey:date": "10-1-2022",
+    "tourism": "hotel"
   }
 },
 {

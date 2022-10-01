@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-10-01T16:29:49Z",
+    "timestamp_osm_base": "2022-10-01T17:10:24Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -4700,11 +4700,11 @@
   "id": 1372898402,
   "lat": 52.5177555,
   "lon": 13.4581799,
-  "timestamp": "2017-02-26T02:26:35Z",
-  "version": 8,
-  "changeset": 46406724,
-  "user": "RoterEmil",
-  "uid": 4179530,
+  "timestamp": "2022-10-01T17:00:56Z",
+  "version": 9,
+  "changeset": 126867656,
+  "user": "Igor Bubelov",
+  "uid": 2104834,
   "tags": {
     "addr:city": "Berlin",
     "addr:country": "DE",
@@ -4712,10 +4712,11 @@
     "addr:postcode": "10247",
     "addr:street": "Rigaer Straße",
     "addr:suburb": "Friedrichshain",
-    "contact:website": "http://www.doyouspace.net/",
-    "name": "do you space",
+    "currency:XBT": "yes",
+    "name": "DoYouSpace",
     "office": "architect",
-    "payment:bitcoin": "yes"
+    "phone": "+493043021510",
+    "website": "https://www.doyouspace.net"
   }
 },
 {

@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-10-01T12:42:08Z",
+    "timestamp_osm_base": "2022-10-01T13:28:53Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -158210,6 +158210,28 @@
 },
 {
   "type": "node",
+  "id": 9942844765,
+  "lat": 37.1170519,
+  "lon": -8.6468373,
+  "timestamp": "2022-10-01T12:53:11Z",
+  "version": 5,
+  "changeset": 126858965,
+  "user": "nathan_day",
+  "uid": 16971158,
+  "tags": {
+    "amenity": "bar",
+    "contact:instagram": "bambambeachlagos",
+    "currency:XBT": "yes",
+    "name": "Bam Bam Beach - Bitcoin Bar Lagos",
+    "opening_hours": "Mo-Su 09:30-19:00",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "yes",
+    "payment:onchain": "yes",
+    "survey:date": "2022-10-01"
+  }
+},
+{
+  "type": "node",
   "id": 9948321786,
   "lat": 49.1913522,
   "lon": -122.8448230,
@@ -179649,11 +179671,11 @@
 {
   "type": "way",
   "id": 242719817,
-  "timestamp": "2022-09-13T14:32:01Z",
-  "version": 9,
-  "changeset": 126137184,
-  "user": "nathan_day",
-  "uid": 16971158,
+  "timestamp": "2022-10-01T12:54:09Z",
+  "version": 10,
+  "changeset": 126859004,
+  "user": "VulpesInculta",
+  "uid": 10922978,
   "bounds": {
     "minlat": 53.3635899,
     "minlon": -1.4774022,
@@ -179686,9 +179708,10 @@
     "addr:street": "Abbeydale Road",
     "amenity": "restaurant",
     "building": "yes",
+    "cuisine": "pizza",
     "currency:XBT": "yes",
     "fhrs:id": "948581",
-    "name": "Nether Edge Pizza company",
+    "name": "Nether Edge Pizza Company",
     "operator": "Nether Edge Pizza Co. Ltd",
     "payment:lightning": "no",
     "payment:onchain": "yes",
@@ -212002,6 +212025,44 @@
 },
 {
   "type": "way",
+  "id": 771975824,
+  "timestamp": "2022-10-01T13:15:31Z",
+  "version": 2,
+  "changeset": 126859626,
+  "user": "jmann6",
+  "uid": 668096,
+  "bounds": {
+    "minlat": 9.1129075,
+    "minlon": -83.6938704,
+    "maxlat": 9.1130824,
+    "maxlon": -83.6936740
+  },
+  "nodes": [
+    7206821482,
+    7206821483,
+    7206821484,
+    7206825185,
+    7206821482
+  ],
+  "geometry": [
+    { "lat": 9.1130824, "lon": -83.6938189 },
+    { "lat": 9.1129870, "lon": -83.6936740 },
+    { "lat": 9.1129075, "lon": -83.6937223 },
+    { "lat": 9.1130061, "lon": -83.6938704 },
+    { "lat": 9.1130824, "lon": -83.6938189 }
+  ],
+  "tags": {
+    "building": "yes",
+    "currency:XBT": "yes",
+    "name": "Villa Leonor Beach Club",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "yes",
+    "payment:onchain": "yes",
+    "survey:date": "2022-10-01"
+  }
+},
+{
+  "type": "way",
   "id": 771975853,
   "timestamp": "2022-09-07T15:25:49Z",
   "version": 3,
@@ -212570,6 +212631,58 @@
     "name": "Mobil",
     "payment:bitcoin": "yes",
     "phone": "(860) 854-6501"
+  }
+},
+{
+  "type": "way",
+  "id": 867841194,
+  "timestamp": "2022-10-01T13:23:21Z",
+  "version": 6,
+  "changeset": 126859912,
+  "user": "EasySats",
+  "uid": 17173701,
+  "bounds": {
+    "minlat": -22.6088808,
+    "minlon": 17.0931855,
+    "maxlat": -22.6086110,
+    "maxlon": 17.0935487
+  },
+  "nodes": [
+    8089251982,
+    8089251983,
+    8089251984,
+    8089251985,
+    8089251986,
+    8089251987,
+    8089251982
+  ],
+  "geometry": [
+    { "lat": -22.6087206, "lon": 17.0931855 },
+    { "lat": -22.6086110, "lon": 17.0932820 },
+    { "lat": -22.6086895, "lon": 17.0933865 },
+    { "lat": -22.6086290, "lon": 17.0934398 },
+    { "lat": -22.6087108, "lon": 17.0935487 },
+    { "lat": -22.6088808, "lon": 17.0933989 },
+    { "lat": -22.6087206, "lon": 17.0931855 }
+  ],
+  "tags": {
+    "addr:city": "Windhoek",
+    "addr:postcode": "10021",
+    "addr:street": "Tennis Street",
+    "amenity": "restaurant",
+    "brewery": "yes;various",
+    "building": "yes",
+    "cuisine": "german;pizza;burger;steak_house",
+    "currency:XBT": "yes",
+    "name": "The Rare Smokey Mare",
+    "opening_hours": "Mo-Su 11:00-22:00",
+    "payment:cash": "yes",
+    "payment:lightning": "yes",
+    "payment:mastercard": "yes",
+    "payment:onchain": "yes",
+    "payment:visa": "yes",
+    "phone": "+264 81 679 7037",
+    "website": "https://smokeymare.com/"
   }
 },
 {

@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-10-01T21:18:24Z",
+    "timestamp_osm_base": "2022-10-01T21:42:48Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -153017,6 +153017,28 @@
     "payment:bitcoin": "yes",
     "payment:cryptocurrencies": "yes",
     "phone": "+523337227750"
+  }
+},
+{
+  "type": "node",
+  "id": 9291402617,
+  "lat": 13.6945715,
+  "lon": -89.2429468,
+  "timestamp": "2022-10-01T21:36:15Z",
+  "version": 2,
+  "changeset": 126874398,
+  "user": "jmann6",
+  "uid": 668096,
+  "tags": {
+    "amenity": "cafe",
+    "brand": "Starbucks",
+    "cuisine": "coffee_shop",
+    "currency:XBT": "yes",
+    "name:en": "Starbucks",
+    "official_name": "Starbucks Coffee",
+    "payment:lightning": "yes",
+    "survey:date": "2021-11-20",
+    "takeaway": "yes"
   }
 },
 {

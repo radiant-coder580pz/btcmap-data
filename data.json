@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-10-01T20:22:34Z",
+    "timestamp_osm_base": "2022-10-01T20:45:55Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -133400,9 +133400,9 @@
   "id": 6173005032,
   "lat": 14.7218052,
   "lon": -91.1361196,
-  "timestamp": "2022-09-29T17:25:32Z",
-  "version": 2,
-  "changeset": 126791148,
+  "timestamp": "2022-10-01T20:30:57Z",
+  "version": 3,
+  "changeset": 126873109,
   "user": "jmann6",
   "uid": 668096,
   "tags": {
@@ -133410,8 +133410,7 @@
     "currency:XBT": "yes",
     "name": "Restaurante Laguna Azul",
     "payment:lightning": "yes",
-    "survey:date": "2022-09-29",
-    "website": "ln.bitcoinbeach.com/restlagunaazul"
+    "survey:date": "2022-10-01"
   }
 },
 {

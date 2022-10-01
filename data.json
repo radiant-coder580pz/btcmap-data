@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-10-01T13:28:53Z",
+    "timestamp_osm_base": "2022-10-01T15:22:41Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -55840,11 +55840,11 @@
   "id": 2722835148,
   "lat": 51.9838541,
   "lon": 5.9170874,
-  "timestamp": "2014-11-28T12:43:23Z",
-  "version": 2,
-  "changeset": 27088873,
-  "user": "Coinpluggin",
-  "uid": 2084575,
+  "timestamp": "2022-10-01T15:16:53Z",
+  "version": 3,
+  "changeset": 126863917,
+  "user": "EstherH",
+  "uid": 908119,
   "tags": {
     "addr:city": "Arnhem",
     "addr:housenumber": "50",
@@ -55854,7 +55854,8 @@
     "payment:bitcoin": "yes",
     "shop": "copyshop",
     "source": "BAG",
-    "source:date": "2014-02-11"
+    "source:date": "2014-02-11",
+    "website": "https://www.postmasters.nl/arnhem.html"
   }
 },
 {

@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-10-01T09:28:54Z",
+    "timestamp_osm_base": "2022-10-01T11:41:09Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -65568,27 +65568,6 @@
     "name": "Thai Passion - South",
     "payment:bitcoin": "yes",
     "website": "http://thaipassionsouth.menufy.com/"
-  }
-},
-{
-  "type": "node",
-  "id": 2785136790,
-  "lat": 30.4952762,
-  "lon": -97.6540163,
-  "timestamp": "2021-01-23T17:27:31Z",
-  "version": 3,
-  "changeset": 98029322,
-  "user": "Itserpol",
-  "uid": 4744872,
-  "tags": {
-    "addr:housenumber": "3720",
-    "addr:street": "Gattis School Road",
-    "amenity": "restaurant",
-    "contact:phone": "+1-512-733-2233",
-    "cuisine": "thai",
-    "name": "Thai Spoon",
-    "payment:bitcoin": "yes",
-    "website": "http://thaispoonrestaurant.menufy.com/"
   }
 },
 {

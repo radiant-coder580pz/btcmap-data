@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-10-01T19:39:53Z",
+    "timestamp_osm_base": "2022-10-01T20:22:34Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -5242,9 +5242,9 @@
   "id": 1546620055,
   "lat": 13.4949004,
   "lon": -89.4413551,
-  "timestamp": "2022-10-01T19:34:30Z",
-  "version": 4,
-  "changeset": 126871888,
+  "timestamp": "2022-10-01T19:59:27Z",
+  "version": 5,
+  "changeset": 126872386,
   "user": "jmann6",
   "uid": 668096,
   "tags": {
@@ -5253,7 +5253,7 @@
     "currency:XBT": "yes",
     "name": "Olas Permanentes",
     "payment:lightning": "yes",
-    "survey:date": "10-1-2022",
+    "survey:date": "2022-10-01",
     "tourism": "hotel"
   }
 },
@@ -123536,27 +123536,6 @@
 },
 {
   "type": "node",
-  "id": 5382312290,
-  "lat": 13.4947829,
-  "lon": -89.4391219,
-  "timestamp": "2022-09-11T19:21:02Z",
-  "version": 3,
-  "changeset": 126062051,
-  "user": "flix1",
-  "uid": 2136761,
-  "tags": {
-    "amenity": "restaurant",
-    "contact:telegram": "+503 76562723",
-    "cuisine": "regional",
-    "name": "Merendero El Teco",
-    "payment:bitcoin": "yes",
-    "payment:cards": "no",
-    "payment:cash": "yes",
-    "payment:lightning": "yes"
-  }
-},
-{
-  "type": "node",
   "id": 5382320305,
   "lat": 13.4952020,
   "lon": -89.4393944,
@@ -163885,6 +163864,26 @@
     "payment:onchain": "yes",
     "survey:date": "2022-9-30",
     "website": "https://hopehouseelsalvador.org/"
+  }
+},
+{
+  "type": "node",
+  "id": 10067505402,
+  "lat": 14.6960930,
+  "lon": -91.2720978,
+  "timestamp": "2022-10-01T20:21:21Z",
+  "version": 1,
+  "changeset": 126872878,
+  "user": "jmann6",
+  "uid": 668096,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "regional",
+    "currency:XBT": "yes",
+    "name": "The House Of The Traveler",
+    "payment:lightning": "yes",
+    "survey:date": "2022-10-01",
+    "website": "https://pagar.bitcoinlake.io/carloshernandez26"
   }
 },
 {

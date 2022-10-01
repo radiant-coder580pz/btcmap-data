@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-10-01T21:54:55Z",
+    "timestamp_osm_base": "2022-10-01T23:49:43Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -163906,6 +163906,31 @@
     "payment:lightning": "yes",
     "survey:date": "2022-10-01",
     "website": "https://pagar.bitcoinlake.io/carloshernandez26"
+  }
+},
+{
+  "type": "node",
+  "id": 10067747251,
+  "lat": 38.8662190,
+  "lon": -107.6058702,
+  "timestamp": "2022-10-01T23:40:18Z",
+  "version": 1,
+  "changeset": 126876235,
+  "user": "jmann6",
+  "uid": 668096,
+  "tags": {
+    "addr:city": "Paonia",
+    "addr:housenumber": "14659",
+    "addr:postcode": "81428",
+    "addr:state": "CO",
+    "addr:street": "Peony Lane",
+    "craft": "winery",
+    "currency:XBT": "yes",
+    "name": "Peony Lane Vineyards",
+    "payment:lightning": "yes",
+    "payment:onchain": "yes",
+    "survey:date": "2022-10-01",
+    "website": "https://www.peonylanewine.com/"
   }
 },
 {

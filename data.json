@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-09-30T19:20:25Z",
+    "timestamp_osm_base": "2022-10-01T09:28:54Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -1895,89 +1895,19 @@
   "id": 588070859,
   "lat": 30.5499212,
   "lon": -97.8533226,
-  "timestamp": "2021-01-23T17:27:31Z",
-  "version": 4,
-  "changeset": 98029322,
-  "user": "Itserpol",
-  "uid": 4744872,
+  "timestamp": "2022-10-01T09:09:34Z",
+  "version": 5,
+  "changeset": 126852315,
+  "user": "Igor Bubelov",
+  "uid": 2104834,
   "tags": {
     "addr:housenumber": "1906",
     "addr:street": "South Bagdad Road",
     "amenity": "restaurant",
     "contact:phone": "+1-512-528-8892",
     "cuisine": "chinese",
-    "name": "Great Wall Express",
-    "payment:bitcoin": "yes",
-    "website": "http://greatwallleander.com/"
-  }
-},
-{
-  "type": "node",
-  "id": 596045402,
-  "lat": 32.7105275,
-  "lon": -117.1602840,
-  "timestamp": "2015-12-02T14:09:39Z",
-  "version": 3,
-  "changeset": 35706869,
-  "user": "n76",
-  "uid": 318696,
-  "tags": {
-    "addr:city": "San Diego",
-    "addr:housenumber": "500",
-    "addr:postcode": "92101",
-    "addr:street": "5th Avenue",
-    "name": "The Amazing Picture Booth Co.",
-    "payment:bitcoin": "yes",
-    "phone": "+1 619 438 0806",
-    "source": "SanGIS Addresses Public Domain (http://www.sangis.org/)",
-    "website": "http://www.amazingpicturebooth.com/"
-  }
-},
-{
-  "type": "node",
-  "id": 596070949,
-  "lat": 32.9499800,
-  "lon": -117.2276930,
-  "timestamp": "2015-11-16T18:28:11Z",
-  "version": 4,
-  "changeset": 35358165,
-  "user": "n76",
-  "uid": 318696,
-  "tags": {
-    "addr:city": "San Diego",
-    "addr:housename": "Diego Dev",
-    "addr:housenumber": "4120",
-    "addr:postcode": "92130",
-    "addr:street": "Via Candidiz",
-    "description": "Providing website development services to small businesses. http://www.diegodev.com",
-    "name": "DiegoDev Group",
-    "payment:bitcoin": "yes",
-    "source": "SanGIS Addresses Public Domain (http://www.sangis.org/)"
-  }
-},
-{
-  "type": "node",
-  "id": 596101157,
-  "lat": 33.1967248,
-  "lon": -117.3788832,
-  "timestamp": "2019-05-20T07:38:04Z",
-  "version": 8,
-  "changeset": 70429813,
-  "user": "TheDutchMan13",
-  "uid": 1330847,
-  "tags": {
-    "addr:city": "Oceanside",
-    "addr:country": "US",
-    "addr:housename": "Ares Armor",
-    "addr:housenumber": "208",
-    "addr:postcode": "92054",
-    "addr:street": "North Freeman Street",
-    "name": "Ares Armor",
-    "note": "Facebook.com/aresarmor @AresArmor",
-    "payment:bitcoin": "yes",
-    "phone": "7606502737",
-    "source": "SanGIS Addresses Public Domain (http://www.sangis.org/)",
-    "website": "http://aresarmor.com/"
+    "currency:XBT": "yes",
+    "name": "Great Wall"
   }
 },
 {
@@ -1985,19 +1915,20 @@
   "id": 596152437,
   "lat": 33.1640040,
   "lon": -117.3484390,
-  "timestamp": "2020-06-10T20:30:00Z",
-  "version": 9,
-  "changeset": 86482534,
-  "user": "n76",
-  "uid": 318696,
+  "timestamp": "2022-10-01T09:18:17Z",
+  "version": 10,
+  "changeset": 126852580,
+  "user": "Igor Bubelov",
+  "uid": 2104834,
   "tags": {
     "addr:city": "Carlsbad",
     "addr:country": "US",
     "addr:housenumber": "2755",
     "addr:postcode": "92008",
     "addr:street": "Jefferson Street",
+    "currency:XBT": "yes",
+    "healthcare": "yes",
     "name": "Heritage Senior Care",
-    "payment:bitcoin": "yes",
     "source": "SanGIS Addresses Public Domain (http://www.sangis.org/)"
   }
 },

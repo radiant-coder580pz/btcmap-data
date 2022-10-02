@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-10-02T14:24:24Z",
+    "timestamp_osm_base": "2022-10-02T14:43:44Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -131907,6 +131907,30 @@
 },
 {
   "type": "node",
+  "id": 6049071510,
+  "lat": 13.6921222,
+  "lon": -89.2373386,
+  "timestamp": "2022-10-02T14:27:19Z",
+  "version": 4,
+  "changeset": 126896132,
+  "user": "jmann6",
+  "uid": 668096,
+  "tags": {
+    "amenity": "fast_food",
+    "brand": "McDonald's",
+    "brand:wikidata": "Q38076",
+    "brand:wikipedia": "en:McDonald's",
+    "cuisine": "burger",
+    "currency:XBT": "yes",
+    "name": "McDonald's",
+    "payment:lightning": "yes",
+    "survey:date": "2021-11-18",
+    "takeaway": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
   "id": 6054921369,
   "lat": 45.0630022,
   "lon": 7.5772359,
@@ -153042,21 +153066,18 @@
   "id": 9291402617,
   "lat": 13.6945715,
   "lon": -89.2429468,
-  "timestamp": "2022-10-01T21:47:21Z",
-  "version": 3,
-  "changeset": 126874547,
+  "timestamp": "2022-10-02T14:25:19Z",
+  "version": 4,
+  "changeset": 126896041,
   "user": "jmann6",
   "uid": 668096,
   "tags": {
     "amenity": "cafe",
-    "brand": "Starbucks",
     "cuisine": "coffee_shop",
     "currency:XBT": "yes",
     "name": "Starbucks",
-    "name:en": "Starbucks",
-    "official_name": "Starbucks Coffee",
     "payment:lightning": "yes",
-    "survey:date": "2021-11-20",
+    "survey:date": "2021-11-18",
     "takeaway": "yes"
   }
 },

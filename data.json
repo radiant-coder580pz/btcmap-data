@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-10-02T23:24:59Z",
+    "timestamp_osm_base": "2022-10-02T23:49:09Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -13849,19 +13849,19 @@
   "type": "node",
   "id": 2464393376,
   "lat": 41.1337479,
-  "lon": -104.8141159,
-  "timestamp": "2018-04-28T01:19:00Z",
-  "version": 3,
-  "changeset": 58492788,
-  "user": "chachafish",
-  "uid": 2237750,
+  "lon": -104.8141150,
+  "timestamp": "2022-10-02T23:44:02Z",
+  "version": 4,
+  "changeset": 126912484,
+  "user": "jmann6",
+  "uid": 668096,
   "tags": {
     "addr:housenumber": "109",
     "addr:street": "East 17th Street",
     "name": "Agora Commodities",
     "office": "company",
     "payment:bitcoin": "yes",
-    "website": "https://agoracommodities.com/"
+    "website": "https://goldsilverbitcoin.com/agora-commodities/"
   }
 },
 {
@@ -164224,6 +164224,44 @@
     "currency:XBT": "yes",
     "healthcare": "dentist",
     "name": "royaldente"
+  }
+},
+{
+  "type": "node",
+  "id": 10069601418,
+  "lat": 14.7376527,
+  "lon": -91.1591915,
+  "timestamp": "2022-10-02T23:38:19Z",
+  "version": 1,
+  "changeset": 126912422,
+  "user": "jmann6",
+  "uid": 668096,
+  "tags": {
+    "currency:XBT": "yes",
+    "name": "Säq B'ey Tour Operator",
+    "office": "guide",
+    "payment:lightning": "yes",
+    "survey:date": "2022-10-02",
+    "website": "https://pagar.bitcoinlake.io/saqbey_guatemala"
+  }
+},
+{
+  "type": "node",
+  "id": 10069602040,
+  "lat": 14.6371623,
+  "lon": -91.2311773,
+  "timestamp": "2022-10-02T23:27:34Z",
+  "version": 1,
+  "changeset": 126912285,
+  "user": "jmann6",
+  "uid": 668096,
+  "tags": {
+    "currency:XBT": "yes",
+    "name": "Hotel Casa Gozalez",
+    "payment:lightning": "yes",
+    "survey:date": "2022-10-02",
+    "tourism": "hotel",
+    "website": "https://pagar.bitcoinlake.io/casagonzalez"
   }
 },
 {

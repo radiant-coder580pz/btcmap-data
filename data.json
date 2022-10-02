@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-10-02T15:46:54Z",
+    "timestamp_osm_base": "2022-10-02T16:29:39Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -41405,12 +41405,13 @@
   "id": 2624759810,
   "lat": 39.6319052,
   "lon": -106.2903100,
-  "timestamp": "2018-05-11T04:45:37Z",
-  "version": 4,
-  "changeset": 58867117,
-  "user": "chachafish",
-  "uid": 2237750,
+  "timestamp": "2022-10-02T16:22:44Z",
+  "version": 5,
+  "changeset": 126900963,
+  "user": "jmann6",
+  "uid": 668096,
   "tags": {
+    "name": "Vail Spot",
     "operator": "Vailspot.com",
     "payment:bitcoin": "yes",
     "tourism": "apartment",
@@ -120950,6 +120951,25 @@
 },
 {
   "type": "node",
+  "id": 5288343322,
+  "lat": 14.7350789,
+  "lon": -91.2481426,
+  "timestamp": "2022-10-02T16:01:49Z",
+  "version": 2,
+  "changeset": 126900129,
+  "user": "jmann6",
+  "uid": 668096,
+  "tags": {
+    "currency:XBT": "yes",
+    "name": "Bambu Guest House",
+    "payment:lightning": "yes",
+    "survey:date": "2022-10-02",
+    "tourism": "hostel",
+    "website": "https://www.bambuguesthouse.com/"
+  }
+},
+{
+  "type": "node",
   "id": 5290478821,
   "lat": 45.0476566,
   "lon": 7.6385147,
@@ -163956,6 +163976,26 @@
 },
 {
   "type": "node",
+  "id": 10068706611,
+  "lat": 14.7369778,
+  "lon": -91.1603596,
+  "timestamp": "2022-10-02T16:09:49Z",
+  "version": 1,
+  "changeset": 126900456,
+  "user": "jmann6",
+  "uid": 668096,
+  "tags": {
+    "amenity": "ferry_terminal",
+    "currency:XBT": "yes",
+    "ferry": "yes",
+    "name": "Crucero - Boat Launch",
+    "payment:lightning": "yes",
+    "public_transport": "station",
+    "survey:date": "2022-10-02"
+  }
+},
+{
+  "type": "node",
   "id": 10068732992,
   "lat": 37.2540362,
   "lon": -8.3480901,
@@ -163974,6 +164014,26 @@
     "payment:onchain": "no",
     "survey:date": "2022-10-02",
     "website": "https://terrarobinia.substack.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 10068928642,
+  "lat": 14.7367673,
+  "lon": -91.1601030,
+  "timestamp": "2022-10-02T16:08:32Z",
+  "version": 1,
+  "changeset": 126900413,
+  "user": "jmann6",
+  "uid": 668096,
+  "tags": {
+    "amenity": "ferry_terminal",
+    "currency:XBT": "yes",
+    "ferry": "yes",
+    "name": "Capitan Eduardo - Boat Launch",
+    "payment:lightning": "yes",
+    "public_transport": "station",
+    "survey:date": "2022-10-02"
   }
 },
 {
@@ -215348,40 +215408,6 @@
     "payment:bitcoin": "yes",
     "phone": "+6281558442662",
     "tourism": "guest_house"
-  }
-},
-{
-  "type": "way",
-  "id": 1074301493,
-  "timestamp": "2022-09-23T21:13:36Z",
-  "version": 2,
-  "changeset": 126563957,
-  "user": "jmann6",
-  "uid": 668096,
-  "bounds": {
-    "minlat": 14.7236704,
-    "minlon": -91.2571684,
-    "maxlat": 14.7237867,
-    "maxlon": -91.2570566
-  },
-  "nodes": [
-    9853992905,
-    9853992906,
-    9853992907,
-    9853992908,
-    9853992905
-  ],
-  "geometry": [
-    { "lat": 14.7237867, "lon": -91.2571625 },
-    { "lat": 14.7236760, "lon": -91.2571684 },
-    { "lat": 14.7236704, "lon": -91.2570566 },
-    { "lat": 14.7237834, "lon": -91.2570955 },
-    { "lat": 14.7237867, "lon": -91.2571625 }
-  ],
-  "tags": {
-    "building": "yes",
-    "currency:XBT": "yes",
-    "payment:lightning": "yes"
   }
 },
 {

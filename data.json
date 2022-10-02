@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-10-01T23:49:43Z",
+    "timestamp_osm_base": "2022-10-02T09:54:09Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -137083,11 +137083,11 @@
   "id": 6503288231,
   "lat": 45.4350370,
   "lon": 12.3409140,
-  "timestamp": "2022-09-26T18:20:45Z",
-  "version": 7,
-  "changeset": 126667331,
-  "user": "mueschel",
-  "uid": 616774,
+  "timestamp": "2022-10-02T09:49:34Z",
+  "version": 8,
+  "changeset": 126886143,
+  "user": "Günter-CW",
+  "uid": 88183,
   "tags": {
     "addr:city": "Venezia",
     "addr:housenumber": "4318",
@@ -137097,6 +137097,7 @@
     "description": "Negozio laboratorio di produzione gioielli in oro e pietre preziose: moretti ed altri gioielli esclusivi personalizzati realizzati a mano, teschi vanitas, corniole incise, gioielli con opali e molto altro.",
     "email": "info@webjewels.it",
     "name": "Oreficeria Gioielleria Dogale",
+    "opening_hours": "Mo-Sa 09:40-12:40,15:30-18:40",
     "payment:lightning": "yes",
     "payment:lightning_contactless": "yes",
     "phone": "+39 0415287549",

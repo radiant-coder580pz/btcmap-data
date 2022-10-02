@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-10-02T16:29:39Z",
+    "timestamp_osm_base": "2022-10-02T16:42:51Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -1228,6 +1228,27 @@
     "payment:visa_debit": "yes",
     "phone": "+49 4106 797074",
     "website": "https://www.new-empire-food.de/"
+  }
+},
+{
+  "type": "node",
+  "id": 393140533,
+  "lat": 52.3551730,
+  "lon": 4.9289667,
+  "timestamp": "2022-10-02T16:31:21Z",
+  "version": 7,
+  "changeset": 126901312,
+  "user": "Sxajne",
+  "uid": 17300693,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "indonesian",
+    "currency:XBT": "yes",
+    "name": "Kediri",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "website": "https://kediri.com/",
+    "wheelchair": "no"
   }
 },
 {
@@ -158575,11 +158596,11 @@
   "id": 9990494425,
   "lat": 41.6505055,
   "lon": 41.6314533,
-  "timestamp": "2022-09-11T05:11:16Z",
-  "version": 2,
-  "changeset": 126035869,
-  "user": "Igor Bubelov",
-  "uid": 2104834,
+  "timestamp": "2022-10-02T16:41:26Z",
+  "version": 3,
+  "changeset": 126901650,
+  "user": "empty_child",
+  "uid": 13256444,
   "tags": {
     "addr:city": "ბათუმი",
     "addr:country": "GE",
@@ -158587,6 +158608,7 @@
     "addr:postcode": "6000",
     "addr:street": "ვაჟა ფშაველას ქუჩა",
     "amenity": "cafe",
+    "check_date": "2022-10-02",
     "contact:instagram": "https://www.instagram.com/coffeecoin_/",
     "currency:XBT": "yes",
     "delivery": "yes",

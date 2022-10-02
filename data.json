@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-10-02T17:40:39Z",
+    "timestamp_osm_base": "2022-10-02T19:50:38Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -84328,29 +84328,6 @@
     "phone": "+34 91 008 5963",
     "shop": "supermarket",
     "website": "https://www.avatarbtc.es/"
-  }
-},
-{
-  "type": "node",
-  "id": 3081549376,
-  "lat": 40.4316362,
-  "lon": -3.6865138,
-  "timestamp": "2019-08-10T14:13:54Z",
-  "version": 4,
-  "changeset": 73220666,
-  "user": "sanchi",
-  "uid": 170106,
-  "tags": {
-    "addr:city": "Madrid",
-    "addr:housenumber": "4",
-    "addr:postcode": "28006",
-    "addr:street": "Calle de Padilla",
-    "amenity": "restaurant",
-    "cuisine": "japanese",
-    "name": "Miss Sushi",
-    "payment:bitcoin": "yes",
-    "phone": "+34 911 277 027",
-    "website": "http://misssushi.es/"
   }
 },
 {
@@ -169453,11 +169430,11 @@
 {
   "type": "way",
   "id": 118512973,
-  "timestamp": "2021-11-22T15:58:29Z",
-  "version": 3,
-  "changeset": 114104221,
-  "user": "illera",
-  "uid": 3141421,
+  "timestamp": "2022-10-02T19:45:01Z",
+  "version": 4,
+  "changeset": 126907565,
+  "user": "LuisMiguelG",
+  "uid": 17303361,
   "bounds": {
     "minlat": 40.4289107,
     "minlon": -3.6885591,
@@ -169507,7 +169484,7 @@
     "payment:bitcoin": "yes",
     "phone": "+34 915771951",
     "tourism": "hotel",
-    "website": "http://www.petitpalace.com/hotel-president-castellana-en-madrid/"
+    "website": "https://www.petitpalace.com/es/petit-palace-president-castellana/"
   }
 },
 {

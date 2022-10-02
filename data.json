@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-10-02T14:43:44Z",
+    "timestamp_osm_base": "2022-10-02T15:06:10Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -148360,9 +148360,9 @@
   "id": 8706576926,
   "lat": 13.6782559,
   "lon": -89.2992131,
-  "timestamp": "2022-10-02T14:21:57Z",
-  "version": 2,
-  "changeset": 126895899,
+  "timestamp": "2022-10-02T14:57:41Z",
+  "version": 3,
+  "changeset": 126897555,
   "user": "jmann6",
   "uid": 668096,
   "tags": {
@@ -148371,7 +148371,8 @@
     "currency:XBT": "yes",
     "name": "Cadejo Brewing Company",
     "payment:lightning": "yes",
-    "survey:date": "2021-11-18"
+    "survey:date": "2021-11-18",
+    "website": "http://www.cervezacadejo.com/cadejo-es.html"
   }
 },
 {
@@ -163968,6 +163969,28 @@
     "payment:onchain": "yes",
     "survey:date": "2022-10-01",
     "website": "https://www.peonylanewine.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 10068732992,
+  "lat": 37.2540362,
+  "lon": -8.3480901,
+  "timestamp": "2022-10-02T15:03:21Z",
+  "version": 2,
+  "changeset": 126897792,
+  "user": "Sxajne",
+  "uid": 17300693,
+  "tags": {
+    "contact:facebook": "https://www.facebook.com/Terra-Robinia-109485598109830/",
+    "currency:XBT": "yes",
+    "description": "Workshops and farm fresh produce",
+    "name": "Terra Robinia",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "no",
+    "survey:date": "2022-10-02",
+    "website": "https://terrarobinia.substack.com/"
   }
 },
 {

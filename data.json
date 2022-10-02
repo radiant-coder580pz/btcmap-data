@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-10-02T22:45:24Z",
+    "timestamp_osm_base": "2022-10-02T23:24:59Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -2848,6 +2848,34 @@
     "name:ca": "Farmàcia Simon Bombi",
     "payment:bitcoin": "yes",
     "source": "Ajuntament de Girona"
+  }
+},
+{
+  "type": "node",
+  "id": 815830612,
+  "lat": 48.8731505,
+  "lon": 2.3255205,
+  "timestamp": "2022-10-02T23:14:51Z",
+  "version": 3,
+  "changeset": 126912107,
+  "user": "nono2357",
+  "uid": 95113,
+  "tags": {
+    "addr:city": "Paris",
+    "addr:housenumber": "29",
+    "addr:postcode": "75008",
+    "addr:street": "Rue des Mathurins",
+    "amenity": "restaurant",
+    "cuisine": "french",
+    "currency:XBT": "yes",
+    "name": "Le Greffulhe",
+    "name:fr": "Le Greffulhe",
+    "opening_hours": "Mo-Fr 07:00-02:00; Sa-Su 11:00-02:00",
+    "payment:lightning": "yes",
+    "phone": "+33142658087",
+    "source": "cadastre-dgi-fr source : Direction Générale des Impôts - Cadastre. Mise à jour : 2010",
+    "survey:date": "2022-09-30",
+    "website": "https://legreffulhe.fr/"
   }
 },
 {
@@ -149027,6 +149055,23 @@
 },
 {
   "type": "node",
+  "id": 8837111119,
+  "lat": 14.7228170,
+  "lon": -91.2586249,
+  "timestamp": "2022-10-02T23:20:10Z",
+  "version": 2,
+  "changeset": 126912176,
+  "user": "jmann6",
+  "uid": 668096,
+  "tags": {
+    "amenity": "cafe",
+    "currency:XBT": "yes",
+    "name": "The Emporium",
+    "survey:date": "2022-10-02"
+  }
+},
+{
+  "type": "node",
   "id": 8843256031,
   "lat": -22.7615938,
   "lon": -43.4506516,
@@ -164060,25 +164105,6 @@
 },
 {
   "type": "node",
-  "id": 10069083826,
-  "lat": 14.7440928,
-  "lon": -91.1574141,
-  "timestamp": "2022-10-02T17:33:11Z",
-  "version": 1,
-  "changeset": 126903504,
-  "user": "jmann6",
-  "uid": 668096,
-  "tags": {
-    "currency:XBT": "yes",
-    "name": "Grand Hotel Panajachel",
-    "payment:lightning": "yes",
-    "survey:date": "2022-10-02",
-    "tourism": "hotel",
-    "website": "https://grand-hotel-panajachel.negocio.site/"
-  }
-},
-{
-  "type": "node",
   "id": 10069481257,
   "lat": 37.1756200,
   "lon": -8.6467877,
@@ -164148,6 +164174,56 @@
     "amenity": "bar",
     "currency:XBT": "yes",
     "name": "Linha Torta"
+  }
+},
+{
+  "type": "node",
+  "id": 10069562664,
+  "lat": 37.1837866,
+  "lon": -8.8941354,
+  "timestamp": "2022-10-02T23:10:45Z",
+  "version": 1,
+  "changeset": 126912071,
+  "user": "Sxajne",
+  "uid": 17300693,
+  "tags": {
+    "currency:XBT": "yes",
+    "name": "Casa Lusco Fusco",
+    "tourism": "apartment"
+  }
+},
+{
+  "type": "node",
+  "id": 10069564853,
+  "lat": 14.7227561,
+  "lon": -91.2587435,
+  "timestamp": "2022-10-02T23:21:57Z",
+  "version": 1,
+  "changeset": 126912195,
+  "user": "jmann6",
+  "uid": 668096,
+  "tags": {
+    "amenity": "cafe",
+    "currency:XBT": "yes",
+    "name": "Arati Cafe",
+    "survey:date": "2022-10-02"
+  }
+},
+{
+  "type": "node",
+  "id": 10069588786,
+  "lat": 37.1331255,
+  "lon": -8.5426107,
+  "timestamp": "2022-10-02T23:18:52Z",
+  "version": 1,
+  "changeset": 126912161,
+  "user": "Sxajne",
+  "uid": 17300693,
+  "tags": {
+    "amenity": "dentist",
+    "currency:XBT": "yes",
+    "healthcare": "dentist",
+    "name": "royaldente"
   }
 },
 {
@@ -216624,9 +216700,9 @@
 {
   "type": "relation",
   "id": 6054653,
-  "timestamp": "2022-09-29T17:17:33Z",
-  "version": 3,
-  "changeset": 126790747,
+  "timestamp": "2022-10-02T23:12:21Z",
+  "version": 5,
+  "changeset": 126912084,
   "user": "jmann6",
   "uid": 668096,
   "bounds": {
@@ -216668,9 +216744,10 @@
     "internet_access:fee": "no",
     "name": "Grand Hotel Panajachel",
     "payment:lightning": "yes",
-    "survey:date": "2022-09-29",
+    "survey:date": "2022-10-02",
     "tourism": "hotel",
-    "type": "multipolygon"
+    "type": "multipolygon",
+    "website": "https://grand-hotel-panajachel.negocio.site/"
   }
 },
 {

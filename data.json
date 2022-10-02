@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-10-02T12:40:50Z",
+    "timestamp_osm_base": "2022-10-02T14:24:24Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -148329,6 +148329,25 @@
     "phone": "+39 0952190554",
     "shop": "computer",
     "website": "http://angoloinformatico.it"
+  }
+},
+{
+  "type": "node",
+  "id": 8706576926,
+  "lat": 13.6782559,
+  "lon": -89.2992131,
+  "timestamp": "2022-10-02T14:21:57Z",
+  "version": 2,
+  "changeset": 126895899,
+  "user": "jmann6",
+  "uid": 668096,
+  "tags": {
+    "amenity": "bar",
+    "brewery": "yes",
+    "currency:XBT": "yes",
+    "name": "Cadejo Brewing Company",
+    "payment:lightning": "yes",
+    "survey:date": "2021-11-18"
   }
 },
 {

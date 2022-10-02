@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-10-02T22:24:08Z",
+    "timestamp_osm_base": "2022-10-02T22:45:24Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -164132,6 +164132,22 @@
     "name": "MarLe cafe, Marina",
     "payment:lightning": "yes",
     "website": "https://www.marlecafe.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 10069560482,
+  "lat": 37.0873886,
+  "lon": -8.2497546,
+  "timestamp": "2022-10-02T22:35:08Z",
+  "version": 1,
+  "changeset": 126911608,
+  "user": "Sxajne",
+  "uid": 17300693,
+  "tags": {
+    "amenity": "bar",
+    "currency:XBT": "yes",
+    "name": "Linha Torta"
   }
 },
 {

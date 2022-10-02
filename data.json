@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-10-02T15:06:10Z",
+    "timestamp_osm_base": "2022-10-02T15:46:54Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -27937,23 +27937,6 @@
     "payment:bitcoin": "yes",
     "phone": "+39 0546 634280",
     "website": "https://www.t-erre.org/"
-  }
-},
-{
-  "type": "node",
-  "id": 2566038210,
-  "lat": 50.8524209,
-  "lon": 5.6852958,
-  "timestamp": "2013-12-05T09:52:06Z",
-  "version": 1,
-  "changeset": 19285918,
-  "user": "Sevensheeps",
-  "uid": 1828693,
-  "tags": {
-    "building": "office",
-    "name": "Planet Earth Sphere",
-    "payment:bitcoin": "yes",
-    "website": "http://www.planetearthsphere.com/"
   }
 },
 {

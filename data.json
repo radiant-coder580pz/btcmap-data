@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-10-03T09:02:08Z",
+    "timestamp_osm_base": "2022-10-03T09:43:54Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -130531,6 +130531,24 @@
 },
 {
   "type": "node",
+  "id": 5923159685,
+  "lat": 14.7229767,
+  "lon": -91.2567195,
+  "timestamp": "2022-10-03T09:22:05Z",
+  "version": 4,
+  "changeset": 126925773,
+  "user": "user_5359",
+  "uid": 5359,
+  "tags": {
+    "currency:XBT": "yes",
+    "name": "Hostal Del Lago",
+    "payment:lightning": "yes",
+    "survey:date": "2022-10-02",
+    "tourism": "hostel"
+  }
+},
+{
+  "type": "node",
   "id": 5935934697,
   "lat": 3.0991945,
   "lon": 101.5903555,
@@ -164170,6 +164188,30 @@
     "name": "Barbudos",
     "shop": "cosmetics",
     "website": "https://barbudos.pt/"
+  }
+},
+{
+  "type": "node",
+  "id": 10072472871,
+  "lat": 44.8197462,
+  "lon": 7.2854219,
+  "timestamp": "2022-10-03T09:41:18Z",
+  "version": 1,
+  "changeset": 126926713,
+  "user": "quibitcoin",
+  "uid": 2201521,
+  "tags": {
+    "addr:city": "Bricherasio",
+    "addr:housenumber": "31",
+    "addr:postcode": "10060",
+    "addr:street": "Strada Rivà",
+    "description": "Azienda agricola con prodotti di stagione e trasformati, location per matrimoni, B&B.",
+    "email": "agri.baccablu@libero.it",
+    "name": "Agriturismo Bacca Blu",
+    "payment:bitcoin": "yes",
+    "phone": "+39 3933560497",
+    "shop": "farm",
+    "website": "https://www.baccablu.it"
   }
 },
 {

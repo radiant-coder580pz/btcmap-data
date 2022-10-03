@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-10-03T07:55:11Z",
+    "timestamp_osm_base": "2022-10-03T09:02:08Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -48186,29 +48186,6 @@
     "phone": "(941) 923-7507",
     "shop": "car_repair",
     "website": "http://www.sarasotaauto.com"
-  }
-},
-{
-  "type": "node",
-  "id": 2668126413,
-  "lat": 25.1909114,
-  "lon": 55.2658713,
-  "timestamp": "2019-05-31T20:58:19Z",
-  "version": 6,
-  "changeset": 70822831,
-  "user": "thetornado76",
-  "uid": 1624486,
-  "tags": {
-    "addr:city": "Dubai",
-    "addr:housename": "Bay Avenue, Executive Towers",
-    "addr:street": "Business Bay",
-    "amenity": "restaurant",
-    "capacity": "50",
-    "cuisine": "pizza;italian;american",
-    "name": "The Pizza Guys",
-    "name:en": "The Pizza Guys",
-    "opening_hours": "11:00-22:30 \"Fr close at 23\"",
-    "payment:bitcoin": "yes"
   }
 },
 {

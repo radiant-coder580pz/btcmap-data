@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-10-03T16:08:54Z",
+    "timestamp_osm_base": "2022-10-03T17:00:39Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -56027,12 +56027,12 @@
   "type": "node",
   "id": 2723938127,
   "lat": 29.6413030,
-  "lon": -95.4538820,
-  "timestamp": "2019-10-29T20:42:27Z",
-  "version": 5,
-  "changeset": 76364942,
-  "user": "stangoodman",
-  "uid": 224610,
+  "lon": -95.4538762,
+  "timestamp": "2022-10-03T16:26:41Z",
+  "version": 6,
+  "changeset": 126947658,
+  "user": "Evan Carroll",
+  "uid": 4807863,
   "tags": {
     "addr:city": "Houston",
     "addr:housenumber": "4844",
@@ -164121,6 +164121,59 @@
     "phone": "+34644946954",
     "start_date": "2017",
     "website": "https://shitcoins.club/"
+  }
+},
+{
+  "type": "node",
+  "id": 10073360377,
+  "lat": 14.7416168,
+  "lon": -91.1528967,
+  "timestamp": "2022-10-03T16:47:02Z",
+  "version": 1,
+  "changeset": 126948829,
+  "user": "jmann6",
+  "uid": 668096,
+  "tags": {
+    "amenity": "ice_cream",
+    "currency:XBT": "yes",
+    "name": "Sarita Ice Cream",
+    "payment:lightning": "yes",
+    "survey:date": "2022-10-03"
+  }
+},
+{
+  "type": "node",
+  "id": 10073362661,
+  "lat": 14.7416571,
+  "lon": -91.1529075,
+  "timestamp": "2022-10-03T16:44:49Z",
+  "version": 1,
+  "changeset": 126948715,
+  "user": "jmann6",
+  "uid": 668096,
+  "tags": {
+    "currency:XBT": "yes",
+    "name": "Hotel Ahavah",
+    "payment:lightning": "yes",
+    "survey:date": "2022-10-03",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 10073395332,
+  "lat": 14.7414838,
+  "lon": -91.1526826,
+  "timestamp": "2022-10-03T16:58:06Z",
+  "version": 1,
+  "changeset": 126949432,
+  "user": "jmann6",
+  "uid": 668096,
+  "tags": {
+    "currency:XBT": "yes",
+    "name": "PANA 999 Thrift",
+    "payment:lightning": "yes",
+    "shop": "second_hand"
   }
 },
 {

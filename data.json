@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-10-03T17:00:39Z",
+    "timestamp_osm_base": "2022-10-03T18:32:09Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -54933,12 +54933,12 @@
   "type": "node",
   "id": 2719493015,
   "lat": 39.9443390,
-  "lon": -105.0121925,
-  "timestamp": "2014-07-17T15:30:51Z",
-  "version": 4,
-  "changeset": 24203656,
-  "user": "WmofColo",
-  "uid": 2181182,
+  "lon": -105.0121920,
+  "timestamp": "2022-10-03T17:58:31Z",
+  "version": 5,
+  "changeset": 126951730,
+  "user": "jmann6",
+  "uid": 668096,
   "tags": {
     "addr:housenumber": "2055",
     "addr:street": "West 136th Avenue",
@@ -54949,30 +54949,7 @@
     "name": "Rosati's Pizzeria",
     "payment:bitcoin": "yes",
     "source": "http://www.coindesk.com/menufy-now-supports-bitcoin-payments-400-us-restaurants/",
-    "website": "http://rosatisonzuni.com/"
-  }
-},
-{
-  "type": "node",
-  "id": 2719499054,
-  "lat": 39.9155568,
-  "lon": -105.0665677,
-  "timestamp": "2015-09-06T14:38:48Z",
-  "version": 2,
-  "changeset": 33834126,
-  "user": "Stevestr",
-  "uid": 571489,
-  "tags": {
-    "addr:housenumber": "88",
-    "addr:street": "Lamar Street",
-    "amenity": "restaurant",
-    "contact:phone": "303-438-2168",
-    "cuisine": "chinese",
-    "description": "BTC payment via Menufy.",
-    "name": "Spring Thai Asian Grill",
-    "payment:bitcoin": "yes",
-    "source": "http://www.coindesk.com/menufy-now-supports-bitcoin-payments-400-us-restaurants/",
-    "website": "http://springthaiasiangrill.menufy.com/"
+    "website": "https://myrosatis.com/broomfield/"
   }
 },
 {

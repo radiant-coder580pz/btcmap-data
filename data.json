@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-10-03T19:33:07Z",
+    "timestamp_osm_base": "2022-10-03T19:51:28Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -1054,6 +1054,34 @@
     "payment:debit_cards": "yes",
     "website": "https://himalaya.fi",
     "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 326308370,
+  "lat": 46.0036950,
+  "lon": 8.9538428,
+  "timestamp": "2022-10-03T19:45:15Z",
+  "version": 8,
+  "changeset": 126956546,
+  "user": "Bitcoinshire",
+  "uid": 16990757,
+  "tags": {
+    "amenity": "fast_food",
+    "brand": "McDonald's",
+    "brand:wikidata": "Q38076",
+    "brand:wikipedia": "en:McDonald's",
+    "cuisine": "burger",
+    "currency:CHF": "yes",
+    "currency:XBT": "yes",
+    "name": "McDonald's",
+    "operator": "McDonald's",
+    "payment:lightning": "yes",
+    "payment:onchain": "yes",
+    "smoking": "no",
+    "survey:date": "2022-10-03",
+    "takeaway": "yes",
+    "wheelchair": "yes"
   }
 },
 {

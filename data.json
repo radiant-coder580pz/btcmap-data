@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-10-03T06:12:35Z",
+    "timestamp_osm_base": "2022-10-03T07:55:11Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -159053,18 +159053,20 @@
   "id": 10010891246,
   "lat": 51.5257348,
   "lon": -0.1392571,
-  "timestamp": "2022-09-09T09:06:11Z",
-  "version": 2,
-  "changeset": 125972687,
-  "user": "nathan_day",
-  "uid": 16971158,
+  "timestamp": "2022-10-03T07:47:00Z",
+  "version": 3,
+  "changeset": 126921448,
+  "user": "Peter Newman",
+  "uid": 7096975,
   "tags": {
     "amenity": "cafe",
     "cuisine": "coffee_shop",
     "currency:GBP": "yes",
     "currency:XBT": "yes",
     "description": "Coffee shop.",
+    "indoor_seating": "yes",
     "name": "Beany Green",
+    "outdoor_seating": "yes",
     "payment:lightning": "yes",
     "start:date": "2022-09-09",
     "survey:date": "2022-09-09"

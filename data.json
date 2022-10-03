@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-10-03T14:58:54Z",
+    "timestamp_osm_base": "2022-10-03T15:43:23Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -11021,24 +11021,6 @@
     "regional": "yes",
     "shop": "clothes",
     "wheelchair": "limited"
-  }
-},
-{
-  "type": "node",
-  "id": 2389036610,
-  "lat": 39.4656544,
-  "lon": -0.3541383,
-  "timestamp": "2020-07-06T07:42:49Z",
-  "version": 9,
-  "changeset": 87584547,
-  "user": "Montalv_imports",
-  "uid": 10891920,
-  "tags": {
-    "name": "klikaid.com",
-    "office": "it",
-    "payment:bitcoin": "yes",
-    "phone": "+34 96 115 23 99",
-    "website": "http://klikaid.com"
   }
 },
 {
@@ -67718,30 +67700,6 @@
 },
 {
   "type": "node",
-  "id": 2823830818,
-  "lat": -33.4403607,
-  "lon": -70.6566641,
-  "timestamp": "2021-03-04T14:00:53Z",
-  "version": 2,
-  "changeset": 100427788,
-  "user": "cserpell",
-  "uid": 1714449,
-  "tags": {
-    "addr:city": "Santiago",
-    "addr:housename": "Torre Gran Santiago",
-    "addr:housenumber": "1400",
-    "addr:postcode": "8340431",
-    "addr:street": "Huérfanos",
-    "name": "Bit Inn Suites",
-    "operator": "Bit Inn Apartments Ltda",
-    "payment:bitcoin": "yes",
-    "payment:litecoin": "yes",
-    "tourism": "hotel",
-    "website": "http://www.bitinnsuites.com"
-  }
-},
-{
-  "type": "node",
   "id": 2824434628,
   "lat": 48.1353260,
   "lon": 11.4525790,
@@ -98971,23 +98929,23 @@
   "id": 3406716210,
   "lat": 61.4960465,
   "lon": 23.8037061,
-  "timestamp": "2020-03-06T19:49:14Z",
-  "version": 4,
-  "changeset": 81882829,
-  "user": "5EE",
-  "uid": 31138,
+  "timestamp": "2022-10-03T15:15:50Z",
+  "version": 5,
+  "changeset": 126943448,
+  "user": "Igor Bubelov",
+  "uid": 2104834,
   "tags": {
     "addr:city": "Tampere",
     "addr:housenumber": "44",
     "addr:postcode": "33540",
     "addr:street": "Sammonkatu",
+    "currency:XBT": "yes",
     "leisure": "fitness_centre",
     "name": "Puls & Träning Kaleva",
     "opening_hours": "Mo-Fr 09:00-18:00",
-    "payment:bitcoin": "yes",
     "phone": "+358505686066",
     "sport": "fitness",
-    "website": "https://pulsochtraning.fi/kuntosalimme/kuntosali-kaleva/"
+    "website": "https://www.ptsalit.fi"
   }
 },
 {
@@ -108133,6 +108091,30 @@
     "phone": "+421 907 304 567",
     "shop": "motorcycle",
     "website": "https://www.jjmoto.sk/"
+  }
+},
+{
+  "type": "node",
+  "id": 3982524004,
+  "lat": 9.4133899,
+  "lon": -84.1562920,
+  "timestamp": "2022-10-03T15:20:06Z",
+  "version": 7,
+  "changeset": 126943666,
+  "user": "Igor Bubelov",
+  "uid": 2104834,
+  "tags": {
+    "addr:city": "Manuel Antonio",
+    "currency:XBT": "yes",
+    "name": "La Colina",
+    "note": "Hotel data current in 2011. Contains good contact information. Duplicates and \"no longer there\" are possible.",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "yes",
+    "payment:onchain": "yes",
+    "source": "KG Ground Survey 2015",
+    "survey:date": "2022-10-03",
+    "tourism": "hotel",
+    "wikidata": "Q111120000"
   }
 },
 {
@@ -124059,20 +124041,24 @@
   "id": 5414154626,
   "lat": 45.6614336,
   "lon": 10.0495364,
-  "timestamp": "2021-03-28T07:11:33Z",
-  "version": 3,
-  "changeset": 101862571,
-  "user": "Lilusbel",
-  "uid": 12099708,
+  "timestamp": "2022-10-03T15:21:27Z",
+  "version": 5,
+  "changeset": 126943740,
+  "user": "nathan_day",
+  "uid": 16971158,
   "tags": {
     "addr:city": "Iseo",
     "addr:housenumber": "2c",
     "addr:postcode": "25049",
     "addr:street": "Vicolo Bargnani",
+    "currency:XBT": "yes",
     "email": "nicolasverzeletti@gmail.com",
     "name": "La Capsuleria Iseo",
-    "payment:bitcoin": "yes",
-    "shop": "coffee"
+    "payment:lightning": "no",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "shop": "coffee",
+    "survey:date": "2022-10-03"
   }
 },
 {

@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-10-03T09:43:54Z",
+    "timestamp_osm_base": "2022-10-03T10:40:39Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -1526,21 +1526,23 @@
   "id": 475393967,
   "lat": 54.2343647,
   "lon": -4.5895379,
-  "timestamp": "2022-09-30T13:53:54Z",
-  "version": 4,
-  "changeset": 126824706,
-  "user": "CoinCornerMSW",
-  "uid": 16998970,
+  "timestamp": "2022-10-03T10:13:44Z",
+  "version": 5,
+  "changeset": 126928160,
+  "user": "Bitcoinshire",
+  "uid": 16990757,
   "tags": {
+    "currency:GBP": "yes",
     "currency:XBT": "yes",
+    "description": "A refreshingly different Christian Retreat, Arts Centre and Spiritual Spa; a place to revive and re calibrate and to find rest for the soul, delight for the heart and healing for the body.",
     "email": "hello@rhenassretreat.org.uk",
     "name": "Rhenass Christian Retreat",
-    "payment:lightning": "no",
+    "payment:lightning": "yes",
     "payment:lightning_contactless": "no",
     "payment:onchain": "yes",
     "phone": "+441624878474",
     "source": "Isle of Man Government 1:25000 map (2007)",
-    "survey:date": "2022-09-30",
+    "survey:date": "2022-10-03",
     "tourism": "hotel",
     "website": "https://www.rhenassretreat.org.uk/"
   }
@@ -4606,41 +4608,6 @@
 },
 {
   "type": "node",
-  "id": 1361587792,
-  "lat": 40.4373610,
-  "lon": -3.6865518,
-  "timestamp": "2014-09-17T10:37:44Z",
-  "version": 5,
-  "changeset": 25497503,
-  "user": "flix1",
-  "uid": 2136761,
-  "tags": {
-    "addr:housenumber": "17",
-    "addr:street": "Calle de López de Hoyos",
-    "amenity": "restaurant",
-    "name": "La Úrsula",
-    "payment:bitcoin": "yes"
-  }
-},
-{
-  "type": "node",
-  "id": 1361587800,
-  "lat": 40.4374510,
-  "lon": -3.6865027,
-  "timestamp": "2015-01-04T20:36:51Z",
-  "version": 4,
-  "changeset": 27919727,
-  "user": "carlosz22",
-  "uid": 718437,
-  "tags": {
-    "addr:street": "Calle de Serrano",
-    "amenity": "restaurant",
-    "name": "La Taberna",
-    "payment:bitcoin": "yes"
-  }
-},
-{
-  "type": "node",
   "id": 1364704729,
   "lat": 40.4361646,
   "lon": -3.6848207,
@@ -4653,25 +4620,6 @@
     "addr:street": "Calle del General Oráa",
     "amenity": "restaurant",
     "name": "La Armonia",
-    "payment:bitcoin": "yes"
-  }
-},
-{
-  "type": "node",
-  "id": 1364704733,
-  "lat": 40.4361971,
-  "lon": -3.6862478,
-  "timestamp": "2015-04-18T02:46:37Z",
-  "version": 4,
-  "changeset": 30299032,
-  "user": "mor",
-  "uid": 220932,
-  "tags": {
-    "addr:housenumber": "118",
-    "addr:postcode": "28006",
-    "addr:street": "Calle de Serrano",
-    "amenity": "restaurant",
-    "name": "Mesón 5Jotas",
     "payment:bitcoin": "yes"
   }
 },
@@ -74968,26 +74916,6 @@
 },
 {
   "type": "node",
-  "id": 2924977457,
-  "lat": 40.4352426,
-  "lon": -3.6863163,
-  "timestamp": "2015-01-04T20:36:51Z",
-  "version": 5,
-  "changeset": 27919727,
-  "user": "carlosz22",
-  "uid": 718437,
-  "tags": {
-    "addr:city": "Madrid",
-    "addr:housenumber": "110",
-    "addr:postcode": "28006",
-    "addr:street": "Calle de Serrano",
-    "amenity": "bar",
-    "name": "Makkila",
-    "payment:bitcoin": "yes"
-  }
-},
-{
-  "type": "node",
   "id": 2925628096,
   "lat": 41.3793466,
   "lon": 2.1314493,
@@ -76534,27 +76462,6 @@
     "payment:bitcoin": "yes",
     "phone": "+34972223194",
     "website": "http://www.cajerobtc.com"
-  }
-},
-{
-  "type": "node",
-  "id": 2955618099,
-  "lat": 40.4367393,
-  "lon": -3.6865820,
-  "timestamp": "2019-02-06T20:02:48Z",
-  "version": 6,
-  "changeset": 66974882,
-  "user": "Luiyo",
-  "uid": 316694,
-  "tags": {
-    "addr:housenumber": "85",
-    "addr:street": "Calle de Serrano",
-    "amenity": "bar",
-    "name": "Check-in Madrid",
-    "payment:bitcoin": "yes",
-    "phone": "+34 91 805 3144",
-    "smoking": "outside",
-    "website": "http://checkinmadrid.es/web/index.html"
   }
 },
 {
@@ -78554,29 +78461,6 @@
     "payment:bitcoin": "yes",
     "phone": "+1-720-253-0092",
     "shop": "computer"
-  }
-},
-{
-  "type": "node",
-  "id": 2985683880,
-  "lat": 40.4376699,
-  "lon": -3.6869566,
-  "timestamp": "2022-01-31T16:31:14Z",
-  "version": 4,
-  "changeset": 116830831,
-  "user": "5R-MFT",
-  "uid": 3417876,
-  "tags": {
-    "addr:city": "Madrid",
-    "addr:housenumber": "18",
-    "addr:postcode": "28006",
-    "addr:street": "Calle de María de Molina",
-    "amenity": "restaurant",
-    "cuisine": "regional",
-    "name": "Coffee City (El Tío Palomo)",
-    "payment:bitcoin": "yes",
-    "phone": "+34 609746648",
-    "website": "http://www.eltiopalomo.com/"
   }
 },
 {
@@ -84278,28 +84162,6 @@
 },
 {
   "type": "node",
-  "id": 3081532741,
-  "lat": 40.4374069,
-  "lon": -3.6865052,
-  "timestamp": "2019-08-12T12:34:30Z",
-  "version": 4,
-  "changeset": 73267204,
-  "user": "sanchi",
-  "uid": 170106,
-  "tags": {
-    "addr:city": "Madrid",
-    "addr:housenumber": "93",
-    "addr:postcode": "28006",
-    "addr:street": "Calle de Serrano",
-    "name": "AvatarBTC",
-    "payment:bitcoin": "yes",
-    "phone": "+34 91 008 5963",
-    "shop": "supermarket",
-    "website": "https://www.avatarbtc.es/"
-  }
-},
-{
-  "type": "node",
   "id": 3081673222,
   "lat": 46.0087410,
   "lon": 8.9573325,
@@ -85149,28 +85011,6 @@
     "name": "Kaufmann Automotive GmbH",
     "payment:bitcoin": "yes",
     "website": "https://www.kaufmann-automotive.ch/"
-  }
-},
-{
-  "type": "node",
-  "id": 3097040793,
-  "lat": 40.4334919,
-  "lon": -3.6864374,
-  "timestamp": "2019-03-06T09:53:38Z",
-  "version": 4,
-  "changeset": 67837274,
-  "user": "b-jazz-bot",
-  "uid": 9451067,
-  "tags": {
-    "addr:city": "Madrid",
-    "addr:housenumber": "98",
-    "addr:postcode": "28006",
-    "addr:street": "Calle de Serrano",
-    "name": "Ibermaison",
-    "payment:bitcoin": "yes",
-    "phone": "+34 914 26 28 37",
-    "shop": "boutique",
-    "website": "https://ibermaison.com/"
   }
 },
 {
@@ -109698,6 +109538,26 @@
     "survey:date": "2022-09-28",
     "takeaway": "yes",
     "website": "https://restaurants.subway.com/de/deutschland/bb/hennigsdorf/postplatz-4-4c"
+  }
+},
+{
+  "type": "node",
+  "id": 4217925990,
+  "lat": 40.4281320,
+  "lon": -3.6907537,
+  "timestamp": "2022-10-03T10:00:28Z",
+  "version": 2,
+  "changeset": 126927580,
+  "user": "flix1",
+  "uid": 2136761,
+  "tags": {
+    "addr:street": "C. de Fernando el Santo, 25",
+    "amenity": "restaurant",
+    "name": "Voraz",
+    "payment:bitcoin": "yes",
+    "payment:lightning": "yes",
+    "phone": "914 41 33 01",
+    "website": "restaurantevoraz.com"
   }
 },
 {
@@ -148122,6 +147982,29 @@
 },
 {
   "type": "node",
+  "id": 8665531300,
+  "lat": 40.4047421,
+  "lon": -3.6908242,
+  "timestamp": "2022-10-03T10:24:42Z",
+  "version": 2,
+  "changeset": 126928721,
+  "user": "flix1",
+  "uid": 2136761,
+  "tags": {
+    "addr:housenumber": "6",
+    "addr:street": "Calle del General Lacy",
+    "amenity": "bank",
+    "atm": "yes",
+    "currency:BCH": "yes",
+    "name": "BitBase ATM",
+    "operator": "BitBase",
+    "payment:bitcoin": "yes",
+    "payment:lightning": "yes",
+    "website": "https://bitbase.es/en/bitcoin-atms#madrid"
+  }
+},
+{
+  "type": "node",
   "id": 8671374900,
   "lat": 47.0822460,
   "lon": 7.5854803,
@@ -164212,6 +164095,26 @@
     "phone": "+39 3933560497",
     "shop": "farm",
     "website": "https://www.baccablu.it"
+  }
+},
+{
+  "type": "node",
+  "id": 10072566266,
+  "lat": 40.4386988,
+  "lon": -3.6784706,
+  "timestamp": "2022-10-03T10:24:42Z",
+  "version": 1,
+  "changeset": 126928721,
+  "user": "flix1",
+  "uid": 2136761,
+  "tags": {
+    "addr:housenumber": "104",
+    "addr:street": "Calle de Francisco Silvela",
+    "amenity": "bank",
+    "name": "Bitcoin GBTC Finance",
+    "payment:bitcoin": "yes",
+    "payment:lightning": "yes",
+    "phone": "649 79 59 47"
   }
 },
 {

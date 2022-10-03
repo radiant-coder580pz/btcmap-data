@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-10-03T18:32:09Z",
+    "timestamp_osm_base": "2022-10-03T19:33:07Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -129391,6 +129391,32 @@
 },
 {
   "type": "node",
+  "id": 5775482849,
+  "lat": 59.3071670,
+  "lon": 18.0319959,
+  "timestamp": "2022-10-03T19:07:14Z",
+  "version": 2,
+  "changeset": 126954862,
+  "user": "jessjamesjones",
+  "uid": 17299606,
+  "tags": {
+    "addr:city": "Stockholm",
+    "addr:housenumber": "12",
+    "addr:postcode": "117 58",
+    "addr:street": "Sjövikskajen",
+    "currency:XBT": "yes",
+    "name": "Kirokliniken - Kiropraktor Liljeholmen",
+    "office": "company",
+    "opening_hours": "Mo-Fr 08:00-17:00",
+    "payment:lightning": "yes",
+    "payment:onchain": "yes",
+    "phone": "+4687444444",
+    "survey:date": "2022-010-03",
+    "website": "https://kirokliniken.se"
+  }
+},
+{
+  "type": "node",
   "id": 5775533284,
   "lat": 43.0761459,
   "lon": -70.7589235,
@@ -164151,6 +164177,32 @@
     "name": "PANA 999 Thrift",
     "payment:lightning": "yes",
     "shop": "second_hand"
+  }
+},
+{
+  "type": "node",
+  "id": 10073677614,
+  "lat": 59.2772877,
+  "lon": 17.7859340,
+  "timestamp": "2022-10-03T19:15:44Z",
+  "version": 1,
+  "changeset": 126955273,
+  "user": "jessjamesjones",
+  "uid": 17299606,
+  "tags": {
+    "addr:city": "Ekerö",
+    "addr:housenumber": "82",
+    "addr:postcode": "178 37",
+    "addr:street": "Ekerövägen",
+    "currency:XBT": "yes",
+    "name": "Kirokliniken - Kiropraktor Ekerö",
+    "office": "company",
+    "opening_hours": "Mo-Fr 09:00-17:00",
+    "payment:lightning": "yes",
+    "payment:onchain": "yes",
+    "phone": "+4687444444",
+    "survey:date": "2022-10-03",
+    "website": "https://kirokliniken.se/"
   }
 },
 {

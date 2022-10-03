@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-10-03T03:38:08Z",
+    "timestamp_osm_base": "2022-10-03T06:12:35Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -42502,26 +42502,6 @@
     "name": "Periphery Gallery",
     "payment:bitcoin": "yes",
     "website": "http://www.newsworks.org/index.php/local/view-finders/61700-fishtown-artist-turns-home-into-gallery-space-for-first-friday-photos"
-  }
-},
-{
-  "type": "node",
-  "id": 2629362305,
-  "lat": 40.9601971,
-  "lon": -117.7376887,
-  "timestamp": "2014-01-20T03:23:00Z",
-  "version": 1,
-  "changeset": 20096959,
-  "user": "zzaaak",
-  "uid": 1893602,
-  "tags": {
-    "addr:city": "Winnemucca",
-    "addr:housenumber": "1062",
-    "addr:postcode": "89445",
-    "addr:street": "Grass Valley Road",
-    "amenity": "bar",
-    "name": "Players Bar and Grill",
-    "payment:bitcoin": "yes"
   }
 },
 {
@@ -215828,6 +215808,45 @@
     "payment:onchain": "yes",
     "sport": "soccer",
     "survey:date": "2022-09-08"
+  }
+},
+{
+  "type": "way",
+  "id": 1099977431,
+  "timestamp": "2022-10-03T05:30:20Z",
+  "version": 1,
+  "changeset": 126917191,
+  "user": "TheConductor",
+  "uid": 9489453,
+  "bounds": {
+    "minlat": 40.9600489,
+    "minlon": -117.7377999,
+    "maxlat": 40.9603263,
+    "maxlon": -117.7374978
+  },
+  "nodes": [
+    10069872077,
+    10069872076,
+    10069872075,
+    10069872074,
+    10069872077
+  ],
+  "geometry": [
+    { "lat": 40.9601079, "lon": -117.7377999 },
+    { "lat": 40.9603263, "lon": -117.7376343 },
+    { "lat": 40.9602672, "lon": -117.7374978 },
+    { "lat": 40.9600489, "lon": -117.7376635 },
+    { "lat": 40.9601079, "lon": -117.7377999 }
+  ],
+  "tags": {
+    "addr:city": "Winnemucca",
+    "addr:housenumber": "1062",
+    "addr:postcode": "89445",
+    "addr:street": "Grass Valley Road",
+    "amenity": "bar",
+    "building": "yes",
+    "name": "Players Bar and Grill",
+    "payment:bitcoin": "yes"
   }
 },
 {

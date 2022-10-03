@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-10-03T15:43:23Z",
+    "timestamp_osm_base": "2022-10-03T16:08:54Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -181844,50 +181844,6 @@
     "source": "gps",
     "tourism": "attraction",
     "website": "capeladosocorro.prefeitura.sp.gov.br",
-    "wheelchair": "yes"
-  }
-},
-{
-  "type": "way",
-  "id": 253359702,
-  "timestamp": "2014-05-29T15:07:09Z",
-  "version": 2,
-  "changeset": 22620260,
-  "user": "Blobo123",
-  "uid": 1836471,
-  "bounds": {
-    "minlat": 26.6424222,
-    "minlon": -81.8630119,
-    "maxlat": 26.6426418,
-    "maxlon": -81.8627217
-  },
-  "nodes": [
-    1842439319,
-    1842439394,
-    1842439388,
-    1842439424,
-    1842439319
-  ],
-  "geometry": [
-    { "lat": 26.6424222, "lon": -81.8629449 },
-    { "lat": 26.6425427, "lon": -81.8627217 },
-    { "lat": 26.6426418, "lon": -81.8627887 },
-    { "lat": 26.6425213, "lon": -81.8630119 },
-    { "lat": 26.6424222, "lon": -81.8629449 }
-  ],
-  "tags": {
-    "addr:city": "Fort Myers",
-    "addr:housename": "The Florida Native Butterfly Society",
-    "addr:housenumber": "1815-4",
-    "addr:postcode": "33901",
-    "addr:street": "Fowler Street",
-    "name": "The Florida Native Butterfly Society",
-    "note": "The Florida Native Butterfly Society is a nonprofit organization dedicated to the protection and preservation of Florida’s native butterfly species.",
-    "operator": "The Butterflly Estates",
-    "payment:bitcoin": "yes",
-    "phone": "239-690-2359",
-    "tourism": "attraction",
-    "website": "http://www.thebutterflyestates.com",
     "wheelchair": "yes"
   }
 },

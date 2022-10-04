@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-10-04T03:51:08Z",
+    "timestamp_osm_base": "2022-10-04T06:40:43Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -129399,16 +129399,12 @@
   "id": 5775482849,
   "lat": 59.3071670,
   "lon": 18.0319959,
-  "timestamp": "2022-10-03T19:07:14Z",
-  "version": 2,
-  "changeset": 126954862,
-  "user": "jessjamesjones",
-  "uid": 17299606,
+  "timestamp": "2022-10-04T06:03:20Z",
+  "version": 3,
+  "changeset": 126973304,
+  "user": "Snusmumriken",
+  "uid": 76269,
   "tags": {
-    "addr:city": "Stockholm",
-    "addr:housenumber": "12",
-    "addr:postcode": "117 58",
-    "addr:street": "Sjövikskajen",
     "currency:XBT": "yes",
     "name": "Kirokliniken - Kiropraktor Liljeholmen",
     "office": "company",

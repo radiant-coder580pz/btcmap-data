@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-10-04T11:24:23Z",
+    "timestamp_osm_base": "2022-10-04T11:54:54Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -108285,15 +108285,15 @@
   "id": 4036822070,
   "lat": 50.0778835,
   "lon": 14.4422484,
-  "timestamp": "2021-08-08T15:05:11Z",
-  "version": 4,
-  "changeset": 109348411,
-  "user": "Jessica Lily",
-  "uid": 163346,
+  "timestamp": "2022-10-04T11:45:51Z",
+  "version": 5,
+  "changeset": 126983660,
+  "user": "pet2001",
+  "uid": 8940770,
   "tags": {
     "contact:email": "info@gourmetkava.cz",
     "name": "GOURMETKAVA.CZ (obchod a výdejní místo)",
-    "opening_hours": "We 09:30-18:30; Th 09:30-18:00; Fr 09:30-17:00; Mo,Tu 09:30-18:00",
+    "opening_hours": "Mo,Tu,Th 09:30-18:00; We 09:30-18:30; Fr 09:30-17:00",
     "operator": "GourmetKava s.r.o.",
     "payment:bitcoin": "yes",
     "phone": "+420 725 556 179",

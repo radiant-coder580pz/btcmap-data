@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-10-04T07:50:59Z",
+    "timestamp_osm_base": "2022-10-04T09:40:40Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -163190,9 +163190,9 @@
   "id": 10061758046,
   "lat": 14.7332919,
   "lon": -91.1542855,
-  "timestamp": "2022-09-29T17:29:18Z",
-  "version": 1,
-  "changeset": 126791350,
+  "timestamp": "2022-10-04T09:38:46Z",
+  "version": 2,
+  "changeset": 126984193,
   "user": "jmann6",
   "uid": 668096,
   "tags": {
@@ -163200,8 +163200,7 @@
     "name": "VILLAS JUCANYA",
     "payment:lightning": "yes",
     "survey:date": "2022-09-29",
-    "tourism": "hotel",
-    "website": "ln.bitcoinbeach.com/villasjucanya_pana"
+    "tourism": "hotel"
   }
 },
 {
@@ -163686,9 +163685,9 @@
   "id": 10067505402,
   "lat": 14.6960930,
   "lon": -91.2720978,
-  "timestamp": "2022-10-01T20:21:21Z",
-  "version": 1,
-  "changeset": 126872878,
+  "timestamp": "2022-10-04T09:37:28Z",
+  "version": 2,
+  "changeset": 126984085,
   "user": "jmann6",
   "uid": 668096,
   "tags": {
@@ -163697,8 +163696,7 @@
     "currency:XBT": "yes",
     "name": "The House Of The Traveler",
     "payment:lightning": "yes",
-    "survey:date": "2022-10-01",
-    "website": "https://pagar.bitcoinlake.io/carloshernandez26"
+    "survey:date": "2022-10-01"
   }
 },
 {
@@ -163996,9 +163994,9 @@
   "id": 10069601418,
   "lat": 14.7376527,
   "lon": -91.1591915,
-  "timestamp": "2022-10-02T23:38:19Z",
-  "version": 1,
-  "changeset": 126912422,
+  "timestamp": "2022-10-04T09:38:19Z",
+  "version": 2,
+  "changeset": 126984170,
   "user": "jmann6",
   "uid": 668096,
   "tags": {
@@ -164006,8 +164004,7 @@
     "name": "Säq B'ey Tour Operator",
     "office": "guide",
     "payment:lightning": "yes",
-    "survey:date": "2022-10-02",
-    "website": "https://pagar.bitcoinlake.io/saqbey_guatemala"
+    "survey:date": "2022-10-02"
   }
 },
 {
@@ -164015,9 +164012,9 @@
   "id": 10069602040,
   "lat": 14.6371623,
   "lon": -91.2311773,
-  "timestamp": "2022-10-02T23:27:34Z",
-  "version": 1,
-  "changeset": 126912285,
+  "timestamp": "2022-10-04T09:37:01Z",
+  "version": 2,
+  "changeset": 126984069,
   "user": "jmann6",
   "uid": 668096,
   "tags": {
@@ -164025,8 +164022,7 @@
     "name": "Hotel Casa Gozalez",
     "payment:lightning": "yes",
     "survey:date": "2022-10-02",
-    "tourism": "hotel",
-    "website": "https://pagar.bitcoinlake.io/casagonzalez"
+    "tourism": "hotel"
   }
 },
 {

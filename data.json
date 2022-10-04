@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-10-03T19:51:28Z",
+    "timestamp_osm_base": "2022-10-04T02:06:18Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -43470,30 +43470,6 @@
     "payment:bitcoin": "yes",
     "tourism": "guest_house",
     "website": "http://villasole.net/"
-  }
-},
-{
-  "type": "node",
-  "id": 2633752685,
-  "lat": 48.8252309,
-  "lon": 2.3185314,
-  "timestamp": "2014-01-23T15:49:39Z",
-  "version": 3,
-  "changeset": 20161865,
-  "user": "Alzon Gallery",
-  "uid": 1899429,
-  "tags": {
-    "addr:city": "Paris",
-    "addr:housenumber": "76",
-    "addr:postcode": "75014",
-    "addr:street": "Rue des Plantes",
-    "craft": "handicraft",
-    "name": "Alzon - Workhouse",
-    "name:fr": "Alzon - Atelier",
-    "payment:bitcoin": "yes",
-    "payment:litecoin": "yes",
-    "phone": "+33 6 61 82 86 74",
-    "website": "http://www.alzon-gallery.com"
   }
 },
 {

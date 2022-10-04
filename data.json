@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-10-04T02:06:18Z",
+    "timestamp_osm_base": "2022-10-04T03:51:08Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -33712,17 +33712,18 @@
   "id": 2590312277,
   "lat": -37.7575649,
   "lon": 145.1174955,
-  "timestamp": "2021-01-30T10:03:44Z",
-  "version": 5,
-  "changeset": 98407088,
-  "user": "tastrax",
-  "uid": 712752,
+  "timestamp": "2022-10-04T03:18:22Z",
+  "version": 6,
+  "changeset": 126967967,
+  "user": "philam48",
+  "uid": 2506908,
   "tags": {
     "coins": "predecimal australian",
     "contact:twitter": "https://www.twitter.com/aussiecoins",
     "investment": "coins",
     "name": "Aussie Coins",
-    "payment:bitcoin": "yes"
+    "payment:bitcoin": "yes",
+    "shop": "collector"
   }
 },
 {

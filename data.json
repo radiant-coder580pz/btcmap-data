@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-10-04T09:56:53Z",
+    "timestamp_osm_base": "2022-10-04T10:30:38Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -149412,6 +149412,30 @@
 },
 {
   "type": "node",
+  "id": 9008694889,
+  "lat": 49.1833875,
+  "lon": -2.1108811,
+  "timestamp": "2022-10-04T10:22:47Z",
+  "version": 2,
+  "changeset": 126986281,
+  "user": "CoinCornerMSW",
+  "uid": 16998970,
+  "tags": {
+    "currency:XBT": "yes",
+    "name": "iQ Jersey Apple Premium Reseller",
+    "note": "Apple Premium Reseller",
+    "operator": "SandpiperCI",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "phone": "+441534769320",
+    "shop": "electronics",
+    "survey:date": "2022-10-04",
+    "website": "http://www.iqjersey.com/"
+  }
+},
+{
+  "type": "node",
   "id": 9030054486,
   "lat": 48.1683467,
   "lon": 17.1389656,
@@ -164201,6 +164225,50 @@
     "phone": "+4687444444",
     "survey:date": "2022-10-03",
     "website": "https://kirokliniken.se/"
+  }
+},
+{
+  "type": "node",
+  "id": 10074774594,
+  "lat": 54.1502139,
+  "lon": -4.4806575,
+  "timestamp": "2022-10-04T10:19:48Z",
+  "version": 1,
+  "changeset": 126986156,
+  "user": "CoinCornerMSW",
+  "uid": 16998970,
+  "tags": {
+    "currency:XBT": "yes",
+    "name": "iQ Isle of Man Apple Premium Reseller",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "phone": "+441624620121",
+    "shop": "mobile_phone",
+    "survey:date": "2022/10/04",
+    "website": "http://www.iqiom.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 10074784530,
+  "lat": 49.4564098,
+  "lon": -2.5362021,
+  "timestamp": "2022-10-04T10:25:26Z",
+  "version": 1,
+  "changeset": 126986404,
+  "user": "CoinCornerMSW",
+  "uid": 16998970,
+  "tags": {
+    "currency:XBT": "yes",
+    "name": "iQ Guernsey Apple Premium Reseller",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "phone": "+441481712111",
+    "shop": "mobile_phone",
+    "survey:date": "2022-10-04",
+    "website": "http://www.iqguernsey.com/"
   }
 },
 {

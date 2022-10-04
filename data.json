@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.58.5 b0c4acbb",
   "osm3s": {
-    "timestamp_osm_base": "2022-10-04T06:40:43Z",
+    "timestamp_osm_base": "2022-10-04T07:50:59Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -163123,20 +163123,22 @@
   "id": 10060836469,
   "lat": 54.7176706,
   "lon": -7.3779267,
-  "timestamp": "2022-09-29T12:50:39Z",
-  "version": 1,
-  "changeset": 126779491,
-  "user": "CoinCornerMSW",
-  "uid": 16998970,
+  "timestamp": "2022-10-04T07:37:26Z",
+  "version": 2,
+  "changeset": 126977491,
+  "user": "Bitcoinshire",
+  "uid": 16990757,
   "tags": {
+    "currency:GBP": "yes",
     "currency:XBT": "yes",
+    "description": "The highest standards in Eye Care and Eyewear for over ten years",
     "name": "Bryden Opticians",
     "payment:lightning": "yes",
     "payment:lightning_contactless": "yes",
     "payment:onchain": "yes",
     "phone": "+442881662964",
     "shop": "optician",
-    "survey:date": "2022-09-29",
+    "survey:date": "2022-10-04",
     "website": "http://www.brydenopticians.com/"
   }
 },

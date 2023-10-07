@@ -13,19 +13,28 @@ import requests
 import csv
 import xml.etree.ElementTree as ET
 from datetime import datetime
+import sys
 
-#Enter country *name* as defined https://wiki.openstreetmap.org/wiki/Nominatim/Country_Codes
-country = "Italia"
+#Enter area name. This will be used to get the most likley area ID from Nominatim (Overpass does this)
+area = "CZ"
 
 # Build Overpass query to select nodes with your criteria
 overpass_query = f"""
 [out:json];
-area["name"={country}]->.boundaryarea;
+{{{geocodeArea:{area}}}};
 (
-  node["currency:XBT"="yes"](area.boundaryarea);
+  node["currency:XBT"="yes"](area);
 );
-out ids;
+out count;
 """
+
+#Print Overpass query
+print(f"Overpass query: {overpass_query}")
+
+#Set headers to minimise bandwidth. Used in multiple calls.
+headers = {
+    'Accept-Encoding': 'gzip, deflate'
+}
 
 # Send the query to the Overpass API to get a list of node IDs
 response = requests.post("https://overpass-api.de/api/interpreter", data=overpass_query)
@@ -36,6 +45,10 @@ if response.status_code == 200:
     
     # Extract the list of node IDs
     node_ids = [element["id"] for element in data["elements"]]
+    number_of_nodes = len(node_ids)
+
+    print(f"{number_of_nodes} found for {area}")
+    sys.exit()
     
     # Initialize a list to store timestamps
     timestamps = []
@@ -46,7 +59,8 @@ if response.status_code == 200:
         history_url = f"https://www.openstreetmap.org/api/0.6/node/{node_id}/history"
         
         # Send a GET request to retrieve the changeset history
-        history_response = requests.get(history_url)
+        history_response = requests.get(history_url, headers=headers)
+    
         
         # Check if the history request was successful
         if history_response.status_code == 200:
@@ -76,12 +90,13 @@ if response.status_code == 200:
     timestamps.sort(key=lambda x: x[1])
     
     # Save the timestamps to a CSV file
-    with open(country+".csv", "w", newline="") as csvfile:
+    with open(area+".csv", "w", newline="") as csvfile:
         csv_writer = csv.writer(csvfile)
         csv_writer.writerow(["Node ID", "Earliest Timestamp when tags were added"])
         for node_id, timestamp in timestamps:
             csv_writer.writerow([node_id, timestamp.strftime("%Y-%m-%d %H:%M:%S")])
     
-    print(f"Data saved to {country}.csv")
+    print(f"Data saved to {area}.csv")
 else:
     print("Error: Unable to retrieve data from Overpass API")
+    print(response.text)

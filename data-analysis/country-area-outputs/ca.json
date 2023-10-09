@@ -1,11 +1,12 @@
 {
   "id": "ca",
   "tags": {
-    "type": "Sovereign country",
+    "type": "country",
     "iso_a2": "CA",
     "iso_a3": "CAN",
     "wikidataid": "Q16",
     "name": "Canada",
+    "country_type": "Sovereign country",
     "sovereignt": "Canada",
     "continent": "North America",
     "region_un": "Americas",
